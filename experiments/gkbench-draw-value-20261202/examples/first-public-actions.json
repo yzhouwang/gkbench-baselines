@@ -1,0 +1,39 @@
+{
+  "AS-R7RWQNQ4": {
+    "a": {
+      "play p_card-01-act-3_010 +0": 40,
+      "play p_card-01-act-2_001 +1": 16,
+      "play p_card-01-men-2_037 +1": 8
+    },
+    "b": {
+      "play p_card-01-act-2_001 +1": 56,
+      "play p_card-01-men-2_037 +1": 8
+    }
+  },
+  "AS-Q7C672CX": {
+    "a": {
+      "play p_card-02-men-2_057 +1": 21,
+      "play p_card-02-men-2_111 +1": 18,
+      "play p_card-02-sup-3_156 +1": 7,
+      "play p_card-02-act-2_062 +1": 16,
+      "play p_card-02-act-1_037 +1": 2
+    },
+    "b": {
+      "play p_card-02-men-2_111 +1": 19,
+      "play p_card-02-men-2_057 +1": 20,
+      "play p_card-02-sup-3_156 +1": 7,
+      "play p_card-02-act-2_062 +1": 16,
+      "play p_card-02-act-1_037 +1": 2
+    }
+  },
+  "AS-HXJN46AG": {
+    "a": {
+      "play p_card-03-ido-3_209 +1": 59,
+      "play p_card-03-act-2_070 +1": 5
+    },
+    "b": {
+      "play p_card-03-ido-3_209 +1": 30,
+      "play p_card-03-act-2_070 +1": 34
+    }
+  }
+}

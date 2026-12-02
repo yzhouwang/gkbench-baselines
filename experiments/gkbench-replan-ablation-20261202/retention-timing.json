@@ -1,0 +1,278 @@
+[
+  {
+    "key": "AS-283S67SS-0",
+    "order": [
+      "C",
+      "D"
+    ],
+    "C": {
+      "winner": [
+        "end"
+      ],
+      "totals": [
+        54.75109361056654,
+        51.76057725008741
+      ],
+      "completed": 2,
+      "cpu": 10.23106,
+      "wall": 5.36700883298181,
+      "network_evaluations": 364,
+      "moves": 381,
+      "same_returned_action": true
+    },
+    "D": {
+      "winner": [
+        "end"
+      ],
+      "totals": [
+        54.75109361056654,
+        51.76057725008741,
+        51.27879557639595
+      ],
+      "completed": 2,
+      "cpu": 14.897355,
+      "wall": 7.846307874948252,
+      "network_evaluations": 544,
+      "moves": 578,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-283S67SS-2",
+    "order": [
+      "D",
+      "C"
+    ],
+    "D": {
+      "winner": [
+        "play",
+        2
+      ],
+      "totals": [
+        53.220331310121864,
+        54.608922209764955,
+        53.91860454144562
+      ],
+      "completed": 2,
+      "cpu": 16.525446000000002,
+      "wall": 8.964954791998025,
+      "network_evaluations": 536,
+      "moves": 557,
+      "same_returned_action": true
+    },
+    "C": {
+      "winner": [
+        "play",
+        2
+      ],
+      "totals": [
+        53.220331310121864,
+        54.608922209764955
+      ],
+      "completed": 2,
+      "cpu": 11.396366,
+      "wall": 5.949536208005156,
+      "network_evaluations": 364,
+      "moves": 376,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-357NNR8Y-2",
+    "order": [
+      "C",
+      "D"
+    ],
+    "C": {
+      "winner": [
+        "play",
+        0
+      ],
+      "totals": [
+        53.73477178764951,
+        54.15641698352128
+      ],
+      "completed": 2,
+      "cpu": 5.163561000000001,
+      "wall": 2.5935977500048466,
+      "network_evaluations": 187,
+      "moves": 196,
+      "same_returned_action": true
+    },
+    "D": {
+      "winner": [
+        "play",
+        0
+      ],
+      "totals": [
+        53.73477178764951,
+        54.15641698352128,
+        53.64408608977176
+      ],
+      "completed": 2,
+      "cpu": 8.127422000000003,
+      "wall": 4.133761374978349,
+      "network_evaluations": 283,
+      "moves": 296,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-D9NF48GA-3",
+    "order": [
+      "D",
+      "C"
+    ],
+    "D": {
+      "winner": [
+        "end"
+      ],
+      "totals": [
+        47.76923274183274,
+        47.85236059723103,
+        47.60459520304716
+      ],
+      "completed": 2,
+      "cpu": 6.506001999999995,
+      "wall": 3.2776331669883803,
+      "network_evaluations": 487,
+      "moves": 502,
+      "same_returned_action": true
+    },
+    "C": {
+      "winner": [
+        "end"
+      ],
+      "totals": [
+        47.76923274183274,
+        47.85236059723103
+      ],
+      "completed": 2,
+      "cpu": 4.5886660000000035,
+      "wall": 2.3888754160143435,
+      "network_evaluations": 327,
+      "moves": 337,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-DASSKHGM-1",
+    "order": [
+      "C",
+      "D"
+    ],
+    "C": {
+      "winner": [
+        "drink",
+        0
+      ],
+      "totals": [
+        34.60912309024309,
+        34.51545915451947
+      ],
+      "completed": 2,
+      "cpu": 0.9686869999999885,
+      "wall": 0.4988800829742104,
+      "network_evaluations": 65,
+      "moves": 75,
+      "same_returned_action": true
+    },
+    "D": {
+      "winner": [
+        "drink",
+        0
+      ],
+      "totals": [
+        34.60912309024309,
+        34.51545915451947,
+        34.538933558056485
+      ],
+      "completed": 2,
+      "cpu": 1.3675860000000029,
+      "wall": 0.6902303749811836,
+      "network_evaluations": 99,
+      "moves": 113,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-DASSKHGM-2",
+    "order": [
+      "D",
+      "C"
+    ],
+    "D": {
+      "winner": [
+        "play",
+        2
+      ],
+      "totals": [
+        33.662269052925346,
+        33.62153487937145,
+        33.54777696316633
+      ],
+      "completed": 2,
+      "cpu": 0.5793000000000035,
+      "wall": 0.29250016703736037,
+      "network_evaluations": 45,
+      "moves": 60,
+      "same_returned_action": true
+    },
+    "C": {
+      "winner": [
+        "play",
+        2
+      ],
+      "totals": [
+        33.662269052925346,
+        33.62153487937145
+      ],
+      "completed": 2,
+      "cpu": 0.39609899999999243,
+      "wall": 0.19948329200269654,
+      "network_evaluations": 30,
+      "moves": 40,
+      "same_returned_action": true
+    }
+  },
+  {
+    "key": "AS-QTXG26TY-0",
+    "order": [
+      "C",
+      "D"
+    ],
+    "C": {
+      "winner": [
+        "play",
+        1
+      ],
+      "totals": [
+        25.705843102076393,
+        26.76314516914458
+      ],
+      "completed": 2,
+      "cpu": 1.5752849999999938,
+      "wall": 0.8008764580008574,
+      "network_evaluations": 112,
+      "moves": 122,
+      "same_returned_action": true
+    },
+    "D": {
+      "winner": [
+        "play",
+        1
+      ],
+      "totals": [
+        25.705843102076393,
+        26.76314516914458,
+        25.705843102076393
+      ],
+      "completed": 2,
+      "cpu": 2.1804010000000034,
+      "wall": 1.0951926659909077,
+      "network_evaluations": 163,
+      "moves": 181,
+      "same_returned_action": true
+    }
+  }
+]

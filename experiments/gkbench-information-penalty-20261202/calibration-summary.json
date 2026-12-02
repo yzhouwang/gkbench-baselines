@@ -1,0 +1,201 @@
+{
+  "calibrated": {
+    "overall": {
+      "complete_pairs": 70,
+      "positive_pairs": 70,
+      "nonpositive_pairs": 0,
+      "wins": 32,
+      "ties": 6,
+      "losses": 32,
+      "raw_mean_delta": 24741.414285714287,
+      "families": 35,
+      "pct": 9.627781822861532,
+      "ci_pct": [
+        -5.472446457104322,
+        35.51427506237517
+      ],
+      "by_collection_pct": {
+        "hajime": 6.858445837236514,
+        "u-yzhouwang-723768": -11.286024823226667,
+        "nia": 21.669115920034756,
+        "hif": 47.864277323372704,
+        "idolroad": -7.1549780507670135
+      }
+    },
+    "by_idol_type": {
+      "Anomaly": {
+        "complete_pairs": 24,
+        "positive_pairs": 24,
+        "nonpositive_pairs": 0,
+        "wins": 10,
+        "ties": 2,
+        "losses": 12,
+        "raw_mean_delta": 61494.708333333336,
+        "families": 12,
+        "pct": 28.97390683292283,
+        "ci_pct": [
+          -8.12391989291518,
+          106.45164262347058
+        ],
+        "by_collection_pct": {
+          "hajime": 8.046406926435626,
+          "nia": 55.39830752368498,
+          "hif": 249.11070492100933,
+          "idolroad": -32.73785767602377
+        }
+      },
+      "Logic": {
+        "complete_pairs": 28,
+        "positive_pairs": 28,
+        "nonpositive_pairs": 0,
+        "wins": 10,
+        "ties": 4,
+        "losses": 14,
+        "raw_mean_delta": 7927.214285714285,
+        "families": 14,
+        "pct": -3.1150708372051357,
+        "ci_pct": [
+          -15.43511102287369,
+          10.997149983735543
+        ],
+        "by_collection_pct": {
+          "hajime": 0.0,
+          "u-yzhouwang-723768": -11.286024823226667,
+          "nia": 16.766352478747777,
+          "hif": -9.3400042011643,
+          "idolroad": 15.103368654428126
+        }
+      },
+      "Sense": {
+        "complete_pairs": 18,
+        "positive_pairs": 18,
+        "nonpositive_pairs": 0,
+        "wins": 12,
+        "ties": 0,
+        "losses": 6,
+        "raw_mean_delta": 1892.4444444444443,
+        "families": 9,
+        "pct": 6.976966479512474,
+        "ci_pct": [
+          -2.7334287863946827,
+          16.940169536231284
+        ],
+        "by_collection_pct": {
+          "nia": 6.22942315141074,
+          "hif": 15.547808071660137,
+          "idolroad": -0.26116271239955574
+        }
+      }
+    }
+  },
+  "calibrated-confirm-v2": {
+    "overall": {
+      "complete_pairs": 100,
+      "positive_pairs": 100,
+      "nonpositive_pairs": 0,
+      "wins": 41,
+      "ties": 18,
+      "losses": 41,
+      "raw_mean_delta": -30848.52,
+      "families": 25,
+      "pct": -0.6389062981803418,
+      "ci_pct": [
+        -8.254699114739287,
+        7.738217117651599
+      ],
+      "by_collection_pct": {
+        "hajime": 2.7910033284235745,
+        "u-yzhouwang-723768": 2.989307863051454,
+        "nia": -1.3833539031245239,
+        "hif": -3.1434666080183034,
+        "idolroad": -4.224280686300384
+      }
+    },
+    "by_idol_type": {
+      "Anomaly": {
+        "complete_pairs": 48,
+        "positive_pairs": 48,
+        "nonpositive_pairs": 0,
+        "wins": 17,
+        "ties": 9,
+        "losses": 22,
+        "raw_mean_delta": -49872.8125,
+        "families": 12,
+        "pct": -1.2321912742273013,
+        "ci_pct": [
+          -9.603636666254253,
+          8.177885763537803
+        ],
+        "by_collection_pct": {
+          "hajime": 2.7910033284235745,
+          "nia": -0.10529196243250882,
+          "hif": -12.063024876377213,
+          "idolroad": -1.2994658411403335
+        }
+      },
+      "Logic": {
+        "complete_pairs": 36,
+        "positive_pairs": 36,
+        "nonpositive_pairs": 0,
+        "wins": 15,
+        "ties": 8,
+        "losses": 13,
+        "raw_mean_delta": -20750.61111111111,
+        "families": 9,
+        "pct": -2.1278420165219196,
+        "ci_pct": [
+          -16.272135674833635,
+          14.607940921429355
+        ],
+        "by_collection_pct": {
+          "u-yzhouwang-723768": 2.989307863051454,
+          "nia": -3.2698529700991497,
+          "hif": 5.723017526181061,
+          "idolroad": -28.108336275163165
+        }
+      },
+      "Sense": {
+        "complete_pairs": 16,
+        "positive_pairs": 16,
+        "nonpositive_pairs": 0,
+        "wins": 9,
+        "ties": 1,
+        "losses": 6,
+        "raw_mean_delta": 3504.0625,
+        "families": 4,
+        "pct": 4.658111878795354,
+        "ci_pct": [
+          -10.665663246268133,
+          20.934413517917452
+        ],
+        "by_collection_pct": {
+          "hif": 2.1094660144204935,
+          "idolroad": 7.27037178401808
+        }
+      }
+    }
+  },
+  "descriptive_union": {
+    "complete_pairs": 170,
+    "positive_pairs": 170,
+    "nonpositive_pairs": 0,
+    "wins": 73,
+    "ties": 24,
+    "losses": 73,
+    "raw_mean_delta": -7958.547058823529,
+    "families": 60,
+    "pct": 5.226998726785926,
+    "ci_pct": [
+      -4.504202054461819,
+      20.0382528955387
+    ],
+    "by_collection_pct": {
+      "hajime": 5.144475357617488,
+      "u-yzhouwang-723768": -5.5956336806522335,
+      "nia": 11.472515269666959,
+      "hif": 23.967341671820247,
+      "idolroad": -5.944912985449408
+    }
+  },
+  "scope": "The second panel was initiated after reviewing the first. Report both separately. The union weights every family equally and does not define a new confirmatory test. Idol-type subsets are descriptive; their collection mixes differ."
+}

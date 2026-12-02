@@ -1,0 +1,36 @@
+{
+  "card": "p_card-02-men-3_004",
+  "questions": [
+    {
+      "id": "AS-227HBGHS",
+      "family": "AS-227HBGHS",
+      "seed": 1249377428
+    },
+    {
+      "id": "AS-Q9WDV689",
+      "family": "AS-Q9WDV689",
+      "seed": 336365352
+    },
+    {
+      "id": "AS-PTJ4N63R",
+      "family": "AS-K46XXQEY",
+      "seed": 380283966
+    },
+    {
+      "id": "AS-8NWETXZY",
+      "family": "AS-8NWETXZY",
+      "seed": 551879976
+    },
+    {
+      "id": "AS-J6YCVQPZ",
+      "family": "AS-A7TVEQAN",
+      "seed": 668706674
+    },
+    {
+      "id": "AS-ZWQH4TSR",
+      "family": "AS-ZWQH4TSR",
+      "seed": 767829084
+    }
+  ],
+  "protocol": "First and last available decision on distinct turns of a new old-UINet trajectory where Stardust and a different action are legal. Pick best Stardust copy and best defer action on 4 common decks; score both on 8 independent conditional decks using the identical frozen old policy afterwards. Deferred Stardust remains playable later. Report all preselected families, incl. no second turn. These are natural early/late opportunities, not causal effects of elapsed turns. Excludes all fitting families. No results used for selection."
+}

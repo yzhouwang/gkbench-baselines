@@ -1,0 +1,11 @@
+{
+  "paired_games": 186,
+  "replayed_games": 744,
+  "replayed_moves": {
+    "fan": 5212,
+    "draw": 5241,
+    "context": 5194,
+    "greedy": 5184
+  },
+  "families": 31
+}

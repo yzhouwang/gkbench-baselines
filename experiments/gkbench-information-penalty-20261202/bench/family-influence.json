@@ -1,0 +1,92 @@
+[
+  {
+    "family": "AS-B2HC6WS6",
+    "id": "AS-B2HC6WS6",
+    "collection": "hajime",
+    "plan": "PLAN3",
+    "positive_pairs": 2,
+    "gain_pct": 0.0,
+    "all_but_this_family_pct": 7.707330771654982
+  },
+  {
+    "family": "AS-KAS533NW",
+    "id": "AS-KAS533NW",
+    "collection": "hajime",
+    "plan": "PLAN3",
+    "positive_pairs": 2,
+    "gain_pct": -30.28908814897404,
+    "all_but_this_family_pct": 12.113081477470162
+  },
+  {
+    "family": "AS-5WJSKJMY",
+    "id": "AS-5WJSKJMY",
+    "collection": "u-yzhouwang-723768",
+    "plan": "PLAN2",
+    "positive_pairs": 2,
+    "gain_pct": 63.71806219041839,
+    "all_but_this_family_pct": 1.9663216128571765
+  },
+  {
+    "family": "AS-QYAGV8TN",
+    "id": "AS-QYAGV8TN",
+    "collection": "u-yzhouwang-723768",
+    "plan": "PLAN2",
+    "positive_pairs": 2,
+    "gain_pct": 10.149268984564895,
+    "all_but_this_family_pct": 6.556669745313072
+  },
+  {
+    "family": "AS-YYN3JVNP",
+    "id": "AS-YYN3JVNP",
+    "collection": "nia",
+    "plan": "PLAN2",
+    "positive_pairs": 2,
+    "gain_pct": 3.1963108899420103,
+    "all_but_this_family_pct": 7.331456266241861
+  },
+  {
+    "family": "AS-298N2RCH",
+    "id": "AS-298N2RCH",
+    "collection": "nia",
+    "plan": "PLAN3",
+    "positive_pairs": 2,
+    "gain_pct": -9.295703449467284,
+    "all_but_this_family_pct": 8.881295314434293
+  },
+  {
+    "family": "AS-AZD2NJ7Q",
+    "id": "AS-AZD2NJ7Q",
+    "collection": "hif",
+    "plan": "PLAN1",
+    "positive_pairs": 2,
+    "gain_pct": 58.821722131298685,
+    "all_but_this_family_pct": 2.3109084507659907
+  },
+  {
+    "family": "AS-39K74JRQ",
+    "id": "AS-39K74JRQ",
+    "collection": "hif",
+    "plan": "PLAN2",
+    "positive_pairs": 2,
+    "gain_pct": 8.124403730782715,
+    "all_but_this_family_pct": 6.776568663785647
+  },
+  {
+    "family": "AS-9M2GX6C8",
+    "id": "AS-9M2GX6C8",
+    "collection": "idolroad",
+    "plan": "PLAN3",
+    "positive_pairs": 2,
+    "gain_pct": -9.766548546609865,
+    "all_but_this_family_pct": 8.944277277794134
+  },
+  {
+    "family": "AS-KAC8X9P7",
+    "id": "AS-KAC8X9P7",
+    "collection": "idolroad",
+    "plan": "PLAN2",
+    "positive_pairs": 2,
+    "gain_pct": 6.9880231712640395,
+    "all_but_this_family_pct": 6.901992686916423
+  }
+]

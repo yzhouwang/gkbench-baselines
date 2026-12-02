@@ -1,0 +1,524 @@
+{
+  "cutoff": "16:08 HKT",
+  "endpoint": "Independent exploratory confirmation for guarded: start challenger only if training and development selection both at least +1% geometric and no hard timeouts on the development selection. Target 24 x 4 paired practice deals. Use maximum complete slot prefix at cutoff. Require at least +2%, both family and nested two-sided 97.5% intervals above zero, no hard timeouts and stock replay. Mixed official collections; report actual counts.",
+  "excluded_families": [
+    "AS-2AXJNW8X",
+    "AS-2B2A6EC2",
+    "AS-2B4ESEP7",
+    "AS-2FTNGCRA",
+    "AS-2JMM58RD",
+    "AS-2MVMV8MT",
+    "AS-2REWJHRC",
+    "AS-2W4G8JWA",
+    "AS-33KDB8M8",
+    "AS-36CWNWTW",
+    "AS-3G6FFZZT",
+    "AS-3NY4FZ5Z",
+    "AS-3Q35NAKM",
+    "AS-3TJXEB7T",
+    "AS-43ZNEAEE",
+    "AS-4C22RWE6",
+    "AS-4CKKFFFG",
+    "AS-4G377XCN",
+    "AS-4G64XFQM",
+    "AS-4M43YAMC",
+    "AS-4PKV62N2",
+    "AS-6A7VYVWD",
+    "AS-6QAA28RV",
+    "AS-78JG3FYG",
+    "AS-7GKYBAW3",
+    "AS-7Q2FNSWN",
+    "AS-7SHFNPVN",
+    "AS-7TCTMKPT",
+    "AS-7ZRFY785",
+    "AS-9TDYDN3G",
+    "AS-ADDTACFE",
+    "AS-AKXKPVB2",
+    "AS-BJQBSA96",
+    "AS-BR7PEFC9",
+    "AS-BSD63849",
+    "AS-C5BZYMZR",
+    "AS-CA5H82FC",
+    "AS-CWVGS7VF",
+    "AS-DPRQCNRY",
+    "AS-DWC69G88",
+    "AS-E5EKDP7T",
+    "AS-E62E7QCF",
+    "AS-EMJ6TDQ3",
+    "AS-ERXY3JPJ",
+    "AS-EXZDZJEK",
+    "AS-FVAKJSW5",
+    "AS-HNNWB5JP",
+    "AS-HWQJD3J4",
+    "AS-JFRNX2SA",
+    "AS-KETSQ8T3",
+    "AS-M48JJPBF",
+    "AS-MB4Q2JJD",
+    "AS-MMQJH47C",
+    "AS-MRYPVVTY",
+    "AS-N6ZVR6HK",
+    "AS-NA4M272M",
+    "AS-NDTA6NHT",
+    "AS-PMYWMAB3",
+    "AS-PRET3SPC",
+    "AS-PTREZQAQ",
+    "AS-Q77KYVZB",
+    "AS-Q7C672CX",
+    "AS-TSYPQ8GG",
+    "AS-VBZG5R3W",
+    "AS-VP36Q7DC",
+    "AS-VW3MWW4R",
+    "AS-W28877PB",
+    "AS-XEXCARE4",
+    "AS-YJPHF48J",
+    "AS-Z8SVEZ7F",
+    "AS-ZHXMKCST",
+    "AS-ZT8WGCSW"
+  ],
+  "logical_limit_per_move": 0,
+  "questions": [
+    {
+      "collection": "nia",
+      "family": "AS-3K2D3QKC",
+      "host": "lan",
+      "id": "AS-W8QQPMJB",
+      "idol": "i_card-jsna-3-017",
+      "kind": "final",
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1994249707,
+        670092948,
+        260219559,
+        1179946712
+      ],
+      "sha256": "a1cc66098f400faf41602b635fbeaca1712b4db1f89a7acaa5ef95b20a397a09",
+      "specialty": "REVIEW"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-ZWQH4TSR",
+      "host": "lan",
+      "id": "AS-ZWQH4TSR",
+      "idol": "i_card-jsna-3-017",
+      "kind": "selection",
+      "plan": "PLAN2",
+      "round": "mid2",
+      "seeds": [
+        1731581576,
+        1714851350,
+        485412540,
+        1222684479
+      ],
+      "sha256": "fc14aea8f5ca3e8635cf057deb8e1c2a86861e56d55b3746c80344fd266ce145",
+      "specialty": "REVIEW"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-8HQKX6F5",
+      "host": "lan",
+      "id": "AS-GRD4Q86Y",
+      "idol": "i_card-hrnm-3-004",
+      "kind": "tower",
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1241471938,
+        1199615576,
+        104127988,
+        678149316
+      ],
+      "sha256": "fbc0290a2a274ebc3b5686c9f97599360929f722bd0a54739e116a611f9c166d",
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-E37D3ZQ7",
+      "host": "lan",
+      "id": "AS-E37D3ZQ7",
+      "idol": "i_card-hski-3-022",
+      "kind": "mid",
+      "plan": "PLAN2",
+      "round": "mid2",
+      "seeds": [
+        1158483603,
+        525759001,
+        892387645,
+        853893588
+      ],
+      "sha256": "42780ab0f67c2e9ca308adb5b0e1a4408f4e7448f2e4e1964439711a9a82fbda",
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-P9N9PS57",
+      "host": "mac",
+      "id": "AS-P9N9PS57",
+      "idol": "i_card-amao-3-000",
+      "kind": "selection",
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        481439025,
+        1757391940,
+        271543135,
+        1173121121
+      ],
+      "sha256": "ee65f7a2bc5488cef8b245cf44cfcc608d87750425ed4d1e4bd49fc87584688c",
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-Q7SBXDEP",
+      "host": "lan",
+      "id": "AS-Q7SBXDEP",
+      "idol": "i_card-shro-3-012",
+      "kind": "mid",
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        728986152,
+        521220336,
+        309597009,
+        1011685693
+      ],
+      "sha256": "235b589411603a2e69f647ff58a0b625eeafc2ba531ecce974bdd1e641dc33a1",
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-VBR4JKEJ",
+      "host": "mac",
+      "id": "AS-VBR4JKEJ",
+      "idol": "i_card-hmsz-3-018",
+      "kind": "selection",
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        206362368,
+        222976006,
+        678326035,
+        2031998915
+      ],
+      "sha256": "c2d5699958e7a9939e5771acaec480f8c0a4d26dd4c04d520a486c54e11f5c71",
+      "specialty": "REVIEW"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-HTNFZWKG",
+      "host": "lan",
+      "id": "AS-HTNFZWKG",
+      "idol": "i_card-ttmr-3-000",
+      "kind": "selection",
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        924140665,
+        1646259720,
+        1169325509,
+        1781074914
+      ],
+      "sha256": "decaedf5c2ab5197c29af6eb59eab97b15262a334c51b7e6f4f018188deb8cb1",
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-CECBCH7C",
+      "host": "mac",
+      "id": "AS-CECBCH7C",
+      "idol": "i_card-hmsz-3-020",
+      "kind": "selection",
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        218830828,
+        1905633526,
+        1286086723,
+        323003901
+      ],
+      "sha256": "3aaa00972c127cf260234c3cb3b6fbf1496d4e634c8c3311e9a063409bdc99e5",
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-HMT9N34W",
+      "host": "lan",
+      "id": "AS-RVH9YTGC",
+      "idol": "i_card-amao-3-000",
+      "kind": "tower",
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        1934149741,
+        1246123599,
+        634145815,
+        1696311642
+      ],
+      "sha256": "b3d2dddd925c3a145a06fdc10dfa992dcf4d32bf403156c278a090da7ebd7aaf",
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-KAS533NW",
+      "host": "lan",
+      "id": "AS-KAS533NW",
+      "idol": "i_card-atbm-3-015",
+      "kind": "mid",
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        1108275451,
+        383980169,
+        719096463,
+        817296789
+      ],
+      "sha256": "95df9c651941c7e378bf357a6d768782a576f2fe8d3a587083b39fdac6319d1c",
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-46HDK26E",
+      "host": "lan",
+      "id": "AS-4JEBCC8Z",
+      "idol": "i_card-hmsz-3-020",
+      "kind": "tower",
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        1804656364,
+        2120603304,
+        684564664,
+        930947303
+      ],
+      "sha256": "7384746fd91907200022cbe1f9bdf81c244c0873925ece12f6bbbef613d7556d",
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-4RMXG4JC",
+      "host": "lan",
+      "id": "AS-TCN9N79V",
+      "idol": "i_card-ttmr-3-000",
+      "kind": "tower",
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        1634980582,
+        1491548966,
+        2052407845,
+        857129673
+      ],
+      "sha256": "b8c8443a348e16ec6a00c36eebc7777b025fd551d7fb00e2afa1aebb2ea1b82c",
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-4JS37VD8",
+      "host": "mac",
+      "id": "AS-535T9Y3P",
+      "idol": "i_card-shro-3-022",
+      "kind": "main",
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        995569800,
+        1723205877,
+        1059027377,
+        999929296
+      ],
+      "sha256": "4f2761dca57d74e51e0a68079421533b618bc84f0d63d7c48e89f5d304fc68b9",
+      "specialty": "FULL_POWER"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-ADRZQZ9W",
+      "host": "lan",
+      "id": "AS-ADRZQZ9W",
+      "idol": "i_card-ssmk-3-002",
+      "kind": "tower",
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        1170471997,
+        125046936,
+        896071779,
+        78334835
+      ],
+      "sha256": "13cc78bea77d6b7219b9465d14b1f4f9ee6b030b332e5c944b9e1254c334c272",
+      "specialty": "FULL_POWER"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-KZTBY95B",
+      "host": "lan",
+      "id": "AS-KZTBY95B",
+      "idol": "i_card-hski-3-000",
+      "kind": "mid",
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        1594280064,
+        743649050,
+        1855175778,
+        983661407
+      ],
+      "sha256": "542194754c6abdc6aaaba483c268663aefce70cd3eed6fe26155aea2358cca61",
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-5CRWDT5C",
+      "host": "lan",
+      "id": "AS-5CRWDT5C",
+      "idol": "i_card-atbm-3-018",
+      "kind": "mid",
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        1046180953,
+        440048583,
+        781256640,
+        1623171504
+      ],
+      "sha256": "24545c7d384adedd1f34481ad6b5a5e4e1d17e9be0a3bced0977f204cdef07bf",
+      "specialty": "FULL_POWER"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-X8NXKZXW",
+      "host": "lan",
+      "id": "AS-X8NXKZXW",
+      "idol": "i_card-shro-3-000",
+      "kind": "mid",
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        1530210692,
+        1454157922,
+        17019264,
+        2019825475
+      ],
+      "sha256": "3ab25b6650d716c91dcc8850b9705c23a8ee1aa7cc283fa4469610e6538c060f",
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-K752VB84",
+      "host": "lan",
+      "id": "AS-K752VB84",
+      "idol": "i_card-hski-3-000",
+      "kind": "mid",
+      "plan": "PLAN1",
+      "round": "mid2",
+      "seeds": [
+        1153037037,
+        1685254083,
+        1713779453,
+        2003841894
+      ],
+      "sha256": "2eed0e24d7c713468b5d931f8c7d987eabf8568d1b8711ab8e29b24c3947966d",
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-RM4NBAFA",
+      "host": "lan",
+      "id": "AS-RM4NBAFA",
+      "idol": "i_card-jsna-3-017",
+      "kind": "tower",
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1551318866,
+        1043521507,
+        1389509244,
+        300729389
+      ],
+      "sha256": "50534fb8a360dda2a3395e56ca5276972142df0d37345215a543a0116803af46",
+      "specialty": "REVIEW"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-KDKGZGR3",
+      "host": "lan",
+      "id": "AS-KDKGZGR3",
+      "idol": "i_card-atbm-3-018",
+      "kind": "final",
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        1244627430,
+        889727211,
+        853983377,
+        426284378
+      ],
+      "sha256": "94c0928167d8a6156e1cac054d8d993538bbf4825fb72eefe31bf50c19542001",
+      "specialty": "FULL_POWER"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-52QWJHW5",
+      "host": "lan",
+      "id": "AS-WHYBMRFM",
+      "idol": "i_card-atbm-1-000",
+      "kind": "tower",
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        680816168,
+        1457030789,
+        1283065339,
+        1326056382
+      ],
+      "sha256": "732d6a36a705bf9893778042850ec2b76969f7a341abbac40a987c5d16003dac",
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-A5FQEEBN",
+      "host": "mac",
+      "id": "AS-A5FQEEBN",
+      "idol": "i_card-hrnm-3-004",
+      "kind": "selection",
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        1949713329,
+        2098017391,
+        1422232475,
+        2060112142
+      ],
+      "sha256": "1eefa3acbdaa866399337ac7350fb612381707f5bbfd2925cfadb3e97bf8306b",
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-BYTQCV2K",
+      "host": "mac",
+      "id": "AS-BYTQCV2K",
+      "idol": "i_card-atbm-3-015",
+      "kind": "selection",
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        71894718,
+        1239691564,
+        580874668,
+        634381192
+      ],
+      "sha256": "be8bbcbca5de2a4a7f6d7d8436808da3a58a56105bb8ac5379636c4fdb22a21c",
+      "specialty": "CONCENTRATION"
+    }
+  ],
+  "rules": 67,
+  "specialties": {
+    "CARD_PLAY_AGGRESSIVE": "干劲",
+    "CONCENTRATION": "强气",
+    "FULL_POWER": "全力",
+    "LESSON_BUFF": "集中",
+    "PARAMETER_BUFF": "好调",
+    "REVIEW": "好印象"
+  },
+  "threads": 2,
+  "wall_seconds_per_move": 10
+}

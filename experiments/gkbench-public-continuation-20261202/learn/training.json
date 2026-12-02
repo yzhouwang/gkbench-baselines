@@ -1,0 +1,38 @@
+{
+  "sums": {
+    "screens": 129,
+    "world_action_outcomes": 2524,
+    "worlds": 516,
+    "nonpositive": 0,
+    "post_setup": 57,
+    "post_setup_old_would_not_play": 36
+  },
+  "stats": {
+    "onnx_batches": 5749,
+    "distinct_evaluations": 39488,
+    "continuation_actions": 44769,
+    "batch_parity_checks": 1241,
+    "close_ties": 321
+  },
+  "train_families": 24,
+  "dev_policy_oof_logdiff": {
+    "0.01": -0.010105854224496058,
+    "0.03": -0.00816954228225768,
+    "0.06": -0.007280799398362443,
+    "0.12": -0.002950810278758997
+  },
+  "oof_changed": {
+    "0.01": 31,
+    "0.03": 25,
+    "0.06": 17,
+    "0.12": 6
+  },
+  "coefficient": 0.12,
+  "net_value_mae": 0.5146815875412147,
+  "adapted_value_mae": 0.5484828975188774,
+  "total_rollout_cpu": 882.616767,
+  "total_worker_wall": 890.482803378778,
+  "fitting_cpu": 0.952272,
+  "fitting_wall": 0.9592220420017838,
+  "weights_sha": "d327d117d6b46b471d1c5347f6507f3132a50a3d92a7de8319cf2f7f1cc99829"
+}

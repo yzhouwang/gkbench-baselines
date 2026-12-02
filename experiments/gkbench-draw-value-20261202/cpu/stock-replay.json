@@ -1,0 +1,498 @@
+[
+  {
+    "arm": "fan",
+    "id": "AS-KAS533NW",
+    "seed": 215396017,
+    "moves": 16,
+    "score": 492,
+    "sha": "5cd8f2e038149fc4f913b080183e1544767abe1319975a726ced4ae3ea9e7073"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-KAS533NW",
+    "seed": 215396017,
+    "moves": 14,
+    "score": 163,
+    "sha": "315c4f2d9df5df51fcac1d4fcd8cd0797422f13224c69469ed109edd83f41069"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-DDCRRSTM",
+    "seed": 66076392,
+    "moves": 20,
+    "score": 15916,
+    "sha": "44355b1d9e735400f82c33d574036c9cd7a64d292ed5adae5eb493b0ec0153d0"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-DDCRRSTM",
+    "seed": 66076392,
+    "moves": 20,
+    "score": 20377,
+    "sha": "012fc14f7c9f80db34c91a0ab5f98ea0f42922f9b04b201c7184dad2a4425244"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-ZAC8DF5R",
+    "seed": 1574469234,
+    "moves": 12,
+    "score": 798,
+    "sha": "1ca91dd44ea27c03dd01147e99475e6cd76b734cbb399b235b9a1cd7ae1309aa"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-ZAC8DF5R",
+    "seed": 1574469234,
+    "moves": 12,
+    "score": 900,
+    "sha": "1e005e74636070cc2011ae10fdf90ce2fbe005be85d2f843fc17313cbf904e55"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-QYAGV8TN",
+    "seed": 2078400394,
+    "moves": 20,
+    "score": 38836,
+    "sha": "bf647b71782602f2872023c620ec4d344a90b368498e9bedd0e3ad3c8eccda3c"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-QYAGV8TN",
+    "seed": 2078400394,
+    "moves": 20,
+    "score": 44151,
+    "sha": "50643e20f77b3062829141eddb05c65cbc9f9b482c2b774d942b0a1cd38578b1"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-QX4ANP3B",
+    "seed": 636105665,
+    "moves": 28,
+    "score": 112087,
+    "sha": "c4efe7e50d804fcc1557c1ce87ec43c2ffe3728ed7fef7abb19778de126c756c"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-QX4ANP3B",
+    "seed": 636105665,
+    "moves": 28,
+    "score": 112087,
+    "sha": "3324b548d24c98cc89e2c502e8ddb7f1cba1028932429a8f4c6f0d212f1a6e85"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-Y9MJ7YVV",
+    "seed": 409654619,
+    "moves": 18,
+    "score": 28487,
+    "sha": "ea2114912c83766c1d544605a11ce939adbecf1563c432f8586a46f630d6983f"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-Y9MJ7YVV",
+    "seed": 409654619,
+    "moves": 19,
+    "score": 31964,
+    "sha": "ff7e3d32c6b61d8f2cdad80f43a994676ae1d3279dd398f01e73df6ad0ef8ce7"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-JH9ZBTX4",
+    "seed": 1487854891,
+    "moves": 17,
+    "score": 25463,
+    "sha": "9db850643bf6b5ec4996b1f0c3a2592f1f51bf0ad4fdab2f885b42acd91044ec"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-JH9ZBTX4",
+    "seed": 1487854891,
+    "moves": 17,
+    "score": 25463,
+    "sha": "16f7d5c5eb114b19cf44bedd95f23548d751840b7464deba6cb107b91a93f4c1"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-C5BZYMZR",
+    "seed": 1021129814,
+    "moves": 13,
+    "score": 35680,
+    "sha": "e6ba5aa12b87039215ef7ed6ef83c118dfd6e11e7c7147b4310221510e37a2ec"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-C5BZYMZR",
+    "seed": 1021129814,
+    "moves": 13,
+    "score": 38701,
+    "sha": "019e16dfb09a859d11f918afdeaa80588faa9fdcbfd552c881d400b7e3f7be12"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-E62E7QCF",
+    "seed": 511835624,
+    "moves": 21,
+    "score": 453597,
+    "sha": "7737302411cc016069adf13647eda8a817fad3497467b65208f982d43384cf3b"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-E62E7QCF",
+    "seed": 511835624,
+    "moves": 21,
+    "score": 453597,
+    "sha": "a12933a0706d8ce8178542378e9822a21fa9ba1e4a9e5db73b1b83688004270e"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-YJRZ6NNE",
+    "seed": 70370312,
+    "moves": 24,
+    "score": 220636,
+    "sha": "833707ce4b2541181dd317828fa8eb75ddc6c94275038865b354ad43e2179eac"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-YJRZ6NNE",
+    "seed": 70370312,
+    "moves": 24,
+    "score": 295327,
+    "sha": "ecd41b2c2c5493e4e654a8bd240680e684929f898168bfbeece6d10539837d92"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-8RQGT6SF",
+    "seed": 382331842,
+    "moves": 39,
+    "score": 53015,
+    "sha": "d2f3922882e77da7e8f588b5b6be8962fecdb269efcdcf413569e1cc3bd18149"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-8RQGT6SF",
+    "seed": 382331842,
+    "moves": 40,
+    "score": 53622,
+    "sha": "a5bc923bd010c385499b5f5561cd22f5042c1e8908e0eac15d6deb92823685b3"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-34BS4G4A",
+    "seed": 1793863591,
+    "moves": 14,
+    "score": 17815,
+    "sha": "21af655e830b587d63f81bd29db7786dd7ac6803bf3169a577e679ad5b951531"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-34BS4G4A",
+    "seed": 1793863591,
+    "moves": 14,
+    "score": 18798,
+    "sha": "961932c9642fef8fa6a17703ad6224919381eba7f5d9b78a17b4e09e3b3fc4ee"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-ZAJF9HZA",
+    "seed": 923717283,
+    "moves": 24,
+    "score": 49881,
+    "sha": "deb9c52909a0aec11df910753c94a4cc694488ab3cde003f0e87b7f6ebea8ba9"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-ZAJF9HZA",
+    "seed": 923717283,
+    "moves": 24,
+    "score": 49196,
+    "sha": "3a6be7d1943bbcfb3d06c18f862f1cfe85d95a7ff2ad5d04def9bb2ac91d9cc8"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-JW37GMX6",
+    "seed": 817745886,
+    "moves": 38,
+    "score": 152277,
+    "sha": "fa496a5865c8221737ad5c4a281c0f2364cc72261a7e058718ee37c081366137"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-JW37GMX6",
+    "seed": 817745886,
+    "moves": 38,
+    "score": 235240,
+    "sha": "7bae6075dc2a30412ca028e895d32ce97a56e50bcee759aea52c72bb1db7970c"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-Q7SBXDEP",
+    "seed": 1051044397,
+    "moves": 20,
+    "score": 20001,
+    "sha": "47549807f62ec2082c6852bc5d19b2205b1d60d9a297ff5a86be2f63bd155974"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-Q7SBXDEP",
+    "seed": 1051044397,
+    "moves": 20,
+    "score": 19938,
+    "sha": "9ee91a8c00e3221be65e1da56fdbb62e42356e4941e4846ef1d67540a9b184cd"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-36CWNWTW",
+    "seed": 654153330,
+    "moves": 26,
+    "score": 16584,
+    "sha": "f0c3fb98063f8f0745f46f0c7d88f23b0cae855ab0b5bc75e32fd4bb3cc93399"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-36CWNWTW",
+    "seed": 654153330,
+    "moves": 26,
+    "score": 14427,
+    "sha": "85b7c8099138de37c66e7f99294371ef4e20889784b091c3696a70bc7d727f32"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-298N2RCH",
+    "seed": 504692835,
+    "moves": 38,
+    "score": 78974,
+    "sha": "32ee439dcb91e3459d5261c0cd4b80b53980c9760903c562e692db58e4b8a35f"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-298N2RCH",
+    "seed": 504692835,
+    "moves": 38,
+    "score": 153157,
+    "sha": "76ab4cee30ff1dd69bd86f27ec62ac4061da5f2c68e434273eeb09bf4dd4e3c2"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-9N5AKHAG",
+    "seed": 1482860590,
+    "moves": 27,
+    "score": 317658,
+    "sha": "56f8c3be2850a6c26d279650543932cf91cd2b5cc6080cf30b8ee692d09191b1"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-9N5AKHAG",
+    "seed": 1482860590,
+    "moves": 30,
+    "score": 472052,
+    "sha": "7b15c55136d1982704927097f6765fd60921954b0d2285aabaf8f5d0417aa91f"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-5CF5HRHX",
+    "seed": 1999633414,
+    "moves": 33,
+    "score": 210044,
+    "sha": "e0840f4416fc509bf6a29b912624e4de5f669a88a429cd1b4938321aeb17f37c"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-5CF5HRHX",
+    "seed": 1999633414,
+    "moves": 34,
+    "score": 211886,
+    "sha": "960edfb83a910950694d3f3a810cd63ec648a4eb756e4763a5ea08b7fd48f2e3"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-MYVCHP48",
+    "seed": 643261682,
+    "moves": 20,
+    "score": 300210,
+    "sha": "1805b0ed3bf6efbbe9b1f94b80e33f54fd1dd054d11fa6833247f44a6abf7593"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-MYVCHP48",
+    "seed": 643261682,
+    "moves": 20,
+    "score": 318563,
+    "sha": "9f569cc5fa150f923b0df2ad4cecad4cd5718cd55ce58158d2eb73a2e1e0782a"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-6HSQ9JWD",
+    "seed": 524427246,
+    "moves": 36,
+    "score": 287055,
+    "sha": "9970630410c7200561377db27fd6a5a0825d0dd12fd2c58488d749daeb6725a0"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-6HSQ9JWD",
+    "seed": 524427246,
+    "moves": 36,
+    "score": 287055,
+    "sha": "b8ab3c716b6dce7acf076967315a180a1b8f99af1658588eb0906bda7298f146"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-C3C3APN8",
+    "seed": 461101626,
+    "moves": 37,
+    "score": 273119,
+    "sha": "a57b49c2f0ddff8800a8a591ffa3f8c6071237368a83c6414b2d0932fff08c04"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-C3C3APN8",
+    "seed": 461101626,
+    "moves": 37,
+    "score": 425682,
+    "sha": "637858f8532d3260bfe5c85a5d0192314ccca8d35be2477d207908120983bb4b"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-T3CGSPTK",
+    "seed": 1009666254,
+    "moves": 30,
+    "score": 427125,
+    "sha": "d1de8b1570e7b63e93bd7864e905685904d92fad9ec15244be1c15a881e065be"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-T3CGSPTK",
+    "seed": 1009666254,
+    "moves": 28,
+    "score": 293464,
+    "sha": "996a675eb453c9c78bd2e7ba38d36723b23556a2ccf396968a9be4d0995bd4b7"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-JTXYMVFM",
+    "seed": 490959855,
+    "moves": 34,
+    "score": 188821,
+    "sha": "3b6d74983dded9475fee088fcc74f9dc4bbb42202a72a008236522403fef96ed"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-JTXYMVFM",
+    "seed": 490959855,
+    "moves": 31,
+    "score": 167484,
+    "sha": "9054112f3eb7da26e78ad3fa6fa88c23ce80e6f71e76ce532c449a6fb3e12caa"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-JJPTG7TW",
+    "seed": 573052533,
+    "moves": 32,
+    "score": 591528,
+    "sha": "6c2c892650c4266f576a9494ec66f44d13391f0293c216e2b2c105e11862cf0d"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-JJPTG7TW",
+    "seed": 573052533,
+    "moves": 51,
+    "score": 2181909,
+    "sha": "1e35d44d68248bf320736aea845cbc5528d744840faf8902f611a8d7ee19edeb"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-JTZXPBPN",
+    "seed": 1384812571,
+    "moves": 35,
+    "score": 1068732,
+    "sha": "b9316cc5a3804bcb008039a564759eaf0b013f15b8e0471416661ec3976dbb11"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-JTZXPBPN",
+    "seed": 1384812571,
+    "moves": 33,
+    "score": 1526326,
+    "sha": "f0948d7ea3ce60799e5b1d7f25e8552488d2579dd590ba69c5a998435cbea11c"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-TMZ5PRP5",
+    "seed": 1199330733,
+    "moves": 36,
+    "score": 1259416,
+    "sha": "c3677c0e2d0c643612a1b433fdb7ac8ec0fce200d4de5c7350e5b1b6117a00c6"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-TMZ5PRP5",
+    "seed": 1199330733,
+    "moves": 40,
+    "score": 1105497,
+    "sha": "60ebd2b7403298d45c5b4d33a0835036ba47f3e48d0e82ae92d811be810d1aea"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-MMCBQMRK",
+    "seed": 505521932,
+    "moves": 37,
+    "score": 1376117,
+    "sha": "62beda8a021ceedf8cb3de6b06eb4260bb208160594b71cb927e1acb0bf90870"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-MMCBQMRK",
+    "seed": 505521932,
+    "moves": 37,
+    "score": 941946,
+    "sha": "7c820fbf3fc85daa9e3894a927a69e0d14043a09c2e23181dbe519bd8dd1cc6e"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-KDQP25P9",
+    "seed": 945579762,
+    "moves": 35,
+    "score": 582605,
+    "sha": "2c0e8f75e0b5f29058a17f5068222a476632e45565318ed7a367170bdbb2293f"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-KDQP25P9",
+    "seed": 945579762,
+    "moves": 33,
+    "score": 740044,
+    "sha": "cdf243ce96b8fefe4af5f07835c8d45600e05639e6420d1892c9c16c27f20700"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-8S4M7SXE",
+    "seed": 1856511499,
+    "moves": 22,
+    "score": 196086,
+    "sha": "3ed7bf48074120fbb0c24cd00d0dea543f23b15361baf1d8e80ca69b48f9efaf"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-8S4M7SXE",
+    "seed": 1856511499,
+    "moves": 22,
+    "score": 202192,
+    "sha": "df05c9a60b2c2c38f701c337f621af635c3fdd403e6778339af84f43aeb5cc8d"
+  },
+  {
+    "arm": "fan",
+    "id": "AS-VDRGQ3P2",
+    "seed": 1014146808,
+    "moves": 38,
+    "score": 506154,
+    "sha": "cd96da1a04e87fe6055aa2b7391d6b62ccfa18e2af75d370d17402e77d33c8be"
+  },
+  {
+    "arm": "draw",
+    "id": "AS-VDRGQ3P2",
+    "seed": 1014146808,
+    "moves": 33,
+    "score": 642188,
+    "sha": "51d78d29b472bd49b4367a835321132b9bf91c32cf0888130dd250823c788168"
+  }
+]

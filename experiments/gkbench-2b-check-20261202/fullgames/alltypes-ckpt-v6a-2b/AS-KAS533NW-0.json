@@ -1,0 +1,257 @@
+{
+  "q": "AS-KAS533NW",
+  "slot": 0,
+  "seed": 296575644,
+  "plan": "PLAN3",
+  "collection": "hajime",
+  "policy": "alltypes-ckpt-v6a-2b",
+  "engine_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "build_sha": "f8f41e251a7b64e4cff06166b20dc75e547fb07d5dc06440c17d3f32647553a5",
+  "selection_sha": "4b29a40934c6378122f16ffbd737d7775c1750f316fc01a2df14629041a892d2",
+  "moves": [
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 7,
+      "wall": 5.743776041083038,
+      "input_tokens": 569,
+      "server_latency_ms": 5327.54,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.3354,
+      "probabilities": {
+        "1": 0.1428,
+        "2": 0.2771,
+        "3": 0.4304,
+        "4": 0.0602,
+        "5": 0.0413,
+        "6": 0.0394,
+        "7": 0.0089
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 7,
+      "wall": 4.956255625002086,
+      "input_tokens": 532,
+      "server_latency_ms": 4919.3,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.194,
+      "probabilities": {
+        "1": 0.2177,
+        "2": 0.3091,
+        "3": 0.1961,
+        "4": 0.1944,
+        "5": 0.0364,
+        "6": 0.0358,
+        "7": 0.0104
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 6,
+      "wall": 5.016366666997783,
+      "input_tokens": 532,
+      "server_latency_ms": 4944.38,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3941,
+      "probabilities": {
+        "1": 0.4951,
+        "2": 0.1843,
+        "3": 0.2204,
+        "4": 0.0406,
+        "5": 0.0497,
+        "6": 0.0099
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 7,
+      "wall": 4.973710499936715,
+      "input_tokens": 527,
+      "server_latency_ms": 4931.56,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.217,
+      "probabilities": {
+        "1": 0.0856,
+        "2": 0.2199,
+        "3": 0.3289,
+        "4": 0.2459,
+        "5": 0.0609,
+        "6": 0.0475,
+        "7": 0.0114
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 7,
+      "wall": 4.983278749976307,
+      "input_tokens": 532,
+      "server_latency_ms": 4947.06,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.235,
+      "probabilities": {
+        "1": 0.3442,
+        "2": 0.1127,
+        "3": 0.2242,
+        "4": 0.2135,
+        "5": 0.0476,
+        "6": 0.0463,
+        "7": 0.0115
+      }
+    },
+    {
+      "action": [
+        "drink",
+        0
+      ],
+      "legal": 7,
+      "wall": 5.153778124949895,
+      "input_tokens": 553,
+      "server_latency_ms": 5112.38,
+      "fallback": false,
+      "choice": "4",
+      "confidence": 0.1659,
+      "probabilities": {
+        "1": 0.2063,
+        "2": 0.2164,
+        "3": 0.1717,
+        "4": 0.285,
+        "5": 0.064,
+        "6": 0.0422,
+        "7": 0.0144
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 6,
+      "wall": 4.933201165986247,
+      "input_tokens": 528,
+      "server_latency_ms": 4859.03,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3164,
+      "probabilities": {
+        "1": 0.4304,
+        "2": 0.2386,
+        "3": 0.2261,
+        "4": 0.0582,
+        "5": 0.0328,
+        "6": 0.0139
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 5,
+      "wall": 4.92421183292754,
+      "input_tokens": 520,
+      "server_latency_ms": 4796.35,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.2895,
+      "probabilities": {
+        "1": 0.3589,
+        "2": 0.4316,
+        "3": 0.1076,
+        "4": 0.0691,
+        "5": 0.0329
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 5,
+      "wall": 4.715633666026406,
+      "input_tokens": 499,
+      "server_latency_ms": 4637.28,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3668,
+      "probabilities": {
+        "1": 0.4934,
+        "2": 0.3443,
+        "3": 0.0826,
+        "4": 0.0554,
+        "5": 0.0242
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 6,
+      "wall": 4.83880554093048,
+      "input_tokens": 512,
+      "server_latency_ms": 4800.72,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.3998,
+      "probabilities": {
+        "1": 0.1878,
+        "2": 0.1725,
+        "3": 0.4998,
+        "4": 0.0776,
+        "5": 0.043,
+        "6": 0.0193
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 5,
+      "wall": 4.5764990410534665,
+      "input_tokens": 491,
+      "server_latency_ms": 4536.16,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.6048,
+      "probabilities": {
+        "1": 0.6839,
+        "2": 0.1709,
+        "3": 0.0817,
+        "4": 0.0373,
+        "5": 0.0262
+      }
+    }
+  ],
+  "runtime": "SuperX-Workstation-CPU",
+  "runner_sha": "422ab2d1206080b8382e5fbad0bea2cb18aa8afaafface404c30642c66b71598",
+  "health": {
+    "model": "ckpt-v6a-2b",
+    "device": "cpu",
+    "base_model": "Qwen/Qwen3.5-2B-Base",
+    "checkpoint": "/home/yuzhouwang/strands-decider/run/ckpt-v6a-2b",
+    "dtype": null
+  },
+  "score": 252,
+  "finished": true
+}

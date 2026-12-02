@@ -1,0 +1,13 @@
+{
+  "base": "drift-design.json",
+  "seeds_per_family": 96,
+  "base_seed_indices": [
+    0,
+    11
+  ],
+  "extension_seed_indices": [
+    12,
+    95
+  ],
+  "change": "Higher precision on unchanged ten development families. Base and extension stored separately. No terminal scores enter model or online algorithm."
+}

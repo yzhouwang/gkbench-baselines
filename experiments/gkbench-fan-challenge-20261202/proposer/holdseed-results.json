@@ -1,0 +1,210 @@
+{
+  "pairs": 22,
+  "families": 22,
+  "relative": -0.06236556066354973,
+  "family_interval": [
+    -0.18180644249290773,
+    0.05021687355820483
+  ],
+  "win_tie_loss": [
+    5,
+    10,
+    7
+  ],
+  "nonpositive": 0,
+  "changed": 12,
+  "runtime": [
+    {
+      "cpu": 324.22678099999996,
+      "wall": 217.19927972217556,
+      "steps": 748,
+      "hard_timeouts": 0,
+      "cutoffs": 0
+    },
+    {
+      "cpu": 379.45970700000004,
+      "wall": 252.24895690364065,
+      "steps": 754,
+      "hard_timeouts": 0,
+      "cutoffs": 0
+    }
+  ],
+  "rows": [
+    {
+      "question": "AS-QEZVB549",
+      "slot": 0,
+      "seed": 907289279,
+      "baseline": 473608,
+      "candidate": 473608,
+      "changes": 0
+    },
+    {
+      "question": "AS-Q77KYVZB",
+      "slot": 0,
+      "seed": 1417587313,
+      "baseline": 214114,
+      "candidate": 324183,
+      "changes": 1
+    },
+    {
+      "question": "AS-ERXY3JPJ",
+      "slot": 0,
+      "seed": 686068064,
+      "baseline": 31567,
+      "candidate": 31567,
+      "changes": 0
+    },
+    {
+      "question": "AS-CYT9RHWR",
+      "slot": 0,
+      "seed": 2991671587,
+      "baseline": 900961,
+      "candidate": 504784,
+      "changes": 1
+    },
+    {
+      "question": "AS-MB4Q2JJD",
+      "slot": 0,
+      "seed": 878933677,
+      "baseline": 2430178,
+      "candidate": 2928527,
+      "changes": 1
+    },
+    {
+      "question": "AS-4C22RWE6",
+      "slot": 0,
+      "seed": 3469925524,
+      "baseline": 585853,
+      "candidate": 588095,
+      "changes": 1
+    },
+    {
+      "question": "AS-2JMM58RD",
+      "slot": 0,
+      "seed": 3428093344,
+      "baseline": 1327334,
+      "candidate": 1327334,
+      "changes": 0
+    },
+    {
+      "question": "AS-E5EKDP7T",
+      "slot": 0,
+      "seed": 1809392047,
+      "baseline": 464892,
+      "candidate": 624682,
+      "changes": 1
+    },
+    {
+      "question": "AS-XEXCARE4",
+      "slot": 0,
+      "seed": 2885913580,
+      "baseline": 442395,
+      "candidate": 402929,
+      "changes": 1
+    },
+    {
+      "question": "AS-BZW6C5KQ",
+      "slot": 0,
+      "seed": 660491347,
+      "baseline": 464143,
+      "candidate": 464143,
+      "changes": 0
+    },
+    {
+      "question": "AS-Z8SVEZ7F",
+      "slot": 0,
+      "seed": 4236079655,
+      "baseline": 12592,
+      "candidate": 12592,
+      "changes": 0
+    },
+    {
+      "question": "AS-2REWJHRC",
+      "slot": 0,
+      "seed": 3193820081,
+      "baseline": 163108,
+      "candidate": 163108,
+      "changes": 0
+    },
+    {
+      "question": "AS-WDKWQYW5",
+      "slot": 0,
+      "seed": 3390409845,
+      "baseline": 3520163,
+      "candidate": 3192110,
+      "changes": 1
+    },
+    {
+      "question": "AS-ADDTACFE",
+      "slot": 0,
+      "seed": 1612968638,
+      "baseline": 1642223,
+      "candidate": 1559766,
+      "changes": 1
+    },
+    {
+      "question": "AS-JFRNX2SA",
+      "slot": 0,
+      "seed": 1101790372,
+      "baseline": 262872,
+      "candidate": 262872,
+      "changes": 0
+    },
+    {
+      "question": "AS-BR7PEFC9",
+      "slot": 0,
+      "seed": 605675553,
+      "baseline": 624643,
+      "candidate": 624643,
+      "changes": 0
+    },
+    {
+      "question": "AS-43ZNEAEE",
+      "slot": 0,
+      "seed": 4138978431,
+      "baseline": 870877,
+      "candidate": 838703,
+      "changes": 1
+    },
+    {
+      "question": "AS-7TCTMKPT",
+      "slot": 0,
+      "seed": 570802336,
+      "baseline": 7025,
+      "candidate": 7025,
+      "changes": 0
+    },
+    {
+      "question": "AS-W28877PB",
+      "slot": 0,
+      "seed": 3634726091,
+      "baseline": 16907,
+      "candidate": 5677,
+      "changes": 1
+    },
+    {
+      "question": "AS-N6ZVR6HK",
+      "slot": 0,
+      "seed": 334001993,
+      "baseline": 113687,
+      "candidate": 113687,
+      "changes": 0
+    },
+    {
+      "question": "AS-EXZDZJEK",
+      "slot": 0,
+      "seed": 3446319785,
+      "baseline": 562765,
+      "candidate": 362348,
+      "changes": 1
+    },
+    {
+      "question": "AS-NA4M272M",
+      "slot": 0,
+      "seed": 1314338209,
+      "baseline": 10853,
+      "candidate": 11687,
+      "changes": 1
+    }
+  ]
+}

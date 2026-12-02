@@ -1,0 +1,286 @@
+{
+  "rows": [
+    {
+      "id": "AS-KAS533NW",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-atbm-3-015",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-DDCRRSTM",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-ZAC8DF5R",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-hmsz-3-000",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-QYAGV8TN",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-QX4ANP3B",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-YJRZ6NNE",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-8RQGT6SF",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-jsna-3-017",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-34BS4G4A",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-hski-3-022",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-atbm-3-018",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-JW37GMX6",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-atbm-3-018",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-Q7SBXDEP",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-shro-3-012",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-hski-3-001",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-298N2RCH",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-atbm-3-018",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-9N5AKHAG",
+      "expected": "2",
+      "public_exam_plan": 2,
+      "idol": "i_card-jsna-3-020",
+      "resolved_plan": "2",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-5CF5HRHX",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-shro-3-012",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-MYVCHP48",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-6HSQ9JWD",
+      "expected": "2",
+      "public_exam_plan": 2,
+      "idol": "i_card-hmsz-3-020",
+      "resolved_plan": "2",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-C3C3APN8",
+      "expected": "4",
+      "public_exam_plan": 4,
+      "idol": "i_card-jsna-3-000",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-T3CGSPTK",
+      "expected": "3",
+      "public_exam_plan": 3,
+      "idol": "i_card-shro-3-007",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-JTXYMVFM",
+      "expected": "2",
+      "public_exam_plan": 2,
+      "idol": "i_card-ttmr-3-000",
+      "resolved_plan": "2",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-JJPTG7TW",
+      "expected": "2",
+      "public_exam_plan": 0,
+      "idol": "i_card-hmsz-3-020",
+      "resolved_plan": "2",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-JTZXPBPN",
+      "expected": "3",
+      "public_exam_plan": 0,
+      "idol": "i_card-fktn-3-002",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-TMZ5PRP5",
+      "expected": "3",
+      "public_exam_plan": 0,
+      "idol": "i_card-fktn-3-002",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-MMCBQMRK",
+      "expected": "3",
+      "public_exam_plan": 0,
+      "idol": "i_card-hume-3-000",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-KDQP25P9",
+      "expected": "3",
+      "public_exam_plan": 0,
+      "idol": "i_card-fktn-3-002",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-8S4M7SXE",
+      "expected": "3",
+      "public_exam_plan": 0,
+      "idol": "i_card-hrnm-3-004",
+      "resolved_plan": "3",
+      "specific": true,
+      "correct": true
+    },
+    {
+      "id": "AS-VDRGQ3P2",
+      "expected": "4",
+      "public_exam_plan": 0,
+      "idol": "i_card-hski-3-015",
+      "resolved_plan": "4",
+      "specific": true,
+      "correct": true
+    }
+  ],
+  "correct": 31,
+  "specific": 31,
+  "public_idol_lookups": 7
+}

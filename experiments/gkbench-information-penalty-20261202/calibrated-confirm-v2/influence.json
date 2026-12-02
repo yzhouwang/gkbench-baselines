@@ -1,0 +1,64 @@
+{
+  "posthoc": true,
+  "registered_pct": -0.6389062981803463,
+  "leave_one_family_out_range_collections_equal": [
+    -2.4719746435014,
+    1.1113418580685164
+  ],
+  "leave_one_family_out_pct": {
+    "AS-E8K6Z53Y": -0.5683399956897688,
+    "AS-A46436QG": -0.7116368958937019,
+    "AS-QTXG26TY": -0.5020532833849748,
+    "AS-RBR82XW7": -1.190705926333062,
+    "AS-B2HC6WS6": -0.21922782725578732,
+    "AS-9JDXTM52": 0.8301723488859502,
+    "AS-RDZQQRY9": -0.47691470276608716,
+    "AS-3HKH2T8B": -1.1570716362921012,
+    "AS-65FTXKDB": 0.11345308116789594,
+    "AS-XEMW7R9D": -2.4719746435014,
+    "AS-J6CJVSPJ": -0.18067966288448936,
+    "AS-56BZ83EB": -1.3525874983311557,
+    "AS-VCAKEATR": -0.9062499992750603,
+    "AS-PPSHVGN8": 0.273428948099196,
+    "AS-FA6DRFDQ": -1.0195600922024473,
+    "AS-XYS7BQBN": -1.135459093950166,
+    "AS-WNK6ARRZ": 1.1113418580685164,
+    "AS-8YXR2DCQ": -1.0731155553680725,
+    "AS-55GGG5KS": -0.6658764601183724,
+    "AS-D7HGXSYH": -1.4109702841672458,
+    "AS-TZ4HX4PD": -1.3468171406399114,
+    "AS-4B9TC274": -0.6782134918990907,
+    "AS-7XC7F7EZ": 0.796443257659254,
+    "AS-29ZXQ8ET": -1.0537843219949594,
+    "AS-V2CGM7PW": -0.898142230594518
+  },
+  "extreme_fresh_games": [
+    {
+      "question": "AS-PPSHVGN8",
+      "family": "AS-PPSHVGN8",
+      "collection": "nia",
+      "seed": 1359357089,
+      "raw": [
+        439279,
+        1155092
+      ],
+      "ratio": 0.38029784640530795,
+      "without_pair_pct": 0.38654652183756233,
+      "without_family_pct": 0.273428948099196
+    },
+    {
+      "question": "AS-XEMW7R9D",
+      "family": "AS-XEMW7R9D",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1003145223,
+      "raw": [
+        112787,
+        35746
+      ],
+      "ratio": 3.155234152072959,
+      "without_pair_pct": -1.623880904607107,
+      "without_family_pct": -2.4719746435014
+    }
+  ],
+  "paired_median_ratio_delta_pct": 0.0
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "tag": "worst",
+    "id": "AS-HSAEP7SF",
+    "slot": 1,
+    "index": 4,
+    "turn": 1,
+    "limit": 12,
+    "player_score": 2916,
+    "alternatives": [
+      {
+        "arm": "on",
+        "choice": [
+          "drink",
+          0
+        ],
+        "card": "pdrink_03-3-011",
+        "final_score": 95466,
+        "raw_sums": [
+          30979589.0,
+          32347801.0
+        ],
+        "objective_sums": [
+          31033102.167193674,
+          32323254.368625864
+        ],
+        "worlds": 16,
+        "n_events": [
+          56,
+          57
+        ],
+        "root_menu": [
+          "ファンが望むこと++",
+          "pdrink_03-3-011"
+        ]
+      },
+      {
+        "arm": "off",
+        "choice": [
+          "play",
+          0
+        ],
+        "card": "ファンが望むこと++",
+        "final_score": 2437918,
+        "raw_sums": [
+          33048308.0,
+          32169100.0
+        ],
+        "objective_sums": [
+          33048308.0,
+          32169100.0
+        ],
+        "worlds": 16,
+        "n_events": [
+          0,
+          0
+        ],
+        "root_menu": [
+          "ファンが望むこと++",
+          "pdrink_03-3-011"
+        ]
+      }
+    ]
+  },
+  {
+    "tag": "best",
+    "id": "AS-KZ38TFRV",
+    "slot": 1,
+    "index": 0,
+    "turn": 1,
+    "limit": 12,
+    "player_score": 0,
+    "alternatives": [
+      {
+        "arm": "on",
+        "choice": [
+          "play",
+          0
+        ],
+        "card": "屋上からの景色+",
+        "final_score": 1607524,
+        "raw_sums": [
+          4496664.0,
+          4614614.0
+        ],
+        "objective_sums": [
+          6220157.644415146,
+          6409665.238036053
+        ],
+        "worlds": 16,
+        "n_events": [
+          91,
+          94
+        ],
+        "root_menu": [
+          "達成感",
+          "屋上からの景色+"
+        ]
+      },
+      {
+        "arm": "off",
+        "choice": [
+          "play",
+          2
+        ],
+        "card": "達成感",
+        "final_score": 197377,
+        "raw_sums": [
+          6582670.0,
+          5808869.0
+        ],
+        "objective_sums": [
+          6582670.0,
+          5808869.0
+        ],
+        "worlds": 16,
+        "n_events": [
+          0,
+          0
+        ],
+        "root_menu": [
+          "達成感",
+          "屋上からの景色+"
+        ]
+      }
+    ]
+  }
+]

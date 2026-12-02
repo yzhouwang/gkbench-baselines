@@ -1,0 +1,149 @@
+{
+  "panel_positions": 5,
+  "unique_arm_positions": 10,
+  "once_per_unique_arm_position": {
+    "scored_worlds": 496,
+    "shadow_worlds": 496
+  },
+  "hosts": {
+    "lan": {
+      "host": "SuperX-Workstation",
+      "load": [
+        0.44970703125,
+        0.12255859375,
+        0.90087890625
+      ],
+      "verified_decisions_including_warmup": 50,
+      "arms": {
+        "base": {
+          "decisions": 20,
+          "wall": 5.129369746777229,
+          "cpu": 11.853059825999997,
+          "native_calls": 1288,
+          "native_expansions": 11600128,
+          "individual_panel_walls": [
+            1.3777242908254266,
+            1.1883362081134692,
+            1.1945419078692794,
+            1.3687673399690539
+          ],
+          "individual_panel_cpu": [
+            3.312966728000001,
+            2.6802600090000013,
+            2.9926690150000006,
+            2.8671640739999944
+          ],
+          "median_wall_by_screen": {
+            "AS-2JMM58RD.0.0": 0.7611243209685199,
+            "AS-2JMM58RD.0.32": 0.053920512029435486,
+            "AS-2REWJHRC.0.21": 0.1307260004687123,
+            "AS-2REWJHRC.1.23": 0.19383353204466403,
+            "AS-43ZNEAEE.0.44": 0.05654636397957802
+          }
+        },
+        "first": {
+          "decisions": 20,
+          "wall": 5.816175544285215,
+          "cpu": 12.441888015000007,
+          "native_calls": 1392,
+          "native_expansions": 12640128,
+          "individual_panel_walls": [
+            1.451460671145469,
+            1.4820500070927665,
+            1.4610582460882142,
+            1.4216066199587658
+          ],
+          "individual_panel_cpu": [
+            2.954079027999999,
+            3.316270462000002,
+            2.951148014000001,
+            3.220390511000005
+          ],
+          "median_wall_by_screen": {
+            "AS-2JMM58RD.0.0": 1.0133795905276202,
+            "AS-2JMM58RD.0.32": 0.05369295401033014,
+            "AS-2REWJHRC.0.21": 0.13537453499156982,
+            "AS-2REWJHRC.1.23": 0.19928052398608997,
+            "AS-43ZNEAEE.0.44": 0.0566618635202758
+          }
+        }
+      },
+      "ratio_first_over_base": {
+        "wall": 1.1338967224851562,
+        "cpu": 1.0496773151948833,
+        "native_calls": 1.0807453416149069,
+        "native_expansions": 1.0896541831262552
+      }
+    },
+    "mac": {
+      "host": "Yuzhous-MacBook-Pro.local",
+      "load": [
+        5.78173828125,
+        7.5439453125,
+        6.7470703125
+      ],
+      "verified_decisions_including_warmup": 50,
+      "arms": {
+        "base": {
+          "decisions": 20,
+          "wall": 6.020035170018673,
+          "cpu": 8.637736000000004,
+          "native_calls": 1288,
+          "native_expansions": 11600128,
+          "individual_panel_walls": [
+            1.6329581669997424,
+            1.3623780019697733,
+            1.4140958330244757,
+            1.6106031680246815
+          ],
+          "individual_panel_cpu": [
+            2.2925650000000006,
+            2.0114790000000013,
+            2.0598149999999986,
+            2.2738770000000024
+          ],
+          "median_wall_by_screen": {
+            "AS-2JMM58RD.0.0": 0.8423971874872223,
+            "AS-2JMM58RD.0.32": 0.06561172902002,
+            "AS-2REWJHRC.0.21": 0.16997191647533327,
+            "AS-2REWJHRC.1.23": 0.25374118800391443,
+            "AS-43ZNEAEE.0.44": 0.07233602102496661
+          }
+        },
+        "first": {
+          "decisions": 20,
+          "wall": 6.632424419105519,
+          "cpu": 9.270779000000006,
+          "native_calls": 1392,
+          "native_expansions": 12640128,
+          "individual_panel_walls": [
+            1.6283024180447683,
+            1.6381593749974854,
+            1.674046917061787,
+            1.6919157090014778
+          ],
+          "individual_panel_cpu": [
+            2.2685819999999985,
+            2.302881000000001,
+            2.338032000000002,
+            2.361284000000005
+          ],
+          "median_wall_by_screen": {
+            "AS-2JMM58RD.0.0": 1.0806707504962105,
+            "AS-2JMM58RD.0.32": 0.06549156250548549,
+            "AS-2REWJHRC.0.21": 0.17499672950361855,
+            "AS-2REWJHRC.1.23": 0.24900316601269878,
+            "AS-43ZNEAEE.0.44": 0.07158104199334048
+          }
+        }
+      },
+      "ratio_first_over_base": {
+        "wall": 1.1017251945863542,
+        "cpu": 1.0732880699294354,
+        "native_calls": 1.0807453416149069,
+        "native_expansions": 1.0896541831262552
+      }
+    }
+  },
+  "timing_interpretation": "LAN is the independent fixed-work timing run. Mac was shared with other studies; its timings are descriptive."
+}

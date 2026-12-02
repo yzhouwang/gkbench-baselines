@@ -1,0 +1,51 @@
+{
+  "pairs": 90,
+  "families": 15,
+  "positive_pairs": 90,
+  "nonpositive": 0,
+  "pct": 3.003602356465864,
+  "ci_pct": [
+    -4.4270864342923835,
+    12.122354177310319
+  ],
+  "by_collection": {
+    "nia": {
+      "families": 2,
+      "pairs": 12,
+      "pct": -3.754667967711002,
+      "ci_pct": [
+        -12.342244765096792,
+        1.327397884288168
+      ]
+    },
+    "hif": {
+      "families": 7,
+      "pairs": 42,
+      "pct": 4.022093410530126,
+      "ci_pct": [
+        -7.11676835810178,
+        19.952653213857047
+      ]
+    },
+    "idolroad": {
+      "families": 6,
+      "pairs": 36,
+      "pct": 9.157096728893787,
+      "ci_pct": [
+        -7.710204347212817,
+        33.6775108210104
+      ]
+    }
+  },
+  "all_families_equal_pct": 4.953442695380201,
+  "all_families_equal_ci_pct": [
+    -3.9349372407929204,
+    16.48022568423822
+  ],
+  "raw_mean_delta": 55788.78888888889,
+  "wins": 45,
+  "ties": 6,
+  "losses": 39,
+  "median_game_ratio_pct": 0.3335195473882897,
+  "filter": "Post hoc: families absent from all indexed previous targeted panels, including only the three represented collections."
+}

@@ -1,0 +1,233 @@
+{
+  "PLAN1": {
+    "question": "AS-N6ZVR6HK",
+    "family": "AS-N6ZVR6HK",
+    "seed": 379175630,
+    "collection": "idolroad",
+    "screen": "8062ba4e6db40f44d60b905deee883dda57b6dd5ff114f12396744029d82f817",
+    "turn": 4,
+    "limit": 12,
+    "index": 11,
+    "forced": [
+      "play",
+      1
+    ],
+    "n": 8,
+    "k": 3,
+    "inside": 0,
+    "alternatives": [
+      {
+        "outside": 0,
+        "card": "p_card-01-act-2_001",
+        "upgrade": 1,
+        "score": 73919
+      },
+      {
+        "outside": 3,
+        "card": "p_card-01-men-2_037",
+        "upgrade": 1,
+        "score": 73919
+      },
+      {
+        "outside": 4,
+        "card": "p_card-01-men-2_040",
+        "upgrade": 1,
+        "score": 85888
+      },
+      {
+        "outside": 5,
+        "card": "p_card-01-act-0_028",
+        "upgrade": 0,
+        "score": 96536
+      },
+      {
+        "outside": 6,
+        "card": "p_card-01-men-0_008",
+        "upgrade": 0,
+        "score": 85060
+      },
+      {
+        "outside": 7,
+        "card": "p_card-01-men-2_036",
+        "upgrade": 0,
+        "score": 93305
+      }
+    ]
+  },
+  "PLAN2": {
+    "question": "AS-X5ZSQ2JS",
+    "family": "AS-64HCWCMZ",
+    "seed": 1368216465,
+    "collection": "idolroad",
+    "screen": "2a09f67f9f7d0a4d8fbc08ee57e1d853c3ce2c6b12c3cdc902a8bf6e5794fb3b",
+    "turn": 6,
+    "limit": 19,
+    "index": 10,
+    "forced": [
+      "play",
+      2
+    ],
+    "n": 12,
+    "k": 3,
+    "inside": 0,
+    "alternatives": [
+      {
+        "outside": 0,
+        "card": "p_card-02-men-3_044",
+        "upgrade": 1,
+        "score": 573340
+      },
+      {
+        "outside": 3,
+        "card": "p_card-02-men-2_057",
+        "upgrade": 1,
+        "score": 669188
+      },
+      {
+        "outside": 4,
+        "card": "p_card-02-men-2_055",
+        "upgrade": 0,
+        "score": 678727
+      },
+      {
+        "outside": 5,
+        "card": "p_card-02-sup-3_182",
+        "upgrade": 1,
+        "score": 703297
+      },
+      {
+        "outside": 6,
+        "card": "p_card-02-men-0_012",
+        "upgrade": 0,
+        "score": 709533
+      },
+      {
+        "outside": 7,
+        "card": "p_card-02-men-2_052",
+        "upgrade": 1,
+        "score": 600214
+      },
+      {
+        "outside": 8,
+        "card": "p_card-02-ido-2_024",
+        "upgrade": 1,
+        "score": 610092
+      },
+      {
+        "outside": 9,
+        "card": "p_card-02-men-2_008",
+        "upgrade": 0,
+        "score": 499865
+      },
+      {
+        "outside": 10,
+        "card": "p_card-02-act-3_045",
+        "upgrade": 0,
+        "score": 613396
+      },
+      {
+        "outside": 11,
+        "card": "p_card-02-men-2_008",
+        "upgrade": 1,
+        "score": 483334
+      }
+    ]
+  },
+  "PLAN3": {
+    "question": "AS-HSAEP7SF",
+    "family": "AS-HSAEP7SF",
+    "seed": 329899382,
+    "collection": "hajime",
+    "screen": "540f6c1518fac79a8fa10cb639feaf96d1c51fdb847e42ad834d166426c0848e",
+    "turn": 5,
+    "limit": 13,
+    "index": 10,
+    "forced": [
+      "play",
+      4
+    ],
+    "n": 13,
+    "k": 1,
+    "inside": 0,
+    "alternatives": [
+      {
+        "outside": 0,
+        "card": "p_card-03-act-2_102",
+        "upgrade": 1,
+        "score": 3489494
+      },
+      {
+        "outside": 1,
+        "card": "p_card-03-ido-3_209",
+        "upgrade": 1,
+        "score": 3080478
+      },
+      {
+        "outside": 2,
+        "card": "p_card-03-men-3_061",
+        "upgrade": 0,
+        "score": 1033016
+      },
+      {
+        "outside": 3,
+        "card": "p_card-03-men-1_050",
+        "upgrade": 1,
+        "score": 2700108
+      },
+      {
+        "outside": 4,
+        "card": "p_card-03-men-2_103",
+        "upgrade": 1,
+        "score": 4377630
+      },
+      {
+        "outside": 5,
+        "card": "p_card-03-men-3_058",
+        "upgrade": 0,
+        "score": 1440704
+      },
+      {
+        "outside": 6,
+        "card": "p_card-03-men-1_050",
+        "upgrade": 1,
+        "score": 376967
+      },
+      {
+        "outside": 7,
+        "card": "p_card-01-men-3_006",
+        "upgrade": 1,
+        "score": 787050
+      },
+      {
+        "outside": 8,
+        "card": "p_card-01-men-2_011",
+        "upgrade": 1,
+        "score": 727745
+      },
+      {
+        "outside": 9,
+        "card": "p_card-01-men-2_034",
+        "upgrade": 1,
+        "score": 338967
+      },
+      {
+        "outside": 10,
+        "card": "p_card-03-act-100_013",
+        "upgrade": 0,
+        "score": 2013240
+      },
+      {
+        "outside": 11,
+        "card": "p_card-00-acc-0_002",
+        "upgrade": 0,
+        "score": 954867
+      },
+      {
+        "outside": 12,
+        "card": "p_card-03-act-2_070",
+        "upgrade": 1,
+        "score": 825376
+      }
+    ]
+  }
+}

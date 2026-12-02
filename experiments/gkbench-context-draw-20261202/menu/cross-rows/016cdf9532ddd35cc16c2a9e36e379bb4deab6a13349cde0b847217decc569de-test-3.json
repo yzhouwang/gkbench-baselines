@@ -1,0 +1,86 @@
+{
+  "public_sha": "016cdf9532ddd35cc16c2a9e36e379bb4deab6a13349cde0b847217decc569de",
+  "domain": "test",
+  "suffix": 3,
+  "bank": 0,
+  "all": {
+    "root": [
+      "play",
+      0
+    ],
+    "score": 24977,
+    "moves": [
+      [
+        "play",
+        1
+      ],
+      [
+        "drink",
+        0
+      ],
+      [
+        "play",
+        2
+      ],
+      [
+        "play",
+        0
+      ],
+      [
+        "drink",
+        0
+      ],
+      [
+        "play",
+        1
+      ],
+      [
+        "play",
+        1
+      ]
+    ],
+    "cpu": 4.442187999999998
+  },
+  "menu": {
+    "root": [
+      "play",
+      1
+    ],
+    "score": 24990,
+    "moves": [
+      [
+        "play",
+        1
+      ],
+      [
+        "drink",
+        0
+      ],
+      [
+        "play",
+        2
+      ],
+      [
+        "play",
+        0
+      ],
+      [
+        "play",
+        1
+      ],
+      [
+        "drink",
+        0
+      ],
+      [
+        "play",
+        0
+      ],
+      [
+        "play",
+        2
+      ]
+    ],
+    "cpu": 4.324331000000001
+  }
+}

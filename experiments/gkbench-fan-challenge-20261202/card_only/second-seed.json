@@ -1,0 +1,66 @@
+{
+  "games": 8,
+  "geo_pct": -5.2969141647128115,
+  "wins": 1,
+  "ties": 5,
+  "losses": 2,
+  "on_time": 4,
+  "pairs": [
+    {
+      "id": "AS-4C22RWE6",
+      "seed": 943424129,
+      "fan": 381298,
+      "card_only": 556241,
+      "sec_after_cutoff": 18.46
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "seed": 995030499,
+      "fan": 6598,
+      "card_only": 6598,
+      "sec_after_cutoff": -9.49
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "seed": 1465477196,
+      "fan": 1074775,
+      "card_only": 1074775,
+      "sec_after_cutoff": 15.35
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "seed": 1308486653,
+      "fan": 428057,
+      "card_only": 428057,
+      "sec_after_cutoff": 15.76
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "seed": 1039921937,
+      "fan": 482142,
+      "card_only": 477004,
+      "sec_after_cutoff": -7.95
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "seed": 708970244,
+      "fan": 8593,
+      "card_only": 8593,
+      "sec_after_cutoff": 7.61
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "seed": 1144473025,
+      "fan": 403204,
+      "card_only": 403204,
+      "sec_after_cutoff": -13.45
+    },
+    {
+      "id": "AS-W28877PB",
+      "seed": 948661688,
+      "fan": 10551,
+      "card_only": 4730,
+      "sec_after_cutoff": -1.39
+    }
+  ]
+}

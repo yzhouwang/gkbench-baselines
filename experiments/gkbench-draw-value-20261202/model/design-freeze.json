@@ -1,0 +1,9 @@
+{
+  "fit.py": "8aa8b523d8db3a0ea6d8d3e04478f55fbcf636ec630780d0e08e92c3d0376a0f",
+  "diagnostics.py": "45ab8d2995721569411c4c9e9443113ff800ccccc42454ad033ed9acbfc4e5e7",
+  "draw_policy.py": "396f743c86f752fcfc4cb58a06b8dbd0760a02704f8445eabf705fefc14883ea",
+  "protocol.md": "3197e67bf3c196012a7e6ca3f60f3b886129c9e5137076fe63cace0e06263f44",
+  "../labels/manifest.json": "81f89483ed533d48e3363a9e9d5aa5d16284c3d788659051524bb7dd640fbec0",
+  "../../gkbench-information-penalty-20261202/value/model.json": "81dafeff5f1f3f36e20cf46ef3347d37ccc0565ce9dd9b832eb68c871ead4474",
+  "../../gkbench-information-penalty-20261202/fan/fan_price.py": "b318ff8ed4b320c84137fae4625b8655796b8a6515f57776a5ef6926d0982075"
+}

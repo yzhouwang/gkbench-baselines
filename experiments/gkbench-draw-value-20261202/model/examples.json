@@ -1,0 +1,95 @@
+{
+  "PLAN2": {
+    "family": "AS-Q7C672CX",
+    "card_a": [
+      "p_card-00-acc-0_002",
+      0
+    ],
+    "card_b": [
+      "p_card-02-act-2_062",
+      1
+    ],
+    "name_a": "眠気",
+    "name_b": "きらきら紙吹雪+",
+    "pairs": 20,
+    "natural_games": 15,
+    "observed_mean_difference": 735.3,
+    "predicted_mean_difference": -55.41579369032686,
+    "first_by_seed": {
+      "question": "AS-Q7C672CX",
+      "seed": 48318304,
+      "decision": 31,
+      "turn": 9,
+      "n": 4,
+      "k": 1,
+      "scores": [
+        314534,
+        314534
+      ],
+      "observed_raw": 0,
+      "predicted_raw": -58.194746273420485
+    }
+  },
+  "PLAN1": {
+    "family": "AS-43ZNEAEE",
+    "card_a": [
+      "p_card-01-act-2_001",
+      1
+    ],
+    "card_b": [
+      "p_card-01-men-2_037",
+      1
+    ],
+    "name_a": "シュプレヒコール+",
+    "name_b": "存在感+",
+    "pairs": 35,
+    "natural_games": 22,
+    "observed_mean_difference": 3816.114285714286,
+    "predicted_mean_difference": 1205.3121712084128,
+    "first_by_seed": {
+      "question": "AS-43ZNEAEE",
+      "seed": 44449228,
+      "decision": 23,
+      "turn": 6,
+      "n": 5,
+      "k": 1,
+      "scores": [
+        760362,
+        760362
+      ],
+      "observed_raw": 0,
+      "predicted_raw": 896.745735202547
+    }
+  },
+  "PLAN3": {
+    "family": "AS-4G64XFQM",
+    "card_a": [
+      "p_card-03-act-2_102",
+      1
+    ],
+    "card_b": [
+      "p_card-03-act-3_054",
+      1
+    ],
+    "name_a": "オーバードライブ+",
+    "name_b": "総合芸術+",
+    "pairs": 76,
+    "natural_games": 33,
+    "observed_mean_difference": -938.1578947368421,
+    "predicted_mean_difference": 721.0828798363152,
+    "first_by_seed": {
+      "question": "AS-BZW6C5KQ",
+      "seed": 54429882,
+      "decision": 35,
+      "turn": 8,
+      "n": 3,
+      "k": 2,
+      "scores": [
+        350576,
+        350576
+      ],
+      "observed_raw": 0,
+      "predicted_raw": 711.2427836514628
+    }
+  }
+}

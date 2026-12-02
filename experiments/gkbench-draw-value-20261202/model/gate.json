@@ -1,0 +1,93 @@
+{
+  "rules": 67,
+  "model_sha": "6323a4c1d4fd3daa4c922572b719baad5a566e21be26767d42a45a89a74540bb",
+  "screens": [
+    {
+      "family": "AS-2AWHXMYR",
+      "question": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "decision": 12,
+      "public_plan_key": "0",
+      "zero_matches_released": true,
+      "stock_move": [
+        "play",
+        1
+      ],
+      "model_move": [
+        "play",
+        1
+      ],
+      "audited_paths": 82,
+      "nonzero_prices": 82,
+      "max_abs_price": 797.3216364757455,
+      "reuse_and_repair": {
+        "priced_prefix_steps": 66,
+        "priced_searches": 48,
+        "native_fallbacks": 0,
+        "reused_suffixes": 34,
+        "repaired_suffixes": 16,
+        "negative_vectors": 0,
+        "returned_cells": 32
+      }
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "question": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "decision": 15,
+      "public_plan_key": "4",
+      "zero_matches_released": true,
+      "stock_move": [
+        "play",
+        0
+      ],
+      "model_move": [
+        "play",
+        0
+      ],
+      "audited_paths": 32,
+      "nonzero_prices": 32,
+      "max_abs_price": 712.4439103113252,
+      "reuse_and_repair": {
+        "priced_prefix_steps": 32,
+        "priced_searches": 32,
+        "native_fallbacks": 1,
+        "negative_vectors": 0,
+        "returned_cells": 32
+      }
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "question": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "decision": 16,
+      "public_plan_key": "3",
+      "zero_matches_released": true,
+      "stock_move": [
+        "play",
+        0
+      ],
+      "model_move": [
+        "play",
+        0
+      ],
+      "audited_paths": 24,
+      "nonzero_prices": 24,
+      "max_abs_price": 1907.6317235184224,
+      "reuse_and_repair": {
+        "priced_prefix_steps": 16,
+        "priced_searches": 16,
+        "native_fallbacks": 0,
+        "reused_suffixes": 8,
+        "negative_vectors": 0,
+        "returned_cells": 16
+      }
+    }
+  ],
+  "total_audited_paths": 138,
+  "nonzero_prices": 138,
+  "zero_parity_screens": 3
+}

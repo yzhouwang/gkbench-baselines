@@ -1,0 +1,95 @@
+{
+  "training": {
+    "pairs": 48,
+    "families": 24,
+    "stock_replays": 48,
+    "geo_pct": -0.33805084038177374,
+    "resample_95_pct": [
+      -1.7257496591751738,
+      0.5960743456748703
+    ],
+    "win": 3,
+    "loss": 4,
+    "tie": 41,
+    "avg_score": 656236.1041666666,
+    "avg_baseline": 665548.8541666666,
+    "suffix_seconds": {
+      "median": 0.1991,
+      "max": 2.0187,
+      "total": 79.9469,
+      "prior_historical_sum": 21.30606458877446
+    },
+    "mechanism": {
+      "eligible": 258,
+      "changed": 15,
+      "tree_solved": 189,
+      "discovery_completed": 0,
+      "discovery_alt": 0,
+      "public_checks": 0,
+      "public_timeouts": 0,
+      "over_10s": 0
+    }
+  },
+  "training-robust": {
+    "pairs": 48,
+    "families": 24,
+    "stock_replays": 48,
+    "geo_pct": 0.0016763719206234133,
+    "resample_95_pct": [
+      0.0,
+      0.006705656297747028
+    ],
+    "win": 1,
+    "loss": 0,
+    "tie": 47,
+    "avg_score": 665550.8333333334,
+    "avg_baseline": 665548.8541666666,
+    "suffix_seconds": {
+      "median": 0.4137,
+      "max": 6.7639,
+      "total": 331.6625,
+      "prior_historical_sum": 21.30606458877446
+    },
+    "mechanism": {
+      "eligible": 264,
+      "changed": 1,
+      "tree_solved": 202,
+      "discovery_completed": 0,
+      "discovery_alt": 0,
+      "public_checks": 0,
+      "public_timeouts": 0,
+      "over_10s": 0
+    }
+  },
+  "training-guarded": {
+    "pairs": 48,
+    "families": 24,
+    "stock_replays": 48,
+    "geo_pct": 3.5205812134511105,
+    "resample_95_pct": [
+      -0.9482368803215423,
+      10.920570291558839
+    ],
+    "win": 9,
+    "loss": 8,
+    "tie": 31,
+    "avg_score": 657138.5833333334,
+    "avg_baseline": 665548.8541666666,
+    "suffix_seconds": {
+      "median": 0.4277,
+      "max": 8.917,
+      "total": 794.4964,
+      "prior_historical_sum": 59.22211679170141
+    },
+    "mechanism": {
+      "eligible": 498,
+      "changed": 29,
+      "tree_solved": 0,
+      "discovery_completed": 497,
+      "discovery_alt": 88,
+      "public_checks": 53,
+      "public_timeouts": 35,
+      "over_10s": 0
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "scalar": {
+    "sec": 3.281758584023919,
+    "cpu": 3.266567,
+    "stats": {
+      "policy_evaluations": 147,
+      "rollout_steps": 157,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 1,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 4,
+      "option_hits": 3,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 1,
+      "option_fallbacks": 3
+    },
+    "scores": [
+      [
+        408171,
+        359805
+      ],
+      [
+        345086,
+        301626
+      ],
+      [
+        321869,
+        369361
+      ]
+    ]
+  },
+  "batch": {
+    "sec": 3.414168708026409,
+    "cpu": 3.314489,
+    "stats": {
+      "rollout_steps": 157,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 4,
+      "option_hits": 3,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 1,
+      "option_fallbacks": 3,
+      "policy_cache_hits": 1,
+      "policy_batches": 26,
+      "policy_evaluations": 147,
+      "near_ties": 2,
+      "terminal_rollouts": 6
+    },
+    "scores": [
+      [
+        408171,
+        359805
+      ],
+      [
+        345086,
+        301626
+      ],
+      [
+        321869,
+        369361
+      ]
+    ]
+  }
+}

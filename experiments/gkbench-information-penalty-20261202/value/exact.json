@@ -1,0 +1,10 @@
+{
+  "uniform_pool_tests": 81,
+  "adaptive_second_draw_mean": 0.0,
+  "late_k_bias": 0.5555555555555556,
+  "hidden_raw": 100.0,
+  "hidden_corrected": 50.0,
+  "public_safe": 95.0,
+  "visible_corrected": 100.0,
+  "scope": "Bit example uses its exact reward potential; it tests sign/observation semantics, not the learned Gakumas weights."
+}

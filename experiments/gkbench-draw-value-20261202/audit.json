@@ -1,0 +1,53 @@
+{
+  "rules": 67,
+  "formal_families": 31,
+  "labels_families": 35,
+  "bench": {
+    "pairs": 186,
+    "moves": 10415,
+    "changes_pct": 4.0636565510928175,
+    "decision_cpu": {
+      "fan": 3612.1581094919993,
+      "draw": 3589.670407257002
+    },
+    "cpu_change_pct": -0.6225558669733844,
+    "outcomes": {
+      "ties": 30,
+      "wins": 79,
+      "losses": 77
+    },
+    "score_file_sha256": "5a0d29fb43ce6af4692c2ad2b0e52d4a0b969deb101de07c85b1f95beb6e4029"
+  },
+  "cpu": {
+    "pairs": 31,
+    "moves": 1693,
+    "changes_pct": 5.804020576258137,
+    "decision_cpu": {
+      "fan": 486.95435799999996,
+      "draw": 342.675688
+    },
+    "cpu_change_pct": -29.62878709876953,
+    "outcomes": {
+      "losses": 8,
+      "wins": 19,
+      "ties": 4
+    },
+    "score_file_sha256": "7737cfbc0906b5115729bb8c104b7097cd2bd99df830e3749f7a7d346a7aea1f"
+  },
+  "interleaved_cpu": {
+    "pairs": 31,
+    "moves": 1691,
+    "changes_pct": 10.938960863410944,
+    "decision_cpu": {
+      "fan": 303.2902499999999,
+      "draw": 316.261218
+    },
+    "cpu_change_pct": 4.276750736299673,
+    "outcomes": {
+      "ties": 3,
+      "wins": 17,
+      "losses": 11
+    },
+    "score_file_sha256": "2417583b823d54a24414dfd71586aede09a020ce75ddb54481db1b2205e1b201"
+  }
+}

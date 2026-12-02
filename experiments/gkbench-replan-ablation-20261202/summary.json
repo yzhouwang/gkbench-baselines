@@ -1,0 +1,633 @@
+{
+  "manifest": "eef2d5d607b01d939628b11b4a62ada3e0c2c28ee80798e6d602a38ab0bdb403",
+  "collections": [
+    "hajime",
+    "u-yzhouwang-723768",
+    "nia",
+    "hif",
+    "idolroad"
+  ],
+  "plans": {
+    "PLAN3": 7,
+    "PLAN2": 9,
+    "PLAN1": 4
+  },
+  "specialties": {
+    "FULL_POWER": 3,
+    "CARD_PLAY_AGGRESSIVE": 6,
+    "CONCENTRATION": 4,
+    "REVIEW": 3,
+    "LESSON_BUFF": 4
+  },
+  "prespecified_openings": 80,
+  "actions": {
+    "decision": 55,
+    "no_setup": 25,
+    "visible_reveals": 40,
+    "new_visible_vs_root": 40,
+    "matched": 44,
+    "hint_outside_top_two": 7,
+    "any_distinct": 34,
+    "distinct_bc": 4,
+    "distinct_ba": 33,
+    "distinct_ca": 34,
+    "flagged": 0,
+    "constrained": 0,
+    "inserted": 6,
+    "prefix_soft_cutoffs": 0
+  },
+  "terminal_receipts": {
+    "natural_cells": 34,
+    "paths": 639,
+    "moves": 17247,
+    "tail_soft_cutoffs": 56,
+    "tail_hard_overruns": 3,
+    "conditional_cells": 272
+  },
+  "comparisons": {
+    "natural_BC": {
+      "pct": -1.2459000723558546,
+      "interval": [
+        -3.357868743640739,
+        0.0
+      ],
+      "wtl": [
+        0,
+        77,
+        3
+      ],
+      "changed_screens": 4,
+      "changed_families": 4,
+      "changed_pct": -22.177943801138937,
+      "positive_disputed_site_pct": -22.177980640506846,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 0.0,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 0.0,
+        "hif": -1.6154024007361445,
+        "idolroad": -4.534036142623533
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 4,
+          "pct": -13.349121071693148,
+          "wtl": [
+            0,
+            4,
+            3
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 3,
+          "pct": -1.9754027053270384,
+          "wtl": [
+            0,
+            38,
+            2
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 4,
+          "pct": -2.0260935786702308,
+          "wtl": [
+            0,
+            46,
+            3
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 0,
+          "pct": 0.0,
+          "wtl": [
+            0,
+            6,
+            0
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 4,
+          "pct": -1.807075145465684,
+          "wtl": [
+            0,
+            52,
+            3
+          ]
+        }
+      }
+    },
+    "natural_BA": {
+      "pct": 2.628204465635376,
+      "interval": [
+        -0.8811910804886192,
+        6.676560872385888
+      ],
+      "wtl": [
+        17,
+        52,
+        11
+      ],
+      "changed_screens": 33,
+      "changed_families": 13,
+      "changed_pct": 6.491093523915648,
+      "positive_disputed_site_pct": 6.491841077430281,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 3.334669660534606,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 0.38304766247353483,
+        "hif": 3.4790523339676,
+        "idolroad": 6.065655107920552
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 6,
+          "pct": 12.653469283165556,
+          "wtl": [
+            5,
+            2,
+            0
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 25,
+          "pct": 4.515611503288725,
+          "wtl": [
+            12,
+            20,
+            8
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 31,
+          "pct": 4.369083987218999,
+          "wtl": [
+            16,
+            23,
+            10
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 2,
+          "pct": -0.3326777595828577,
+          "wtl": [
+            1,
+            4,
+            1
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 33,
+          "pct": 3.8455694105420455,
+          "wtl": [
+            17,
+            27,
+            11
+          ]
+        }
+      }
+    },
+    "natural_CA": {
+      "pct": 3.922980960618077,
+      "interval": [
+        -0.15902586160164545,
+        8.513470648419338
+      ],
+      "wtl": [
+        18,
+        51,
+        11
+      ],
+      "changed_screens": 34,
+      "changed_families": 13,
+      "changed_pct": 9.476625333032427,
+      "positive_disputed_site_pct": 9.477377338214335,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 3.334669660534606,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 0.38304766247353483,
+        "hif": 5.1781019173898235,
+        "idolroad": 11.103110283765357
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 7,
+          "pct": 30.00845539763389,
+          "wtl": [
+            6,
+            1,
+            0
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 26,
+          "pct": 6.621821856715254,
+          "wtl": [
+            13,
+            19,
+            8
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 32,
+          "pct": 6.527429393686954,
+          "wtl": [
+            17,
+            22,
+            10
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 2,
+          "pct": -0.3326777595828577,
+          "wtl": [
+            1,
+            4,
+            1
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 34,
+          "pct": 5.756671943912162,
+          "wtl": [
+            18,
+            26,
+            11
+          ]
+        }
+      }
+    },
+    "conditional_BC": {
+      "pct": 0.32867721814010786,
+      "interval": [
+        -0.25634257416368,
+        1.589991631191755
+      ],
+      "wtl": [
+        18,
+        615,
+        7
+      ],
+      "changed_screens": 4,
+      "changed_families": 4,
+      "changed_pct": 6.78290381041234,
+      "positive_disputed_site_pct": 6.783455009298295,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 0.10574102987837969,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 0.0,
+        "hif": -0.11480000872036071,
+        "idolroad": 1.6635576173299587
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 4,
+          "pct": 3.821356985128616,
+          "wtl": [
+            18,
+            31,
+            7
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 3,
+          "pct": 0.5470834792568148,
+          "wtl": [
+            12,
+            303,
+            5
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 4,
+          "pct": 0.5371735579524838,
+          "wtl": [
+            18,
+            367,
+            7
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 0,
+          "pct": 0.0,
+          "wtl": [
+            0,
+            48,
+            0
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 4,
+          "pct": 0.47843286023075277,
+          "wtl": [
+            18,
+            415,
+            7
+          ]
+        }
+      }
+    },
+    "conditional_BA": {
+      "pct": 1.308650545823363,
+      "interval": [
+        -0.966062073110009,
+        3.7254646184168654
+      ],
+      "wtl": [
+        132,
+        407,
+        101
+      ],
+      "changed_screens": 33,
+      "changed_families": 13,
+      "changed_pct": 3.202105746223442,
+      "positive_disputed_site_pct": 3.203050705155054,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 1.0009192251214771,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 2.700869241312485,
+        "hif": 2.3885008705942674,
+        "idolroad": 0.4805543487997101
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 6,
+          "pct": 0.8892950756366168,
+          "wtl": [
+            27,
+            16,
+            13
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 25,
+          "pct": 3.2336452330004573,
+          "wtl": [
+            102,
+            151,
+            67
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 31,
+          "pct": 1.9349839464565162,
+          "wtl": [
+            125,
+            175,
+            92
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 2,
+          "pct": 1.6983232503155736,
+          "wtl": [
+            7,
+            32,
+            9
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 33,
+          "pct": 1.909139676233028,
+          "wtl": [
+            132,
+            207,
+            101
+          ]
+        }
+      }
+    },
+    "conditional_CA": {
+      "pct": 0.9767629304556096,
+      "interval": [
+        -1.576539039493339,
+        3.4545712681974505
+      ],
+      "wtl": [
+        131,
+        398,
+        111
+      ],
+      "changed_screens": 34,
+      "changed_families": 13,
+      "changed_pct": 2.313468964539816,
+      "positive_disputed_site_pct": 2.314316099937016,
+      "disputed_zero_pairs": 0,
+      "by_collection": {
+        "hajime": 0.8942326244564887,
+        "u-yzhouwang-723768": 0.0,
+        "nia": 2.700869241312485,
+        "hif": 2.506177971844854,
+        "idolroad": -1.1636453575460841
+      },
+      "diagnostics": {
+        "outside_top_two_hint": {
+          "screens": 7,
+          "changed_screens": 7,
+          "pct": -2.8241413853914357,
+          "wtl": [
+            26,
+            7,
+            23
+          ]
+        },
+        "with_reveal": {
+          "screens": 40,
+          "changed_screens": 26,
+          "pct": 2.671943989601537,
+          "wtl": [
+            103,
+            142,
+            75
+          ]
+        },
+        "no_active_insertion": {
+          "screens": 49,
+          "changed_screens": 32,
+          "pct": 1.3903418397756078,
+          "wtl": [
+            124,
+            166,
+            102
+          ]
+        },
+        "active_insertion_or_constraint": {
+          "screens": 6,
+          "changed_screens": 2,
+          "pct": 1.6983232503155736,
+          "wtl": [
+            7,
+            32,
+            9
+          ]
+        },
+        "matched_blocks": {
+          "screens": 55,
+          "changed_screens": 34,
+          "pct": 1.4238944371200946,
+          "wtl": [
+            131,
+            198,
+            111
+          ]
+        }
+      }
+    }
+  },
+  "timing": {
+    "all": {
+      "screens": 55,
+      "prep_cpu": 4.893356681000028,
+      "hint_lookup_cpu": 0.0028222790000178577,
+      "unequal_blocks": 0,
+      "same_menu_unequal_action": 0,
+      "A": {
+        "cpu": 0.31892443900002787,
+        "wall": {
+          "p50": 4.6710483729839325e-06,
+          "p95": 0.016967862588353453,
+          "max": 0.01807071000803262
+        },
+        "full": 0,
+        "blocks": 0,
+        "overruns": 0
+      },
+      "B": {
+        "cpu": 252.01596009000002,
+        "wall": {
+          "p50": 2.4828053129604086,
+          "p95": 5.182292550010605,
+          "max": 5.866812148946337
+        },
+        "full": 55,
+        "blocks": 110,
+        "overruns": 0
+      },
+      "C": {
+        "cpu": 255.292566777,
+        "wall": {
+          "p50": 2.5114441380137578,
+          "p95": 5.325634608295512,
+          "max": 6.350697699002922
+        },
+        "full": 55,
+        "blocks": 110,
+        "overruns": 0
+      },
+      "bc_cpu_pct": -1.2834712457030162,
+      "bc_cpu_including_hint_pct": 0.6343985230148785
+    },
+    "mac": {
+      "screens": 12,
+      "prep_cpu": 0.9896520000000142,
+      "hint_lookup_cpu": 0.0004940000000051015,
+      "unequal_blocks": 0,
+      "same_menu_unequal_action": 0,
+      "A": {
+        "cpu": 0.12743200000001886,
+        "wall": {
+          "p50": 6.45848922431469e-06,
+          "p95": 0.017608331236988305,
+          "max": 0.017909249989315867
+        },
+        "full": 0,
+        "blocks": 0,
+        "overruns": 0
+      },
+      "B": {
+        "cpu": 92.07018,
+        "wall": {
+          "p50": 3.845011229510419,
+          "p95": 5.240779762511374,
+          "max": 5.45523287501419
+        },
+        "full": 12,
+        "blocks": 24,
+        "overruns": 0
+      },
+      "C": {
+        "cpu": 91.39856600000002,
+        "wall": {
+          "p50": 3.8269551869889256,
+          "p95": 5.406267745941295,
+          "max": 5.701922583975829
+        },
+        "full": 12,
+        "blocks": 24,
+        "overruns": 0
+      },
+      "bc_cpu_pct": 0.734818968603923,
+      "bc_cpu_including_hint_pct": 1.8181466873342433
+    },
+    "lan": {
+      "screens": 43,
+      "prep_cpu": 3.9037046810000136,
+      "hint_lookup_cpu": 0.0023282790000127562,
+      "unequal_blocks": 0,
+      "same_menu_unequal_action": 0,
+      "A": {
+        "cpu": 0.191492439000009,
+        "wall": {
+          "p50": 4.564062692224979e-06,
+          "p95": 0.014549762301612644,
+          "max": 0.01807071000803262
+        },
+        "full": 0,
+        "blocks": 0,
+        "overruns": 0
+      },
+      "B": {
+        "cpu": 159.94578009000003,
+        "wall": {
+          "p50": 1.6675768150016665,
+          "p95": 3.9627888091956267,
+          "max": 5.866812148946337
+        },
+        "full": 43,
+        "blocks": 86,
+        "overruns": 0
+      },
+      "C": {
+        "cpu": 163.89400077699997,
+        "wall": {
+          "p50": 1.6525384259875864,
+          "p95": 4.3842347890837114,
+          "max": 6.350697699002922
+        },
+        "full": 43,
+        "blocks": 86,
+        "overruns": 0
+      },
+      "bc_cpu_pct": -2.409008669189816,
+      "bc_cpu_including_hint_pct": -0.02574086104427664
+    }
+  }
+}

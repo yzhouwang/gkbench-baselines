@@ -1,0 +1,33 @@
+{
+  "screens": 153,
+  "train_screens": 129,
+  "heldout_screens": 24,
+  "families": 36,
+  "all_rank_match": 153,
+  "max_abs_score_error": 2.220446049250313e-16,
+  "max_abs_onnx_output_drift": 0.0,
+  "close_tie_fallback_screens": 17,
+  "timing_repeats": 4,
+  "original_mean_ms": [
+    17.8061866127451,
+    17.758886112745095
+  ],
+  "optimized_mean_ms": [
+    17.761820049019608,
+    17.70803003104575
+  ],
+  "speedup_wall_cpu": [
+    1.0024978613454616,
+    1.0028719220382043
+  ],
+  "family_bootstrap95_low": [
+    0.9974256977077351,
+    0.999191712662222
+  ],
+  "family_bootstrap95_high": [
+    1.0071994418343202,
+    1.00641253279932
+  ],
+  "model_sha": "d327d117d6b46b471d1c5347f6507f3132a50a3d92a7de8319cf2f7f1cc99829",
+  "source": "e8f70c1325f31bc3dc9bf7ac2ba3fad31bac4c8a38bf7f75fddc8e1c017ebc91"
+}

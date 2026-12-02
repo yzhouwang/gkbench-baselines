@@ -1,0 +1,191 @@
+{
+  "question": "AS-QEZVB549",
+  "ui_matches": 9,
+  "stats": {
+    "planning_decisions": 3,
+    "native_searches": 18,
+    "native_expansions": 45000,
+    "outside_top_two_nominated": 3,
+    "complete_comparisons": 2,
+    "selected_plan": 1,
+    "selected_plan_rules": 6,
+    "root_changed": 1,
+    "selected_root_rank": 5,
+    "validation_policy_evaluations": 1167,
+    "validation_rollout_steps": 1339,
+    "validation_terminal_rollouts": 35,
+    "validation_option_opportunities": 45,
+    "validation_post_draw_opportunities": 15,
+    "validation_option_fallbacks": 10,
+    "validation_policy_cache_hits": 129,
+    "validation_option_hits": 35,
+    "validation_post_draw_hits": 10,
+    "validation_unseen_hand_hits": 9,
+    "planner_wall_seconds": 29.11174629291054,
+    "committed_followups": 6,
+    "option_opportunities": 2,
+    "post_draw_opportunities": 2,
+    "option_hits": 1,
+    "post_draw_hits": 1,
+    "unseen_hand_hits": 1,
+    "option_fallbacks": 1,
+    "cutoff": 1
+  },
+  "events": [
+    {
+      "step": 1,
+      "action": [
+        "play",
+        0
+      ],
+      "meta": {
+        "planning_decisions": 1,
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 1,
+        "complete_comparisons": 1,
+        "selected_plan": 1,
+        "selected_plan_rules": 6,
+        "root_changed": 1,
+        "selected_root_rank": 4,
+        "validation_policy_evaluations": 352,
+        "validation_rollout_steps": 492,
+        "validation_terminal_rollouts": 12,
+        "validation_option_opportunities": 13,
+        "validation_post_draw_opportunities": 11,
+        "validation_option_fallbacks": 6,
+        "validation_policy_cache_hits": 120,
+        "validation_option_hits": 7,
+        "validation_post_draw_hits": 6,
+        "validation_unseen_hand_hits": 5,
+        "planner_wall_seconds": 9.608088957960717
+      }
+    },
+    {
+      "step": 2,
+      "action": [
+        "play",
+        0
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_hits": 1,
+        "post_draw_hits": 1,
+        "unseen_hand_hits": 1,
+        "planner_wall_seconds": 3.749999450519681e-05
+      }
+    },
+    {
+      "step": 3,
+      "action": [
+        "play",
+        2
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_fallbacks": 1,
+        "planner_wall_seconds": 0.021687582950107753
+      }
+    },
+    {
+      "step": 4,
+      "action": [
+        "play",
+        0
+      ],
+      "meta": {
+        "planning_decisions": 1,
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 1,
+        "cutoff": 1,
+        "validation_policy_evaluations": 410,
+        "validation_rollout_steps": 418,
+        "validation_terminal_rollouts": 11,
+        "validation_policy_cache_hits": 9,
+        "validation_option_opportunities": 16,
+        "validation_post_draw_opportunities": 0,
+        "validation_option_hits": 16,
+        "validation_post_draw_hits": 0,
+        "validation_unseen_hand_hits": 0,
+        "planner_wall_seconds": 9.827665916993283
+      }
+    },
+    {
+      "step": 5,
+      "action": [
+        "play",
+        1
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "planner_wall_seconds": 0.02145875000860542
+      }
+    },
+    {
+      "step": 6,
+      "action": [
+        "play",
+        1
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "planner_wall_seconds": 0.021350292023271322
+      }
+    },
+    {
+      "step": 7,
+      "action": [
+        "drink",
+        1
+      ],
+      "meta": {
+        "planning_decisions": 1,
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 1,
+        "complete_comparisons": 1,
+        "selected_plan": 0,
+        "selected_plan_rules": 0,
+        "root_changed": 0,
+        "selected_root_rank": 1,
+        "validation_policy_evaluations": 405,
+        "validation_rollout_steps": 429,
+        "validation_terminal_rollouts": 12,
+        "validation_option_opportunities": 16,
+        "validation_post_draw_opportunities": 4,
+        "validation_option_hits": 12,
+        "validation_post_draw_hits": 4,
+        "validation_unseen_hand_hits": 4,
+        "validation_option_fallbacks": 4,
+        "planner_wall_seconds": 9.566988791979384
+      }
+    },
+    {
+      "step": 8,
+      "action": [
+        "play",
+        2
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "planner_wall_seconds": 0.02259695896646008
+      }
+    },
+    {
+      "step": 9,
+      "action": [
+        "play",
+        1
+      ],
+      "meta": {
+        "committed_followups": 1,
+        "planner_wall_seconds": 0.02187154203420505
+      }
+    }
+  ]
+}

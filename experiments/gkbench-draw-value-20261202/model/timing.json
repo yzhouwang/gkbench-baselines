@@ -1,0 +1,347 @@
+{
+  "screens": 3,
+  "repeats_per_screen_per_arm": 4,
+  "decision_cpu_seconds": {
+    "stock": 2.850636999999999,
+    "draw": 3.055464999999999
+  },
+  "delta_percent": 7.185341381592969,
+  "rows": [
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "stock",
+      "rep": 1,
+      "cpu": 0.33163699999999974,
+      "wall": 0.2052217090385966,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "draw",
+      "rep": 1,
+      "cpu": 0.3588389999999997,
+      "wall": 0.21799833397381008,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "draw",
+      "rep": 2,
+      "cpu": 0.31556799999999985,
+      "wall": 0.19070983404526487,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "stock",
+      "rep": 2,
+      "cpu": 0.30696100000000026,
+      "wall": 0.1912002909812145,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "stock",
+      "rep": 3,
+      "cpu": 0.3151730000000006,
+      "wall": 0.1960819159867242,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "draw",
+      "rep": 3,
+      "cpu": 0.4163880000000004,
+      "wall": 0.2905151659506373,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "draw",
+      "rep": 4,
+      "cpu": 0.36034200000000016,
+      "wall": 0.21841316600330174,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "seed": 861665537,
+      "i": 12,
+      "arm": "stock",
+      "rep": 4,
+      "cpu": 0.32095000000000073,
+      "wall": 0.19840691599529237,
+      "move": [
+        "play",
+        1
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "stock",
+      "rep": 1,
+      "cpu": 0.24105600000000038,
+      "wall": 0.1296707079745829,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "draw",
+      "rep": 1,
+      "cpu": 0.2548490000000001,
+      "wall": 0.1381684170337394,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "draw",
+      "rep": 2,
+      "cpu": 0.25188599999999894,
+      "wall": 0.13594675000058487,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "stock",
+      "rep": 2,
+      "cpu": 0.25560099999999863,
+      "wall": 0.13877812505234033,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "stock",
+      "rep": 3,
+      "cpu": 0.2438590000000005,
+      "wall": 0.1319013750180602,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "draw",
+      "rep": 3,
+      "cpu": 0.25308700000000073,
+      "wall": 0.1381484580342658,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "draw",
+      "rep": 4,
+      "cpu": 0.24970099999999995,
+      "wall": 0.13601295795524493,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "seed": 639335181,
+      "i": 15,
+      "arm": "stock",
+      "rep": 4,
+      "cpu": 0.24673699999999954,
+      "wall": 0.13360941701103002,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "stock",
+      "rep": 1,
+      "cpu": 0.14796099999999868,
+      "wall": 0.08042137499433011,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "draw",
+      "rep": 1,
+      "cpu": 0.14497300000000024,
+      "wall": 0.07716420799260959,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "draw",
+      "rep": 2,
+      "cpu": 0.14684999999999881,
+      "wall": 0.07935287500731647,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "stock",
+      "rep": 2,
+      "cpu": 0.14704900000000087,
+      "wall": 0.07973750005476177,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "stock",
+      "rep": 3,
+      "cpu": 0.14844599999999986,
+      "wall": 0.08021183399250731,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "draw",
+      "rep": 3,
+      "cpu": 0.15127600000000108,
+      "wall": 0.08276074996683747,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "draw",
+      "rep": 4,
+      "cpu": 0.151705999999999,
+      "wall": 0.08239595801569521,
+      "move": [
+        "play",
+        0
+      ]
+    },
+    {
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "seed": 1282716492,
+      "i": 16,
+      "arm": "stock",
+      "rep": 4,
+      "cpu": 0.1452069999999992,
+      "wall": 0.07773162500234321,
+      "move": [
+        "play",
+        0
+      ]
+    }
+  ]
+}

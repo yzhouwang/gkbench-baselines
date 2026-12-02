@@ -1,0 +1,47 @@
+{
+  "bench/receipts": {
+    "files": 558,
+    "bytes": 9776946,
+    "sha256": "edcba8637dfb1427fc2dadf868ec2c1c1effc2e4505469cf45d02729874973ea"
+  },
+  "greedy/receipts": {
+    "files": 186,
+    "bytes": 464891,
+    "sha256": "f8f02a94de24836cde9199363c746ae048aacc722d924ad78c4985cf2ec41841"
+  },
+  "network_swap/greedy": {
+    "files": 186,
+    "bytes": 338091,
+    "sha256": "71c366cdd7fc6e7ba6c7466b40455bbb80987cdca265c45f77c13aa57de81746"
+  },
+  "tail/receipts": {
+    "files": 96,
+    "bytes": 149953,
+    "sha256": "2c2f4e0fd1dff81ab00c214427bbf4cac4d7098a07d56c05b6195096b86cba70"
+  },
+  "tail/states": {
+    "files": 24,
+    "bytes": 115458,
+    "sha256": "831c2d71d51b975d350252d01dc717a9ac10c562776fa7b192ce8d0b8f768db4"
+  },
+  "tail/extension/receipts": {
+    "files": 256,
+    "bytes": 984914,
+    "sha256": "b154326fec535ab63813709622e493e67082a96ab2c648d185641c405018048a"
+  },
+  "tail/extension/states": {
+    "files": 64,
+    "bytes": 316532,
+    "sha256": "a5c6b2e79ba10b2f11597836d273c5c442e2aefbcecd8b6d3c6b9c67a19cf49f"
+  },
+  "tail/cheap40/receipts": {
+    "files": 320,
+    "bytes": 211788,
+    "sha256": "2d97a9040d41328b3efe84ae33be86b91aae133f09660b58033d0c139376782d"
+  },
+  "tail/cheap40/states": {
+    "files": 320,
+    "bytes": 1442195,
+    "sha256": "5a1949070cec9efca9be0e003115b2dc01ac844214da21ea6800bc6c98cc9072"
+  }
+}

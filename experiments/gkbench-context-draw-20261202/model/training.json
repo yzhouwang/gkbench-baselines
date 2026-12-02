@@ -1,0 +1,248 @@
+{
+  "model_sha256": "f60d4797586ca67229007dcac8d1a05844650c7f6c5b339e777e4234c3f6e5f9",
+  "static_model_sha256": "6323a4c1d4fd3daa4c922572b719baad5a566e21be26767d42a45a89a74540bb",
+  "screen_archive_sha256": "dcce724b84d8f49fdce5f160ebe22660913d3b331c047ea68a4195f5c0605747",
+  "label_sha256": "186a35bb2a23043269127477a0b08c0d86ebfe445c7d41d9de734687851c480b",
+  "folds": {
+    "AS-2REWJHRC": 0,
+    "AS-NA4M272M": 1,
+    "AS-Z8SVEZ7F": 2,
+    "AS-XEXCARE4": 3,
+    "AS-357NNR8Y": 4,
+    "AS-2AWHXMYR": 0,
+    "AS-N6ZVR6HK": 1,
+    "AS-ERXY3JPJ": 2,
+    "AS-ME9RCTF6": 0,
+    "AS-ADDTACFE": 1,
+    "AS-MB4Q2JJD": 2,
+    "AS-H9Y93R2D": 3,
+    "AS-E5EKDP7T": 4,
+    "AS-33KDB8M8": 0,
+    "AS-BR7PEFC9": 1,
+    "AS-BCF42T82": 2,
+    "AS-64HCWCMZ": 3,
+    "AS-HSAEP7SF": 0,
+    "AS-CA5H82FC": 1,
+    "AS-9TDYDN3G": 2,
+    "AS-W28877PB": 3,
+    "AS-6N5J7Z7V": 4,
+    "AS-2GZ97QF6": 0,
+    "AS-4C22RWE6": 1,
+    "AS-Q77KYVZB": 2,
+    "AS-7TCTMKPT": 3,
+    "AS-7SXQZ4QQ": 4
+  },
+  "heldout": [
+    "AS-2JMM58RD",
+    "AS-43ZNEAEE",
+    "AS-4G64XFQM",
+    "AS-EXZDZJEK",
+    "AS-HXJN46AG",
+    "AS-JFRNX2SA",
+    "AS-PTREZQAQ",
+    "AS-Q7C672CX"
+  ],
+  "fit_pairs": 5027,
+  "heldout_pairs": 1504,
+  "cv": [
+    {
+      "ridge": 3.0,
+      "fit_cv_rel_mse": 1.011313155191431
+    },
+    {
+      "ridge": 30.0,
+      "fit_cv_rel_mse": 0.9956304647524463
+    },
+    {
+      "ridge": 300.0,
+      "fit_cv_rel_mse": 0.9965204731220774
+    }
+  ],
+  "previous_static_cv": 0.9972618628640881,
+  "selected": {
+    "ridge": 30.0,
+    "fit_cv_rel_mse": 0.9956304647524463
+  },
+  "diagnostic": {
+    "zero": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.0175235667746469,
+          "direction_accuracy": 0.5
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.02634658634439443,
+          "direction_accuracy": 0.5
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006190442737283949,
+          "direction_accuracy": 0.5
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.026739408005573014,
+          "direction_accuracy": 0.5
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10046554866947936,
+          "direction_accuracy": 0.5
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.04143718176183854,
+          "direction_accuracy": 0.5
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.2524898579120435,
+          "direction_accuracy": 0.5
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.38205285234322006,
+          "direction_accuracy": 0.5
+        }
+      },
+      "mse_relative_to_zero": 1.0,
+      "family_balanced_rmse": 0.32658181297886135,
+      "direction_accuracy": 0.5
+    },
+    "static": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.017442987927243147,
+          "direction_accuracy": 0.5826771653543307
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.02626726155682905,
+          "direction_accuracy": 0.6025641025641025
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006162797475058201,
+          "direction_accuracy": 0.5337078651685393
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.026609325464698887,
+          "direction_accuracy": 0.5483870967741935
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10020149171014872,
+          "direction_accuracy": 0.6494845360824743
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.041296233885033236,
+          "direction_accuracy": 0.47619047619047616
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.252005352115383,
+          "direction_accuracy": 0.5945945945945946
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.3818597073470305,
+          "direction_accuracy": 0.62
+        }
+      },
+      "mse_relative_to_zero": 0.996825746551915,
+      "family_balanced_rmse": 0.3263137212640285,
+      "direction_accuracy": 0.5759507295910888
+    },
+    "context": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.017365641843644725,
+          "direction_accuracy": 0.5354330708661418
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.026225109473683325,
+          "direction_accuracy": 0.6282051282051282
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006134911519430827,
+          "direction_accuracy": 0.5168539325842697
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.02655874600995803,
+          "direction_accuracy": 0.5524193548387096
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.09991271566070833,
+          "direction_accuracy": 0.6185567010309279
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.041012907072528915,
+          "direction_accuracy": 0.5476190476190477
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.25144401749576406,
+          "direction_accuracy": 0.5945945945945946
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.38203759912457247,
+          "direction_accuracy": 0.6
+        }
+      },
+      "mse_relative_to_zero": 0.9938408160309473,
+      "family_balanced_rmse": 0.326092710781821,
+      "direction_accuracy": 0.5742102287173524
+    }
+  },
+  "zero_minus_context_ci_pct_of_zero": [
+    -0.033207730855659104,
+    1.2321244425102573
+  ],
+  "static_minus_context_ci_pct_of_zero": [
+    -0.14703624119805314,
+    0.7020902172506324
+  ],
+  "matrix_deploy_max_abs_error": 2.42861286636753e-17
+}

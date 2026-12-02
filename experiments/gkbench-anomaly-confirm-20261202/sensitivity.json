@@ -1,0 +1,152 @@
+{
+  "all_pairs": 256,
+  "all_families": 32,
+  "cards": 9,
+  "characters": 6,
+  "zero_pattern": [
+    [
+      "(False, False)",
+      256
+    ]
+  ],
+  "all_round_pairs": {
+    "mid2": 64,
+    "mid1": 64,
+    "final": 128
+  },
+  "informative_families": 32,
+  "positive_families": 20,
+  "neutral_families": 0,
+  "negative_families": 12,
+  "older_overlap_families": 5,
+  "excluding_old_positive_pairs": 216,
+  "excluding_old_geo_pct": 1.5475,
+  "geometric_pct": 1.7259,
+  "equal_nonzero_family_geo_pct": 1.7259,
+  "omit_one_family_range_pct": [
+    0.5093,
+    2.659
+  ],
+  "by_family": {
+    "AS-5BCW7MC9": -1.7505,
+    "AS-AJJQRDCN": 2.7338,
+    "AS-RGC75Q3K": 8.4199,
+    "AS-KKYQ7MPQ": 10.8299,
+    "AS-J2RACWER": -23.3506,
+    "AS-88X92JA8": 15.2353,
+    "AS-JMYV3PZV": 9.8404,
+    "AS-DE36RWPS": 32.1876,
+    "AS-5YPYG9TX": -4.5773,
+    "AS-2KZXYJ3G": 2.155,
+    "AS-VRAWFSJK": 0.0008,
+    "AS-C3V932WC": 1.0104,
+    "AS-5FQA6K3E": -8.8717,
+    "AS-3Q7R8S4V": 3.9955,
+    "AS-2GST7F74": -3.7669,
+    "AS-9CXZJCME": -16.7383,
+    "AS-G2Q2JWHC": 3.5921,
+    "AS-ZK5923MZ": 7.1198,
+    "AS-68FWQEB6": 2.2586,
+    "AS-323ADZVK": -5.9224,
+    "AS-326RMJEV": 0.7496,
+    "AS-WA3NCQXP": -0.6069,
+    "AS-R2ES7F35": -10.4054,
+    "AS-AY2CAP3X": 6.979,
+    "AS-3BB4BWTR": 47.7137,
+    "AS-X3R8F2VD": -3.9235,
+    "AS-6Z49P454": 1.5571,
+    "AS-3HVEWDMR": -7.9439,
+    "AS-X7K9B4EX": 2.4806,
+    "AS-ZVVKTGQF": 6.3183,
+    "AS-D964SQTJ": 1.5803,
+    "AS-BZXB28YJ": -1.1862
+  },
+  "by_character": {
+    "atbm": {
+      "pairs": 112,
+      "geo_pct": -1.0153
+    },
+    "hmsz": {
+      "pairs": 48,
+      "geo_pct": 9.1292
+    },
+    "jsna": {
+      "pairs": 8,
+      "geo_pct": 1.5571
+    },
+    "kcna": {
+      "pairs": 32,
+      "geo_pct": 2.3636
+    },
+    "shro": {
+      "pairs": 48,
+      "geo_pct": 1.6368
+    },
+    "ssmk": {
+      "pairs": 8,
+      "geo_pct": -3.9235
+    }
+  },
+  "by_exam_stage": {
+    "final": {
+      "pairs": 128,
+      "geo_pct": -0.7908
+    },
+    "mid1": {
+      "pairs": 64,
+      "geo_pct": -2.2754
+    },
+    "mid2": {
+      "pairs": 64,
+      "geo_pct": 11.3317
+    }
+  },
+  "by_idol_card": {
+    "i_card-atbm-3-015": {
+      "pairs": 80,
+      "geo_pct": -2.465
+    },
+    "i_card-atbm-3-018": {
+      "pairs": 32,
+      "geo_pct": 2.7039
+    },
+    "i_card-hmsz-2-000": {
+      "pairs": 8,
+      "geo_pct": 6.3183
+    },
+    "i_card-hmsz-3-000": {
+      "pairs": 40,
+      "geo_pct": 9.7003
+    },
+    "i_card-jsna-3-000": {
+      "pairs": 8,
+      "geo_pct": 1.5571
+    },
+    "i_card-kcna-3-019": {
+      "pairs": 32,
+      "geo_pct": 2.3636
+    },
+    "i_card-shro-3-012": {
+      "pairs": 32,
+      "geo_pct": -0.0978
+    },
+    "i_card-shro-3-022": {
+      "pairs": 16,
+      "geo_pct": 5.1968
+    },
+    "i_card-ssmk-3-002": {
+      "pairs": 8,
+      "geo_pct": -3.9235
+    }
+  },
+  "by_specialty": {
+    "CONCENTRATION": {
+      "pairs": 128,
+      "geo_pct": -1.0988
+    },
+    "FULL_POWER": {
+      "pairs": 128,
+      "geo_pct": 4.6314
+    }
+  }
+}

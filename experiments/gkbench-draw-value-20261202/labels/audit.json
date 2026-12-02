@@ -1,0 +1,18 @@
+{
+  "games": 1400,
+  "natural_moves": 45936,
+  "b_continuations": 6531,
+  "b_moves": 84255,
+  "zero_controls": 164,
+  "pregrave_available": 129,
+  "pregrave_exact": 128,
+  "reverse_constructed_bit_identical": 6531,
+  "public_policy_independently_recomputed": {
+    "natural_games": 35,
+    "natural_actions": 1150,
+    "alternate_continuations": 164,
+    "alternate_actions": 2138
+  },
+  "stock_kernel_sha256": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "inverse_kernel_sha256": "1b9023e61c52a2974164de251b2a7a5b04fb2a652638d6591c2fb4ad8526ef77"
+}

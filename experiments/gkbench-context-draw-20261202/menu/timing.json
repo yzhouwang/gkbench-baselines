@@ -1,0 +1,195 @@
+{
+  "rows": [
+    {
+      "id": "AS-KAS533NW",
+      "family": "AS-KAS533NW",
+      "cpu": 0.35084800000000005,
+      "net_cpu": 0.02213000000000065
+    },
+    {
+      "id": "AS-DDCRRSTM",
+      "family": "AS-DDCRRSTM",
+      "cpu": 0.6189010000000001,
+      "net_cpu": 0.029288000000000203
+    },
+    {
+      "id": "AS-ZAC8DF5R",
+      "family": "AS-ZAC8DF5R",
+      "cpu": 0.6695140000000004,
+      "net_cpu": 0.018276999999999433
+    },
+    {
+      "id": "AS-QYAGV8TN",
+      "family": "AS-QYAGV8TN",
+      "cpu": 0.4185370000000006,
+      "net_cpu": 0.03311600000000059
+    },
+    {
+      "id": "AS-QX4ANP3B",
+      "family": "AS-QX4ANP3B",
+      "cpu": 0.44064699999999934,
+      "net_cpu": 0.04976599999999998
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "family": "AS-Y9MJ7YVV",
+      "cpu": 0.4208970000000001,
+      "net_cpu": 0.03948499999999999
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "cpu": 0.546219999999999,
+      "net_cpu": 0.033355000000000246
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "family": "AS-C5BZYMZR",
+      "cpu": 0.059459999999999624,
+      "net_cpu": 0.037037999999999016
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "family": "AS-E62E7QCF",
+      "cpu": 0.5412870000000005,
+      "net_cpu": 0.05490999999999957
+    },
+    {
+      "id": "AS-YJRZ6NNE",
+      "family": "AS-YJRZ6NNE",
+      "cpu": 0.9736499999999992,
+      "net_cpu": 0.0844320000000014
+    },
+    {
+      "id": "AS-8RQGT6SF",
+      "family": "AS-8RQGT6SF",
+      "cpu": 0.5185120000000012,
+      "net_cpu": 0.03854600000000019
+    },
+    {
+      "id": "AS-34BS4G4A",
+      "family": "AS-34BS4G4A",
+      "cpu": 0.582332000000001,
+      "net_cpu": 0.027635000000000076
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "cpu": 1.5232460000000003,
+      "net_cpu": 0.021711999999999065
+    },
+    {
+      "id": "AS-JW37GMX6",
+      "family": "AS-JW37GMX6",
+      "cpu": 0.05754699999999957,
+      "net_cpu": 0.03239600000000031
+    },
+    {
+      "id": "AS-Q7SBXDEP",
+      "family": "AS-Q7SBXDEP",
+      "cpu": 0.05262899999999959,
+      "net_cpu": 0.026391999999999527
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "family": "AS-36CWNWTW",
+      "cpu": 0.42033900000000024,
+      "net_cpu": 0.024015999999999593
+    },
+    {
+      "id": "AS-298N2RCH",
+      "family": "AS-298N2RCH",
+      "cpu": 0.47796400000000006,
+      "net_cpu": 0.034872999999999266
+    },
+    {
+      "id": "AS-9N5AKHAG",
+      "family": "AS-9N5AKHAG",
+      "cpu": 1.1256190000000004,
+      "net_cpu": 0.03298700000000032
+    },
+    {
+      "id": "AS-5CF5HRHX",
+      "family": "AS-5CF5HRHX",
+      "cpu": 1.2135750000000005,
+      "net_cpu": 0.03152000000000044
+    },
+    {
+      "id": "AS-MYVCHP48",
+      "family": "AS-6SBAY9F5",
+      "cpu": 0.4723240000000004,
+      "net_cpu": 0.025953000000001225
+    },
+    {
+      "id": "AS-6HSQ9JWD",
+      "family": "AS-6HSQ9JWD",
+      "cpu": 0.21827099999999788,
+      "net_cpu": 0.025770000000001403
+    },
+    {
+      "id": "AS-C3C3APN8",
+      "family": "AS-C3C3APN8",
+      "cpu": 0.8989410000000007,
+      "net_cpu": 0.03850800000000021
+    },
+    {
+      "id": "AS-T3CGSPTK",
+      "family": "AS-C52Q5Q28",
+      "cpu": 1.1472139999999982,
+      "net_cpu": 0.02931000000000239
+    },
+    {
+      "id": "AS-JTXYMVFM",
+      "family": "AS-JTXYMVFM",
+      "cpu": 0.7650989999999993,
+      "net_cpu": 0.030916000000001276
+    },
+    {
+      "id": "AS-JJPTG7TW",
+      "family": "AS-FSR3GV6G",
+      "cpu": 0.46041100000000057,
+      "net_cpu": 0.028424000000001115
+    },
+    {
+      "id": "AS-JTZXPBPN",
+      "family": "AS-7WFEV32R",
+      "cpu": 0.45047699999999935,
+      "net_cpu": 0.0352119999999978
+    },
+    {
+      "id": "AS-TMZ5PRP5",
+      "family": "AS-3QYQ9RPC",
+      "cpu": 0.036852000000003216,
+      "net_cpu": 0.024172000000000082
+    },
+    {
+      "id": "AS-MMCBQMRK",
+      "family": "AS-487GEMKY",
+      "cpu": 0.862998000000001,
+      "net_cpu": 0.02186100000000124
+    },
+    {
+      "id": "AS-KDQP25P9",
+      "family": "AS-KDQP25P9",
+      "cpu": 0.6944930000000014,
+      "net_cpu": 0.027684999999998183
+    },
+    {
+      "id": "AS-8S4M7SXE",
+      "family": "AS-8S4M7SXE",
+      "cpu": 0.4803280000000001,
+      "net_cpu": 0.021017999999997983
+    },
+    {
+      "id": "AS-VDRGQ3P2",
+      "family": "AS-66R4NQP2",
+      "cpu": 2.3600780000000015,
+      "net_cpu": 0.02678099999999972
+    }
+  ],
+  "decisions": 31,
+  "total_cpu": 19.859210000000004,
+  "neural_cpu": 1.0074840000000025,
+  "neural_share_pct": 5.073132314930968,
+  "mean_neural_ms": 32.49948387096782
+}

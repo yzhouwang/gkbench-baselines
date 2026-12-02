@@ -1,0 +1,272 @@
+{
+  "pct": -4.611537540743989,
+  "ci_pct": [
+    -17.65864097492258,
+    10.62486694878851
+  ],
+  "wins": 22,
+  "ties": 8,
+  "losses": 30,
+  "structural_zero": 0,
+  "different_screens": 60,
+  "different_families": 20,
+  "by_collection": {
+    "hajime": -14.856668495084646,
+    "u-yzhouwang-723768": -4.540171331470572,
+    "nia": -14.346617628320486,
+    "hif": 29.727430922044494,
+    "idolroad": -12.555677379405036
+  },
+  "raw_mean_difference": -92586.2,
+  "paired_sources": 120,
+  "stock_audit": {
+    "kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+    "paired_manifest_sha": "216501e02cf76304c2428835aeb476aa18d77c2dcfb15052f07dd6c4703fa2b6",
+    "panel_sha": "0ce6a9d9d1b939fdfeedde0931b0ca538e50f751eb68952210b4def7c81a490d",
+    "records": 60,
+    "suffix_moves": 3299
+  },
+  "continuation_metrics": {
+    "on": {
+      "cutoffs": 0,
+      "overruns": 0,
+      "wall": 589.4997997120954,
+      "cpu": 743.2590429999998,
+      "native_searches": 82736
+    },
+    "off": {
+      "cutoffs": 0,
+      "overruns": 0,
+      "wall": 496.7993245429825,
+      "cpu": 688.4718029999999,
+      "native_searches": 80309
+    }
+  },
+  "initial_twenty_natural_pct": 15.481831677631147,
+  "diagnostic_selected_after_original_twenty": true,
+  "receipt_sha": {
+    "AS-HXJN46AG-0": "863369e05f6fa1937dddb494358f5c8bb23a229ed4e9f097caa4b304f6f0aeda",
+    "AS-HXJN46AG-1": "bb6206344c6ebfa82ddd2ff109430ec47143866bc792da732f5a6fd1979154a7",
+    "AS-HXJN46AG-2": "ad991734f3258d523f2cd1ad3a9f462eea8a68d4abf3fd2a5396bc61f51fb9ec",
+    "AS-X8NXKZXW-0": "ffac4306824d2dbbd5246496fce20dbb6d432d18646702e6df8b44e313bd34b9",
+    "AS-X8NXKZXW-1": "7abebb7e44ec2323a5be29f06738eb0730fe4c16826ec899a933ea4396838dee",
+    "AS-X8NXKZXW-2": "ead29783685970e9a72e0f9de8887a261f39241e5396722a29ba5c8dadd986ec",
+    "AS-2GZ97QF6-0": "16cbf849c3ee6f90e367c1e2d98490a21253502bbbfa5363c777707f5cfca611",
+    "AS-2GZ97QF6-1": "d7347faccb73b5bb5044995fa02388f001b0f9a161eff2a880f8971b16f13c0a",
+    "AS-2GZ97QF6-2": "6c4a82a60b9c9c0aaa04f0177b9c8a555b4b47525f7ebe1e24c09c8fd81753ab",
+    "AS-HSAEP7SF-0": "f44ad169c6fd13b12d53646b6daf504ce32d692c7b15ebbc10ecea3bb788c738",
+    "AS-HSAEP7SF-1": "42d32a695e2b56816673fb48d91dfafad453d7c3e6c96a910423811550b5cb8a",
+    "AS-HSAEP7SF-2": "496b6f0123c337d0b0273a9068ecb4d40bafcba62a29dabdd1fcac28d488fccb",
+    "AS-FT88GCGB-0": "3c8ddeff3d1b0894aa67272abc3a30c2bc2f9b634cb3a34a06e9b86e69bb0d8e",
+    "AS-FT88GCGB-1": "78193b8cf66ca05981546f4c328a284d5f69dc0d84ce0e4f9a8e8c048f701060",
+    "AS-FT88GCGB-2": "bc1fdae4d363de06f87ce069a2fe170cbfe1de996339782e6d889531ddebe1e4",
+    "AS-DR267RJK-0": "b3afab76d817e4d341acd72244fff81b42da1dc5735aed63fb0299e092f10622",
+    "AS-DR267RJK-1": "927789d8dcf61c9b11e5e7c76be6e8918ee576635bb6c400a13cc83ea0fc7783",
+    "AS-DR267RJK-2": "49250f53dadab1a0679a48cfc0e65c092a04b912ca1e8a1eaaedf51b70583870",
+    "AS-6TYZBTZB-0": "2f484357e0d09682a21a7e4d544ee55c60c6f5f724cf28b9da21e8435ba488b3",
+    "AS-6TYZBTZB-1": "2122248ec74ac39e6204ad419c4e22a2538cd141b6bcad7dd6f6cfc2f25ee308",
+    "AS-6TYZBTZB-2": "27471c87ab3d59be2fc6c95eb3f950b5a1cf447323cb34754922f63f67accc71",
+    "AS-MA9NSBSV-0": "e8a24a6bbb277b79b8196d3abed5ee3a3758c5a8f48797c36c68e2df328f2570",
+    "AS-MA9NSBSV-1": "68154f6d79bc5accc06f79830ba85e0fff8bb6aa0257b7f1b3f5b4c488283f57",
+    "AS-MA9NSBSV-2": "907f5766c3726ac619eb65f142cf9e512c23d6dcf7b9b653c9a55c641ba5b0a6",
+    "AS-K752VB84-0": "6205828ddad9da80d7b4768a051c770ad4167b5882cdee11db0cc36b761cb9bd",
+    "AS-K752VB84-1": "51c2a1be9890ba269bca016745e8d965b9e0d7d46bc6be2428f50a1cb4290048",
+    "AS-K752VB84-2": "9153e835f6563b4434811095196e9ac9272afa9296dd3c59832585222f94450c",
+    "AS-PBJNC3VW-0": "efd6ee8632470e007039be79852a59d3afb6806c8c75e32e2f40dbb79bdf4233",
+    "AS-PBJNC3VW-1": "d44b836bddfa43eeacc3a5d7f159dc07dff906ab2408cb3270b7e933c5247e21",
+    "AS-PBJNC3VW-2": "86bc9adc1045d8eb1e253534bbbd065069db080dd54dabf1a5ce1f89c787d989",
+    "AS-5FKYASRK-0": "5424de4dd9d8485870c1758703845e99594f6e813224c0bcf5731226d819116e",
+    "AS-5FKYASRK-1": "f0375560c953df24c058e6597d303eb60e10a879f09bc31633c07c75879a9a22",
+    "AS-5FKYASRK-2": "8bcbdd78f842b69af1f0a4af58d9b3069f68ac20d70f99da1e65f7634fe2a39a",
+    "AS-NRSEXHK5-0": "269c182aa43cfe15077c0bf2e0b22bb79943f52a3faa9bee99e0763dfcd85d7f",
+    "AS-NRSEXHK5-1": "a427d4e9ce5e2b629a541ae32336fbed6e8238018c8e9ab06a457f1a2a566b15",
+    "AS-NRSEXHK5-2": "75c1dc114b8c7d25643639e95f5bd6fec204f9c2596e7fa41b3caf32702c2e56",
+    "AS-B22XDKBJ-0": "10f33aaef50ad205a2dd4b8026e7f30299a5f02dc7e45197edf942a1623fd66d",
+    "AS-B22XDKBJ-1": "c5b6cf179905fbe70b5afaebc39bf83c6eaf0b44e2d2ddc2dc6d5a9d4578cecd",
+    "AS-B22XDKBJ-2": "93b6d35abbb36a8c64f74d6a6967674709130162db23b1df5f44f6925f01b049",
+    "AS-KZ38TFRV-0": "654b7a089ec48b8da0c63727de31ca248a1203dbf57a4a71416df9ddfea39eb1",
+    "AS-KZ38TFRV-1": "612dfe1e2346419c045a1c29601f5a1e468dd3a9436b0f1ff64d9867711b2eae",
+    "AS-KZ38TFRV-2": "c98865b1cdf10342e15dbb7cb497591b7f90f50fe3cf43991f99644be2b98acc",
+    "AS-FS37PVF9-0": "b279074b4b982ea24b3a2a803fce85534ec443c754790aa2091f950536021334",
+    "AS-FS37PVF9-1": "959e9505a328a71de28655dd4b8dfbb4aa30c787bbff2deb17a76b523a435f92",
+    "AS-FS37PVF9-2": "7116b8e41bc42010b90a6133c7569b0fb0fa730983375cd30d72ee4f1e31ea39",
+    "AS-HMK49N2E-0": "61f986f91a0ebf119957f340e79f2911fa4ea6ae85c48ba21307887ef8652f4e",
+    "AS-HMK49N2E-1": "731509e649f6ebc3312edca24785c03e89801a03a5086a74d2f504fc1e587095",
+    "AS-HMK49N2E-2": "dae7c7ef8c80c98fec610841a60c9e59edae0df5c109c39d6dfd5f7f4ac65d9f",
+    "AS-ZX7R4C8Y-0": "c7ce5c431ed74f719ec505151958a1edd270d33ebfbd32e56526c10972b3ca51",
+    "AS-ZX7R4C8Y-1": "8a4feea17a636237fc83a0d978a0160019063c526cc618fc967f428ec01934c6",
+    "AS-ZX7R4C8Y-2": "7ab785e420af165edb55d2a4aa18cf07d12eafd50d2903a3f074a3ac4bc4a316",
+    "AS-4RMXG4JC-0": "9428eb2198dc869301702c4439031396f27cab17f604ab3036818ae8118b5234",
+    "AS-4RMXG4JC-1": "a26d89bd253a74d4cd81bc567692a74cb4fd5061bc49d04a0590414ed1cda7a1",
+    "AS-4RMXG4JC-2": "4e60ae30cf6b7d8e4cfdba19b26d685094a1529f27ea73636b7642fe69315c17",
+    "AS-QZMB3S6V-0": "721747082852c60089feeab43cbdeabe71c7fe8ff013b41b110bbb5d79519784",
+    "AS-QZMB3S6V-1": "3383aa6aa6a441c21f7971ef9df9a4037ba3a919aa1945f9a0780beae997bb79",
+    "AS-QZMB3S6V-2": "ef2acfc408e5534fa57b52956fd3562bd17c4b73d8d50aa9f58417998ede429f",
+    "AS-N9SYYT2Q-0": "07f34ee4c07cd7fa93aa978e5ea47495f2506629c2c8d849548edadaab3457f1",
+    "AS-N9SYYT2Q-1": "8c8e49d7a9c736315b82410bfbc995eeaadde4a09849e6b81ed3a4d30d2f46ee",
+    "AS-N9SYYT2Q-2": "c6ce8d298e6976e8a57035e2092af1b228ae963e8ba2cdc6d33ec48fc6a15108"
+  },
+  "slot_only_sensitivity": {
+    "post_hoc": true,
+    "n": 6,
+    "ties": 5,
+    "rows": [
+      {
+        "collection": "hajime",
+        "family": "AS-X8NXKZXW",
+        "id": "AS-X8NXKZXW",
+        "slot": 0,
+        "seed": 1692451933,
+        "identical": false,
+        "prefix": 1,
+        "on": 900,
+        "off": 900,
+        "delta": 0,
+        "log_diff": 0.0,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            2
+          ],
+          [
+            "drink",
+            0
+          ]
+        ],
+        "first_later_event": 3
+      },
+      {
+        "collection": "hajime",
+        "family": "AS-X8NXKZXW",
+        "id": "AS-X8NXKZXW",
+        "slot": 1,
+        "seed": 1137649293,
+        "identical": false,
+        "prefix": 0,
+        "on": 900,
+        "off": 900,
+        "delta": 0,
+        "log_diff": 0.0,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            2
+          ],
+          [
+            "drink",
+            0
+          ]
+        ],
+        "first_later_event": 1
+      },
+      {
+        "collection": "hajime",
+        "family": "AS-X8NXKZXW",
+        "id": "AS-X8NXKZXW",
+        "slot": 2,
+        "seed": 680719632,
+        "identical": false,
+        "prefix": 0,
+        "on": 900,
+        "off": 900,
+        "delta": 0,
+        "log_diff": 0.0,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            2
+          ],
+          [
+            "drink",
+            0
+          ]
+        ],
+        "first_later_event": 1
+      },
+      {
+        "collection": "nia",
+        "family": "AS-42WKBMEY",
+        "id": "AS-5FKYASRK",
+        "slot": 1,
+        "seed": 1205665545,
+        "identical": false,
+        "prefix": 0,
+        "on": 1886869,
+        "off": 3010593,
+        "delta": -1123724,
+        "log_diff": -0.4672180298926776,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            3
+          ],
+          [
+            "drink",
+            1
+          ]
+        ],
+        "first_later_event": 2
+      },
+      {
+        "collection": "hif",
+        "family": "AS-FS37PVF9",
+        "id": "AS-FS37PVF9",
+        "slot": 0,
+        "seed": 1655512703,
+        "identical": false,
+        "prefix": 0,
+        "on": 274573,
+        "off": 274573,
+        "delta": 0,
+        "log_diff": 0.0,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            1
+          ],
+          [
+            "drink",
+            3
+          ]
+        ],
+        "first_later_event": 3
+      },
+      {
+        "collection": "hif",
+        "family": "AS-FS37PVF9",
+        "id": "AS-FS37PVF9",
+        "slot": 1,
+        "seed": 931056007,
+        "identical": false,
+        "prefix": 0,
+        "on": 239748,
+        "off": 239748,
+        "delta": 0,
+        "log_diff": 0.0,
+        "slot_only": true,
+        "actions": [
+          [
+            "drink",
+            1
+          ],
+          [
+            "drink",
+            3
+          ]
+        ],
+        "first_later_event": 10
+      }
+    ],
+    "all_60_slot_only_zero_pct": -3.865851166010634,
+    "all_60_slot_only_zero_ci_pct": [
+      -16.783957972976005,
+      11.134114889892587
+    ],
+    "definition": "Same public drink ID, immediate public successor identical up to slots. Set six log differences to zero, preserving family and collection weights."
+  }
+}

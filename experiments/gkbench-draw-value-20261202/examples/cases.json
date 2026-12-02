@@ -1,0 +1,104 @@
+[
+  {
+    "id": "AS-R7RWQNQ4",
+    "family": "AS-EXZDZJEK",
+    "plan": "PLAN1",
+    "seed": 1038398282,
+    "decision": 31,
+    "action": [
+      "play",
+      2
+    ],
+    "public_hash": "673f5c0e5e54535a81a2c1b2bbf150e0f063a06f5bb55fce2f8843107724e8ee",
+    "turn": 17,
+    "turn_limit": 20,
+    "k": 1,
+    "pool": [
+      2,
+      3,
+      14,
+      18,
+      20
+    ],
+    "a_slot": 20,
+    "a_card": {
+      "id": "p_card-01-men-0_007",
+      "u": 0
+    },
+    "b_slot": 3,
+    "b_card": {
+      "id": "p_card-01-act-2_001",
+      "u": 1
+    }
+  },
+  {
+    "id": "AS-Q7C672CX",
+    "family": "AS-Q7C672CX",
+    "plan": "PLAN2",
+    "seed": 1859128871,
+    "decision": 24,
+    "action": [
+      "play",
+      1
+    ],
+    "public_hash": "6bacaefe8d09a326139f2dc9fdcc163e63bd01c44510ab052303766351c623e7",
+    "turn": 6,
+    "turn_limit": 10,
+    "k": 2,
+    "pool": [
+      4,
+      5,
+      8,
+      10,
+      13,
+      21,
+      24,
+      25,
+      26
+    ],
+    "a_slot": 24,
+    "a_card": {
+      "id": "p_card-00-acc-0_002",
+      "u": 0
+    },
+    "b_slot": 21,
+    "b_card": {
+      "id": "p_card-02-act-3_039",
+      "u": 1
+    }
+  },
+  {
+    "id": "AS-HXJN46AG",
+    "family": "AS-HXJN46AG",
+    "plan": "PLAN3",
+    "seed": 292640629,
+    "decision": 19,
+    "action": [
+      "play",
+      2
+    ],
+    "public_hash": "ad0858ce2729c779c56a90a77a59b9d37fb3db81ee1cadf10f412cc49ee828c3",
+    "turn": 7,
+    "turn_limit": 10,
+    "k": 3,
+    "pool": [
+      0,
+      6,
+      7,
+      8,
+      13,
+      14,
+      16
+    ],
+    "a_slot": 0,
+    "a_card": {
+      "id": "p_card-03-ido-3_209",
+      "u": 1
+    },
+    "b_slot": 6,
+    "b_card": {
+      "id": "p_card-03-men-1_050",
+      "u": 1
+    }
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "uinet": {
+    "games": 960,
+    "families": 10,
+    "families_with_less_variance": 3,
+    "variance_change_pct": 27.656099025093038,
+    "ci_pct": [
+      4.562847230912406,
+      58.04085272825345
+    ],
+    "unit_variance_least_squares_coefficient": 0.12203969855314944,
+    "leave_one_family_out_geometric_variance_change_pct": -1.0038320837666406,
+    "by_family": {
+      "AS-DDCRRSTM": {
+        "raw_variance": 18219660.49824561,
+        "corrected_variance": 22413281.79003721,
+        "price_score_correlation": 0.0028033096081356733,
+        "relative_covariance": 0.0013527986481175812,
+        "relative_price_variance": 0.23287570898384902,
+        "variance_ratio": 1.2301701116876138
+      },
+      "AS-ZAC8DF5R": {
+        "raw_variance": 46555.80515350878,
+        "corrected_variance": 46992.11892819285,
+        "price_score_correlation": -0.035087531063554084,
+        "relative_covariance": -0.0023818552613782736,
+        "relative_price_variance": 0.004608134153657594,
+        "variance_ratio": 1.009371844676414
+      },
+      "AS-7SXQZ4QQ": {
+        "raw_variance": 4746532854.806579,
+        "corrected_variance": 4770660724.20672,
+        "price_score_correlation": 0.061033621879918544,
+        "relative_covariance": 0.009453284765438377,
+        "relative_price_variance": 0.023989831384991552,
+        "variance_ratio": 1.0050832618541148
+      },
+      "AS-357NNR8Y": {
+        "raw_variance": 20679538107.752525,
+        "corrected_variance": 26976936614.994614,
+        "price_score_correlation": 0.03529975708701868,
+        "relative_covariance": 0.020765569578500294,
+        "relative_price_variance": 0.3460543095696542,
+        "variance_ratio": 1.3045231704126539
+      },
+      "AS-64HCWCMZ": {
+        "raw_variance": 18904831623.265682,
+        "corrected_variance": 20793860334.158333,
+        "price_score_correlation": -0.06709745601000662,
+        "relative_covariance": -0.017180392359797667,
+        "relative_price_variance": 0.06556227984596649,
+        "variance_ratio": 1.0999230645655618
+      },
+      "AS-2AWHXMYR": {
+        "raw_variance": 665948462.2358552,
+        "corrected_variance": 3391077822.282918,
+        "price_score_correlation": 0.2878681203110439,
+        "relative_covariance": 0.6710616345380537,
+        "relative_price_variance": 5.434225758355403,
+        "variance_ratio": 5.092102489279296
+      },
+      "AS-6N5J7Z7V": {
+        "raw_variance": 1687919423.380592,
+        "corrected_variance": 1675920762.2139173,
+        "price_score_correlation": 0.09249016693398215,
+        "relative_covariance": 0.012071344568125262,
+        "relative_price_variance": 0.01703413821819568,
+        "variance_ratio": 0.9928914490819452
+      },
+      "AS-BCF42T82": {
+        "raw_variance": 577316601.1130483,
+        "corrected_variance": 749274542.0760678,
+        "price_score_correlation": 0.07562267139132392,
+        "relative_covariance": 0.04738516807561136,
+        "relative_price_variance": 0.39262759615637405,
+        "variance_ratio": 1.2978572600051514
+      },
+      "AS-ME9RCTF6": {
+        "raw_variance": 92164728.74462718,
+        "corrected_variance": 90534794.93104571,
+        "price_score_correlation": 0.14659537793541622,
+        "relative_covariance": 0.012447279713914421,
+        "relative_price_variance": 0.007209553072547796,
+        "variance_ratio": 0.9823149936447192
+      },
+      "AS-H9Y93R2D": {
+        "raw_variance": 1809903266.83114,
+        "corrected_variance": 1802029674.467339,
+        "price_score_correlation": 0.16750190948289803,
+        "relative_covariance": 0.05384707451099879,
+        "relative_price_variance": 0.103343865496853,
+        "variance_ratio": 0.9956497164748553
+      }
+    }
+  },
+  "public_random": {
+    "games": 960,
+    "families": 10,
+    "families_with_less_variance": 0,
+    "variance_change_pct": 191.93759729324853,
+    "ci_pct": [
+      68.3479233790852,
+      412.9672773208436
+    ],
+    "unit_variance_least_squares_coefficient": 0.008787430089268774,
+    "leave_one_family_out_geometric_variance_change_pct": 0.2182313671052755,
+    "by_family": {
+      "AS-DDCRRSTM": {
+        "raw_variance": 1386076.1048245612,
+        "corrected_variance": 10734824.280480621,
+        "price_score_correlation": 0.06946050534400526,
+        "relative_covariance": 0.18528287346352076,
+        "relative_price_variance": 7.115323948237607,
+        "variance_ratio": 7.744758201310564
+      },
+      "AS-ZAC8DF5R": {
+        "raw_variance": 11297.20427631579,
+        "corrected_variance": 11337.986987516999,
+        "price_score_correlation": 0.11389783626809853,
+        "relative_covariance": 0.027639777907575193,
+        "relative_price_variance": 0.058889538444809326,
+        "variance_ratio": 1.0036099826296592
+      },
+      "AS-7SXQZ4QQ": {
+        "raw_variance": 94175361.18903507,
+        "corrected_variance": 166924796.8641666,
+        "price_score_correlation": -0.06832665154591881,
+        "relative_covariance": -0.05556588178422759,
+        "relative_price_variance": 0.661357290432665,
+        "variance_ratio": 1.77248905400112
+      },
+      "AS-357NNR8Y": {
+        "raw_variance": 1082773939.7105262,
+        "corrected_variance": 5465430597.462877,
+        "price_score_correlation": 0.1407877463184133,
+        "relative_covariance": 0.3037604578062958,
+        "relative_price_variance": 4.6551401803725385,
+        "variance_ratio": 5.047619264759946
+      },
+      "AS-64HCWCMZ": {
+        "raw_variance": 3060484909.8627195,
+        "corrected_variance": 4822812171.604495,
+        "price_score_correlation": -0.15967253518133806,
+        "relative_covariance": -0.09832329530505168,
+        "relative_price_variance": 0.37918610049792967,
+        "variance_ratio": 1.575832691108033
+      },
+      "AS-2AWHXMYR": {
+        "raw_variance": 207618069.82456142,
+        "corrected_variance": 1984300921.1443872,
+        "price_score_correlation": 0.07143483800592856,
+        "relative_covariance": 0.2141345117832897,
+        "relative_price_variance": 8.985726728578165,
+        "variance_ratio": 9.557457705011583
+      },
+      "AS-6N5J7Z7V": {
+        "raw_variance": 57114522.72620614,
+        "corrected_variance": 69026546.81461096,
+        "price_score_correlation": 0.0965805055684311,
+        "relative_covariance": 0.054410476696549706,
+        "relative_price_variance": 0.3173847917973582,
+        "variance_ratio": 1.2085638384042587
+      },
+      "AS-BCF42T82": {
+        "raw_variance": 36309015.20526316,
+        "corrected_variance": 606148802.9233934,
+        "price_score_correlation": -0.06481930079922349,
+        "relative_covariance": -0.2526200996595956,
+        "relative_price_variance": 15.18892788804687,
+        "variance_ratio": 16.694168087366062
+      },
+      "AS-ME9RCTF6": {
+        "raw_variance": 22197427.504824564,
+        "corrected_variance": 23995783.662950702,
+        "price_score_correlation": -0.06520918916791464,
+        "relative_covariance": -0.014789365271406786,
+        "relative_price_variance": 0.051437691641030577,
+        "variance_ratio": 1.081016422183844
+      },
+      "AS-H9Y93R2D": {
+        "raw_variance": 91168501.97192983,
+        "corrected_variance": 179466323.50025314,
+        "price_score_correlation": -0.028371686664160543,
+        "relative_covariance": -0.02712808338710411,
+        "relative_price_variance": 0.9142561989934076,
+        "variance_ratio": 1.9685123657676158
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "anomaly_only",
+  "files": {
+    "gkbench-fan-challenge-20261202/proposer/challenger.py": "0a6dcf7f98f1ab582e847924d86670cc3eb0d022af30a9f721a270d920fa4e81",
+    "gkbench-fan-challenge-20261202/proposer/weights.json": "1a49ea1129693928748a5ffb1f7334383713ce2d07b300e2883b20d1465c3ce2",
+    "gkbench-p4-20261201/reveal/options.py": "0e1de7c2b7197efce2a1cdf9385285adc25a7a5d3e8f59b49a634118a242cbe8",
+    "gkbench-anomaly-confirm-20261202/challenger.py": "d6cb1ed3ecb4970effeced0fac3e2a03ed5853fa9f16e1b8a01c6941156657a3"
+  },
+  "active": [
+    "CONCENTRATION",
+    "FULL_POWER"
+  ],
+  "derivation": "Both subtypes improved in the preceding HIF exploration; no new family or outcome was used to choose the rule."
+}

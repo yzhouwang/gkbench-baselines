@@ -1,0 +1,604 @@
+{
+  "common_prefix": {
+    "common_searched": 109,
+    "equal_completed_worlds": 104,
+    "common_search_two_full": 97,
+    "common_with_nonzero_on_correction": 109,
+    "first_diff_corrected_winner_differs_from_on_raw": 6,
+    "first_diff_different_optimized_path_scores": 11,
+    "first_diff_deadline_or_refusal": 3
+  },
+  "first_divergence": [
+    {
+      "id": "AS-B2HC6WS6",
+      "slot": 0,
+      "family": "AS-B2HC6WS6",
+      "collection": "hajime",
+      "step": 1,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        14400.0,
+        14400.0
+      ],
+      "raw_off": [
+        14400.0,
+        14400.0
+      ],
+      "adjusted_on": [
+        15354.25449393212,
+        15439.974566987577
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        29,
+        26
+      ],
+      "on_score": 900,
+      "off_score": 900
+    },
+    {
+      "id": "AS-B2HC6WS6",
+      "slot": 1,
+      "family": "AS-B2HC6WS6",
+      "collection": "hajime",
+      "step": 1,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        14400.0,
+        14320.0
+      ],
+      "raw_off": [
+        14400.0,
+        14400.0
+      ],
+      "adjusted_on": [
+        15433.45368282145,
+        16183.715296736415
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        27,
+        30
+      ],
+      "on_score": 900,
+      "off_score": 900
+    },
+    {
+      "id": "AS-KAS533NW",
+      "slot": 0,
+      "family": "AS-KAS533NW",
+      "collection": "hajime",
+      "step": 2,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        9674.0,
+        9878.0
+      ],
+      "raw_off": [
+        10099.0,
+        9485.0
+      ],
+      "adjusted_on": [
+        9958.852090208895,
+        10580.39828747935
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        36,
+        36
+      ],
+      "on_score": 531,
+      "off_score": 463
+    },
+    {
+      "id": "AS-KAS533NW",
+      "slot": 1,
+      "family": "AS-KAS533NW",
+      "collection": "hajime",
+      "step": 2,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        9053.0,
+        8391.0
+      ],
+      "raw_off": [
+        9649.0,
+        8881.0
+      ],
+      "adjusted_on": [
+        9507.353433533275,
+        9554.232600772732
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        32,
+        33
+      ],
+      "on_score": 250,
+      "off_score": 590
+    },
+    {
+      "id": "AS-5WJSKJMY",
+      "slot": 0,
+      "family": "AS-5WJSKJMY",
+      "collection": "u-yzhouwang-723768",
+      "step": 11,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        2435417.0,
+        2386978.0
+      ],
+      "raw_off": [
+        2287206.0,
+        2494279.0
+      ],
+      "adjusted_on": [
+        2489871.088116716,
+        2407636.8941139043
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        32,
+        32
+      ],
+      "on_score": 180230,
+      "off_score": 78897
+    },
+    {
+      "id": "AS-5WJSKJMY",
+      "slot": 1,
+      "family": "AS-5WJSKJMY",
+      "collection": "u-yzhouwang-723768",
+      "step": 6,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        2654798.0,
+        2743748.0
+      ],
+      "raw_off": [
+        2789076.0,
+        2728162.0
+      ],
+      "adjusted_on": [
+        2665475.769163616,
+        2768918.7147675892
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        34,
+        35
+      ],
+      "on_score": 149522,
+      "off_score": 127432
+    },
+    {
+      "id": "AS-QYAGV8TN",
+      "slot": 0,
+      "family": "AS-QYAGV8TN",
+      "collection": "u-yzhouwang-723768",
+      "step": 6,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        659970.0,
+        664758.0
+      ],
+      "raw_off": [
+        692331.0,
+        685066.0
+      ],
+      "adjusted_on": [
+        683244.4423288875,
+        702733.9051431421
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        34,
+        33
+      ],
+      "on_score": 37795,
+      "off_score": 40974
+    },
+    {
+      "id": "AS-QYAGV8TN",
+      "slot": 1,
+      "family": "AS-QYAGV8TN",
+      "collection": "u-yzhouwang-723768",
+      "step": 1,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        588704.0,
+        593363.0
+      ],
+      "raw_off": [
+        619275.0,
+        597750.0
+      ],
+      "adjusted_on": [
+        625487.497866339,
+        632145.8039254689
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        32,
+        32
+      ],
+      "on_score": 42442,
+      "off_score": 32267
+    },
+    {
+      "id": "AS-YYN3JVNP",
+      "slot": 0,
+      "family": "AS-YYN3JVNP",
+      "collection": "nia",
+      "step": 6,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        17104063.0,
+        17010480.0
+      ],
+      "raw_off": [
+        18510012.0,
+        16012354.0
+      ],
+      "adjusted_on": [
+        17462817.602761194,
+        17476265.338178307
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        41,
+        42
+      ],
+      "on_score": 681055,
+      "off_score": 694358
+    },
+    {
+      "id": "AS-YYN3JVNP",
+      "slot": 1,
+      "family": "AS-YYN3JVNP",
+      "collection": "nia",
+      "step": 5,
+      "cause_description": "deadline_or_refusal",
+      "raw_on": [
+        11196633.0,
+        10339993.0
+      ],
+      "raw_off": [
+        9773433.0,
+        10480773.0
+      ],
+      "adjusted_on": [
+        11230075.136532279,
+        10474566.740456441
+      ],
+      "worlds_on": 8,
+      "worlds_off": 8,
+      "winners_on": [
+        19,
+        19
+      ],
+      "on_score": 1263821,
+      "off_score": 1164008
+    },
+    {
+      "id": "AS-298N2RCH",
+      "slot": 0,
+      "family": "AS-298N2RCH",
+      "collection": "nia",
+      "step": 0,
+      "cause_description": "deadline_or_refusal",
+      "raw_on": [
+        2153850.0,
+        2133634.0
+      ],
+      "raw_off": [
+        1846038.0,
+        2159461.0
+      ],
+      "adjusted_on": [
+        2191862.0535748284,
+        2172320.4681464816
+      ],
+      "worlds_on": 8,
+      "worlds_off": 8,
+      "winners_on": [
+        22,
+        22
+      ],
+      "on_score": 298852,
+      "off_score": 368909
+    },
+    {
+      "id": "AS-298N2RCH",
+      "slot": 1,
+      "family": "AS-298N2RCH",
+      "collection": "nia",
+      "step": 28,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        4726097.0,
+        4755053.0
+      ],
+      "raw_off": [
+        4702143.0,
+        4692870.0
+      ],
+      "adjusted_on": [
+        4707202.383568964,
+        4733321.8607037505
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        29,
+        32
+      ],
+      "on_score": 279255,
+      "off_score": 274968
+    },
+    {
+      "id": "AS-AZD2NJ7Q",
+      "slot": 0,
+      "family": "AS-AZD2NJ7Q",
+      "collection": "hif",
+      "step": 8,
+      "cause_description": "deadline_or_refusal",
+      "raw_on": [
+        14746326.0,
+        14787700.0
+      ],
+      "raw_off": [
+        14315812.0,
+        14400631.0
+      ],
+      "adjusted_on": [
+        14770028.667167386,
+        14714391.796853285
+      ],
+      "worlds_on": 7,
+      "worlds_off": 7,
+      "winners_on": [
+        44,
+        42
+      ],
+      "on_score": 3092342,
+      "off_score": 1634888
+    },
+    {
+      "id": "AS-AZD2NJ7Q",
+      "slot": 1,
+      "family": "AS-AZD2NJ7Q",
+      "collection": "hif",
+      "step": 3,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        29199758.0,
+        28980419.0
+      ],
+      "raw_off": [
+        29549631.0,
+        30081815.0
+      ],
+      "adjusted_on": [
+        29191706.281034913,
+        29048091.083262186
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        105,
+        104
+      ],
+      "on_score": 2607895,
+      "off_score": 1955554
+    },
+    {
+      "id": "AS-39K74JRQ",
+      "slot": 0,
+      "family": "AS-39K74JRQ",
+      "collection": "hif",
+      "step": 5,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        5438080.0,
+        4986696.0
+      ],
+      "raw_off": [
+        5956330.0,
+        5439719.0
+      ],
+      "adjusted_on": [
+        5811071.276178893,
+        5820049.205896724
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        52,
+        51
+      ],
+      "on_score": 322344,
+      "off_score": 330908
+    },
+    {
+      "id": "AS-39K74JRQ",
+      "slot": 1,
+      "family": "AS-39K74JRQ",
+      "collection": "hif",
+      "step": 0,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        3857549.0,
+        3852540.0
+      ],
+      "raw_off": [
+        4201721.0,
+        4305087.0
+      ],
+      "adjusted_on": [
+        4376653.204569057,
+        4229268.832342747
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        49,
+        45
+      ],
+      "on_score": 240211,
+      "off_score": 200151
+    },
+    {
+      "id": "AS-9M2GX6C8",
+      "slot": 0,
+      "family": "AS-9M2GX6C8",
+      "collection": "idolroad",
+      "step": 2,
+      "cause_description": "corrected_winner_differs_from_on_raw",
+      "raw_on": [
+        2947796.0,
+        2911600.0
+      ],
+      "raw_off": [
+        3710189.0,
+        3681745.0
+      ],
+      "adjusted_on": [
+        4374523.531846159,
+        4533844.304441268
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        75,
+        82
+      ],
+      "on_score": 174824,
+      "off_score": 283219
+    },
+    {
+      "id": "AS-9M2GX6C8",
+      "slot": 1,
+      "family": "AS-9M2GX6C8",
+      "collection": "idolroad",
+      "step": 0,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        2981650.0,
+        3046634.0
+      ],
+      "raw_off": [
+        3796655.0,
+        3722699.0
+      ],
+      "adjusted_on": [
+        4805444.252378782,
+        4894138.095613448
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        84,
+        84
+      ],
+      "on_score": 191673,
+      "off_score": 145313
+    },
+    {
+      "id": "AS-KAC8X9P7",
+      "slot": 0,
+      "family": "AS-KAC8X9P7",
+      "collection": "idolroad",
+      "step": 1,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        23650189.0,
+        21894988.0
+      ],
+      "raw_off": [
+        21704856.0,
+        22327707.0
+      ],
+      "adjusted_on": [
+        23993239.589622244,
+        22382056.118276037
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        86,
+        95
+      ],
+      "on_score": 2192616,
+      "off_score": 1828645
+    },
+    {
+      "id": "AS-KAC8X9P7",
+      "slot": 1,
+      "family": "AS-KAC8X9P7",
+      "collection": "idolroad",
+      "step": 1,
+      "cause_description": "different_optimized_path_scores",
+      "raw_on": [
+        22410568.0,
+        22737944.0
+      ],
+      "raw_off": [
+        23251598.0,
+        22982736.0
+      ],
+      "adjusted_on": [
+        22772692.519385844,
+        22902869.414341282
+      ],
+      "worlds_on": 16,
+      "worlds_off": 16,
+      "winners_on": [
+        89,
+        93
+      ],
+      "on_score": 2472556,
+      "off_score": 2590055
+    }
+  ],
+  "on": {
+    "choices": 562,
+    "worlds": 8854,
+    "maxworlds": 8992,
+    "full": 545,
+    "zero_complete": 0,
+    "native_refusals": 17,
+    "scored_calls": 17742,
+    "expansions": 155659828,
+    "rollouts": 15086609,
+    "with_winning_path_events": 509,
+    "winning_path_events": 47495,
+    "corrected_winner_differs_from_raw_on_chosen_paths": 52,
+    "nonzero_correction": 509
+  },
+  "off": {
+    "choices": 548,
+    "worlds": 8620,
+    "maxworlds": 8768,
+    "full": 531,
+    "zero_complete": 2,
+    "native_refusals": 17,
+    "scored_calls": 17274,
+    "expansions": 151072368,
+    "rollouts": 15149404,
+    "with_winning_path_events": 0,
+    "winning_path_events": 0,
+    "corrected_winner_differs_from_raw_on_chosen_paths": 0,
+    "nonzero_correction": 0
+  },
+  "scope": "On-arm raw sums describe routes selected by its penalized objective; they are not the counterfactual unpenalized optimizer."
+}

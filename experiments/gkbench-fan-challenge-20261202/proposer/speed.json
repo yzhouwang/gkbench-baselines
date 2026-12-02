@@ -1,0 +1,338 @@
+[
+  {
+    "question": "AS-QEZVB549",
+    "decision": 0,
+    "fan": {
+      "wall": 0.8791499169892631,
+      "cpu": 1.3275519999999998,
+      "native": 101
+    },
+    "proposal": {
+      "wall": 1.1949255000217818,
+      "cpu": 1.7597209999999999,
+      "native": 135
+    }
+  },
+  {
+    "question": "AS-Q77KYVZB",
+    "decision": 1,
+    "proposal": {
+      "wall": 1.3902537500252947,
+      "cpu": 1.6666470000000002,
+      "native": 90
+    },
+    "fan": {
+      "wall": 1.1829810419585556,
+      "cpu": 1.4395500000000006,
+      "native": 84
+    }
+  },
+  {
+    "question": "AS-ERXY3JPJ",
+    "decision": 2,
+    "fan": {
+      "wall": 0.30623695900430903,
+      "cpu": 0.5433009999999996,
+      "native": 52
+    },
+    "proposal": {
+      "wall": 0.4469552090158686,
+      "cpu": 0.7909480000000002,
+      "native": 76
+    }
+  },
+  {
+    "question": "AS-CYT9RHWR",
+    "decision": 3,
+    "proposal": {
+      "wall": 0.4924654590431601,
+      "cpu": 0.8773959999999992,
+      "native": 70
+    },
+    "fan": {
+      "wall": 0.397646541998256,
+      "cpu": 0.7214770000000001,
+      "native": 64
+    }
+  },
+  {
+    "question": "AS-MB4Q2JJD",
+    "decision": 4,
+    "fan": {
+      "wall": 0.33212808397365734,
+      "cpu": 0.5317179999999997,
+      "native": 40
+    },
+    "proposal": {
+      "wall": 0.4810120419715531,
+      "cpu": 0.7919689999999999,
+      "native": 62
+    }
+  },
+  {
+    "question": "AS-4C22RWE6",
+    "decision": 5,
+    "proposal": {
+      "wall": 1.4765895830350928,
+      "cpu": 2.358137000000001,
+      "native": 147
+    },
+    "fan": {
+      "wall": 1.0047703750315122,
+      "cpu": 1.6553290000000018,
+      "native": 117
+    }
+  },
+  {
+    "question": "AS-2JMM58RD",
+    "decision": 6,
+    "fan": {
+      "wall": 0.8923450419679284,
+      "cpu": 1.3090130000000002,
+      "native": 90
+    },
+    "proposal": {
+      "wall": 0.9675363340065815,
+      "cpu": 1.5232810000000008,
+      "native": 120
+    }
+  },
+  {
+    "question": "AS-E5EKDP7T",
+    "decision": 7,
+    "proposal": {
+      "wall": 0.4345439170137979,
+      "cpu": 0.7324909999999996,
+      "native": 60
+    },
+    "fan": {
+      "wall": 0.3307083749677986,
+      "cpu": 0.5154770000000006,
+      "native": 38
+    }
+  },
+  {
+    "question": "AS-XEXCARE4",
+    "decision": 8,
+    "fan": {
+      "wall": 0.39757566701155156,
+      "cpu": 0.6631320000000009,
+      "native": 56
+    },
+    "proposal": {
+      "wall": 0.6185297080082819,
+      "cpu": 0.9951230000000031,
+      "native": 86
+    }
+  },
+  {
+    "question": "AS-BZW6C5KQ",
+    "decision": 9,
+    "proposal": {
+      "wall": 1.2723468329641037,
+      "cpu": 2.004535999999998,
+      "native": 105
+    },
+    "fan": {
+      "wall": 0.7607020839932375,
+      "cpu": 1.1694910000000007,
+      "native": 62
+    }
+  },
+  {
+    "question": "AS-Z8SVEZ7F",
+    "decision": 0,
+    "fan": {
+      "wall": 0.13964987499639392,
+      "cpu": 0.23429900000000004,
+      "native": 42
+    },
+    "proposal": {
+      "wall": 0.15949279197957367,
+      "cpu": 0.26751600000000053,
+      "native": 48
+    }
+  },
+  {
+    "question": "AS-2REWJHRC",
+    "decision": 11,
+    "proposal": {
+      "wall": 0.27986979100387543,
+      "cpu": 0.43391499999999894,
+      "native": 50
+    },
+    "fan": {
+      "wall": 0.2509326250292361,
+      "cpu": 0.3829550000000026,
+      "native": 44
+    }
+  },
+  {
+    "question": "AS-WDKWQYW5",
+    "decision": 12,
+    "fan": {
+      "wall": 0.6829053750261664,
+      "cpu": 1.0593249999999976,
+      "native": 118
+    },
+    "proposal": {
+      "wall": 0.9075165410176851,
+      "cpu": 1.4372179999999979,
+      "native": 162
+    }
+  },
+  {
+    "question": "AS-ADDTACFE",
+    "decision": 13,
+    "proposal": {
+      "wall": 0.9185877079726197,
+      "cpu": 1.623464000000002,
+      "native": 167
+    },
+    "fan": {
+      "wall": 0.8397134999977425,
+      "cpu": 1.2916489999999996,
+      "native": 107
+    }
+  },
+  {
+    "question": "AS-JFRNX2SA",
+    "decision": 15,
+    "fan": {
+      "wall": 0.1218304589856416,
+      "cpu": 0.191986,
+      "native": 50
+    },
+    "proposal": {
+      "wall": 0.17873012501513585,
+      "cpu": 0.27225500000000125,
+      "native": 72
+    }
+  },
+  {
+    "question": "AS-BR7PEFC9",
+    "decision": 15,
+    "proposal": {
+      "wall": 0.32491612498415634,
+      "cpu": 0.5724370000000008,
+      "native": 57
+    },
+    "fan": {
+      "wall": 0.295298749988433,
+      "cpu": 0.522866999999998,
+      "native": 51
+    }
+  },
+  {
+    "question": "AS-43ZNEAEE",
+    "decision": 16,
+    "fan": {
+      "wall": 0.1861946249846369,
+      "cpu": 0.3436699999999959,
+      "native": 32
+    },
+    "proposal": {
+      "wall": 0.3088561249896884,
+      "cpu": 0.5642179999999968,
+      "native": 54
+    }
+  },
+  {
+    "question": "AS-7TCTMKPT",
+    "decision": 2,
+    "proposal": {
+      "wall": 0.0998873749631457,
+      "cpu": 0.14566500000000104,
+      "native": 44
+    },
+    "fan": {
+      "wall": 0.07977233297424391,
+      "cpu": 0.12245099999999809,
+      "native": 38
+    }
+  },
+  {
+    "question": "AS-W28877PB",
+    "decision": 18,
+    "fan": {
+      "wall": 0.1155152500141412,
+      "cpu": 0.16774999999999807,
+      "native": 79
+    },
+    "proposal": {
+      "wall": 0.12134891597088426,
+      "cpu": 0.17481200000000285,
+      "native": 85
+    }
+  },
+  {
+    "question": "AS-N6ZVR6HK",
+    "decision": 25,
+    "proposal": {
+      "wall": 0.10615687497192994,
+      "cpu": 0.14423699999999684,
+      "native": 32
+    },
+    "fan": {
+      "wall": 0.10252104100072756,
+      "cpu": 0.1409930000000017,
+      "native": 32
+    }
+  },
+  {
+    "question": "AS-EXZDZJEK",
+    "decision": 21,
+    "fan": {
+      "wall": 0.21376737504033372,
+      "cpu": 0.3240860000000012,
+      "native": 48
+    },
+    "proposal": {
+      "wall": 0.3347047920105979,
+      "cpu": 0.49305400000000077,
+      "native": 78
+    }
+  },
+  {
+    "question": "AS-NA4M272M",
+    "decision": 11,
+    "proposal": {
+      "wall": 0.07261841697618365,
+      "cpu": 0.10581000000000529,
+      "native": 44
+    },
+    "fan": {
+      "wall": 0.05882720905356109,
+      "cpu": 0.08624700000000018,
+      "native": 38
+    }
+  },
+  {
+    "question": "AS-9TDYDN3G",
+    "decision": 22,
+    "fan": {
+      "wall": 0.2151425420306623,
+      "cpu": 0.3211379999999977,
+      "native": 41
+    },
+    "proposal": {
+      "wall": 0.24336137500358745,
+      "cpu": 0.3680969999999988,
+      "native": 47
+    }
+  },
+  {
+    "question": "AS-PTREZQAQ",
+    "decision": 3,
+    "proposal": {
+      "wall": 0.7340677920146845,
+      "cpu": 1.1767209999999935,
+      "native": 112
+    },
+    "fan": {
+      "wall": 0.5908500419463962,
+      "cpu": 0.9360500000000016,
+      "native": 88
+    }
+  }
+]

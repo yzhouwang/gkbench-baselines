@@ -1,0 +1,1543 @@
+{
+  "slope": 0.12203969855314946,
+  "rules": 67,
+  "controls": "Archived development screens with both priced prefix steps and repairs; no test returns read.",
+  "positive_definition": "Nonzero price before the repair action. Originally proposed next action displaced and a new native suffix computed, independently replayed at unit slope from the untouched pre-root origin.",
+  "screens": [
+    {
+      "question": "AS-A46436QG",
+      "family": "AS-A46436QG",
+      "source_seed": 469080877,
+      "source_move": 16,
+      "positive_repaired_routes": 0
+    },
+    {
+      "question": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "source_seed": 1178634404,
+      "source_move": 12,
+      "positive_repaired_routes": 0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_seed": 1343865049,
+      "source_move": 16,
+      "positive_repaired_routes": 40
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_seed": 508657350,
+      "source_move": 28,
+      "positive_repaired_routes": 5
+    },
+    {
+      "question": "AS-FQ4W53WN",
+      "family": "AS-66R4NQP2",
+      "source_seed": 599628210,
+      "source_move": 17,
+      "positive_repaired_routes": 0
+    }
+  ],
+  "all_repairs_seen": 474,
+  "positive_repaired_routes": 45,
+  "positive_families": 2,
+  "max_absolute_error": 0.0,
+  "rows": [
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 0,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        3
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "428c4d59011b0445564523f205c965df15a287b4f28c681d16f0cc97d73f69c4",
+      "suffix_length": 5,
+      "raw": 54093,
+      "adjusted": 54037.061995185235,
+      "unit_before_repair": 98.7221743509821,
+      "unit_after_repair_action": 98.7221743509821,
+      "unit_total": 458.35908706711933,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 4,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        3
+      ],
+      "suffix_hash": "6b2f5d4b5cc8d2cd1bbc8216d1f1c640a71c6df752cf09ddfa10062253843e1b",
+      "suffix_length": 5,
+      "raw": 44421,
+      "adjusted": 44425.957722688196,
+      "unit_before_repair": 98.7221743509821,
+      "unit_after_repair_action": -277.1037102498375,
+      "unit_total": -40.623852295379976,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 3,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "00edca35f585e1985b97178cacd3697ea918fd3e42b5f8abe492f80d14942ffa",
+      "suffix_length": 5,
+      "raw": 54149,
+      "adjusted": 54111.74792892727,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 305.24551858435893,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 5,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "a06beb0f2540dc633d035143646d968883b7b330bab4a13df1cdc049c0786ace",
+      "suffix_length": 5,
+      "raw": 49667,
+      "adjusted": 49642.04523327392,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 204.48073063051234,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 1,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "d5f76c93c0353f75c63c71f375da709fc80d3f58da2539425e9b979c5ff94509",
+      "suffix_length": 5,
+      "raw": 44023,
+      "adjusted": 44096.20226128518,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": -599.8233538187417,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 2,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "c69800019f058a31654917e51a85a02eff68221feadd1ef7316c38baa1da1e3e",
+      "suffix_length": 6,
+      "raw": 51636,
+      "adjusted": 51579.23175856198,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 465.16209160658514,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 1,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        3
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "a6b6cd4989aab92332f69074e8c81215e2261c40888783fa7191d606aef99174",
+      "suffix_length": 4,
+      "raw": 47601,
+      "adjusted": 47640.707055309314,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -325.36179440024546,
+      "unit_total": -325.36179440024546,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 3,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "4e4bcdc0a4ece94a7ff61843abc8713d20ccc0fe0775cefb368e6c0b6c69714a",
+      "suffix_length": 4,
+      "raw": 51937,
+      "adjusted": 51863.17057243328,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 604.9623888129248,
+      "unit_total": 604.9623888129248,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 5,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "2678fc198874d07d9bc7d5264c85b861679601999e6a3a7bda9672e5eba7d014",
+      "suffix_length": 4,
+      "raw": 47601,
+      "adjusted": 47640.707055309314,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -325.36179440024546,
+      "unit_total": -325.36179440024546,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 1,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        3
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "3d258d363cfccc1fa0ad75e6f3705c5de5665b39556a4f2d2d32a4e20ba1aca3",
+      "suffix_length": 5,
+      "raw": 42382,
+      "adjusted": 42354.33141644442,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -177.54597288882687,
+      "unit_total": 226.71789494412874,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 2,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "a8eeca870cd9e10c075667e388601d388d38afc64e47ac5d14a6690de28d94bf",
+      "suffix_length": 5,
+      "raw": 51776,
+      "adjusted": 51719.23175856198,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -19.898375813137562,
+      "unit_total": 465.16209160658514,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 3,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "7b6dde39fa4d7e63cc88a533c7cdd59df54202bc58c07bb5f2a8b416d82550a9",
+      "suffix_length": 4,
+      "raw": 49667,
+      "adjusted": 49642.04523327392,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 453.0613400957775,
+      "unit_total": 204.48073063051234,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 9,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "f048bdb7dde495a71bfcb93e6821e01d4cedc4687315e8c23b35eb1751caf7d5",
+      "suffix_length": 5,
+      "raw": 50193,
+      "adjusted": 50290.426916466626,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": -798.3215103091607,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 11,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "7c00938e50cb9ba38b4f9505e4f419545706c8be00bd6ab17de8d87ff71d329d",
+      "suffix_length": 5,
+      "raw": 55061,
+      "adjusted": 55023.74792892727,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 305.24551858435893,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 12,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "a06beb0f2540dc633d035143646d968883b7b330bab4a13df1cdc049c0786ace",
+      "suffix_length": 5,
+      "raw": 50681,
+      "adjusted": 50656.04523327392,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 204.48073063051234,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 13,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "3d13db1dd79d53f0078ec53ec8748ae2a37a3bc11b0ae88cfc6696c7aa7a1b82",
+      "suffix_length": 5,
+      "raw": 53911,
+      "adjusted": 53900.409840044864,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 86.77635294655278,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 15,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "e416ce376caddcd063ad2a86a25b44b8e87989d92fdb8d0b4e36210a5f7656ab",
+      "suffix_length": 5,
+      "raw": 59315,
+      "adjusted": 59335.46779008457,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": -167.71419732455615,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 7,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "68ef84017461ac0535fb974d81d435805f06d29c6666121250800aa61bfd611b",
+      "suffix_length": 6,
+      "raw": 53194,
+      "adjusted": 53137.23175856198,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 465.16209160658514,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 8,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "a34388856951319a116bdb004f1f08b81229cc257cbb3d95e4116693526ce75c",
+      "suffix_length": 5,
+      "raw": 44927,
+      "adjusted": 45000.20226128518,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": -599.8233538187417,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 10,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "abca041da869f474b6a679bce345eb2b058c1c38795fb6743bf7d375b4e2892e",
+      "suffix_length": 6,
+      "raw": 50050,
+      "adjusted": 49964.37182798333,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": 701.6419495610427,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 13,
+      "prefix": [
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "99f009334ec4ffa32cf67212cec25a06d96b40cc0c6c89567254bac308e85805",
+      "suffix_length": 5,
+      "raw": 49601,
+      "adjusted": 49662.62502500988,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -98.72217435098221,
+      "unit_total": -504.9588432328603,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 8,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "f30d3fc9d6a100c5f6b7deaf242d67cd054840985faeba8b291c42c28f36cdf4",
+      "suffix_length": 4,
+      "raw": 38895,
+      "adjusted": 38965.76500534903,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -579.8523446713546,
+      "unit_total": -579.8523446713546,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 10,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "d54c6fb72f49d8d1d4264be223b0932fa6161359b1f412bafed69924eb5f140f",
+      "suffix_length": 4,
+      "raw": 43401,
+      "adjusted": 43435.18764885504,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -280.1354744427888,
+      "unit_total": -280.1354744427888,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 12,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "77c8ad9837e5e2e34315707f1888cc984127b9fca59b4adca966263f03babd28",
+      "suffix_length": 4,
+      "raw": 45405,
+      "adjusted": 45381.46778769774,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 192.8242414661265,
+      "unit_total": 192.8242414661265,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 13,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "7b6dde39fa4d7e63cc88a533c7cdd59df54202bc58c07bb5f2a8b416d82550a9",
+      "suffix_length": 4,
+      "raw": 56011,
+      "adjusted": 55973.74792892727,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 305.24551858435893,
+      "unit_total": 305.24551858435893,
+      "events_before_repair": 1,
+      "all_events": 2,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 7,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "89c46f4176aa846d8fdbfa0e5c2be636cf4d80f98a78ba0c4ec9a0d3ec095a77",
+      "suffix_length": 5,
+      "raw": 53334,
+      "adjusted": 53277.23175856198,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -19.898375813137562,
+      "unit_total": 465.16209160658514,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 8,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "0889320c635f839dda348f0068e9c6fccfcafbe824434f2c9efae730a3791ad5",
+      "suffix_length": 4,
+      "raw": 41076,
+      "adjusted": 41187.429982918795,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -432.03652315993577,
+      "unit_total": -913.0634067427226,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 9,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "7e1e84db414d2e5b01e99a1691c93e7f84692a7b6ef466b841be5ddf1a1cb4dd",
+      "suffix_length": 5,
+      "raw": 41494,
+      "adjusted": 41487.03671647089,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -432.03652315993577,
+      "unit_total": 57.05752809672282,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 11,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "7b6dde39fa4d7e63cc88a533c7cdd59df54202bc58c07bb5f2a8b416d82550a9",
+      "suffix_length": 4,
+      "raw": 49667,
+      "adjusted": 49642.04523327392,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 453.0613400957775,
+      "unit_total": 204.48073063051234,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 13,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "9cd7c512f1bad8018babb62bb3cf63a7ea82ad424c48591b817f969fcb5cbc85",
+      "suffix_length": 4,
+      "raw": 49667,
+      "adjusted": 49642.04523327392,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": 453.0613400957775,
+      "unit_total": 204.48073063051234,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 15,
+      "prefix": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "8993a1d8ddcdb20ffe42f38fc0d64802a1486480d8ab895c3a47d4236f140fba",
+      "suffix_length": 4,
+      "raw": 52276,
+      "adjusted": 52337.62502500988,
+      "unit_before_repair": -98.72217435098221,
+      "unit_after_repair_action": -19.898375813137562,
+      "unit_total": -504.9588432328603,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 3,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "77b5e57950cef4a305e865676ba17b2ab5ba8724858ae5e61de964a4e9f3289b",
+      "suffix_length": 5,
+      "raw": 55791,
+      "adjusted": 55692.274330991364,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": 301.28993264871553,
+      "unit_total": 808.9635600471669,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 7,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "f49d2cfbaf136e973048850236f70105b0b84c033f4d4430a021e8630bc21d6e",
+      "suffix_length": 5,
+      "raw": 50812,
+      "adjusted": 50747.58424161376,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": 46.79938237760656,
+      "unit_total": 527.8262659603935,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 2,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "ccf9c3e35613184a456f5d814d96b9be542fb5093413ecc4375ca3248ed6224c",
+      "suffix_length": 5,
+      "raw": 51226,
+      "adjusted": 51177.89350271812,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": 301.28993264871553,
+      "unit_total": 394.18728374629035,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 8,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "817daade5fc3ad9a0001208040906f4ec94990cd67ca0fe78c8a4066662e064e",
+      "suffix_length": 5,
+      "raw": 56321,
+      "adjusted": 56399.86423066322,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": -668.8310021907298,
+      "unit_total": -646.2178422120013,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 9,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "79edd740ac82c832e52d6013320fd558e1dfa4ee750b59fac2d72061ca3dcb30",
+      "suffix_length": 5,
+      "raw": 50101,
+      "adjusted": 50153.03133015802,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": -668.8310021907298,
+      "unit_total": -426.3475801307218,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 5,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "311a708899c81ca066f1fda94098f5b68793fea20ef15cc85d13bf66a952d9da",
+      "suffix_length": 5,
+      "raw": 52394,
+      "adjusted": 52329.58424161376,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": 46.79938237760656,
+      "unit_total": 527.8262659603935,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 13,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "ffc645c59954f088f6a955d87fac7d26c881abc46f344eaf79eefd6ca4be961b",
+      "suffix_length": 4,
+      "raw": 51428,
+      "adjusted": 51481.97750806167,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": 46.79938237760656,
+      "unit_total": -442.2946688790519,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 10,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "817daade5fc3ad9a0001208040906f4ec94990cd67ca0fe78c8a4066662e064e",
+      "suffix_length": 5,
+      "raw": 56321,
+      "adjusted": 56342.14436950591,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": -668.8310021907298,
+      "unit_total": -173.25812630308633,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "source_move": 16,
+      "world": 12,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "79edd740ac82c832e52d6013320fd558e1dfa4ee750b59fac2d72061ca3dcb30",
+      "suffix_length": 5,
+      "raw": 51226,
+      "adjusted": 51335.75119131533,
+      "unit_before_repair": -106.91389572146933,
+      "unit_after_repair_action": -668.8310021907298,
+      "unit_total": -899.3072960396369,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_move": 28,
+      "world": 3,
+      "prefix": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        3
+      ],
+      "repair_action": [
+        "play",
+        1
+      ],
+      "suffix_hash": "5a84bd2784e9ba5ab66914cb7317f970a2d7e2f469ca543066bd3c8ecee12650",
+      "suffix_length": 7,
+      "raw": 1030943,
+      "adjusted": 1021244.3396273159,
+      "unit_before_repair": 1218.3961340376688,
+      "unit_after_repair_action": 1218.3961340376688,
+      "unit_total": 79471.35635098467,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_move": 28,
+      "world": 10,
+      "prefix": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        1
+      ],
+      "repair_action": [
+        "play",
+        3
+      ],
+      "suffix_hash": "e9c2519f838134be8ff3f2f9bfdb7f5895361d791061942860df38c6c809a061",
+      "suffix_length": 5,
+      "raw": 1014116,
+      "adjusted": 1003599.9747327149,
+      "unit_before_repair": 1218.3961340376688,
+      "unit_after_repair_action": 74719.22322610111,
+      "unit_total": 86168.88923816194,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_move": 28,
+      "world": 11,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "18b7240afc0f999bc44917018c507901b82a96c981d989c5fcd25eca826503a9",
+      "suffix_length": 7,
+      "raw": 1078116,
+      "adjusted": 1062213.2631970982,
+      "unit_before_repair": 47020.12271372577,
+      "unit_after_repair_action": 96335.41497621202,
+      "unit_total": 130307.89973621545,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_move": 28,
+      "world": 14,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        2
+      ],
+      "repair_action": [
+        "play",
+        0
+      ],
+      "suffix_hash": "5466e17562ba6ceb509c8baad984f871f46e83b089f8fef59f123c3a1908221a",
+      "suffix_length": 7,
+      "raw": 1078116,
+      "adjusted": 1068271.9106978225,
+      "unit_before_repair": 47020.12271372577,
+      "unit_after_repair_action": -8663.10395751868,
+      "unit_total": 80663.00899531011,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    },
+    {
+      "question": "AS-967C926W",
+      "family": "AS-967C926W",
+      "source_move": 28,
+      "world": 7,
+      "prefix": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "discarded_move": [
+        "play",
+        0
+      ],
+      "repair_action": [
+        "play",
+        2
+      ],
+      "suffix_hash": "a1bcfae3d9e28dec66f21323080c97f47981d846b9949dc84bc2050dd5e15d7f",
+      "suffix_length": 9,
+      "raw": 1072720,
+      "adjusted": 1050061.9230986228,
+      "unit_before_repair": 47020.12271372577,
+      "unit_after_repair_action": 47020.12271372577,
+      "unit_total": 185661.5279290408,
+      "events_before_repair": 1,
+      "all_events": 3,
+      "abs_error": 0.0
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "posthoc": true,
+  "registered_pct": 9.627781822861538,
+  "leave_one_family_out_range_collections_equal": [
+    2.053261564719234,
+    12.135056185651528
+  ],
+  "leave_one_family_out_pct": {
+    "AS-HXJN46AG": 10.361618582703693,
+    "AS-X8NXKZXW": 9.870454717946473,
+    "AS-2GZ97QF6": 9.742239716965333,
+    "AS-HSAEP7SF": 8.069594045306888,
+    "AS-FT88GCGB": 8.877156028276403,
+    "AS-DR267RJK": 9.847663788698542,
+    "AS-6TYZBTZB": 10.586004574351715,
+    "AS-MA9NSBSV": 9.152871673744965,
+    "AS-K752VB84": 10.395187475890202,
+    "AS-PBJNC3VW": 9.605530839288162,
+    "AS-42WKBMEY": 9.651813296466782,
+    "AS-NRSEXHK5": 9.713421107307896,
+    "AS-B22XDKBJ": 10.398624571276585,
+    "AS-KZ38TFRV": 2.053261564719234,
+    "AS-FS37PVF9": 10.729418698078486,
+    "AS-HMK49N2E": 10.908283930048457,
+    "AS-ZX7R4C8Y": 10.121991875789499,
+    "AS-4RMXG4JC": 9.977729221027685,
+    "AS-3D65HGWG": 11.399063694526507,
+    "AS-DPRQCNRY": 9.339487034730313,
+    "AS-5CRWDT5C": 9.828616264069227,
+    "AS-PMYWMAB3": 9.964405411219238,
+    "AS-EEMMKQ5W": 9.572210386959862,
+    "AS-5QSNKR7D": 9.412689137198212,
+    "AS-TVZKFQVX": 9.237318630348202,
+    "AS-Q7QMCGZ7": 10.291676339079343,
+    "AS-KZTBY95B": 10.26699376553263,
+    "AS-GJRH258B": 7.875889156264028,
+    "AS-3K2D3QKC": 9.904703315584582,
+    "AS-3FADM2S2": 10.292095339093267,
+    "AS-KVF2C7SE": 12.135056185651528,
+    "AS-AQWKE2ED": 11.20928225111962,
+    "AS-HGYD625C": 8.78512930118345,
+    "AS-8HDJD8WS": 10.228079681900908,
+    "AS-9CKM7E56": 7.583392391658637
+  },
+  "extreme_fresh_games": [
+    {
+      "question": "AS-HSAEP7SF",
+      "family": "AS-HSAEP7SF",
+      "collection": "hajime",
+      "seed": 996424667,
+      "raw": [
+        1214231,
+        2893723
+      ],
+      "ratio": 0.4196085803651559,
+      "without_pair_pct": 13.985225029672929,
+      "without_family_pct": 8.069594045306888
+    },
+    {
+      "question": "AS-KZ38TFRV",
+      "family": "AS-KZ38TFRV",
+      "collection": "hif",
+      "seed": 857793699,
+      "raw": [
+        812485,
+        9436
+      ],
+      "ratio": 86.10481136074608,
+      "without_pair_pct": 3.786087523532074,
+      "without_family_pct": 2.053261564719234
+    }
+  ],
+  "paired_median_ratio_delta_pct": 0.0
+}

@@ -1,0 +1,56 @@
+{
+  "on/priced": {
+    "complete_pairs": 60,
+    "positive_pairs": 60,
+    "nonpositive_pairs": 0,
+    "wins": 22,
+    "ties": 4,
+    "losses": 34,
+    "raw_mean_delta": -165322.2,
+    "families": 20,
+    "pct": -10.928867663996456,
+    "ci_pct": [
+      -28.359634268901946,
+      6.141990460976013
+    ],
+    "by_collection_pct": {
+      "hajime": -20.3170287933345,
+      "u-yzhouwang-723768": 6.6048003505393496,
+      "nia": -15.48780890914879,
+      "hif": -16.10010061728492,
+      "idolroad": -6.918840461976878
+    },
+    "cpu_vs_own_host_released_fan": {
+      "on": -54.49438520759604,
+      "priced": -3.708689020271305
+    },
+    "cpu_metric": "decision_cpu_s"
+  },
+  "on30/priced": {
+    "complete_pairs": 60,
+    "positive_pairs": 60,
+    "nonpositive_pairs": 0,
+    "wins": 18,
+    "ties": 4,
+    "losses": 38,
+    "raw_mean_delta": -113783.5,
+    "families": 20,
+    "pct": -13.566262878891648,
+    "ci_pct": [
+      -25.17768407201688,
+      -2.18536110624175
+    ],
+    "by_collection_pct": {
+      "hajime": -11.21813305700546,
+      "u-yzhouwang-723768": 12.158875317580641,
+      "nia": -22.873804944917904,
+      "hif": -23.251983042667955,
+      "idolroad": -18.155506318658514
+    },
+    "cpu_vs_own_host_released_fan": {
+      "on30": -29.946596417868143,
+      "priced": -3.708689020271305
+    },
+    "cpu_metric": "decision_cpu_s"
+  }
+}

@@ -1,0 +1,479 @@
+[
+  {
+    "id": "AS-E5EKDP7T",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "active": false,
+    "steps": [
+      {
+        "action": [
+          "drink",
+          2
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              2
+            ],
+            7952394
+          ],
+          [
+            [
+              "play",
+              0
+            ],
+            6750999
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              0
+            ],
+            7166980
+          ],
+          [
+            [
+              "play",
+              0
+            ],
+            7327733
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          2
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              0
+            ],
+            6937872
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            8836462
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AS-CYT9RHWR",
+    "specialty": "CONCENTRATION",
+    "active": true,
+    "steps": [
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              3
+            ],
+            8608072
+          ],
+          [
+            [
+              "play",
+              0
+            ],
+            9498199
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            9532033
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          1
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              3
+            ],
+            9284931
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            9418194
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            9356971
+          ]
+        ]
+      },
+      {
+        "action": [
+          "drink",
+          3
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              3
+            ],
+            11239463
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            10348142
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AS-Q77KYVZB",
+    "specialty": "FULL_POWER",
+    "active": true,
+    "steps": [
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              0
+            ],
+            5867391
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            4926427
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          2
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              1
+            ],
+            5485417
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            5881160
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          4
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              0
+            ],
+            5177270
+          ],
+          [
+            [
+              "play",
+              4
+            ],
+            6159071
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            5448079
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AS-XEXCARE4",
+    "specialty": "LESSON_BUFF",
+    "active": false,
+    "steps": [
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              0
+            ],
+            6865141
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            6671218
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          2
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              1
+            ],
+            7130897
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            7392783
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              1
+            ],
+            7714680
+          ],
+          [
+            [
+              "play",
+              0
+            ],
+            7888881
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AS-ERXY3JPJ",
+    "specialty": "PARAMETER_BUFF",
+    "active": false,
+    "steps": [
+      {
+        "action": [
+          "play",
+          1
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              0
+            ],
+            555642
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            569551
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              2
+            ],
+            565191
+          ],
+          [
+            [
+              "play",
+              0
+            ],
+            577082
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          3
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              0
+            ],
+            609950
+          ],
+          [
+            [
+              "play",
+              3
+            ],
+            614142
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AS-QEZVB549",
+    "specialty": "REVIEW",
+    "active": false,
+    "steps": [
+      {
+        "action": [
+          "drink",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              0
+            ],
+            5090354
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            4920485
+          ]
+        ]
+      },
+      {
+        "action": [
+          "drink",
+          0
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "drink",
+              0
+            ],
+            5182531
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            5153769
+          ]
+        ]
+      },
+      {
+        "action": [
+          "play",
+          1
+        ],
+        "bank": 0,
+        "roots": [
+          [
+            [
+              "play",
+              1
+            ],
+            5238985
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            4983385
+          ]
+        ]
+      }
+    ]
+  }
+]

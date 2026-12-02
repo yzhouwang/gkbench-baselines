@@ -1,0 +1,134 @@
+{
+  "frozen_panel_sha": "0ce6a9d9d1b939fdfeedde0931b0ca538e50f751eb68952210b4def7c81a490d",
+  "frozen_manifests": {
+    "fan": [
+      "c1afe72d9f6e164764a1bde50194da557def0db4264cc1e5ce23a5f3ea9661bb",
+      "1ecc2d5bd2707366f5a8c770e0e07c57c7d1373f910f0b472fc728b4564c031e"
+    ],
+    "priced": [
+      "76d57ca052bf7876e03925039c8e274b553e6d29830f88d69d3e83d7cf1d289b",
+      "1ecc2d5bd2707366f5a8c770e0e07c57c7d1373f910f0b472fc728b4564c031e"
+    ]
+  },
+  "checked_local_source_counts": {
+    "fan": 14,
+    "priced": 21
+  },
+  "onnx_hash_verified": true,
+  "baseline": "Both arms use same LAN native binary. 'fan' imports released ghl_fan_budget.FanBudget directly with two threads and no active penalty; priced loads FanPriceOn. Development parity below compares against the distinct released binary.",
+  "dev_parity": "fan/gate.json",
+  "verified_receipt_hashes": 120,
+  "checks_points": "Recomputed every terminal score from stock replay receipts versus signed receipts and score CSV; no gameplay run.",
+  "distinct_families": 20,
+  "family_criterion": "same idol_card_id, connected component under uncustomized/unupgraded multiset Jaccard >=0.85, across all exam sets",
+  "family_components_independently_rebuilt": true,
+  "catalog_exam_loadouts": 748,
+  "excluded_training_overlap": 0,
+  "hard_excluded_overlap": 0,
+  "older_targeted_families": 15,
+  "repeated_families_in_panel": 0,
+  "collections": {
+    "hajime": 4,
+    "u-yzhouwang-723768": 4,
+    "nia": 4,
+    "hif": 4,
+    "idolroad": 4
+  },
+  "positive_deals": 60,
+  "wins_ties_losses": [
+    28,
+    5,
+    27
+  ],
+  "moves": {
+    "fan": 1779,
+    "priced": 1805
+  },
+  "scoring_algorithm": "for each family compute arithmetic mean log(priced/fan) on three paired seeds; average over 20 families; 100*expm1",
+  "score_ratio_pct": 2.75288901723536,
+  "hierarchical_ci_exact": [
+    -9.244195746436002,
+    15.571629065492335
+  ],
+  "independent_60000_bootstrap_ci": [
+    -9.228602506447809,
+    15.47697730795597
+  ],
+  "bootstrap_method": "resample 4 families within each of 5 fixed collections, then 3 paired seeds within each sampled family independently, percentile interval",
+  "family_contrast_pct": {
+    "AS-HXJN46AG": -2.115236644712909,
+    "AS-X8NXKZXW": 0.0,
+    "AS-2GZ97QF6": 37.581902971572674,
+    "AS-HSAEP7SF": -34.696077227672085,
+    "AS-FT88GCGB": -35.12136378361021,
+    "AS-DR267RJK": -3.0371705600628864,
+    "AS-6TYZBTZB": 3.290552654694285,
+    "AS-MA9NSBSV": -0.09039762017434282,
+    "AS-K752VB84": 18.158134110029707,
+    "AS-PBJNC3VW": 30.889073041664577,
+    "AS-42WKBMEY": 84.74298593115492,
+    "AS-NRSEXHK5": -10.783702942153777,
+    "AS-B22XDKBJ": 14.946614914390027,
+    "AS-KZ38TFRV": 1.9147609851217873,
+    "AS-FS37PVF9": 13.57921534171625,
+    "AS-HMK49N2E": 12.40929873679971,
+    "AS-ZX7R4C8Y": -2.101426351426456,
+    "AS-4RMXG4JC": -6.365980955844567,
+    "AS-3D65HGWG": -9.078967338222288,
+    "AS-DPRQCNRY": -5.11394505052865
+  },
+  "family_median_pct_log_domain": -0.04520902936885378,
+  "family_median_pct_percent_domain": -0.04519881008717141,
+  "median_deal_pct": 0.0,
+  "positive_equal_negative_families": [
+    9,
+    1,
+    10
+  ],
+  "loo": {
+    "pct": {
+      "AS-HXJN46AG": 3.0157098891230185,
+      "AS-X8NXKZXW": 2.8998591830411287,
+      "AS-2GZ97QF6": 1.1863848329563838,
+      "AS-HSAEP7SF": 5.233694783650327,
+      "AS-FT88GCGB": 5.269888758743252,
+      "AS-DR267RJK": 3.067030994263486,
+      "AS-6TYZBTZB": 2.724668585914102,
+      "AS-MA9NSBSV": 2.9047572518602545,
+      "AS-K752VB84": 2.0001723235521607,
+      "AS-PBJNC3VW": 1.4523170684469235,
+      "AS-42WKBMEY": -0.37120264353193977,
+      "AS-NRSEXHK5": 3.5196942846604933,
+      "AS-B22XDKBJ": 2.148212349184124,
+      "AS-KZ38TFRV": 2.7971914560516375,
+      "AS-FS37PVF9": 2.212571346839938,
+      "AS-HMK49N2E": 2.2682862608397816,
+      "AS-ZX7R4C8Y": 3.0149449877897654,
+      "AS-4RMXG4JC": 3.2567072562431667,
+      "AS-3D65HGWG": 3.4166202325428987,
+      "AS-DPRQCNRY": 3.1845452773753746
+    },
+    "min_family": "AS-42WKBMEY",
+    "min": -0.37120264353193977,
+    "max_family": "AS-FT88GCGB",
+    "max": 5.269888758743252,
+    "positive": 19
+  },
+  "two_largest_positive": [
+    "AS-42WKBMEY",
+    "AS-2GZ97QF6"
+  ],
+  "after_omitting_two_largest_positive_pct": -2.14178070101152,
+  "cpu_decision_s": {
+    "fan": 1326.735262543,
+    "priced": 1277.530777533
+  },
+  "cpu_lifetime_s": {
+    "fan": 1469.3115790000006,
+    "priced": 1411.0897170000003
+  },
+  "cpu_pct": -3.7086890202713163,
+  "largest_family": "AS-42WKBMEY",
+  "largest_family_pct": 84.74298593115492,
+  "second_largest_family_pct": 37.581902971572674
+}

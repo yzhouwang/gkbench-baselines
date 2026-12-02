@@ -1,0 +1,21 @@
+{
+  "arm_counts": {
+    "fan": {
+      "native_searches": 676347,
+      "world_actions": 310872,
+      "proposer_evaluated": 0,
+      "proposer_changed": 0
+    },
+    "challenger": {
+      "native_searches": 856550,
+      "world_actions": 363840,
+      "proposer_evaluated": 3124,
+      "proposer_changed": 340
+    }
+  },
+  "games_selecting_new_move": 189,
+  "by_specialty": {
+    "CONCENTRATION": 94,
+    "FULL_POWER": 95
+  }
+}

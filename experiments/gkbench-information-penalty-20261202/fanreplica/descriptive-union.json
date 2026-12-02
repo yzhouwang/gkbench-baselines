@@ -1,0 +1,37 @@
+{
+  "complete_pairs": 105,
+  "positive_pairs": 105,
+  "nonpositive_pairs": 0,
+  "wins": 47,
+  "ties": 6,
+  "losses": 52,
+  "raw_mean_delta": 22783.44761904762,
+  "families": 35,
+  "pct": -0.9888475502474254,
+  "ci_pct": [
+    -8.900149295374145,
+    7.740483250090101
+  ],
+  "by_collection_pct": {
+    "hajime": -6.514350964318092,
+    "u-yzhouwang-723768": -10.430532720459135,
+    "nia": 10.019766378027601,
+    "hif": 5.086530221821965,
+    "idolroad": -1.7125952064967285
+  },
+  "decision_cpu_s": {
+    "fan": 2298.0313429649996,
+    "priced": 2300.172633922
+  },
+  "decision_cpu_pct": 0.09317936256856285,
+  "family_wtl": [
+    13,
+    1,
+    21
+  ],
+  "leave_one_family_out_range_pct": [
+    -2.7886568582346207,
+    0.2873979349065774
+  ],
+  "scope": "Descriptive aggregate. Phase two was initiated after observing phase one; primary phase-specific estimates retain precedence."
+}

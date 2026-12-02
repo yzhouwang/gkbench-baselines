@@ -1,0 +1,12 @@
+{
+  "families": 8,
+  "permutations": 2000,
+  "true_context_mse": 0.9938408160309475,
+  "reassigned_context_mean_mse": 0.9940231358507016,
+  "reassigned_mse_percentile_range": [
+    0.9929643967970533,
+    0.9950621875637999
+  ],
+  "improvement_vs_reassigned_pct_of_zero": 0.018231981975402878,
+  "fraction_reassignments_better": 0.3845
+}

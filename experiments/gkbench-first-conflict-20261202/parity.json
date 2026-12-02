@@ -1,0 +1,307 @@
+{
+  "policy_sha256": "a39cdf151cf898ef851415c9aec921298206c08c6a116a1bc2d76ff54b267294",
+  "published_git": "36c111ff452be8307806d17440698fe3d2ae5645",
+  "checks": [
+    {
+      "question": "AS-2JMM58RD",
+      "deal": 0,
+      "decision": 0,
+      "allocation": "ordinary",
+      "worlds": 16,
+      "parity": true,
+      "published_action": [
+        "drink",
+        0
+      ],
+      "new_action": [
+        "drink",
+        0
+      ],
+      "comparable": true,
+      "old_values": [
+        [
+          [
+            "drink",
+            0
+          ],
+          21618413
+        ],
+        [
+          [
+            "drink",
+            3
+          ],
+          21604143
+        ]
+      ],
+      "new_values": [
+        [
+          [
+            "drink",
+            0
+          ],
+          21618413
+        ],
+        [
+          [
+            "drink",
+            3
+          ],
+          21604143
+        ]
+      ],
+      "old_native": 122,
+      "new_native": 148,
+      "old_expansions": 1220000,
+      "new_expansions": 1480000,
+      "first_conflicts": 2,
+      "internal_flips": 0
+    },
+    {
+      "question": "AS-2JMM58RD",
+      "deal": 0,
+      "decision": 32,
+      "allocation": "screen",
+      "worlds": 8,
+      "parity": true,
+      "published_action": [
+        "play",
+        0
+      ],
+      "new_action": [
+        "play",
+        0
+      ],
+      "comparable": true,
+      "old_values": [
+        [
+          [
+            "end"
+          ],
+          8420024
+        ],
+        [
+          [
+            "play",
+            0
+          ],
+          8884712
+        ]
+      ],
+      "new_values": [
+        [
+          [
+            "end"
+          ],
+          8420024
+        ],
+        [
+          [
+            "play",
+            0
+          ],
+          8884712
+        ]
+      ],
+      "old_native": 8,
+      "new_native": 8,
+      "old_expansions": 8,
+      "new_expansions": 8,
+      "first_conflicts": 0,
+      "internal_flips": 0
+    },
+    {
+      "question": "AS-2REWJHRC",
+      "deal": 0,
+      "decision": 21,
+      "allocation": "screen",
+      "worlds": 16,
+      "parity": true,
+      "published_action": [
+        "play",
+        3
+      ],
+      "new_action": [
+        "play",
+        3
+      ],
+      "comparable": true,
+      "old_values": [
+        [
+          [
+            "drink",
+            0
+          ],
+          2584686
+        ],
+        [
+          [
+            "play",
+            3
+          ],
+          2722012
+        ]
+      ],
+      "new_values": [
+        [
+          [
+            "drink",
+            0
+          ],
+          2584686
+        ],
+        [
+          [
+            "play",
+            3
+          ],
+          2722012
+        ]
+      ],
+      "old_native": 58,
+      "new_native": 58,
+      "old_expansions": 580000,
+      "new_expansions": 580000,
+      "first_conflicts": 4,
+      "internal_flips": 0
+    },
+    {
+      "question": "AS-2REWJHRC",
+      "deal": 1,
+      "decision": 23,
+      "allocation": "expanded",
+      "worlds": 32,
+      "parity": true,
+      "published_action": [
+        "play",
+        1
+      ],
+      "new_action": [
+        "play",
+        1
+      ],
+      "comparable": true,
+      "old_values": [
+        [
+          [
+            "play",
+            0
+          ],
+          5672147
+        ],
+        [
+          [
+            "play",
+            1
+          ],
+          5844830
+        ],
+        [
+          [
+            "play",
+            2
+          ],
+          5709493
+        ]
+      ],
+      "new_values": [
+        [
+          [
+            "play",
+            0
+          ],
+          5672147
+        ],
+        [
+          [
+            "play",
+            1
+          ],
+          5844830
+        ],
+        [
+          [
+            "play",
+            2
+          ],
+          5709493
+        ]
+      ],
+      "old_native": 110,
+      "new_native": 110,
+      "old_expansions": 1100000,
+      "new_expansions": 1100000,
+      "first_conflicts": 6,
+      "internal_flips": 0
+    },
+    {
+      "question": "AS-43ZNEAEE",
+      "deal": 0,
+      "decision": 44,
+      "allocation": "expanded",
+      "worlds": 24,
+      "parity": true,
+      "published_action": [
+        "play",
+        3
+      ],
+      "new_action": [
+        "play",
+        3
+      ],
+      "comparable": true,
+      "old_values": [
+        [
+          [
+            "play",
+            0
+          ],
+          16163304
+        ],
+        [
+          [
+            "play",
+            1
+          ],
+          16163304
+        ],
+        [
+          [
+            "play",
+            3
+          ],
+          17024040
+        ]
+      ],
+      "new_values": [
+        [
+          [
+            "play",
+            0
+          ],
+          16163304
+        ],
+        [
+          [
+            "play",
+            1
+          ],
+          16163304
+        ],
+        [
+          [
+            "play",
+            3
+          ],
+          17024040
+        ]
+      ],
+      "old_native": 24,
+      "new_native": 24,
+      "old_expansions": 24,
+      "new_expansions": 24,
+      "first_conflicts": 0,
+      "internal_flips": 0
+    }
+  ]
+}

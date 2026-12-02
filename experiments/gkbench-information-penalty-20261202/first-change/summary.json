@@ -1,0 +1,59 @@
+{
+  "natural": {
+    "pct": 15.481831677631147,
+    "ci_pct": [
+      3.9828112967319007,
+      28.457214494948474
+    ],
+    "wins": 13,
+    "ties": 4,
+    "losses": 3,
+    "different_screens": 20,
+    "different_families": 10,
+    "by_collection": {
+      "hajime": 6.094195864068638,
+      "u-yzhouwang-723768": 30.742298106003922,
+      "nia": 28.685204891959394,
+      "hif": 40.4034310503783,
+      "idolroad": -18.049003401207386
+    },
+    "mean_raw_difference": 147070.95,
+    "raw_diff": 2941419,
+    "materialized": 20,
+    "hard": 0,
+    "soft": 0,
+    "pinned_cells": 0
+  },
+  "conditional": {
+    "pct": 2.8177836052915315,
+    "ci_pct": [
+      -8.20437042725908,
+      17.1514694398162
+    ],
+    "wins": 34,
+    "ties": 18,
+    "losses": 28,
+    "different_screens": 20,
+    "different_families": 10,
+    "by_collection": {
+      "hajime": -1.8788378534066679,
+      "u-yzhouwang-723768": 1.5568642260722327,
+      "nia": -16.23991772389767,
+      "hif": 5.411402537347372,
+      "idolroad": 30.60040858165568
+    },
+    "mean_raw_difference": 70059.475,
+    "raw_diff": 5604758,
+    "materialized": 80,
+    "hard": 0,
+    "soft": 0,
+    "pinned_cells": 0
+  },
+  "stock_audit": {
+    "kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+    "missing_games": [],
+    "moves": 4795,
+    "records": 100,
+    "scored_deals": 20
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "nonzero_contrasts": 1059,
+  "heldout_natural_games": 320,
+  "family_weighted_accuracy_pct": 57.59507295910888,
+  "accuracy_ci_pct": [
+    52.562998428793584,
+    62.1702078925303
+  ],
+  "old_difference_percentage_points": 5.900220032660805,
+  "old_difference_ci_points": [
+    0.15694066252712244,
+    12.005593161458565
+  ]
+}

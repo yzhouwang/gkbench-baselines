@@ -145,3 +145,7 @@ HIF 核心的配对结果：FanBudget 相对神经双选在网站比值上为 +0
 Logic 策略从 GHL commit `f88dbef894ee65bdec03de818c0bcfa7fc88e4a2` 提取考试阶段代码，配套的是 2026-11-15 评测结束时的 GKBench 适配器。Sense 考试策略提取自 GHL commit `777aa954d8d1f780455c0dceb166747c3d628979`。以前发布的 Logic 成绩采用固定的 32 个牌序。B4 在共同题上的官方均分为 8,243.34，自有集均分为 70,857.76。[官方 B4 记录](https://hiro.matto.top/gkbench/runs/template-hajime-ghl-b4-gkms-n3-v1-yzhouwang-2270d5dbbc06) · [自有集 B4 记录](https://hiro.matto.top/gkbench/runs/template-u-yzhouwang-723768-ghl-b4-gkms-n3-v1-yzhouwang-d262d3cc1d11)
 
 MIT 授权范围为本包作者编写的代码。GKBench SDK 使用其 MIT 许可证，gakumas-tools 的代码使用其 BSD-3-Clause 许可证。游戏内容、上游主数据与 GKMS 原生引擎的权利归各自权利人，安装者从相应来源取得。[本包 LICENSE](LICENSE) · [gakumas-tools](https://github.com/gakumas-tools/gakumas-tools) · [gakumasu-diff](https://github.com/vertesan/gakumasu-diff)
+
+## 本地实验 / Local experiments
+
+[2026-12-02 算法迭代、配对成绩与工作站 2B 记录 / Algorithm experiments, paired scores and the workstation 2B pilot](experiments/README.md)

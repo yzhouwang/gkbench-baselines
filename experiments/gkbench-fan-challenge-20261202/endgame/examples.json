@@ -1,0 +1,562 @@
+[
+  {
+    "qid": "AS-EXZDZJEK",
+    "slot": 0,
+    "fork": 29,
+    "fan": 633427,
+    "challenger": 562434,
+    "gain_percent": -11.207763483400612,
+    "forecast_public_log_gain": 0.044405830279175995,
+    "forecast_gnrpa_log_gain": 0.16346714487634695,
+    "trace": {
+      "FanBudget": [
+        {
+          "turn": 14,
+          "action": [
+            "play",
+            3
+          ],
+          "name": "天真爛漫",
+          "score": 52527,
+          "immediate": 0
+        },
+        {
+          "turn": 15,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "魅惑のパフォーマンス+",
+          "score": 101817,
+          "immediate": 49290
+        },
+        {
+          "turn": 16,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "シュプレヒコール+",
+          "score": 171695,
+          "immediate": 69878
+        },
+        {
+          "turn": 16,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "アイドル宣言+",
+          "score": 171695,
+          "immediate": 0
+        },
+        {
+          "turn": 16,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "ステージングの基本",
+          "score": 394913,
+          "immediate": 223218
+        },
+        {
+          "turn": 17,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "盛装の華形+",
+          "score": 633427,
+          "immediate": 238514
+        }
+      ],
+      "Validated": [
+        {
+          "turn": 14,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "大声援",
+          "score": 52527,
+          "immediate": 0
+        },
+        {
+          "turn": 15,
+          "action": [
+            "play",
+            3
+          ],
+          "name": "シュプレヒコール+",
+          "score": 57312,
+          "immediate": 4785
+        },
+        {
+          "turn": 15,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "魅惑のパフォーマンス+",
+          "score": 109594,
+          "immediate": 52282
+        },
+        {
+          "turn": 16,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "ステージングの基本",
+          "score": 331899,
+          "immediate": 222305
+        },
+        {
+          "turn": 17,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "盛装の華形+",
+          "score": 562434,
+          "immediate": 230535
+        }
+      ]
+    }
+  },
+  {
+    "qid": "AS-WDKWQYW5",
+    "slot": 0,
+    "fork": 32,
+    "fan": 3710564,
+    "challenger": 3456927,
+    "gain_percent": -6.835537670284086,
+    "forecast_public_log_gain": 0.07040673567940847,
+    "forecast_gnrpa_log_gain": 0.05335283358641385,
+    "trace": {
+      "FanBudget": [
+        {
+          "turn": 12,
+          "action": [
+            "play",
+            3
+          ],
+          "name": "成長痛+",
+          "score": 603987,
+          "immediate": 0
+        },
+        {
+          "turn": 12,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "あのときの約束++",
+          "score": 1668663,
+          "immediate": 1064676
+        },
+        {
+          "turn": 13,
+          "action": [
+            "play",
+            3
+          ],
+          "name": "届いて！+",
+          "score": 3710564,
+          "immediate": 2041901
+        }
+      ],
+      "Validated": [
+        {
+          "turn": 12,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "あのときの約束++",
+          "score": 1583310,
+          "immediate": 979323
+        },
+        {
+          "turn": 13,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "届いて！+",
+          "score": 3456927,
+          "immediate": 1873617
+        }
+      ]
+    }
+  },
+  {
+    "qid": "AS-7TCTMKPT",
+    "slot": 0,
+    "fork": 8,
+    "fan": 5851,
+    "challenger": 10978,
+    "gain_percent": 87.62604682960178,
+    "forecast_public_log_gain": 0.17126590747043513,
+    "forecast_gnrpa_log_gain": 0.14559723879582998,
+    "trace": {
+      "FanBudget": [
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "魅せ方の基本+",
+          "score": 800,
+          "immediate": 800
+        },
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "心・技・体+",
+          "score": 1600,
+          "immediate": 800
+        },
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "休み休み、前へ+",
+          "score": 1600,
+          "immediate": 0
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "魅せ方の基本+",
+          "score": 2639,
+          "immediate": 1039
+        },
+        {
+          "turn": 8,
+          "action": [
+            "end"
+          ],
+          "name": "end",
+          "score": 2639,
+          "immediate": 0
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "タフネス",
+          "score": 2639,
+          "immediate": 0
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "巻き返し+",
+          "score": 2639,
+          "immediate": 0
+        },
+        {
+          "turn": 10,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "ブランディングの基本",
+          "score": 5851,
+          "immediate": 3212
+        },
+        {
+          "turn": 10,
+          "action": [
+            "end"
+          ],
+          "name": "end",
+          "score": 5851,
+          "immediate": 0
+        }
+      ],
+      "Validated": [
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "休み休み、前へ+",
+          "score": 0,
+          "immediate": 0
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "魅せ方の基本+",
+          "score": 920,
+          "immediate": 920
+        },
+        {
+          "turn": 8,
+          "action": [
+            "end"
+          ],
+          "name": "end",
+          "score": 920,
+          "immediate": 0
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "タフネス",
+          "score": 920,
+          "immediate": 0
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "心・技・体+",
+          "score": 2360,
+          "immediate": 1440
+        },
+        {
+          "turn": 9,
+          "action": [
+            "end"
+          ],
+          "name": "end",
+          "score": 2360,
+          "immediate": 0
+        },
+        {
+          "turn": 10,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "魅せ方の基本++",
+          "score": 4646,
+          "immediate": 2286
+        },
+        {
+          "turn": 10,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "ブランディングの基本",
+          "score": 7812,
+          "immediate": 3166
+        },
+        {
+          "turn": 10,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "魅せ方の基本+",
+          "score": 10978,
+          "immediate": 3166
+        }
+      ]
+    }
+  },
+  {
+    "qid": "AS-PTREZQAQ",
+    "slot": 1,
+    "fork": 12,
+    "fan": 8593,
+    "challenger": 21689,
+    "gain_percent": 152.40311881764228,
+    "forecast_public_log_gain": 0.04124303933957152,
+    "forecast_gnrpa_log_gain": 0.0028991922406961246,
+    "trace": {
+      "FanBudget": [
+        {
+          "turn": 6,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "積み重ね+",
+          "score": 4929,
+          "immediate": 3522
+        },
+        {
+          "turn": 6,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "切磋琢磨+",
+          "score": 4929,
+          "immediate": 0
+        },
+        {
+          "turn": 6,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "表現の基本",
+          "score": 4929,
+          "immediate": 0
+        },
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "メントレの基本+",
+          "score": 4929,
+          "immediate": 0
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "スパート+",
+          "score": 6965,
+          "immediate": 2036
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "アピールの基本+",
+          "score": 8593,
+          "immediate": 1628
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "第一印象+",
+          "score": 8593,
+          "immediate": 0
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "メントレの基本+",
+          "score": 8593,
+          "immediate": 0
+        }
+      ],
+      "Validated": [
+        {
+          "turn": 6,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "表現の基本",
+          "score": 1659,
+          "immediate": 252
+        },
+        {
+          "turn": 6,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "積み重ね+",
+          "score": 4929,
+          "immediate": 3270
+        },
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "スパート+",
+          "score": 6291,
+          "immediate": 1362
+        },
+        {
+          "turn": 7,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "トレーニングの成果+",
+          "score": 9723,
+          "immediate": 3432
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "アピールの基本+",
+          "score": 11256,
+          "immediate": 1533
+        },
+        {
+          "turn": 8,
+          "action": [
+            "play",
+            1
+          ],
+          "name": "第一印象+",
+          "score": 11374,
+          "immediate": 118
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            2
+          ],
+          "name": "スパート+",
+          "score": 14469,
+          "immediate": 3095
+        },
+        {
+          "turn": 9,
+          "action": [
+            "play",
+            0
+          ],
+          "name": "積み重ね+",
+          "score": 21689,
+          "immediate": 7220
+        }
+      ]
+    }
+  }
+]

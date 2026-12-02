@@ -1,0 +1,103 @@
+{
+  "stats": {
+    "pairs": 31,
+    "families": 31,
+    "positive_pairs": 31,
+    "nonpositive": 0,
+    "pct": 5.804020576258137,
+    "ci_pct": [
+      -10.935266540253744,
+      23.3568740077726
+    ],
+    "by_collection": {
+      "hajime": {
+        "families": 3,
+        "pairs": 3,
+        "pct": -21.79110589287509,
+        "ci_pct": [
+          -66.869918699187,
+          28.028399095250055
+        ]
+      },
+      "u-yzhouwang-723768": {
+        "families": 7,
+        "pairs": 7,
+        "pct": 9.203093129576427,
+        "ci_pct": [
+          2.3493183619768696,
+          17.87654611645969
+        ]
+      },
+      "nia": {
+        "families": 7,
+        "pairs": 7,
+        "pct": 15.45582342822533,
+        "ci_pct": [
+          -3.2836925047362344,
+          42.89171348727544
+        ]
+      },
+      "hif": {
+        "families": 7,
+        "pairs": 7,
+        "pct": 6.073505461520163,
+        "ci_pct": [
+          -12.455100988659424,
+          28.5308657941407
+        ]
+      },
+      "idolroad": {
+        "families": 7,
+        "pairs": 7,
+        "pct": 26.764313092746246,
+        "ci_pct": [
+          -8.229210759595944,
+          87.80509226718782
+        ]
+      }
+    },
+    "all_families_equal_pct": 10.011260912447563,
+    "all_families_equal_ci_pct": [
+      -2.638559875360733,
+      24.70453784794849
+    ],
+    "raw_mean_delta": 70264.09677419355,
+    "wins": 19,
+    "ties": 4,
+    "losses": 8,
+    "median_game_ratio_pct": 5.51782206006175
+  },
+  "cost": {
+    "fan": {
+      "peak_move_cpu": 1.5176990000000217,
+      "move_overshoot_s": 0.01769900000002167,
+      "cutoff": 114,
+      "cpu_guard": 7,
+      "wall_guard": 0,
+      "exhausted_game": 70,
+      "moves": 840,
+      "games": 31,
+      "game_overshoot_s": 0.0,
+      "peak_game_cpu": 24.997939000000017,
+      "decision_cpu_s": 486.95435799999996,
+      "lifetime_child_cpu_s": 582.4518980000001
+    },
+    "draw": {
+      "peak_move_cpu": 1.4979260000000032,
+      "move_overshoot_s": 0.0,
+      "cutoff": 52,
+      "cpu_guard": 4,
+      "wall_guard": 0,
+      "exhausted_game": 42,
+      "moves": 853,
+      "games": 31,
+      "game_overshoot_s": 0.0,
+      "peak_game_cpu": 24.991425999999993,
+      "decision_cpu_s": 342.675688,
+      "lifetime_child_cpu_s": 399.055056
+    }
+  },
+  "rules": 67,
+  "stock_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "actual_cpu_pct": -29.62878709876953
+}

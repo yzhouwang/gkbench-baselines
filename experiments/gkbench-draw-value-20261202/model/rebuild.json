@@ -1,0 +1,8 @@
+{
+  "rebuilt_sha256": {
+    "draw-model.json": "6323a4c1d4fd3daa4c922572b719baad5a566e21be26767d42a45a89a74540bb",
+    "training.json": "d0e349dac4e7379a1d4b4738789d1909ff03397a1b653d3c21e4e76ed06fbb38"
+  },
+  "fit_and_diagnostics_process_cpu_s": 1.273726,
+  "fit_and_diagnostics_elapsed_s": 1.2834492080146447
+}

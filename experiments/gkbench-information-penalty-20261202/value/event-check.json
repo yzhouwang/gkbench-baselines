@@ -1,0 +1,30 @@
+{
+  "replayed_games": 240,
+  "checked_transitions": 6024,
+  "priced_batches": 909,
+  "nonzero_priced_batches": 908,
+  "all_cards_taken_zero_batches": 6,
+  "steps_with_no_physical_recycle": 5109,
+  "max_abs_difference": 5.820766091346741e-11,
+  "counts_by_family": {
+    "AS-DDCRRSTM": 24,
+    "AS-ZAC8DF5R": 51,
+    "AS-7SXQZ4QQ": 109,
+    "AS-357NNR8Y": 63,
+    "AS-64HCWCMZ": 104,
+    "AS-2AWHXMYR": 298,
+    "AS-6N5J7Z7V": 96,
+    "AS-BCF42T82": 44,
+    "AS-ME9RCTF6": 47,
+    "AS-H9Y93R2D": 73
+  },
+  "example": {
+    "id": "AS-DDCRRSTM",
+    "seed": 251723616,
+    "action_index": 12,
+    "physical": 16,
+    "consumed": 2,
+    "computed": -1213.5193468383336,
+    "native_step_points": -1213.519346838334
+  }
+}

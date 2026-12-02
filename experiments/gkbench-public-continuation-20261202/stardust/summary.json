@@ -1,0 +1,182 @@
+{
+  "cases": [
+    {
+      "id": "AS-227HBGHS",
+      "family": "AS-227HBGHS",
+      "stage": "first",
+      "turn": 5,
+      "remaining": 6,
+      "defer_id": "pdrink_00-2-008",
+      "ratio": -3.6144804018322247,
+      "wtl": [
+        0,
+        0,
+        8
+      ],
+      "old_plays": true,
+      "new_plays": true
+    },
+    {
+      "id": "AS-Q9WDV689",
+      "family": "AS-Q9WDV689",
+      "stage": "first",
+      "turn": 2,
+      "remaining": 11,
+      "defer_id": "p_card-00-sup-3_024",
+      "ratio": -37.0583544676553,
+      "wtl": [
+        0,
+        0,
+        8
+      ],
+      "old_plays": false,
+      "new_plays": false
+    },
+    {
+      "id": "AS-Q9WDV689",
+      "family": "AS-Q9WDV689",
+      "stage": "last",
+      "turn": 5,
+      "remaining": 8,
+      "defer_id": "p_card-00-sup-3_024",
+      "ratio": -3.7099694068384412,
+      "wtl": [
+        3,
+        0,
+        5
+      ],
+      "old_plays": true,
+      "new_plays": true
+    },
+    {
+      "id": "AS-PTJ4N63R",
+      "family": "AS-K46XXQEY",
+      "stage": "first",
+      "turn": 3,
+      "remaining": 7,
+      "defer_id": "pdrink_02-3-010",
+      "ratio": -18.507116664131143,
+      "wtl": [
+        4,
+        0,
+        4
+      ],
+      "old_plays": true,
+      "new_plays": true
+    },
+    {
+      "id": "AS-8NWETXZY",
+      "family": "AS-8NWETXZY",
+      "stage": "first",
+      "turn": 3,
+      "remaining": 7,
+      "defer_id": "p_card-00-sup-3_024",
+      "ratio": -5.381016918497621,
+      "wtl": [
+        5,
+        0,
+        3
+      ],
+      "old_plays": true,
+      "new_plays": true
+    },
+    {
+      "id": "AS-J6YCVQPZ",
+      "family": "AS-A7TVEQAN",
+      "stage": "first",
+      "turn": 3,
+      "remaining": 7,
+      "defer_id": "pdrink_00-2-008",
+      "ratio": 16.311459537536432,
+      "wtl": [
+        8,
+        0,
+        0
+      ],
+      "old_plays": true,
+      "new_plays": true
+    },
+    {
+      "id": "AS-ZWQH4TSR",
+      "family": "AS-ZWQH4TSR",
+      "stage": "first",
+      "turn": 3,
+      "remaining": 10,
+      "defer_id": "end",
+      "ratio": -16.8282048951238,
+      "wtl": [
+        1,
+        0,
+        7
+      ],
+      "old_plays": false,
+      "new_plays": false
+    },
+    {
+      "id": "AS-ZWQH4TSR",
+      "family": "AS-ZWQH4TSR",
+      "stage": "last",
+      "turn": 5,
+      "remaining": 9,
+      "defer_id": "p_card-02-men-0_034",
+      "ratio": 8.946817766024864,
+      "wtl": [
+        7,
+        0,
+        1
+      ],
+      "old_plays": true,
+      "new_plays": true
+    }
+  ],
+  "coverage": {
+    "AS-227HBGHS": {
+      "opportunities": 1,
+      "cases": 1
+    },
+    "AS-Q9WDV689": {
+      "opportunities": 4,
+      "cases": 2,
+      "sign_switch": false
+    },
+    "AS-PTJ4N63R": {
+      "opportunities": 1,
+      "cases": 1
+    },
+    "AS-8NWETXZY": {
+      "opportunities": 1,
+      "cases": 1
+    },
+    "AS-J6YCVQPZ": {
+      "opportunities": 1,
+      "cases": 1
+    },
+    "AS-ZWQH4TSR": {
+      "opportunities": 4,
+      "cases": 2,
+      "sign_switch": true
+    }
+  },
+  "by_phase": {
+    "first": {
+      "families": 6,
+      "pairs": 48,
+      "ratio": -12.379094348338318,
+      "wtl": [
+        18,
+        0,
+        30
+      ]
+    },
+    "last": {
+      "families": 2,
+      "pairs": 16,
+      "ratio": 2.4231048920024265,
+      "wtl": [
+        10,
+        0,
+        6
+      ]
+    }
+  }
+}

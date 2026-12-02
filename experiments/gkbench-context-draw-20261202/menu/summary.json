@@ -1,0 +1,139 @@
+{
+  "screens": 62,
+  "families": 31,
+  "total_actions": 276,
+  "actual_width": {
+    "2": 61,
+    "3": 1
+  },
+  "independent_model_suffixes": 992,
+  "untouched_natural_suffixes": 62,
+  "comparisons": {
+    "all_vs_menu": {
+      "test": {
+        "score_pct": -0.8281067164576158,
+        "ci_pct": [
+          -5.229104712879512,
+          1.3820396139368922
+        ],
+        "disagreements": 6,
+        "win_tie_loss": {
+          "wins": 45,
+          "losses": 51,
+          "ties": 896
+        }
+      },
+      "natural": {
+        "score_pct": -0.05055775205327904,
+        "ci_pct": [
+          -7.200604464687506,
+          7.783167069732848
+        ],
+        "disagreements": 6,
+        "win_tie_loss": {
+          "wins": 2,
+          "losses": 4,
+          "ties": 56
+        }
+      }
+    },
+    "menu_vs_top": {
+      "test": {
+        "score_pct": 2.4074236894516874,
+        "ci_pct": [
+          -0.9371124534088023,
+          6.660267864871054
+        ],
+        "disagreements": 17,
+        "win_tie_loss": {
+          "wins": 203,
+          "losses": 69,
+          "ties": 720
+        }
+      },
+      "natural": {
+        "score_pct": 8.005405569595338,
+        "ci_pct": [
+          0.9601266735624854,
+          18.558038102498784
+        ],
+        "disagreements": 17,
+        "win_tie_loss": {
+          "wins": 15,
+          "losses": 2,
+          "ties": 45
+        }
+      }
+    },
+    "fan_vs_top": {
+      "test": {
+        "score_pct": 0.24056975972644967,
+        "ci_pct": [
+          -3.4937207482394985,
+          4.986688651516904
+        ],
+        "disagreements": 16,
+        "win_tie_loss": {
+          "wins": 107,
+          "losses": 69,
+          "ties": 816
+        }
+      },
+      "natural": {
+        "score_pct": 4.841984979023021,
+        "ci_pct": [
+          -2.2427035342231045,
+          14.775623043345574
+        ],
+        "disagreements": 16,
+        "win_tie_loss": {
+          "wins": 8,
+          "losses": 3,
+          "ties": 51
+        }
+      }
+    },
+    "all_vs_fan": {
+      "test": {
+        "score_pct": 1.3156461292696466,
+        "ci_pct": [
+          -2.5091836561286645,
+          4.433977887968059
+        ],
+        "disagreements": 19,
+        "win_tie_loss": {
+          "wins": 152,
+          "losses": 88,
+          "ties": 752
+        }
+      },
+      "natural": {
+        "score_pct": 2.96523905574882,
+        "ci_pct": [
+          -6.16454313523827,
+          15.062256219730763
+        ],
+        "disagreements": 19,
+        "win_tie_loss": {
+          "wins": 9,
+          "losses": 6,
+          "ties": 47
+        }
+      }
+    }
+  },
+  "apparent_select": {
+    "score_pct": 1.6466318636447244,
+    "ci_pct": [
+      -0.03520823113842517,
+      4.59469826693653
+    ],
+    "disagreements": 6,
+    "win_tie_loss": {
+      "wins": 43,
+      "losses": 29,
+      "ties": 672
+    }
+  },
+  "total_rollouts": 8004
+}

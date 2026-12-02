@@ -1,0 +1,54 @@
+{
+  "host": "SuperX-Workstation",
+  "cpu": "Intel Core i9-14900KF",
+  "date": "2026-12-02",
+  "runtime": "6039cf8b64c6074e75804000c07ac3d4cce795f7",
+  "base": "Qwen/Qwen3.5-2B-Base",
+  "base_revision": "b1485b2fa6dfa1287294f269f5fb618e03d52d7c",
+  "device": "cpu",
+  "thread_settings": {
+    "omp": 8,
+    "mkl": 8,
+    "torch": 8,
+    "torch_interop": 1
+  },
+  "rows": [
+    {
+      "checkpoint": "ckpt-v3-2b",
+      "realpath": "/home/yuzhouwang/strands-decider/run/ckpt-v3-2b",
+      "local_port": 18273,
+      "remote_port": 18263,
+      "affinity": "0,2,4,6,8,10,12,14",
+      "slot_head_sha256": "5ca8d4e963492fb471e3eceaa931078b15ac00ec1949328f265b9629c1829fda",
+      "lora_sha256": "f7d525ccded9b3ae7adc1740cfce72cd9edaa00a629d2f991065afb839c2fd09",
+      "config_sha256": "2415955e0e16a8d55ff67e97bb8e4efa09ea6a21831aaffcf05733ac2b9a2430",
+      "scheduling_restart": {
+        "previous_pid": 1214575,
+        "replacement_pid": 1215336,
+        "cause": "V3 accumulated unfinished simultaneous requests after clients timed out; 3 prespecified game starts failed before restart.",
+        "settings": "One forward at once, OMP_WAIT_POLICY=PASSIVE, KMP_BLOCKTIME=0, OPENBLAS_NUM_THREADS=1; same weights and cores.",
+        "exclusive_client": "fullgames"
+      }
+    },
+    {
+      "checkpoint": "ckpt-cont3-v1-2b",
+      "realpath": "/data/strands-decider-v2/run/cont3-v1",
+      "local_port": 18274,
+      "remote_port": 18264,
+      "affinity": "16-23",
+      "slot_head_sha256": "6a9affa4e619f24a9f1881cc87778c0a2f6cf987690d41babb9c7e007cbacab5",
+      "lora_sha256": "3be0ffdb7aa8277398ad9eadeae6a93be6b72d2ac18e7fd06711183b5bac4cff",
+      "config_sha256": "cc0d4b8ac51c191ebc7f8606fe48de0ed2435a88cd27b897e18c31ff8f2e7a10"
+    },
+    {
+      "checkpoint": "ckpt-v6a-2b",
+      "realpath": "/home/yuzhouwang/strands-decider/run/ckpt-v6a-2b",
+      "local_port": 18275,
+      "remote_port": 18265,
+      "affinity": "24-31",
+      "slot_head_sha256": "e341adc24e1b87c8f657f34b9f3d6e5e106cef2a1f09d1af32572a55e6aaee5f",
+      "lora_sha256": "4e8e36b4c26196e48c7e26bc4a5578ab7e56c41142a90bbebbdd36d47b481b7e",
+      "config_sha256": "02326b41fbe721ff7f5359ed19efa3ae02764aa0ba5c6ba43ac085fad11c1d5a"
+    }
+  ]
+}

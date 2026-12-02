@@ -1,0 +1,68 @@
+# GKBench 本地实验 · 2026-12-02
+
+这十项研究以 rules 67 和提交 `36c111f` 中的 FanBudget 为参照。结果来自本地练习牌序。各行的样本、算力、计分口径和置信区间见对应报告。同一批配对在总报告和专项报告中可能重复出现。已完成的比较支持继续使用原版 FanBudget。
+
+| 研究 | 范围与结果 |
+|---|---|
+| [首次分歧先协调](gkbench-first-conflict-20261202/README.md) | 在第一处分歧先协调两个候选再比较。48 副新牌序上较原版 +1.07%，较提高搜索预算的原版 −1.01%，两个区间均跨零。 |
+| [公共续行策略与条件规划](gkbench-public-continuation-20261202/README.md) | 从同牌序的动作分差学习，再用公共策略走后续。HIF 的 12 个留出题族上，模型加规划较 FanBudget −18.71%。 |
+| [扩大根候选](gkbench-fan-challenge-20261202/RESULTS.md) | 加入 GNRPA 提名。在 HIF 的 24 个题族、192 对完整对局中，184 对双方正分的几何比分为 +2.15%，区间跨零。 |
+| [Anomaly 专项复验](gkbench-anomaly-confirm-20261202/match/RESULTS.md) | 强气与全力各 16 个新题族，256 对牌序，专项扩招较 FanBudget +1.73%，97.5% 区间跨零。该批成绩同时列入扩招总报告。 |
+| [最后四回合验证](gkbench-fan-validated-20261202/RESULTS.md) | 用独立牌序和公开续行筛选候选。两个开发面板分别为 +3.52%、−0.78%，未进入预留的跨集合验证。 |
+| [准备牌后的重规划](gkbench-replan-ablation-20261202/RESULTS.md) | 固定首步和后续玩家，比较重搜时保留 GNRPA 提示与仅用网络两招。80 个预选开局中改选 4 次，自然后缀比分 −1.25%，条件后缀 +0.33%。 |
+| [重洗抽牌罚项](gkbench-information-penalty-20261202/RESULTS.md) | 校准系数在首批 70 对牌序上为 +9.63%。另外 25 个题族、100 对新牌序为 −0.64%，95% 区间 −8.25% 至 +7.74%。 |
+| [固定卡价](gkbench-draw-value-20261202/RESULTS.md) | 同一公开续行交换两张牌、学习终分差。五个集合的 186 对牌序上 +4.06%，95% 区间 −1.44% 至 +10.43%，决策 CPU −0.62%。 |
+| [局面卡价与 UINet 对照](gkbench-context-draw-20261202/RESULTS.md) | 在上述 31 个留出题族更换全部 186 副牌序。局面卡价较原版 −0.87%，固定卡价 +2.25%，两者区间均跨零。分别检测了候选提名、公开续行和推理耗时。 |
+| [工作站 2B 先导对照](gkbench-2b-check-20261202/RESULTS.md) | 按用户要求停止。v3、v6a、cont3 在同一副初与同一副 HIF 上各走到终局，共 6 份正式格式的终分。v6a 在这两副上均为三个 2B 中最高。HIF 衡量跨赛制迁移。 |
+
+## 还原实验记录
+
+较早研究的批量原始记录保存在各自的 `evidence.tar.gz` 中。局面卡价研究使用 `raw-evidence.tar.gz`。包内路径均相对于所属研究。使用包含此索引的本地提交，在仓库根目录运行下面的示例。它会创建全新的临时目录，按原工作区的同级关系放置基线和实验，只还原 Git 内的文件。
+
+```sh
+set -eu
+revision=$(git rev-parse HEAD)
+git cat-file -e "$revision:experiments/README.md"
+work=$(mktemp -d "${TMPDIR:-/tmp}/gkbench-dec02.XXXXXX")
+git archive --format=tar "$revision:experiments" -o "$work/experiments.tar"
+tar -xf "$work/experiments.tar" -C "$work"
+python3 "$work/verify_checkpoint.py"
+python3 "$work/gkbench-2b-check-20261202/check_archive.py"
+mkdir "$work/gkbench-baselines-release"
+git archive --format=tar -o "$work/baselines.tar" "$revision" algorithms runtime tools requirements.txt
+tar -xf "$work/baselines.tar" -C "$work/gkbench-baselines-release"
+python3 - "$work" <<'PY'
+import sys
+import tarfile
+from pathlib import Path
+
+workspace = Path(sys.argv[1])
+bundles = list(workspace.glob("gkbench-*/evidence.tar.gz"))
+bundles.extend(workspace.glob("gkbench-*/raw-evidence.tar.gz"))
+for bundle in sorted(bundles):
+    with tarfile.open(bundle, "r:gz") as archive:
+        archive.extractall(bundle.parent, filter="data")
+print(workspace)
+PY
+```
+
+示例使用 Python 3.12+。从可信的本地提交提取证据即可查阅原始记录。重新运行评测还需要相应脚本引用的 12 月 1 日同级研究目录，以及封存版本的 GKBench SDK、rules 67 引擎、主数据与原生库。神经网络实验还需要各自的冻结权重。历史脚本和哈希用于追溯当时的环境。2B 试验保持停测状态。
+
+## English
+
+These ten local rules-67 studies use the FanBudget release at `36c111f` as their reference. The matched results support retaining it. The expanded-menu summary includes the same 256 pairs as the separate Anomaly confirmation. Each report gives its own denominator, score metric and compute setting.
+
+| Study | Finding |
+|---|---|
+| First-conflict backup | Coordinating both alternatives at the first conflict gained 1.07% on 48 fresh deals and lost 1.01% against a higher-budget reference. Both intervals included zero. |
+| Public continuation | A learned continuation plus conditional planning lost 18.71% to FanBudget on 12 held-out HIF families. |
+| Root menu expansion | GNRPA nominations gained 2.15% on 184 positive-score pairs out of 192 paired HIF games. The interval included zero. |
+| Anomaly confirmation | Expansion gained 1.73% on 256 fresh deals from 32 HIF families. The 97.5% interval included zero. |
+| Four-turn validation | Screening late-game alternatives on independent decks gained 3.52% on one development panel and lost 0.78% on the next. The reserved confirmation panel remained unused. |
+| Replanning after setup | With the setup and final continuation fixed, retaining a hint changed four choices in 80 prespecified openings. The contrast was −1.25% on natural suffixes and +0.33% on independently sampled suffixes. |
+| Recycle penalty | The calibrated penalty gained 9.63% on the initial 70 paired deals and lost 0.64% on 100 deals from a separate set of 25 families. |
+| Static draw value | Learning from paired card swaps gained 4.06% on 186 paired deals, with a 95% interval of −1.44% to +10.43% and 0.62% lower decision CPU. |
+| Contextual draw value | All 186 deals were renewed within the same 31 families. Contextual pricing scored −0.87% against stock FanBudget and static pricing +2.25%. Both intervals included zero. The study also isolates UINet's proposal, continuation and latency roles. |
+| Workstation 2B pilot | The user stopped the pilot after all three Qwen checkpoints finished one Hajime and one HIF deal each. V6a led the three on those two deals. HIF tested transfer to another format. |
+
+The restoration example above exports a trusted commit into a fresh temporary directory, places the baseline beside the study directories, and expands each evidence archive inside its own study using Python 3.12+. Reading results needs no inference. Re-running a study requires the sibling December 1 experiments it imports, the pinned GKBench SDK, rules-67 engine, master data and native library, plus the appropriate model weights where used. No benchmark is launched by the example.

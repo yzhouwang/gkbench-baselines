@@ -1,0 +1,29 @@
+{
+  "panel": "d4a738f454922eeaf102df106472e306035e2e8a5396b3772eb169bf72f16fed",
+  "label_manifest": "81f89483ed533d48e3363a9e9d5aa5d16284c3d788659051524bb7dd640fbec0",
+  "draw_model": "6323a4c1d4fd3daa4c922572b719baad5a566e21be26767d42a45a89a74540bb",
+  "training_or_development_families": 35,
+  "old_formal_families": 60,
+  "families": 31,
+  "unique_deals": 186,
+  "family_overlap": 0,
+  "seed_overlap": 0,
+  "known_old_drift_families": [
+    "AS-DDCRRSTM",
+    "AS-ZAC8DF5R"
+  ],
+  "older_targeted_families": 16,
+  "common_frozen_files_and_runtime_hashes": 17,
+  "arms": {
+    "fan": {
+      "verified": 186,
+      "moves": 5203,
+      "freeze": "d3ea1500f80d893503fdb138d6a10481d3cfb201c0e73797673316d8e863f3c7"
+    },
+    "draw": {
+      "verified": 186,
+      "moves": 5212,
+      "freeze": "66b78d5065727a0534e1ab9aa256a41436be3a166cddfc0c07f2660dacf74056"
+    }
+  }
+}

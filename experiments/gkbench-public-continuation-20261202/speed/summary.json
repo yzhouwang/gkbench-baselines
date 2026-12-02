@@ -1,0 +1,39 @@
+{
+  "by_mode": {
+    "scalar": {
+      "policy_evaluations": 1922,
+      "rollout_steps": 2754,
+      "terminal_rollouts": 144,
+      "option_opportunities": 170,
+      "post_draw_opportunities": 102,
+      "option_hits": 150,
+      "post_draw_hits": 82,
+      "unseen_hand_hits": 58,
+      "wall": 40.381054503144696,
+      "cpu": 40.26115099999999,
+      "valuations": 144,
+      "policy_cache_hits": 470,
+      "option_fallbacks": 20
+    },
+    "shared": {
+      "policy_evaluations": 1922,
+      "option_opportunities": 170,
+      "post_draw_opportunities": 102,
+      "option_hits": 150,
+      "post_draw_hits": 82,
+      "unseen_hand_hits": 58,
+      "wall": 39.78378133603837,
+      "cpu": 39.67682099999998,
+      "valuations": 144,
+      "reused_tails": 22,
+      "avoided_steps": 314,
+      "policy_cache_hits": 172,
+      "option_fallbacks": 20
+    }
+  },
+  "unique_scores": 72,
+  "eligibility": "CPU validation after candidate generation, old public policy, two worlds per screen, two counterbalanced passes; all timings exclude candidate generation.",
+  "wall_speedup": 1.0150129813468807,
+  "cpu_speedup": 1.0147272383541013,
+  "median_screen_speedup": 1.0173761069965677
+}

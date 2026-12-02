@@ -1,0 +1,167 @@
+{
+  "stock_kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "rules": 67,
+  "verified": [
+    {
+      "arm": "fan",
+      "qid": "AS-B2HC6WS6",
+      "slot": 0,
+      "score": 900,
+      "moves": 8,
+      "receipt_sha": "e592a6e07eda5040ef031807907af3886a0e399e975dbec7223279ac9d0b9bc6"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-B2HC6WS6",
+      "slot": 1,
+      "score": 900,
+      "moves": 13,
+      "receipt_sha": "6401f02d7c233b2fbda577771e435325c786729ae9ba92e3fcda2fb967c2070f"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-KAS533NW",
+      "slot": 0,
+      "score": 461,
+      "moves": 19,
+      "receipt_sha": "6b92789f692d859ba9e5810effc4361670a45328fd00bd8c8ec4c3f1c3eaff6f"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-KAS533NW",
+      "slot": 1,
+      "score": 332,
+      "moves": 15,
+      "receipt_sha": "0b406ed8d78eafadf0375d7f747349eaff57f2e372e54607c7b8c8f3501760a5"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-5WJSKJMY",
+      "slot": 0,
+      "score": 177557,
+      "moves": 26,
+      "receipt_sha": "bc1aa5c888b427ea90d5be4e2da074db4132e48dade02b34ba72f89278d8f4a4"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-5WJSKJMY",
+      "slot": 1,
+      "score": 138079,
+      "moves": 26,
+      "receipt_sha": "c7350057c48a1664f2413bbde00e40e93551080e5f159e28700ea291a571ee33"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-QYAGV8TN",
+      "slot": 0,
+      "score": 34481,
+      "moves": 20,
+      "receipt_sha": "bd5d08b2d4394d4a3ffebcd9069e86be53768029720f7d4686346cc17754e880"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-QYAGV8TN",
+      "slot": 1,
+      "score": 42618,
+      "moves": 20,
+      "receipt_sha": "6a27eb9a1c01d1c71f542a7b606380944fce891bb4faf6ed6af46bab3180a2a5"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-YYN3JVNP",
+      "slot": 0,
+      "score": 991286,
+      "moves": 24,
+      "receipt_sha": "3e55a674516a760070e2c23f4d26fb55a172cc1e4fedf7aafbd6ac02ba801b9b"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-YYN3JVNP",
+      "slot": 1,
+      "score": 996542,
+      "moves": 24,
+      "receipt_sha": "a39878a81bd8b75ced06053c8479f3572734950e6bcb50ec9d7e2bda878ae421"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-298N2RCH",
+      "slot": 0,
+      "score": 341829,
+      "moves": 41,
+      "receipt_sha": "69b9ecab0a6e90bb5b60154df098373d1159a5d35e8e3f9371b5c9c1ae74c9fd"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-298N2RCH",
+      "slot": 1,
+      "score": 224297,
+      "moves": 38,
+      "receipt_sha": "ca34f4ddd2b47ef6af979b7c2aadeb06a55c0343565973f081a3d73436cf9a45"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-AZD2NJ7Q",
+      "slot": 0,
+      "score": 2977657,
+      "moves": 49,
+      "receipt_sha": "ce529214ecb2e27e499038e03ea4e60621221a235d0abae4dda7e8c6a7cb0ded"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-AZD2NJ7Q",
+      "slot": 1,
+      "score": 1812462,
+      "moves": 46,
+      "receipt_sha": "15ea812c2c8eaef85f68c135e75944eb1057c341c78175a1228ea479ff7b8f4c"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-39K74JRQ",
+      "slot": 0,
+      "score": 489123,
+      "moves": 31,
+      "receipt_sha": "66899d3a7b1011bd11a151e0bd3c5e2cae798725fd77db3a8a298ad137cf8c5e"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-39K74JRQ",
+      "slot": 1,
+      "score": 199912,
+      "moves": 30,
+      "receipt_sha": "e002a62e73a72b02156934e3b1619fe9f025ad6e30c6aac4d39546a73fbdbfa1"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-9M2GX6C8",
+      "slot": 0,
+      "score": 291225,
+      "moves": 31,
+      "receipt_sha": "adaa80aa3b8d550886a6662ad135745bbf1d50496f0a72707c14ce61374d758a"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-9M2GX6C8",
+      "slot": 1,
+      "score": 254964,
+      "moves": 32,
+      "receipt_sha": "aa99ca19a8f1e3ba17555e76f48ef7e13bedd0bec823d2153c7eee820605e187"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-KAC8X9P7",
+      "slot": 0,
+      "score": 2127272,
+      "moves": 38,
+      "receipt_sha": "145a56d3453e64089d01259f4c1a9a5955e495a9c56f00a22a7c7ce8f833770e"
+    },
+    {
+      "arm": "fan",
+      "qid": "AS-KAC8X9P7",
+      "slot": 1,
+      "score": 2744801,
+      "moves": 39,
+      "receipt_sha": "d324b9214c6ddee000118b8a7006e7346540b463e612c08932c4f82972232493"
+    }
+  ],
+  "failed": []
+}

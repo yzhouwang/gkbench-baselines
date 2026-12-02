@@ -1,0 +1,522 @@
+{
+  "summary": {
+    "positions": 24,
+    "families": 12,
+    "validation_worlds_per_state": 8,
+    "old_value_mae": 0.16141638212881002,
+    "fitted_value_mae": 0.4565808003363059,
+    "fitted_adv_mae": 0.1098837031938696,
+    "zero_adv_mae": 0.1792722543041383,
+    "adv_pair_order": 0.7664230599647267,
+    "prior_pair_order": 0.7989880952380952,
+    "changed": 0,
+    "root_only_log_effect": -3.7007434154171886e-16,
+    "weights": "d327d117d6b46b471d1c5347f6507f3132a50a3d92a7de8319cf2f7f1cc99829"
+  },
+  "rows": [
+    {
+      "key": "AS-EHY27TNR.0.5",
+      "family": "AS-BJQBSA96",
+      "predicted_new_value": 12.437708311180302,
+      "original_value": 12.939626604318619,
+      "target": 12.811489131827594,
+      "old": [
+        "play",
+        4
+      ],
+      "new": [
+        "play",
+        4
+      ],
+      "n": 8,
+      "adv_mae": 0.15476612414586782,
+      "zero_adv_mae": 0.2405903485397966,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.68,
+      "prior_pair_order": 0.64
+    },
+    {
+      "key": "AS-EHY27TNR.1.36",
+      "family": "AS-BJQBSA96",
+      "predicted_new_value": 12.504909153546878,
+      "original_value": 13.180700704455376,
+      "target": 13.18605833379328,
+      "old": [
+        "play",
+        3
+      ],
+      "new": [
+        "play",
+        3
+      ],
+      "n": 5,
+      "adv_mae": 0.03442788588405328,
+      "zero_adv_mae": 0.14970765974290012,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 1.0,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-EMJ6TDQ3.0.4",
+      "family": "AS-EMJ6TDQ3",
+      "predicted_new_value": 12.055351698904076,
+      "original_value": 12.465024769306183,
+      "target": 12.674440566963803,
+      "old": [
+        "drink",
+        0
+      ],
+      "new": [
+        "drink",
+        0
+      ],
+      "n": 6,
+      "adv_mae": 0.1840211929952388,
+      "zero_adv_mae": 0.2754314514818795,
+      "standalone_delta": 1.7763568394002505e-15,
+      "adv_pair_order": 0.8666666666666667,
+      "prior_pair_order": 0.9333333333333333
+    },
+    {
+      "key": "AS-EMJ6TDQ3.1.32",
+      "family": "AS-EMJ6TDQ3",
+      "predicted_new_value": 11.958908377351452,
+      "original_value": 12.602509170770645,
+      "target": 12.681795648881465,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 3,
+      "adv_mae": 0.104958265197869,
+      "zero_adv_mae": 0.18881311296122494,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.6666666666666666,
+      "prior_pair_order": 0.6666666666666666
+    },
+    {
+      "key": "AS-7GKYBAW3.0.7",
+      "family": "AS-7GKYBAW3",
+      "predicted_new_value": 12.400405253667431,
+      "original_value": 13.254966109991074,
+      "target": 12.952737977751623,
+      "old": [
+        "play",
+        3
+      ],
+      "new": [
+        "play",
+        3
+      ],
+      "n": 8,
+      "adv_mae": 0.2072894146447899,
+      "zero_adv_mae": 0.2615533519929813,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.6428571428571429,
+      "prior_pair_order": 0.6785714285714286
+    },
+    {
+      "key": "AS-7GKYBAW3.1.17",
+      "family": "AS-7GKYBAW3",
+      "predicted_new_value": 12.688103029323926,
+      "original_value": 13.493179321289062,
+      "target": 13.260291177485112,
+      "old": [
+        "play",
+        4
+      ],
+      "new": [
+        "play",
+        4
+      ],
+      "n": 5,
+      "adv_mae": 0.04664835370923657,
+      "zero_adv_mae": 0.16183601276696713,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.8,
+      "prior_pair_order": 0.8
+    },
+    {
+      "key": "AS-GBQHME2Q.0.13",
+      "family": "AS-3G6FFZZT",
+      "predicted_new_value": 12.892918166118054,
+      "original_value": 13.673871994018555,
+      "target": 13.547999513977302,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 5,
+      "adv_mae": 0.07239642972932235,
+      "zero_adv_mae": 0.06740228635336365,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.6,
+      "prior_pair_order": 0.6
+    },
+    {
+      "key": "AS-GBQHME2Q.1.30",
+      "family": "AS-3G6FFZZT",
+      "predicted_new_value": 13.107450220509062,
+      "original_value": 13.702944874763489,
+      "target": 13.69781760004468,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 4,
+      "adv_mae": 0.12083631884210244,
+      "zero_adv_mae": 0.12566750327082174,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 1.0,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-KETSQ8T3.0.10",
+      "family": "AS-KETSQ8T3",
+      "predicted_new_value": 12.914528315695248,
+      "original_value": 12.661502122879028,
+      "target": 12.273937735896876,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 5,
+      "adv_mae": 0.1206575003959735,
+      "zero_adv_mae": 0.2297739683344795,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.4,
+      "prior_pair_order": 0.4
+    },
+    {
+      "key": "AS-KETSQ8T3.1.17",
+      "family": "AS-KETSQ8T3",
+      "predicted_new_value": 13.07206906607724,
+      "original_value": 12.950900338590145,
+      "target": 12.478352548410232,
+      "old": [
+        "play",
+        0
+      ],
+      "new": [
+        "play",
+        0
+      ],
+      "n": 5,
+      "adv_mae": 0.11796380280449685,
+      "zero_adv_mae": 0.06746813152295283,
+      "standalone_delta": 1.7763568394002505e-15,
+      "adv_pair_order": 0.7,
+      "prior_pair_order": 0.7
+    },
+    {
+      "key": "AS-MH9GC58S.0.13",
+      "family": "AS-M48JJPBF",
+      "predicted_new_value": 13.207224556275644,
+      "original_value": 12.812994927167892,
+      "target": 12.918464137405056,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 6,
+      "adv_mae": 0.06278538679232896,
+      "zero_adv_mae": 0.2541797530205912,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 1.0,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-MH9GC58S.1.17",
+      "family": "AS-M48JJPBF",
+      "predicted_new_value": 13.141044393232075,
+      "original_value": 12.880505099892616,
+      "target": 13.138237189283373,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 5,
+      "adv_mae": 0.09393195897770444,
+      "zero_adv_mae": 0.25158409747242105,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.9,
+      "prior_pair_order": 0.9
+    },
+    {
+      "key": "AS-7SHFNPVN.0.1",
+      "family": "AS-7SHFNPVN",
+      "predicted_new_value": 9.806496113868507,
+      "original_value": 9.666004657745361,
+      "target": 9.258161922914674,
+      "old": [
+        "play",
+        0
+      ],
+      "new": [
+        "play",
+        0
+      ],
+      "n": 3,
+      "adv_mae": 0.2568512503619957,
+      "zero_adv_mae": 0.48310018325402293,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.6666666666666666,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-7SHFNPVN.1.15",
+      "family": "AS-7SHFNPVN",
+      "predicted_new_value": 9.525048993020876,
+      "original_value": 9.553101539611816,
+      "target": 9.40442579569038,
+      "old": [
+        "play",
+        0
+      ],
+      "new": [
+        "play",
+        0
+      ],
+      "n": 3,
+      "adv_mae": 0.14867939500572222,
+      "zero_adv_mae": 0.0543652602073772,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.3333333333333333,
+      "prior_pair_order": 0.6666666666666666
+    },
+    {
+      "key": "AS-4G377XCN.0.4",
+      "family": "AS-4G377XCN",
+      "predicted_new_value": 9.398913655040436,
+      "original_value": 9.146777629852295,
+      "target": 9.091159681260418,
+      "old": [
+        "play",
+        2
+      ],
+      "new": [
+        "play",
+        2
+      ],
+      "n": 5,
+      "adv_mae": 0.09658188436658229,
+      "zero_adv_mae": 0.28202945045767036,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.9,
+      "prior_pair_order": 0.9
+    },
+    {
+      "key": "AS-4G377XCN.1.11",
+      "family": "AS-4G377XCN",
+      "predicted_new_value": 9.668424731563915,
+      "original_value": 9.223181247711182,
+      "target": 9.280803868479301,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 5,
+      "adv_mae": 0.03983709564378013,
+      "zero_adv_mae": 0.08174088233367716,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.8,
+      "prior_pair_order": 0.8
+    },
+    {
+      "key": "AS-TSYPQ8GG.0.0",
+      "family": "AS-TSYPQ8GG",
+      "predicted_new_value": 10.243535780882322,
+      "original_value": 9.38180923461914,
+      "target": 8.942488433978296,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 4,
+      "adv_mae": 0.04011303847013619,
+      "zero_adv_mae": 0.20242232445689545,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 1.0,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-TSYPQ8GG.1.13",
+      "family": "AS-TSYPQ8GG",
+      "predicted_new_value": 9.686232273361824,
+      "original_value": 9.105286121368408,
+      "target": 9.103089181229207,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 3,
+      "adv_mae": 0.22355787645126157,
+      "zero_adv_mae": 0.12698501033927734,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 1.0,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-QQ75KAGJ.0.0",
+      "family": "AS-DWC69G88",
+      "predicted_new_value": 13.0831729358033,
+      "original_value": 12.935831099748611,
+      "target": 12.815844956561868,
+      "old": [
+        "play",
+        2
+      ],
+      "new": [
+        "play",
+        2
+      ],
+      "n": 8,
+      "adv_mae": 0.04147103027786127,
+      "zero_adv_mae": 0.051526759430801254,
+      "standalone_delta": 1.7763568394002505e-15,
+      "adv_pair_order": 0.375,
+      "prior_pair_order": 0.3333333333333333
+    },
+    {
+      "key": "AS-QQ75KAGJ.1.28",
+      "family": "AS-DWC69G88",
+      "predicted_new_value": 13.030991859657437,
+      "original_value": 13.169355511665344,
+      "target": 13.299591555179742,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 8,
+      "adv_mae": 0.11418247756521605,
+      "zero_adv_mae": 0.3386817715528793,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.9629629629629629,
+      "prior_pair_order": 1.0
+    },
+    {
+      "key": "AS-QE8JDT5F.0.14",
+      "family": "AS-PRET3SPC",
+      "predicted_new_value": 14.471519055821496,
+      "original_value": 14.107603192329407,
+      "target": 14.149763483477535,
+      "old": [
+        "play",
+        1
+      ],
+      "new": [
+        "play",
+        1
+      ],
+      "n": 5,
+      "adv_mae": 0.06326556886096642,
+      "zero_adv_mae": 0.09098782270879502,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.6,
+      "prior_pair_order": 0.8
+    },
+    {
+      "key": "AS-QE8JDT5F.1.36",
+      "family": "AS-PRET3SPC",
+      "predicted_new_value": 13.846183337823188,
+      "original_value": 13.980647802352905,
+      "target": 13.975056536459615,
+      "old": [
+        "play",
+        2
+      ],
+      "new": [
+        "play",
+        2
+      ],
+      "n": 3,
+      "adv_mae": 0.07006978828003257,
+      "zero_adv_mae": 0.05642524903289026,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.6666666666666666,
+      "prior_pair_order": 0.6666666666666666
+    },
+    {
+      "key": "AS-4M43YAMC.0.11",
+      "family": "AS-4M43YAMC",
+      "predicted_new_value": 13.70552993143496,
+      "original_value": 13.803269624710083,
+      "target": 13.656070965376387,
+      "old": [
+        "play",
+        0
+      ],
+      "new": [
+        "play",
+        0
+      ],
+      "n": 6,
+      "adv_mae": 0.10174884666046506,
+      "zero_adv_mae": 0.13395590225997864,
+      "standalone_delta": -1.7763568394002505e-15,
+      "adv_pair_order": 0.9285714285714286,
+      "prior_pair_order": 0.7857142857142857
+    },
+    {
+      "key": "AS-4M43YAMC.1.39",
+      "family": "AS-4M43YAMC",
+      "predicted_new_value": 13.028644372449005,
+      "original_value": 13.403377950191498,
+      "target": 13.409295044123695,
+      "old": [
+        "play",
+        3
+      ],
+      "new": [
+        "play",
+        3
+      ],
+      "n": 7,
+      "adv_mae": 0.12016799058986694,
+      "zero_adv_mae": 0.12630580980467462,
+      "standalone_delta": 0.0,
+      "adv_pair_order": 0.9047619047619048,
+      "prior_pair_order": 0.9047619047619048
+    }
+  ]
+}

@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "AS-JFRNX2SA",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 10,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 1.8863450000062585,
+    "cpu": 1.880201,
+    "matrix": [
+      [
+        139130,
+        212451
+      ],
+      [
+        192027,
+        202152
+      ],
+      [
+        166461,
+        198046
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 72,
+      "rollout_steps": 86,
+      "terminal_rollouts": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 6
+    }
+  },
+  {
+    "id": "AS-JFRNX2SA",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 10,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 1.8767090830369852,
+    "cpu": 1.872897,
+    "matrix": [
+      [
+        139130,
+        212451
+      ],
+      [
+        192027,
+        202152
+      ],
+      [
+        166461,
+        198046
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 72,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 6
+    }
+  },
+  {
+    "id": "AS-JFRNX2SA",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 10,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 1.9134531249874271,
+    "cpu": 1.9006280000000002,
+    "matrix": [
+      [
+        139130,
+        212451
+      ],
+      [
+        192027,
+        202152
+      ],
+      [
+        166461,
+        198046
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 72,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 6
+    }
+  },
+  {
+    "id": "AS-JFRNX2SA",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 10,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 1.9087223340175115,
+    "cpu": 1.912030999999999,
+    "matrix": [
+      [
+        139130,
+        212451
+      ],
+      [
+        192027,
+        202152
+      ],
+      [
+        166461,
+        198046
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 72,
+      "rollout_steps": 86,
+      "terminal_rollouts": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 6
+    }
+  },
+  {
+    "id": "AS-ADDTACFE",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 35,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 0.022133000020403415,
+    "cpu": 0.022035000000000693,
+    "matrix": [
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4281308,
+        4281308
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 1,
+      "option_opportunities": 2,
+      "post_draw_opportunities": 0,
+      "option_hits": 2,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 0,
+      "policy_cache_hits": 1
+    }
+  },
+  {
+    "id": "AS-ADDTACFE",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 35,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 0.021777749992907047,
+    "cpu": 0.021682999999999453,
+    "matrix": [
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4281308,
+        4281308
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 1,
+      "rollout_steps": 10,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 1,
+      "option_opportunities": 2,
+      "post_draw_opportunities": 0,
+      "option_hits": 2,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-ADDTACFE",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 35,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 0.022491667012218386,
+    "cpu": 0.02242000000000033,
+    "matrix": [
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4281308,
+        4281308
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 1,
+      "rollout_steps": 10,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 1,
+      "option_opportunities": 2,
+      "post_draw_opportunities": 0,
+      "option_hits": 2,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-ADDTACFE",
+    "specialty": "CARD_PLAY_AGGRESSIVE",
+    "index": 35,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 0.02100695902481675,
+    "cpu": 0.020962000000000813,
+    "matrix": [
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4284462,
+        4284462
+      ],
+      [
+        4281308,
+        4281308
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 1,
+      "option_opportunities": 2,
+      "post_draw_opportunities": 0,
+      "option_hits": 2,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 0,
+      "policy_cache_hits": 1
+    }
+  },
+  {
+    "id": "AS-BZW6C5KQ",
+    "specialty": "CONCENTRATION",
+    "index": 12,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 4.0150966250221245,
+    "cpu": 4.004318,
+    "matrix": [
+      [
+        381720,
+        421104
+      ],
+      [
+        286952,
+        403505
+      ],
+      [
+        331382,
+        380645
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 186,
+      "rollout_steps": 207,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 8,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-BZW6C5KQ",
+    "specialty": "CONCENTRATION",
+    "index": 12,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 3.8550129589857534,
+    "cpu": 3.843992,
+    "matrix": [
+      [
+        381720,
+        421104
+      ],
+      [
+        286952,
+        403505
+      ],
+      [
+        331382,
+        380645
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 186,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 8,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 0,
+      "policy_cache_hits": 6
+    }
+  },
+  {
+    "id": "AS-BZW6C5KQ",
+    "specialty": "CONCENTRATION",
+    "index": 12,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 3.8397629579994828,
+    "cpu": 3.8287309999999977,
+    "matrix": [
+      [
+        381720,
+        421104
+      ],
+      [
+        286952,
+        403505
+      ],
+      [
+        331382,
+        380645
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 186,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 8,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 0,
+      "policy_cache_hits": 6
+    }
+  },
+  {
+    "id": "AS-BZW6C5KQ",
+    "specialty": "CONCENTRATION",
+    "index": 12,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 3.8466689999913797,
+    "cpu": 3.8343580000000017,
+    "matrix": [
+      [
+        381720,
+        421104
+      ],
+      [
+        286952,
+        403505
+      ],
+      [
+        331382,
+        380645
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 186,
+      "rollout_steps": 207,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 8,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-7TCTMKPT",
+    "specialty": "CONCENTRATION",
+    "index": 8,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 0.4810324589489028,
+    "cpu": 0.47971199999999925,
+    "matrix": [
+      [
+        7570,
+        7118
+      ],
+      [
+        7131,
+        9483
+      ],
+      [
+        7610,
+        7158
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 34,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 8,
+      "option_hits": 8,
+      "post_draw_hits": 8,
+      "unseen_hand_hits": 2,
+      "policy_cache_hits": 2
+    }
+  },
+  {
+    "id": "AS-7TCTMKPT",
+    "specialty": "CONCENTRATION",
+    "index": 8,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 0.4775899170199409,
+    "cpu": 0.47608800000000073,
+    "matrix": [
+      [
+        7570,
+        7118
+      ],
+      [
+        7131,
+        9483
+      ],
+      [
+        7610,
+        7158
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 34,
+      "rollout_steps": 58,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 2,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 8,
+      "option_hits": 8,
+      "post_draw_hits": 8,
+      "unseen_hand_hits": 2
+    }
+  },
+  {
+    "id": "AS-7TCTMKPT",
+    "specialty": "CONCENTRATION",
+    "index": 8,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 0.4746966669918038,
+    "cpu": 0.4734659999999984,
+    "matrix": [
+      [
+        7570,
+        7118
+      ],
+      [
+        7131,
+        9483
+      ],
+      [
+        7610,
+        7158
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 34,
+      "rollout_steps": 58,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 2,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 8,
+      "option_hits": 8,
+      "post_draw_hits": 8,
+      "unseen_hand_hits": 2
+    }
+  },
+  {
+    "id": "AS-7TCTMKPT",
+    "specialty": "CONCENTRATION",
+    "index": 8,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 0.47201825003139675,
+    "cpu": 0.47094099999999983,
+    "matrix": [
+      [
+        7570,
+        7118
+      ],
+      [
+        7131,
+        9483
+      ],
+      [
+        7610,
+        7158
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 34,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 8,
+      "option_hits": 8,
+      "post_draw_hits": 8,
+      "unseen_hand_hits": 2,
+      "policy_cache_hits": 2
+    }
+  },
+  {
+    "id": "AS-4C22RWE6",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 3.181619208015036,
+    "cpu": 3.1528519999999993,
+    "matrix": [
+      [
+        328910,
+        469900
+      ],
+      [
+        328910,
+        469900
+      ],
+      [
+        476627,
+        467820
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 139,
+      "rollout_steps": 229,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 67,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 7,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 0,
+      "option_fallbacks": 1
+    }
+  },
+  {
+    "id": "AS-4C22RWE6",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 3.0308012499590404,
+    "cpu": 3.0226499999999987,
+    "matrix": [
+      [
+        328910,
+        469900
+      ],
+      [
+        328910,
+        469900
+      ],
+      [
+        476627,
+        467820
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 139,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 7,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 68,
+      "option_fallbacks": 1,
+      "policy_cache_hits": 2
+    }
+  },
+  {
+    "id": "AS-4C22RWE6",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 3.0343402920407243,
+    "cpu": 3.0266030000000015,
+    "matrix": [
+      [
+        328910,
+        469900
+      ],
+      [
+        328910,
+        469900
+      ],
+      [
+        476627,
+        467820
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 139,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 7,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 68,
+      "option_fallbacks": 1,
+      "policy_cache_hits": 2
+    }
+  },
+  {
+    "id": "AS-4C22RWE6",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 3.0778798339888453,
+    "cpu": 3.0699789999999965,
+    "matrix": [
+      [
+        328910,
+        469900
+      ],
+      [
+        328910,
+        469900
+      ],
+      [
+        476627,
+        467820
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 139,
+      "rollout_steps": 229,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 67,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 2,
+      "option_hits": 7,
+      "post_draw_hits": 1,
+      "unseen_hand_hits": 0,
+      "option_fallbacks": 1
+    }
+  },
+  {
+    "id": "AS-PTREZQAQ",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 0.3806175420177169,
+    "cpu": 0.3781719999999993,
+    "matrix": [
+      [
+        17976,
+        17650
+      ],
+      [
+        18967,
+        17650
+      ],
+      [
+        13622,
+        15887
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 25,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 7,
+      "option_hits": 6,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 4,
+      "option_fallbacks": 1,
+      "policy_cache_hits": 1,
+      "reused_tails": 1,
+      "avoided_steps": 4
+    }
+  },
+  {
+    "id": "AS-PTREZQAQ",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 0.37460649997228757,
+    "cpu": 0.3736119999999943,
+    "matrix": [
+      [
+        17976,
+        17650
+      ],
+      [
+        18967,
+        17650
+      ],
+      [
+        13622,
+        15887
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 25,
+      "rollout_steps": 42,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 5,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 7,
+      "option_hits": 6,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 4,
+      "option_fallbacks": 1
+    }
+  },
+  {
+    "id": "AS-PTREZQAQ",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 0.3711190840112977,
+    "cpu": 0.369962000000001,
+    "matrix": [
+      [
+        17976,
+        17650
+      ],
+      [
+        18967,
+        17650
+      ],
+      [
+        13622,
+        15887
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 25,
+      "rollout_steps": 42,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 5,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 7,
+      "option_hits": 6,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 4,
+      "option_fallbacks": 1
+    }
+  },
+  {
+    "id": "AS-PTREZQAQ",
+    "specialty": "FULL_POWER",
+    "index": 13,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 0.36929425003472716,
+    "cpu": 0.3682409999999976,
+    "matrix": [
+      [
+        17976,
+        17650
+      ],
+      [
+        18967,
+        17650
+      ],
+      [
+        13622,
+        15887
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 25,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 7,
+      "option_hits": 6,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 4,
+      "option_fallbacks": 1,
+      "policy_cache_hits": 1,
+      "reused_tails": 1,
+      "avoided_steps": 4
+    }
+  },
+  {
+    "id": "AS-43ZNEAEE",
+    "specialty": "LESSON_BUFF",
+    "index": 10,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 3.621029665984679,
+    "cpu": 3.610730999999994,
+    "matrix": [
+      [
+        546651,
+        598606
+      ],
+      [
+        780562,
+        598606
+      ],
+      [
+        281766,
+        759126
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 171,
+      "rollout_steps": 219,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 34,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 4,
+      "option_hits": 5,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 3,
+      "option_fallbacks": 2
+    }
+  },
+  {
+    "id": "AS-43ZNEAEE",
+    "specialty": "LESSON_BUFF",
+    "index": 10,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 3.609467667003628,
+    "cpu": 3.5963529999999935,
+    "matrix": [
+      [
+        546651,
+        598606
+      ],
+      [
+        780562,
+        598606
+      ],
+      [
+        281766,
+        759126
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 171,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 4,
+      "option_hits": 5,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 3,
+      "policy_cache_hits": 2,
+      "option_fallbacks": 2,
+      "reused_tails": 1,
+      "avoided_steps": 33
+    }
+  },
+  {
+    "id": "AS-43ZNEAEE",
+    "specialty": "LESSON_BUFF",
+    "index": 10,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 3.487926166970283,
+    "cpu": 3.481468999999997,
+    "matrix": [
+      [
+        546651,
+        598606
+      ],
+      [
+        780562,
+        598606
+      ],
+      [
+        281766,
+        759126
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 171,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 4,
+      "option_hits": 5,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 3,
+      "policy_cache_hits": 2,
+      "option_fallbacks": 2,
+      "reused_tails": 1,
+      "avoided_steps": 33
+    }
+  },
+  {
+    "id": "AS-43ZNEAEE",
+    "specialty": "LESSON_BUFF",
+    "index": 10,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 3.5803789170458913,
+    "cpu": 3.570937999999998,
+    "matrix": [
+      [
+        546651,
+        598606
+      ],
+      [
+        780562,
+        598606
+      ],
+      [
+        281766,
+        759126
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 171,
+      "rollout_steps": 219,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 34,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 4,
+      "option_hits": 5,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 3,
+      "option_fallbacks": 2
+    }
+  },
+  {
+    "id": "AS-N6ZVR6HK",
+    "specialty": "LESSON_BUFF",
+    "index": 21,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 0.38252679200377315,
+    "cpu": 0.38240499999999855,
+    "matrix": [
+      [
+        91396,
+        91396
+      ],
+      [
+        91396,
+        91396
+      ],
+      [
+        91003,
+        91003
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 28,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 0,
+      "option_hits": 8,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 22,
+      "policy_cache_hits": 12
+    }
+  },
+  {
+    "id": "AS-N6ZVR6HK",
+    "specialty": "LESSON_BUFF",
+    "index": 21,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 0.4133727499865927,
+    "cpu": 0.41259600000000063,
+    "matrix": [
+      [
+        91396,
+        91396
+      ],
+      [
+        91396,
+        91396
+      ],
+      [
+        91003,
+        91003
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 28,
+      "rollout_steps": 84,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 30,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 0,
+      "option_hits": 8,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-N6ZVR6HK",
+    "specialty": "LESSON_BUFF",
+    "index": 21,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 0.40494700003182516,
+    "cpu": 0.40451700000000557,
+    "matrix": [
+      [
+        91396,
+        91396
+      ],
+      [
+        91396,
+        91396
+      ],
+      [
+        91003,
+        91003
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 28,
+      "rollout_steps": 84,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 30,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 0,
+      "option_hits": 8,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0
+    }
+  },
+  {
+    "id": "AS-N6ZVR6HK",
+    "specialty": "LESSON_BUFF",
+    "index": 21,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 0.3953671249910258,
+    "cpu": 0.3950239999999994,
+    "matrix": [
+      [
+        91396,
+        91396
+      ],
+      [
+        91396,
+        91396
+      ],
+      [
+        91003,
+        91003
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 28,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 0,
+      "option_hits": 8,
+      "post_draw_hits": 0,
+      "unseen_hand_hits": 0,
+      "reused_tails": 2,
+      "avoided_steps": 22,
+      "policy_cache_hits": 12
+    }
+  },
+  {
+    "id": "AS-2REWJHRC",
+    "specialty": "PARAMETER_BUFF",
+    "index": 7,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 1.5041561670368537,
+    "cpu": 1.5017390000000006,
+    "matrix": [
+      [
+        116594,
+        146239
+      ],
+      [
+        130607,
+        146239
+      ],
+      [
+        156934,
+        132637
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 91,
+      "rollout_steps": 122,
+      "terminal_rollouts": 6,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 6,
+      "option_hits": 5,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 5,
+      "option_fallbacks": 2,
+      "policy_cache_hits": 20
+    }
+  },
+  {
+    "id": "AS-2REWJHRC",
+    "specialty": "PARAMETER_BUFF",
+    "index": 7,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 1.4511254170211032,
+    "cpu": 1.4503150000000034,
+    "matrix": [
+      [
+        116594,
+        146239
+      ],
+      [
+        130607,
+        146239
+      ],
+      [
+        156934,
+        132637
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 91,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 6,
+      "option_hits": 5,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 5,
+      "option_fallbacks": 2,
+      "policy_cache_hits": 2,
+      "reused_tails": 1,
+      "avoided_steps": 18
+    }
+  },
+  {
+    "id": "AS-2REWJHRC",
+    "specialty": "PARAMETER_BUFF",
+    "index": 7,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 1.4723605000181124,
+    "cpu": 1.4708090000000027,
+    "matrix": [
+      [
+        116594,
+        146239
+      ],
+      [
+        130607,
+        146239
+      ],
+      [
+        156934,
+        132637
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 91,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 6,
+      "option_hits": 5,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 5,
+      "option_fallbacks": 2,
+      "policy_cache_hits": 2,
+      "reused_tails": 1,
+      "avoided_steps": 18
+    }
+  },
+  {
+    "id": "AS-2REWJHRC",
+    "specialty": "PARAMETER_BUFF",
+    "index": 7,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 1.4866539579816163,
+    "cpu": 1.484168000000004,
+    "matrix": [
+      [
+        116594,
+        146239
+      ],
+      [
+        130607,
+        146239
+      ],
+      [
+        156934,
+        132637
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 91,
+      "rollout_steps": 122,
+      "terminal_rollouts": 6,
+      "option_opportunities": 7,
+      "post_draw_opportunities": 6,
+      "option_hits": 5,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 5,
+      "option_fallbacks": 2,
+      "policy_cache_hits": 20
+    }
+  },
+  {
+    "id": "AS-EXZDZJEK",
+    "specialty": "PARAMETER_BUFF",
+    "index": 26,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 0.5893489999580197,
+    "cpu": 0.5884259999999983,
+    "matrix": [
+      [
+        469865,
+        416778
+      ],
+      [
+        469865,
+        416778
+      ],
+      [
+        439751,
+        516985
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 26,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 6,
+      "option_fallbacks": 4,
+      "policy_cache_hits": 4,
+      "reused_tails": 2,
+      "avoided_steps": 12,
+      "option_hits": 2,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 1
+    }
+  },
+  {
+    "id": "AS-EXZDZJEK",
+    "specialty": "PARAMETER_BUFF",
+    "index": 26,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 0.5937624169746414,
+    "cpu": 0.5926809999999989,
+    "matrix": [
+      [
+        469865,
+        416778
+      ],
+      [
+        469865,
+        416778
+      ],
+      [
+        439751,
+        516985
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 26,
+      "rollout_steps": 50,
+      "terminal_rollouts": 6,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 6,
+      "option_fallbacks": 4,
+      "policy_cache_hits": 16,
+      "option_hits": 2,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 1
+    }
+  },
+  {
+    "id": "AS-EXZDZJEK",
+    "specialty": "PARAMETER_BUFF",
+    "index": 26,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 0.6015040000202134,
+    "cpu": 0.6003500000000059,
+    "matrix": [
+      [
+        469865,
+        416778
+      ],
+      [
+        469865,
+        416778
+      ],
+      [
+        439751,
+        516985
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 26,
+      "rollout_steps": 50,
+      "terminal_rollouts": 6,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 6,
+      "option_fallbacks": 4,
+      "policy_cache_hits": 16,
+      "option_hits": 2,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 1
+    }
+  },
+  {
+    "id": "AS-EXZDZJEK",
+    "specialty": "PARAMETER_BUFF",
+    "index": 26,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 0.5823695419821888,
+    "cpu": 0.5817969999999946,
+    "matrix": [
+      [
+        469865,
+        416778
+      ],
+      [
+        469865,
+        416778
+      ],
+      [
+        439751,
+        516985
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 26,
+      "option_opportunities": 6,
+      "post_draw_opportunities": 6,
+      "option_fallbacks": 4,
+      "policy_cache_hits": 4,
+      "reused_tails": 2,
+      "avoided_steps": 12,
+      "option_hits": 2,
+      "post_draw_hits": 2,
+      "unseen_hand_hits": 1
+    }
+  },
+  {
+    "id": "AS-BR7PEFC9",
+    "specialty": "REVIEW",
+    "index": 7,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 2.3887265830417164,
+    "cpu": 2.386423999999991,
+    "matrix": [
+      [
+        725420,
+        661959
+      ],
+      [
+        743491,
+        771564
+      ],
+      [
+        743491,
+        771564
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 108,
+      "rollout_steps": 176,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 54,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 4,
+      "option_hits": 8,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 3
+    }
+  },
+  {
+    "id": "AS-BR7PEFC9",
+    "specialty": "REVIEW",
+    "index": 7,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 2.3842278749798425,
+    "cpu": 2.381526000000008,
+    "matrix": [
+      [
+        725420,
+        661959
+      ],
+      [
+        743491,
+        771564
+      ],
+      [
+        743491,
+        771564
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 108,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 4,
+      "option_hits": 8,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 3,
+      "policy_cache_hits": 54
+    }
+  },
+  {
+    "id": "AS-BR7PEFC9",
+    "specialty": "REVIEW",
+    "index": 7,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 2.4453092080075294,
+    "cpu": 2.4383519999999947,
+    "matrix": [
+      [
+        725420,
+        661959
+      ],
+      [
+        743491,
+        771564
+      ],
+      [
+        743491,
+        771564
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 108,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 4,
+      "option_hits": 8,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 3,
+      "policy_cache_hits": 54
+    }
+  },
+  {
+    "id": "AS-BR7PEFC9",
+    "specialty": "REVIEW",
+    "index": 7,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 2.4476480000303127,
+    "cpu": 2.4369899999999944,
+    "matrix": [
+      [
+        725420,
+        661959
+      ],
+      [
+        743491,
+        771564
+      ],
+      [
+        743491,
+        771564
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 108,
+      "rollout_steps": 176,
+      "terminal_rollouts": 6,
+      "policy_cache_hits": 54,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 4,
+      "option_hits": 8,
+      "post_draw_hits": 4,
+      "unseen_hand_hits": 3
+    }
+  },
+  {
+    "id": "AS-2JMM58RD",
+    "specialty": "REVIEW",
+    "index": 19,
+    "repeat": 0,
+    "mode": "shared",
+    "wall": 1.8604911250295117,
+    "cpu": 1.851073999999997,
+    "matrix": [
+      [
+        1127365,
+        1210275
+      ],
+      [
+        1085083,
+        1207095
+      ],
+      [
+        1304725,
+        1262451
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 80,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 5
+    }
+  },
+  {
+    "id": "AS-2JMM58RD",
+    "specialty": "REVIEW",
+    "index": 19,
+    "repeat": 0,
+    "mode": "scalar",
+    "wall": 1.8634794999961741,
+    "cpu": 1.8567000000000036,
+    "matrix": [
+      [
+        1127365,
+        1210275
+      ],
+      [
+        1085083,
+        1207095
+      ],
+      [
+        1304725,
+        1262451
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 80,
+      "rollout_steps": 94,
+      "terminal_rollouts": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 5
+    }
+  },
+  {
+    "id": "AS-2JMM58RD",
+    "specialty": "REVIEW",
+    "index": 19,
+    "repeat": 1,
+    "mode": "scalar",
+    "wall": 1.8167819589725696,
+    "cpu": 1.8123470000000026,
+    "matrix": [
+      [
+        1127365,
+        1210275
+      ],
+      [
+        1085083,
+        1207095
+      ],
+      [
+        1304725,
+        1262451
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 80,
+      "rollout_steps": 94,
+      "terminal_rollouts": 6,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 5
+    }
+  },
+  {
+    "id": "AS-2JMM58RD",
+    "specialty": "REVIEW",
+    "index": 19,
+    "repeat": 1,
+    "mode": "shared",
+    "wall": 1.8270787909859791,
+    "cpu": 1.8237069999999989,
+    "matrix": [
+      [
+        1127365,
+        1210275
+      ],
+      [
+        1085083,
+        1207095
+      ],
+      [
+        1304725,
+        1262451
+      ]
+    ],
+    "stats": {
+      "policy_evaluations": 80,
+      "option_opportunities": 8,
+      "post_draw_opportunities": 6,
+      "option_hits": 8,
+      "post_draw_hits": 6,
+      "unseen_hand_hits": 5
+    }
+  }
+]

@@ -1,0 +1,713 @@
+{
+  "q": "AS-8RQGT6SF",
+  "slot": 0,
+  "seed": 1833564902,
+  "plan": "PLAN2",
+  "collection": "nia",
+  "policy": "alltypes-ckpt-cont3-v1-2b",
+  "engine_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "build_sha": "f8f41e251a7b64e4cff06166b20dc75e547fb07d5dc06440c17d3f32647553a5",
+  "selection_sha": "4b29a40934c6378122f16ffbd737d7775c1750f316fc01a2df14629041a892d2",
+  "moves": [
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 7,
+      "wall": 6.68273749994114,
+      "input_tokens": 695,
+      "server_latency_ms": 6654.2,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.2768,
+      "probabilities": {
+        "1": 0.0413,
+        "2": 0.3801,
+        "3": 0.024,
+        "4": 0.1317,
+        "5": 0.173,
+        "6": 0.2351,
+        "7": 0.0147
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 8,
+      "wall": 7.498409792082384,
+      "input_tokens": 763,
+      "server_latency_ms": 7455.97,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.2959,
+      "probabilities": {
+        "1": 0.0573,
+        "2": 0.3839,
+        "3": 0.2626,
+        "4": 0.0188,
+        "5": 0.0835,
+        "6": 0.1161,
+        "7": 0.0696,
+        "8": 0.0082
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 8,
+      "wall": 7.365323709091172,
+      "input_tokens": 745,
+      "server_latency_ms": 7336.56,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.4944,
+      "probabilities": {
+        "1": 0.0204,
+        "2": 0.5576,
+        "3": 0.1702,
+        "4": 0.0162,
+        "5": 0.0706,
+        "6": 0.0991,
+        "7": 0.0612,
+        "8": 0.0047
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 7,
+      "wall": 7.0489199589937925,
+      "input_tokens": 723,
+      "server_latency_ms": 7015.2,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.2514,
+      "probabilities": {
+        "1": 0.0725,
+        "2": 0.3583,
+        "3": 0.0279,
+        "4": 0.1428,
+        "5": 0.2537,
+        "6": 0.1368,
+        "7": 0.0081
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 8,
+      "wall": 7.914752332959324,
+      "input_tokens": 801,
+      "server_latency_ms": 7881.32,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.3046,
+      "probabilities": {
+        "1": 0.0639,
+        "2": 0.3915,
+        "3": 0.324,
+        "4": 0.0204,
+        "5": 0.0487,
+        "6": 0.0639,
+        "7": 0.0824,
+        "8": 0.0052
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 7,
+      "wall": 7.467754125013016,
+      "input_tokens": 760,
+      "server_latency_ms": 7431.06,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.5446,
+      "probabilities": {
+        "1": 0.0851,
+        "2": 0.6097,
+        "3": 0.025,
+        "4": 0.0658,
+        "5": 0.0977,
+        "6": 0.1086,
+        "7": 0.0081
+      }
+    },
+    {
+      "action": [
+        "drink",
+        2
+      ],
+      "legal": 6,
+      "wall": 6.963639207999222,
+      "input_tokens": 709,
+      "server_latency_ms": 6930.98,
+      "fallback": false,
+      "choice": "4",
+      "confidence": 0.1831,
+      "probabilities": {
+        "1": 0.1718,
+        "2": 0.0317,
+        "3": 0.1562,
+        "4": 0.3193,
+        "5": 0.3024,
+        "6": 0.0187
+      }
+    },
+    {
+      "action": [
+        "drink",
+        2
+      ],
+      "legal": 5,
+      "wall": 6.734943417017348,
+      "input_tokens": 685,
+      "server_latency_ms": 6704.13,
+      "fallback": false,
+      "choice": "4",
+      "confidence": 0.2217,
+      "probabilities": {
+        "1": 0.2678,
+        "2": 0.0468,
+        "3": 0.2784,
+        "4": 0.3774,
+        "5": 0.0296
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 4,
+      "wall": 6.516817291034386,
+      "input_tokens": 661,
+      "server_latency_ms": 6447.64,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3595,
+      "probabilities": {
+        "1": 0.5197,
+        "2": 0.0715,
+        "3": 0.3469,
+        "4": 0.062
+      }
+    },
+    {
+      "action": [
+        "drink",
+        1
+      ],
+      "legal": 3,
+      "wall": 6.032255292055197,
+      "input_tokens": 610,
+      "server_latency_ms": 5963.97,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.6941,
+      "probabilities": {
+        "1": 0.1111,
+        "2": 0.7961,
+        "3": 0.0928
+      }
+    },
+    {
+      "action": [
+        "drink",
+        0
+      ],
+      "legal": 2,
+      "wall": 5.726755290990695,
+      "input_tokens": 590,
+      "server_latency_ms": 5697.44,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.1501,
+      "probabilities": {
+        "1": 0.5751,
+        "2": 0.4249
+      }
+    },
+    {
+      "action": [
+        "end"
+      ],
+      "legal": 1,
+      "wall": 0.0011954579968005419
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 4,
+      "wall": 6.765762708033435,
+      "input_tokens": 681,
+      "server_latency_ms": 6735.05,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.6131,
+      "probabilities": {
+        "1": 0.1295,
+        "2": 0.7098,
+        "3": 0.1402,
+        "4": 0.0204
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 6.588834541966207,
+      "input_tokens": 675,
+      "server_latency_ms": 6560.47,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.3085,
+      "probabilities": {
+        "1": 0.2241,
+        "2": 0.2687,
+        "3": 0.4814,
+        "4": 0.0258
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 6.350393083062954,
+      "input_tokens": 658,
+      "server_latency_ms": 6316.82,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.767,
+      "probabilities": {
+        "1": 0.0345,
+        "2": 0.1232,
+        "3": 0.8253,
+        "4": 0.017
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 6.670139582944103,
+      "input_tokens": 688,
+      "server_latency_ms": 6642.04,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.7909,
+      "probabilities": {
+        "1": 0.0246,
+        "2": 0.1194,
+        "3": 0.8432,
+        "4": 0.0128
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 3,
+      "wall": 6.43874120793771,
+      "input_tokens": 664,
+      "server_latency_ms": 6408.44,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.7474,
+      "probabilities": {
+        "1": 0.1252,
+        "2": 0.8316,
+        "3": 0.0433
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 4,
+      "wall": 7.535735624958761,
+      "input_tokens": 715,
+      "server_latency_ms": 7503.86,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.6908,
+      "probabilities": {
+        "1": 0.0475,
+        "2": 0.7681,
+        "3": 0.1685,
+        "4": 0.0158
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 3,
+      "wall": 7.1761839579558,
+      "input_tokens": 674,
+      "server_latency_ms": 7144.56,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.7118,
+      "probabilities": {
+        "1": 0.1535,
+        "2": 0.8079,
+        "3": 0.0387
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 4,
+      "wall": 7.80989612499252,
+      "input_tokens": 736,
+      "server_latency_ms": 7768.02,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.4697,
+      "probabilities": {
+        "1": 0.6023,
+        "2": 0.2316,
+        "3": 0.1438,
+        "4": 0.0223
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 3,
+      "wall": 7.4317082919878885,
+      "input_tokens": 688,
+      "server_latency_ms": 7404.83,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.5548,
+      "probabilities": {
+        "1": 0.7032,
+        "2": 0.2375,
+        "3": 0.0593
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 4,
+      "wall": 7.184920875006355,
+      "input_tokens": 666,
+      "server_latency_ms": 7154.73,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.2375,
+      "probabilities": {
+        "1": 0.4281,
+        "2": 0.3707,
+        "3": 0.1041,
+        "4": 0.0971
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 4,
+      "wall": 7.483588750008494,
+      "input_tokens": 694,
+      "server_latency_ms": 7454.33,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.5418,
+      "probabilities": {
+        "1": 0.0563,
+        "2": 0.6564,
+        "3": 0.2641,
+        "4": 0.0232
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 3,
+      "wall": 7.2192131660413,
+      "input_tokens": 661,
+      "server_latency_ms": 7187.61,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.6995,
+      "probabilities": {
+        "1": 0.1531,
+        "2": 0.7997,
+        "3": 0.0472
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 7.846148582990281,
+      "input_tokens": 728,
+      "server_latency_ms": 7817.96,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.7447,
+      "probabilities": {
+        "1": 0.1099,
+        "2": 0.0606,
+        "3": 0.8085,
+        "4": 0.021
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 3,
+      "wall": 7.465992750017904,
+      "input_tokens": 687,
+      "server_latency_ms": 7432.18,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.6041,
+      "probabilities": {
+        "1": 0.7361,
+        "2": 0.1826,
+        "3": 0.0814
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 2,
+      "wall": 7.08975854201708,
+      "input_tokens": 642,
+      "server_latency_ms": 7061.34,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.2505,
+      "probabilities": {
+        "1": 0.6252,
+        "2": 0.3748
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 7.7149650829378515,
+      "input_tokens": 706,
+      "server_latency_ms": 7688.17,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.2887,
+      "probabilities": {
+        "1": 0.3144,
+        "2": 0.1659,
+        "3": 0.4666,
+        "4": 0.0531
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 4,
+      "wall": 7.564360165968537,
+      "input_tokens": 695,
+      "server_latency_ms": 7533.03,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3748,
+      "probabilities": {
+        "1": 0.5311,
+        "2": 0.106,
+        "3": 0.3339,
+        "4": 0.0289
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 3,
+      "wall": 7.272547999978997,
+      "input_tokens": 662,
+      "server_latency_ms": 7194.34,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.8151,
+      "probabilities": {
+        "1": 0.0718,
+        "2": 0.8767,
+        "3": 0.0515
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 4,
+      "wall": 7.6292576669948176,
+      "input_tokens": 700,
+      "server_latency_ms": 7562.98,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.6213,
+      "probabilities": {
+        "1": 0.716,
+        "2": 0.0749,
+        "3": 0.189,
+        "4": 0.0202
+      }
+    },
+    {
+      "action": [
+        "play",
+        1
+      ],
+      "legal": 3,
+      "wall": 7.160581458010711,
+      "input_tokens": 659,
+      "server_latency_ms": 7132.8,
+      "fallback": false,
+      "choice": "2",
+      "confidence": 0.5702,
+      "probabilities": {
+        "1": 0.2188,
+        "2": 0.7135,
+        "3": 0.0677
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 2,
+      "wall": 7.080259958980605,
+      "input_tokens": 643,
+      "server_latency_ms": 7045.6,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.647,
+      "probabilities": {
+        "1": 0.8235,
+        "2": 0.1765
+      }
+    },
+    {
+      "action": [
+        "play",
+        2
+      ],
+      "legal": 4,
+      "wall": 7.8893754170276225,
+      "input_tokens": 735,
+      "server_latency_ms": 7853.4,
+      "fallback": false,
+      "choice": "3",
+      "confidence": 0.601,
+      "probabilities": {
+        "1": 0.1712,
+        "2": 0.1189,
+        "3": 0.7008,
+        "4": 0.0091
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 3,
+      "wall": 7.505707207950763,
+      "input_tokens": 693,
+      "server_latency_ms": 7472.22,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.3479,
+      "probabilities": {
+        "1": 0.5653,
+        "2": 0.4121,
+        "3": 0.0226
+      }
+    },
+    {
+      "action": [
+        "play",
+        0
+      ],
+      "legal": 2,
+      "wall": 7.003451582975686,
+      "input_tokens": 648,
+      "server_latency_ms": 6971.05,
+      "fallback": false,
+      "choice": "1",
+      "confidence": 0.821,
+      "probabilities": {
+        "1": 0.9105,
+        "2": 0.0895
+      }
+    },
+    {
+      "action": [
+        "end"
+      ],
+      "legal": 1,
+      "wall": 0.0005004169652238488
+    }
+  ],
+  "runtime": "SuperX-Workstation-CPU",
+  "runner_sha": "422ab2d1206080b8382e5fbad0bea2cb18aa8afaafface404c30642c66b71598",
+  "health": {
+    "model": "ckpt-cont3-v1-2b",
+    "device": "cpu",
+    "base_model": "Qwen/Qwen3.5-2B-Base",
+    "checkpoint": "/data/strands-decider-v2/run/ckpt-cont3-v1-2b",
+    "dtype": null
+  },
+  "error": {
+    "kind": "RemoteDisconnected",
+    "detail": "Remote end closed connection without response"
+  },
+  "finished": false
+}

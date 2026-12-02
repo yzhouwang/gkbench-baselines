@@ -1,0 +1,323 @@
+{
+  "panel_sha": "93e58c7f90ab6f3ca6b9117492e333448de437ee15193a1dca9fb8e21c511ee7",
+  "selector_sha": "1dbed7493acfe7852142b1870245de699803f7edae8f30c17b9c60d09fb17df7",
+  "legacy_bridge_sha": "5ddc808073020d4ef2e6c41f69a09a73ec2b55d640f62830580bc4c83c436171",
+  "eligibility": [
+    {
+      "id": "AS-KAS533NW",
+      "collection": "hajime",
+      "plan": "PLAN3",
+      "opening": "unsupported: unknown idol i_card-atbm-3-015"
+    },
+    {
+      "id": "AS-DDCRRSTM",
+      "collection": "hajime",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-ZAC8DF5R",
+      "collection": "hajime",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-hmsz-3-000"
+    },
+    {
+      "id": "AS-QYAGV8TN",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-QX4ANP3B",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-YJRZ6NNE",
+      "collection": "u-yzhouwang-723768",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-8RQGT6SF",
+      "collection": "nia",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-34BS4G4A",
+      "collection": "nia",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "collection": "nia",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-atbm-3-018"
+    },
+    {
+      "id": "AS-JW37GMX6",
+      "collection": "nia",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-atbm-3-018"
+    },
+    {
+      "id": "AS-Q7SBXDEP",
+      "collection": "nia",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-shro-3-012"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "collection": "nia",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-298N2RCH",
+      "collection": "nia",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-atbm-3-018"
+    },
+    {
+      "id": "AS-9N5AKHAG",
+      "collection": "hif",
+      "plan": "PLAN1",
+      "opening": "unsupported: non-Logic idol i_card-jsna-3-020"
+    },
+    {
+      "id": "AS-5CF5HRHX",
+      "collection": "hif",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-shro-3-012"
+    },
+    {
+      "id": "AS-MYVCHP48",
+      "collection": "hif",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-6HSQ9JWD",
+      "collection": "hif",
+      "plan": "PLAN1",
+      "opening": "unsupported: non-Logic idol i_card-hmsz-3-020"
+    },
+    {
+      "id": "AS-C3C3APN8",
+      "collection": "hif",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-jsna-3-000"
+    },
+    {
+      "id": "AS-T3CGSPTK",
+      "collection": "hif",
+      "plan": "PLAN2",
+      "opening": "ok"
+    },
+    {
+      "id": "AS-JTXYMVFM",
+      "collection": "hif",
+      "plan": "PLAN1",
+      "opening": "unsupported: non-Logic idol i_card-ttmr-3-000"
+    },
+    {
+      "id": "AS-JJPTG7TW",
+      "collection": "idolroad",
+      "plan": "PLAN1",
+      "opening": "unsupported: non-Logic idol i_card-hmsz-3-020"
+    },
+    {
+      "id": "AS-JTZXPBPN",
+      "collection": "idolroad",
+      "plan": "PLAN2",
+      "opening": "unsupported: implicit default deck"
+    },
+    {
+      "id": "AS-TMZ5PRP5",
+      "collection": "idolroad",
+      "plan": "PLAN2",
+      "opening": "unsupported: implicit default deck"
+    },
+    {
+      "id": "AS-MMCBQMRK",
+      "collection": "idolroad",
+      "plan": "PLAN2",
+      "opening": "unsupported: implicit default deck"
+    },
+    {
+      "id": "AS-KDQP25P9",
+      "collection": "idolroad",
+      "plan": "PLAN2",
+      "opening": "unsupported: implicit default deck"
+    },
+    {
+      "id": "AS-8S4M7SXE",
+      "collection": "idolroad",
+      "plan": "PLAN2",
+      "opening": "unsupported: implicit default deck"
+    },
+    {
+      "id": "AS-VDRGQ3P2",
+      "collection": "idolroad",
+      "plan": "PLAN3",
+      "opening": "unsupported: non-Logic idol i_card-hski-3-015"
+    }
+  ],
+  "legacy": [
+    {
+      "q": "AS-DDCRRSTM",
+      "slot": 0,
+      "seed": 1593526612,
+      "plan": "PLAN2",
+      "collection": "hajime"
+    },
+    {
+      "q": "AS-DDCRRSTM",
+      "slot": 1,
+      "seed": 603106795,
+      "plan": "PLAN2",
+      "collection": "hajime"
+    },
+    {
+      "q": "AS-MYVCHP48",
+      "slot": 0,
+      "seed": 765403290,
+      "plan": "PLAN2",
+      "collection": "hif"
+    },
+    {
+      "q": "AS-T3CGSPTK",
+      "slot": 0,
+      "seed": 143963066,
+      "plan": "PLAN2",
+      "collection": "hif"
+    },
+    {
+      "q": "AS-8RQGT6SF",
+      "slot": 0,
+      "seed": 1833564902,
+      "plan": "PLAN2",
+      "collection": "nia"
+    },
+    {
+      "q": "AS-34BS4G4A",
+      "slot": 0,
+      "seed": 698845176,
+      "plan": "PLAN2",
+      "collection": "nia"
+    },
+    {
+      "q": "AS-QYAGV8TN",
+      "slot": 0,
+      "seed": 600455588,
+      "plan": "PLAN2",
+      "collection": "u-yzhouwang-723768"
+    },
+    {
+      "q": "AS-QX4ANP3B",
+      "slot": 0,
+      "seed": 375796346,
+      "plan": "PLAN2",
+      "collection": "u-yzhouwang-723768"
+    }
+  ],
+  "alltypes": [
+    {
+      "q": "AS-KAS533NW",
+      "slot": 0,
+      "seed": 296575644,
+      "plan": "PLAN3",
+      "collection": "hajime"
+    },
+    {
+      "q": "AS-DDCRRSTM",
+      "slot": 0,
+      "seed": 1593526612,
+      "plan": "PLAN2",
+      "collection": "hajime"
+    },
+    {
+      "q": "AS-9N5AKHAG",
+      "slot": 0,
+      "seed": 155641832,
+      "plan": "PLAN1",
+      "collection": "hif"
+    },
+    {
+      "q": "AS-5CF5HRHX",
+      "slot": 0,
+      "seed": 390328179,
+      "plan": "PLAN3",
+      "collection": "hif"
+    },
+    {
+      "q": "AS-8RQGT6SF",
+      "slot": 0,
+      "seed": 1833564902,
+      "plan": "PLAN2",
+      "collection": "nia"
+    },
+    {
+      "q": "AS-ZAJF9HZA",
+      "slot": 0,
+      "seed": 964716480,
+      "plan": "PLAN3",
+      "collection": "nia"
+    },
+    {
+      "q": "AS-JJPTG7TW",
+      "slot": 0,
+      "seed": 136965920,
+      "plan": "PLAN1",
+      "collection": "idolroad"
+    },
+    {
+      "q": "AS-VDRGQ3P2",
+      "slot": 0,
+      "seed": 1699857849,
+      "plan": "PLAN3",
+      "collection": "idolroad"
+    },
+    {
+      "q": "AS-QYAGV8TN",
+      "slot": 0,
+      "seed": 600455588,
+      "plan": "PLAN2",
+      "collection": "u-yzhouwang-723768"
+    },
+    {
+      "q": "AS-QX4ANP3B",
+      "slot": 0,
+      "seed": 375796346,
+      "plan": "PLAN2",
+      "collection": "u-yzhouwang-723768"
+    }
+  ]
+}

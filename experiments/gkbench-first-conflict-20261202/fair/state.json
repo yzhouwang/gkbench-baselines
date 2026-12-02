@@ -1,0 +1,847 @@
+{
+ "selected": [
+  {
+   "id": "AS-4G377XCN",
+   "family": "AS-4G377XCN",
+   "specialty": "PARAMETER_BUFF",
+   "slot": 1,
+   "turn": 12,
+   "base": [
+    "play",
+    1
+   ],
+   "first": [
+    "drink",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-4G377XCN.1.t12",
+   "fingerprints": {
+    "base": "1009c8d550d022cc27b1c53c8bcf0516a0735de85545322ff4a4be4c41a15c73",
+    "first": "2fca7453c56b6c04f7fcaf676fbab45ecbdd4e30573348654199ec5b4760b95a"
+   }
+  },
+  {
+   "id": "AS-MH9GC58S",
+   "family": "AS-M48JJPBF",
+   "specialty": "CARD_PLAY_AGGRESSIVE",
+   "slot": 0,
+   "turn": 5,
+   "base": [
+    "play",
+    3
+   ],
+   "first": [
+    "play",
+    4
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-MH9GC58S.0.t5",
+   "fingerprints": {
+    "base": "5973342b84ae81e25594e48d2c27fd2642079b7e967c1ad9e7a3c20b7cd698f7",
+    "first": "abcc94f4d774e1dce0a4eb8ccc723b3a05f753dc0351bada29598c6d64a313de"
+   }
+  },
+  {
+   "id": "AS-EMJ6TDQ3",
+   "family": "AS-EMJ6TDQ3",
+   "specialty": "FULL_POWER",
+   "slot": 1,
+   "turn": 25,
+   "base": [
+    "play",
+    2
+   ],
+   "first": [
+    "drink",
+    0
+   ],
+   "bank": 16,
+   "banks": {
+    "initial_credit": [
+     16,
+     16
+    ],
+    "final_credit": [
+     16,
+     16
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-EMJ6TDQ3.1.t25",
+   "fingerprints": {
+    "base": "9c6de1e252a872fd57de449e029167019f5aaed0534652fb816fd6b8132803a7",
+    "first": "3880c4825eec5bcc87209d95d7f31506091841b8c49e97cdb3c4b45571247387"
+   }
+  },
+  {
+   "id": "AS-4M43YAMC",
+   "family": "AS-4M43YAMC",
+   "specialty": "LESSON_BUFF",
+   "slot": 0,
+   "turn": 22,
+   "base": [
+    "play",
+    2
+   ],
+   "first": [
+    "play",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-4M43YAMC.0.t22",
+   "fingerprints": {
+    "base": "600794c4fec7170c933f3bfc4a2febace503373f386cd4ba25f6e01232ffd175",
+    "first": "f39f3f8a23730514b459c4b4e9963c31a0bb82a1c5a080d74f16f22bc68a7347"
+   }
+  },
+  {
+   "id": "AS-7GKYBAW3",
+   "family": "AS-7GKYBAW3",
+   "specialty": "CONCENTRATION",
+   "slot": 0,
+   "turn": 8,
+   "base": [
+    "drink",
+    0
+   ],
+   "first": [
+    "play",
+    3
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-7GKYBAW3.0.t8",
+   "fingerprints": {
+    "base": "78f1efa3e57efdabac2bb9c17ebe48f5efed13b2f6524b2149e7b9760880549d",
+    "first": "2ff1ca74a950618a25b3d2995dab39ee4213b30334e8ab663de0e047ba57af71"
+   }
+  },
+  {
+   "id": "AS-GBQHME2Q",
+   "family": "AS-3G6FFZZT",
+   "specialty": "PARAMETER_BUFF",
+   "slot": 0,
+   "turn": 28,
+   "base": [
+    "play",
+    0
+   ],
+   "first": [
+    "play",
+    1
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-GBQHME2Q.0.t28",
+   "fingerprints": {
+    "base": "79d7bfcda7b3f73bbbb9b5128c7bf8168a7b56a1e02d4e15d26e2c6c66a8af1d",
+    "first": "5ac13e745e60cf25d7494486ecc40951c5ec6682f633acafc92e74ddb57469c9"
+   }
+  },
+  {
+   "id": "AS-KETSQ8T3",
+   "family": "AS-KETSQ8T3",
+   "specialty": "CARD_PLAY_AGGRESSIVE",
+   "slot": 0,
+   "turn": 4,
+   "base": [
+    "play",
+    0
+   ],
+   "first": [
+    "play",
+    2
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-KETSQ8T3.0.t4",
+   "fingerprints": {
+    "base": "b7a2b1bf20ecadfae64d049b3b580c83981cca0d7be97d69376e93faf50c520b",
+    "first": "1478f5c9e575d1d8c460ccb6c72272f9c56b2d93c596a7a377b4603eeace8817"
+   }
+  },
+  {
+   "id": "AS-EHY27TNR",
+   "family": "AS-BJQBSA96",
+   "specialty": "FULL_POWER",
+   "slot": 1,
+   "turn": 26,
+   "base": [
+    "play",
+    1
+   ],
+   "first": [
+    "play",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-EHY27TNR.1.t26",
+   "fingerprints": {
+    "base": "81c3a4a597e4a744414d6650277411e95cd701473c2f9aab90efab1385c5ec5c",
+    "first": "be296ce7dcd6946c2c7ae67758ed933fd1cc905805ad3182ec5e439c23da6971"
+   }
+  }
+ ],
+ "screening": [
+  {
+   "id": "AS-QQ75KAGJ",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-QQ75KAGJ",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-7SHFNPVN",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-7SHFNPVN",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-TSYPQ8GG",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-TSYPQ8GG",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-4G377XCN",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-4G377XCN",
+   "family": "AS-4G377XCN",
+   "specialty": "PARAMETER_BUFF",
+   "slot": 1,
+   "turn": 12,
+   "base": [
+    "play",
+    1
+   ],
+   "first": [
+    "drink",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-4G377XCN.1.t12",
+   "fingerprints": {
+    "base": "1009c8d550d022cc27b1c53c8bcf0516a0735de85545322ff4a4be4c41a15c73",
+    "first": "2fca7453c56b6c04f7fcaf676fbab45ecbdd4e30573348654199ec5b4760b95a"
+   }
+  },
+  {
+   "id": "AS-MH9GC58S",
+   "family": "AS-M48JJPBF",
+   "specialty": "CARD_PLAY_AGGRESSIVE",
+   "slot": 0,
+   "turn": 5,
+   "base": [
+    "play",
+    3
+   ],
+   "first": [
+    "play",
+    4
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-MH9GC58S.0.t5",
+   "fingerprints": {
+    "base": "5973342b84ae81e25594e48d2c27fd2642079b7e967c1ad9e7a3c20b7cd698f7",
+    "first": "abcc94f4d774e1dce0a4eb8ccc723b3a05f753dc0351bada29598c6d64a313de"
+   }
+  },
+  {
+   "id": "AS-MH9GC58S",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-EMJ6TDQ3",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-EMJ6TDQ3",
+   "family": "AS-EMJ6TDQ3",
+   "specialty": "FULL_POWER",
+   "slot": 1,
+   "turn": 25,
+   "base": [
+    "play",
+    2
+   ],
+   "first": [
+    "drink",
+    0
+   ],
+   "bank": 16,
+   "banks": {
+    "initial_credit": [
+     16,
+     16
+    ],
+    "final_credit": [
+     16,
+     16
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-EMJ6TDQ3.1.t25",
+   "fingerprints": {
+    "base": "9c6de1e252a872fd57de449e029167019f5aaed0534652fb816fd6b8132803a7",
+    "first": "3880c4825eec5bcc87209d95d7f31506091841b8c49e97cdb3c4b45571247387"
+   }
+  },
+  {
+   "id": "AS-4M43YAMC",
+   "family": "AS-4M43YAMC",
+   "specialty": "LESSON_BUFF",
+   "slot": 0,
+   "turn": 22,
+   "base": [
+    "play",
+    2
+   ],
+   "first": [
+    "play",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-4M43YAMC.0.t22",
+   "fingerprints": {
+    "base": "600794c4fec7170c933f3bfc4a2febace503373f386cd4ba25f6e01232ffd175",
+    "first": "f39f3f8a23730514b459c4b4e9963c31a0bb82a1c5a080d74f16f22bc68a7347"
+   }
+  },
+  {
+   "id": "AS-4M43YAMC",
+   "family": "AS-4M43YAMC",
+   "specialty": "LESSON_BUFF",
+   "slot": 1,
+   "turn": 29,
+   "base": [
+    "play",
+    2
+   ],
+   "first": [
+    "play",
+    3
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-4M43YAMC.1.t29",
+   "fingerprints": {
+    "base": "cd126e56700da0cdc773da6ac29eafb5c8aebbde241c39833f111fc2a4a034bd",
+    "first": "0bb3bef6e3698b922d68b08b977a77e103b1b6a3c2e0b29a0d08243eee3972b9"
+   }
+  },
+  {
+   "id": "AS-7GKYBAW3",
+   "family": "AS-7GKYBAW3",
+   "specialty": "CONCENTRATION",
+   "slot": 0,
+   "turn": 8,
+   "base": [
+    "drink",
+    0
+   ],
+   "first": [
+    "play",
+    3
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-7GKYBAW3.0.t8",
+   "fingerprints": {
+    "base": "78f1efa3e57efdabac2bb9c17ebe48f5efed13b2f6524b2149e7b9760880549d",
+    "first": "2ff1ca74a950618a25b3d2995dab39ee4213b30334e8ab663de0e047ba57af71"
+   }
+  },
+  {
+   "id": "AS-7GKYBAW3",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-QE8JDT5F",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-QE8JDT5F",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-GBQHME2Q",
+   "family": "AS-3G6FFZZT",
+   "specialty": "PARAMETER_BUFF",
+   "slot": 0,
+   "turn": 28,
+   "base": [
+    "play",
+    0
+   ],
+   "first": [
+    "play",
+    1
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-GBQHME2Q.0.t28",
+   "fingerprints": {
+    "base": "79d7bfcda7b3f73bbbb9b5128c7bf8168a7b56a1e02d4e15d26e2c6c66a8af1d",
+    "first": "5ac13e745e60cf25d7494486ecc40951c5ec6682f633acafc92e74ddb57469c9"
+   }
+  },
+  {
+   "id": "AS-GBQHME2Q",
+   "family": "AS-3G6FFZZT",
+   "specialty": "PARAMETER_BUFF",
+   "slot": 1,
+   "turn": 1,
+   "base": [
+    "drink",
+    0
+   ],
+   "first": [
+    "play",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-GBQHME2Q.1.t1",
+   "fingerprints": {
+    "base": "a3a6065610e1a93aee223fb24a0260d5751482a1d6860ab992428758c09d1297",
+    "first": "2c38d7cd2d2c259c11ff91d4213087d53dd6df5cc692da535f85079ae01219e5"
+   }
+  },
+  {
+   "id": "AS-KETSQ8T3",
+   "family": "AS-KETSQ8T3",
+   "specialty": "CARD_PLAY_AGGRESSIVE",
+   "slot": 0,
+   "turn": 4,
+   "base": [
+    "play",
+    0
+   ],
+   "first": [
+    "play",
+    2
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-KETSQ8T3.0.t4",
+   "fingerprints": {
+    "base": "b7a2b1bf20ecadfae64d049b3b580c83981cca0d7be97d69376e93faf50c520b",
+    "first": "1478f5c9e575d1d8c460ccb6c72272f9c56b2d93c596a7a377b4603eeace8817"
+   }
+  },
+  {
+   "id": "AS-KETSQ8T3",
+   "slot": 1,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-EHY27TNR",
+   "slot": 0,
+   "status": "identical",
+   "eligible": false
+  },
+  {
+   "id": "AS-EHY27TNR",
+   "family": "AS-BJQBSA96",
+   "specialty": "FULL_POWER",
+   "slot": 1,
+   "turn": 26,
+   "base": [
+    "play",
+    1
+   ],
+   "first": [
+    "play",
+    0
+   ],
+   "bank": 0,
+   "banks": {
+    "initial_credit": [
+     0,
+     0
+    ],
+    "final_credit": [
+     0,
+     0
+    ],
+    "width": [
+     2,
+     2
+    ],
+    "sampled_worlds": [
+     16,
+     16
+    ]
+   },
+   "eligible": true,
+   "status": "eligible",
+   "issues": [],
+   "key": "AS-EHY27TNR.1.t26",
+   "fingerprints": {
+    "base": "81c3a4a597e4a744414d6650277411e95cd701473c2f9aab90efab1385c5ec5c",
+    "first": "be296ce7dcd6946c2c7ae67758ed933fd1cc905805ad3182ec5e439c23da6971"
+   }
+  }
+ ],
+ "complete": true
+}

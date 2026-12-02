@@ -1,0 +1,541 @@
+{
+  "model_sha": "6323a4c1d4fd3daa4c922572b719baad5a566e21be26767d42a45a89a74540bb",
+  "schema": "paired-recycle-draw-v1",
+  "target": "(score_a-score_b)/root_scale",
+  "label_sha": "186a35bb2a23043269127477a0b08c0d86ebfe445c7d41d9de734687851c480b",
+  "split_sha": "81f89483ed533d48e3363a9e9d5aa5d16284c3d788659051524bb7dd640fbec0",
+  "fit_families": [
+    "AS-2AWHXMYR",
+    "AS-2GZ97QF6",
+    "AS-2REWJHRC",
+    "AS-33KDB8M8",
+    "AS-357NNR8Y",
+    "AS-4C22RWE6",
+    "AS-64HCWCMZ",
+    "AS-6N5J7Z7V",
+    "AS-7SXQZ4QQ",
+    "AS-7TCTMKPT",
+    "AS-9TDYDN3G",
+    "AS-ADDTACFE",
+    "AS-BCF42T82",
+    "AS-BR7PEFC9",
+    "AS-CA5H82FC",
+    "AS-E5EKDP7T",
+    "AS-ERXY3JPJ",
+    "AS-H9Y93R2D",
+    "AS-HSAEP7SF",
+    "AS-MB4Q2JJD",
+    "AS-ME9RCTF6",
+    "AS-N6ZVR6HK",
+    "AS-NA4M272M",
+    "AS-Q77KYVZB",
+    "AS-W28877PB",
+    "AS-XEXCARE4",
+    "AS-Z8SVEZ7F"
+  ],
+  "diagnostic_families": [
+    "AS-2JMM58RD",
+    "AS-43ZNEAEE",
+    "AS-4G64XFQM",
+    "AS-EXZDZJEK",
+    "AS-HXJN46AG",
+    "AS-JFRNX2SA",
+    "AS-PTREZQAQ",
+    "AS-Q7C672CX"
+  ],
+  "fit_pairs": 5027,
+  "diagnostic_pairs": 1504,
+  "unique_fit_card_ids": 190,
+  "fit_folds": {
+    "AS-2REWJHRC": 0,
+    "AS-NA4M272M": 1,
+    "AS-Z8SVEZ7F": 2,
+    "AS-XEXCARE4": 3,
+    "AS-357NNR8Y": 4,
+    "AS-2AWHXMYR": 0,
+    "AS-N6ZVR6HK": 1,
+    "AS-ERXY3JPJ": 2,
+    "AS-ME9RCTF6": 0,
+    "AS-ADDTACFE": 1,
+    "AS-MB4Q2JJD": 2,
+    "AS-H9Y93R2D": 3,
+    "AS-E5EKDP7T": 4,
+    "AS-33KDB8M8": 0,
+    "AS-BR7PEFC9": 1,
+    "AS-BCF42T82": 2,
+    "AS-64HCWCMZ": 3,
+    "AS-HSAEP7SF": 0,
+    "AS-CA5H82FC": 1,
+    "AS-9TDYDN3G": 2,
+    "AS-W28877PB": 3,
+    "AS-6N5J7Z7V": 4,
+    "AS-2GZ97QF6": 0,
+    "AS-4C22RWE6": 1,
+    "AS-Q77KYVZB": 2,
+    "AS-7TCTMKPT": 3,
+    "AS-7SXQZ4QQ": 4
+  },
+  "zero_target_fit": 1264,
+  "zero_target_dev": 445,
+  "pairs_where_either_card_id_unseen_in_fit": 332,
+  "seen_plan_ids": [
+    "2",
+    "3",
+    "4"
+  ],
+  "features": [
+    "category-1",
+    "category-2",
+    "category-3",
+    "conditional",
+    "effect-1",
+    "effect-1-magnitude",
+    "effect-10",
+    "effect-10-magnitude",
+    "effect-103",
+    "effect-103-magnitude",
+    "effect-11",
+    "effect-11-magnitude",
+    "effect-117",
+    "effect-117-magnitude",
+    "effect-119",
+    "effect-119-magnitude",
+    "effect-120",
+    "effect-120-magnitude",
+    "effect-124",
+    "effect-124-magnitude",
+    "effect-125",
+    "effect-125-magnitude",
+    "effect-129",
+    "effect-129-magnitude",
+    "effect-130",
+    "effect-130-magnitude",
+    "effect-131",
+    "effect-131-magnitude",
+    "effect-132",
+    "effect-132-magnitude",
+    "effect-133",
+    "effect-133-magnitude",
+    "effect-14",
+    "effect-14-magnitude",
+    "effect-141",
+    "effect-141-magnitude",
+    "effect-142",
+    "effect-142-magnitude",
+    "effect-143",
+    "effect-143-magnitude",
+    "effect-147",
+    "effect-147-magnitude",
+    "effect-148",
+    "effect-148-magnitude",
+    "effect-149",
+    "effect-149-magnitude",
+    "effect-15",
+    "effect-15-magnitude",
+    "effect-156",
+    "effect-156-magnitude",
+    "effect-159",
+    "effect-159-magnitude",
+    "effect-170",
+    "effect-170-magnitude",
+    "effect-171",
+    "effect-171-magnitude",
+    "effect-172",
+    "effect-172-magnitude",
+    "effect-174",
+    "effect-174-magnitude",
+    "effect-175",
+    "effect-175-magnitude",
+    "effect-176",
+    "effect-176-magnitude",
+    "effect-177",
+    "effect-177-magnitude",
+    "effect-178",
+    "effect-178-magnitude",
+    "effect-18",
+    "effect-18-magnitude",
+    "effect-181",
+    "effect-181-magnitude",
+    "effect-182",
+    "effect-182-magnitude",
+    "effect-183",
+    "effect-183-magnitude",
+    "effect-186",
+    "effect-186-magnitude",
+    "effect-19",
+    "effect-19-magnitude",
+    "effect-190",
+    "effect-190-magnitude",
+    "effect-2",
+    "effect-2-magnitude",
+    "effect-202",
+    "effect-202-magnitude",
+    "effect-21",
+    "effect-21-magnitude",
+    "effect-210",
+    "effect-210-magnitude",
+    "effect-211",
+    "effect-211-magnitude",
+    "effect-212",
+    "effect-212-magnitude",
+    "effect-219",
+    "effect-219-magnitude",
+    "effect-22",
+    "effect-22-magnitude",
+    "effect-23",
+    "effect-23-magnitude",
+    "effect-24",
+    "effect-24-magnitude",
+    "effect-28",
+    "effect-28-magnitude",
+    "effect-3",
+    "effect-3-magnitude",
+    "effect-31",
+    "effect-31-magnitude",
+    "effect-36",
+    "effect-36-magnitude",
+    "effect-38",
+    "effect-38-magnitude",
+    "effect-39",
+    "effect-39-magnitude",
+    "effect-4",
+    "effect-4-magnitude",
+    "effect-42",
+    "effect-42-magnitude",
+    "effect-45",
+    "effect-45-magnitude",
+    "effect-46",
+    "effect-46-magnitude",
+    "effect-49",
+    "effect-49-magnitude",
+    "effect-5",
+    "effect-5-magnitude",
+    "effect-56",
+    "effect-56-magnitude",
+    "effect-59",
+    "effect-59-magnitude",
+    "effect-6",
+    "effect-6-magnitude",
+    "effect-60",
+    "effect-60-magnitude",
+    "effect-63",
+    "effect-63-magnitude",
+    "effect-66",
+    "effect-66-magnitude",
+    "effect-69",
+    "effect-69-magnitude",
+    "effect-9",
+    "effect-9-magnitude",
+    "effect-93",
+    "effect-93-magnitude",
+    "effect-98",
+    "effect-98-magnitude",
+    "forced-stamina",
+    "idol",
+    "move-5",
+    "move-6",
+    "rarity-1",
+    "rarity-100",
+    "rarity-2",
+    "rarity-3",
+    "rarity-4",
+    "stamina",
+    "upgrade"
+  ],
+  "card_ids": 479,
+  "card_tiers": 1829,
+  "master_tables_sha": {
+    "IdolCard": "8b8afa3b9910cc5e1a6f47c06c7ad311d410a45e58ebe2b910798c53af82735a",
+    "ProduceCard": "54274719a96b7350b6048f1980104aae9110f5740303732c087f9a6473b67394",
+    "ProduceExamEffect": "84935ae8ee4db701ebabb6f84c2d3ba7cff27956283a2cd304871a53afe25156"
+  },
+  "candidate_selection": [
+    {
+      "contextual": false,
+      "ridge": 0.03,
+      "cv_mse_ratio": 1.1408799124668267
+    },
+    {
+      "contextual": false,
+      "ridge": 0.3,
+      "cv_mse_ratio": 1.0271737659078146
+    },
+    {
+      "contextual": false,
+      "ridge": 3.0,
+      "cv_mse_ratio": 0.9990816456514652
+    },
+    {
+      "contextual": false,
+      "ridge": 30.0,
+      "cv_mse_ratio": 0.9975200727582376
+    },
+    {
+      "contextual": true,
+      "ridge": 0.03,
+      "cv_mse_ratio": 1.1714840561131226
+    },
+    {
+      "contextual": true,
+      "ridge": 0.3,
+      "cv_mse_ratio": 1.0338828520113137
+    },
+    {
+      "contextual": true,
+      "ridge": 3.0,
+      "cv_mse_ratio": 1.0000652475374123
+    },
+    {
+      "contextual": true,
+      "ridge": 30.0,
+      "cv_mse_ratio": 0.9972618628640881
+    }
+  ],
+  "selected": {
+    "contextual": true,
+    "ridge": 30.0,
+    "cv_mse_ratio": 0.9972618628640881
+  },
+  "diagnostic": {
+    "zero": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.0175235667746469,
+          "direction_accuracy": 0.5
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.02634658634439443,
+          "direction_accuracy": 0.5
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006190442737283949,
+          "direction_accuracy": 0.5
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.026739408005573014,
+          "direction_accuracy": 0.5
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10046554866947936,
+          "direction_accuracy": 0.5
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.04143718176183854,
+          "direction_accuracy": 0.5
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.2524898579120435,
+          "direction_accuracy": 0.5
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.38205285234322006,
+          "direction_accuracy": 0.5
+        }
+      },
+      "mse_relative_to_zero": 1.0,
+      "family_balanced_rmse": 0.32658181297886135,
+      "direction_accuracy": 0.5
+    },
+    "old_play_value": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.02113528516200017,
+          "direction_accuracy": 0.5511811023622047
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.02795009832518971,
+          "direction_accuracy": 0.4935897435897436
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.009008235041818328,
+          "direction_accuracy": 0.5393258426966292
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.02919483417546065,
+          "direction_accuracy": 0.5201612903225806
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10918827396860488,
+          "direction_accuracy": 0.4536082474226804
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.044497818848371715,
+          "direction_accuracy": 0.47619047619047616
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.25078813593008786,
+          "direction_accuracy": 0.5315315315315315
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.3834472867934182,
+          "direction_accuracy": 0.57
+        }
+      },
+      "mse_relative_to_zero": 1.1214470117998312,
+      "family_balanced_rmse": 0.3307585917714292,
+      "direction_accuracy": 0.5169485292644808
+    },
+    "old_play_value_012204": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.017566067098402364,
+          "direction_accuracy": 0.5511811023622047
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.026251328820220153,
+          "direction_accuracy": 0.4935897435897436
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006154296826983514,
+          "direction_accuracy": 0.5393258426966292
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.026740261882269106,
+          "direction_accuracy": 0.5201612903225806
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10109712307633036,
+          "direction_accuracy": 0.4536082474226804
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.04160871574853462,
+          "direction_accuracy": 0.47619047619047616
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.2521520737668402,
+          "direction_accuracy": 0.5315315315315315
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.38177103672542584,
+          "direction_accuracy": 0.57
+        }
+      },
+      "mse_relative_to_zero": 1.0001691701038398,
+      "family_balanced_rmse": 0.32660008112847394,
+      "direction_accuracy": 0.5169485292644808
+    },
+    "learned_draw_value": {
+      "pairs": 1504,
+      "families": 8,
+      "by_family": {
+        "AS-2JMM58RD": {
+          "n": 141,
+          "null_mse": 0.0175235667746469,
+          "mse": 0.017442987927243147,
+          "direction_accuracy": 0.5826771653543307
+        },
+        "AS-43ZNEAEE": {
+          "n": 268,
+          "null_mse": 0.02634658634439443,
+          "mse": 0.02626726155682905,
+          "direction_accuracy": 0.6025641025641025
+        },
+        "AS-4G64XFQM": {
+          "n": 312,
+          "null_mse": 0.006190442737283949,
+          "mse": 0.006162797475058201,
+          "direction_accuracy": 0.5337078651685393
+        },
+        "AS-EXZDZJEK": {
+          "n": 304,
+          "null_mse": 0.026739408005573014,
+          "mse": 0.026609325464698887,
+          "direction_accuracy": 0.5483870967741935
+        },
+        "AS-HXJN46AG": {
+          "n": 153,
+          "null_mse": 0.10046554866947936,
+          "mse": 0.10020149171014872,
+          "direction_accuracy": 0.6494845360824743
+        },
+        "AS-JFRNX2SA": {
+          "n": 65,
+          "null_mse": 0.04143718176183854,
+          "mse": 0.041296233885033236,
+          "direction_accuracy": 0.47619047619047616
+        },
+        "AS-PTREZQAQ": {
+          "n": 129,
+          "null_mse": 0.2524898579120435,
+          "mse": 0.252005352115383,
+          "direction_accuracy": 0.5945945945945946
+        },
+        "AS-Q7C672CX": {
+          "n": 132,
+          "null_mse": 0.38205285234322006,
+          "mse": 0.3818597073470305,
+          "direction_accuracy": 0.62
+        }
+      },
+      "mse_relative_to_zero": 0.996825746551915,
+      "family_balanced_rmse": 0.3263137212640285,
+      "direction_accuracy": 0.5759507295910888
+    }
+  },
+  "diagnostic_intervals": {
+    "bootstrap": "Resample families, then whole natural-game seeds within each sampled family. Keep all swap observations on an included natural game together.",
+    "replicates": 20000,
+    "zero_minus_learned_ci_pct_of_zero": [
+      0.06840821677961711,
+      0.5673708851295286
+    ],
+    "old_calibrated_minus_learned_ci_pct_of_zero": [
+      -0.08902617449674197,
+      0.8708881607171256
+    ]
+  }
+}

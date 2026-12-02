@@ -1,0 +1,211 @@
+{
+  "rows": [
+    {
+      "q": "AS-7SHFNPVN",
+      "i": 5,
+      "prep": {
+        "native_searches": 7,
+        "native_expansions": 17500,
+        "outside_top_two_nominated": 1,
+        "rules": 6,
+        "cpu": 0.07453399999999988,
+        "wall": 0.04766220896271989
+      },
+      "arms": {
+        "stock": {
+          "action": [
+            "play",
+            1
+          ],
+          "cpu": 0.15881000000000034,
+          "wall": 0.11393062502611428,
+          "cutoff": 0
+        },
+        "B2": {
+          "action": [
+            "play",
+            2
+          ],
+          "cpu": 0.7811500000000002,
+          "wall": 0.40009174996521324,
+          "completed": 2
+        },
+        "B4": {
+          "action": [
+            "play",
+            2
+          ],
+          "cpu": 1.4504069999999993,
+          "wall": 0.7307329999748617,
+          "completed": 4
+        }
+      }
+    },
+    {
+      "q": "AS-EHY27TNR",
+      "i": 9,
+      "prep": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.0817180000000004,
+        "wall": 0.05722924997098744
+      },
+      "arms": {
+        "B4": {
+          "action": [
+            "play",
+            3
+          ],
+          "cpu": 7.1691590000000005,
+          "wall": 3.6844109590165317,
+          "completed": 4
+        },
+        "B2": {
+          "action": [
+            "play",
+            3
+          ],
+          "cpu": 3.441297999999998,
+          "wall": 1.7521232910221443,
+          "completed": 2
+        },
+        "stock": {
+          "action": [
+            "drink",
+            0
+          ],
+          "cpu": 1.2661220000000029,
+          "wall": 0.7472673340234905,
+          "cutoff": 0
+        }
+      }
+    },
+    {
+      "q": "AS-QQ75KAGJ",
+      "i": 19,
+      "prep": {
+        "native_searches": 7,
+        "native_expansions": 17500,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.07892700000000019,
+        "wall": 0.05268008401617408
+      },
+      "arms": {
+        "stock": {
+          "action": [
+            "play",
+            1
+          ],
+          "cpu": 0.7448569999999997,
+          "wall": 0.46663212502608076,
+          "cutoff": 0
+        },
+        "B2": {
+          "action": [
+            "drink",
+            1
+          ],
+          "cpu": 1.5475949999999976,
+          "wall": 0.7923878749716096,
+          "completed": 2
+        },
+        "B4": {
+          "action": [
+            "drink",
+            1
+          ],
+          "cpu": 3.6154249999999983,
+          "wall": 2.231380417011678,
+          "completed": 4
+        }
+      }
+    },
+    {
+      "q": "AS-GBQHME2Q",
+      "i": 18,
+      "prep": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 1,
+        "rules": 6,
+        "cpu": 0.07542400000000171,
+        "wall": 0.04911179200280458
+      },
+      "arms": {
+        "B4": {
+          "action": [
+            "play",
+            3
+          ],
+          "cpu": 5.133773999999999,
+          "wall": 2.658624959003646,
+          "completed": 4
+        },
+        "B2": {
+          "action": [
+            "play",
+            3
+          ],
+          "cpu": 2.6662370000000024,
+          "wall": 1.4968540839618072,
+          "completed": 2
+        },
+        "stock": {
+          "action": [
+            "play",
+            0
+          ],
+          "cpu": 1.105044000000003,
+          "wall": 0.837577834026888,
+          "cutoff": 0
+        }
+      }
+    },
+    {
+      "q": "AS-TSYPQ8GG",
+      "i": 9,
+      "prep": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.065885999999999,
+        "wall": 0.052527124993503094
+      },
+      "arms": {
+        "stock": {
+          "action": [
+            "play",
+            1
+          ],
+          "cpu": 0.11962900000000332,
+          "wall": 0.08795641700271517,
+          "cutoff": 0
+        },
+        "B2": {
+          "action": [
+            "play",
+            1
+          ],
+          "cpu": 0.2065199999999976,
+          "wall": 0.12538066698471084,
+          "completed": 2
+        },
+        "B4": {
+          "action": [
+            "play",
+            1
+          ],
+          "cpu": 0.3466059999999942,
+          "wall": 0.183279208955355,
+          "completed": 4
+        }
+      }
+    }
+  ],
+  "bank": 0,
+  "threads": 2
+}

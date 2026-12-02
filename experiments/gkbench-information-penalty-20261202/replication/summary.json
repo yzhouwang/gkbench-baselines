@@ -1,0 +1,157 @@
+{
+  "panel_sha": "0ce6a9d9d1b939fdfeedde0931b0ca538e50f751eb68952210b4def7c81a490d",
+  "core": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "total_planned_deals": 60,
+  "families": 20,
+  "contrasts": {
+    "on/off": {
+      "complete_pairs": 60,
+      "positive_pairs": 60,
+      "nonpositive_pairs": 0,
+      "wins": 30,
+      "ties": 3,
+      "losses": 27,
+      "raw_mean_delta": -26551.45,
+      "families": 20,
+      "pct": 2.7629173226218455,
+      "ci_pct": [
+        -18.20654890778407,
+        24.444312776369316
+      ],
+      "by_collection_pct": {
+        "hajime": -20.678564775181577,
+        "u-yzhouwang-723768": 11.048782179699405,
+        "nia": 15.108721726354421,
+        "hif": 6.595335885315971,
+        "idolroad": 6.0306263984997175
+      },
+      "cpu_metric": "decision_cpu_s",
+      "cpu_pct": -2.2812199439039893,
+      "divergence_games": 60
+    },
+    "on/fan": {
+      "complete_pairs": 60,
+      "positive_pairs": 60,
+      "nonpositive_pairs": 0,
+      "wins": 25,
+      "ties": 4,
+      "losses": 31,
+      "raw_mean_delta": -123547.5,
+      "families": 20,
+      "pct": -8.476838244391432,
+      "ci_pct": [
+        -26.641641825468465,
+        7.1542388565815
+      ],
+      "by_collection_pct": {
+        "hajime": -22.83516374654341,
+        "u-yzhouwang-723768": -4.309137928322742,
+        "nia": 6.785959360537766,
+        "hif": -7.216653031205804,
+        "idolroad": -12.22295028279692
+      },
+      "cpu_metric": "decision_cpu_s",
+      "cpu_pct": -54.49438520759604,
+      "divergence_games": 60
+    },
+    "off/fan": {
+      "complete_pairs": 60,
+      "positive_pairs": 60,
+      "nonpositive_pairs": 0,
+      "wins": 21,
+      "ties": 4,
+      "losses": 35,
+      "raw_mean_delta": -96996.05,
+      "families": 20,
+      "pct": -10.937559831749734,
+      "ci_pct": [
+        -22.509192829921016,
+        0.33748790881044466
+      ],
+      "by_collection_pct": {
+        "hajime": -2.71880982139248,
+        "u-yzhouwang-723768": -13.829886115428017,
+        "nia": -7.2303490482695025,
+        "hif": -12.957404563537233,
+        "idolroad": -17.21538134905795
+      },
+      "cpu_metric": "decision_cpu_s",
+      "cpu_pct": -53.43206826130943,
+      "divergence_games": 60
+    }
+  },
+  "costs": {
+    "on": {
+      "games": 60,
+      "moves": 1765,
+      "free": 1752,
+      "decision_cpu_s": 446.10507699999994,
+      "scorer_lifetime_cpu_s": 548.3352870000001,
+      "decision_wall_s": 266.24510341807036,
+      "game_wall_s": 376.06825200194726,
+      "per_free_wall_p50_p95_max_s": [
+        0.12157960352487862,
+        0.47260913978679975,
+        0.9316409999737516
+      ],
+      "mean_decision_cpu_per_game_s": 7.435084616666666,
+      "soft": 0,
+      "hard": 0
+    },
+    "off": {
+      "games": 60,
+      "moves": 1764,
+      "free": 1751,
+      "decision_cpu_s": 456.519286,
+      "scorer_lifetime_cpu_s": 559.1912619999999,
+      "decision_wall_s": 271.5830677088816,
+      "game_wall_s": 381.71632025094004,
+      "per_free_wall_p50_p95_max_s": [
+        0.12111191597068682,
+        0.5041011040157173,
+        1.1371756250155158
+      ],
+      "mean_decision_cpu_per_game_s": 7.608654766666667,
+      "soft": 0,
+      "hard": 0
+    },
+    "fan": {
+      "games": 60,
+      "moves": 1779,
+      "free": 1770,
+      "decision_cpu_s": 980.329744,
+      "scorer_lifetime_cpu_s": 1100.064853,
+      "decision_wall_s": 657.901777138235,
+      "game_wall_s": 790.3377314197714,
+      "per_free_wall_p50_p95_max_s": [
+        0.27313602101639844,
+        1.0340772457711864,
+        2.3739984999992885
+      ],
+      "mean_decision_cpu_per_game_s": 16.338829066666666,
+      "soft": 0,
+      "hard": 0
+    }
+  },
+  "events": {
+    "on": {
+      "free": 1752,
+      "partial": 41,
+      "zero": 3,
+      "refusal": 41,
+      "affected": 1604,
+      "events": 169389
+    },
+    "off": {
+      "free": 1751,
+      "partial": 53,
+      "zero": 5,
+      "refusal": 53,
+      "affected": 0,
+      "events": 0
+    }
+  },
+  "failed": [],
+  "verified_games": 180,
+  "verified_moves": 5308
+}

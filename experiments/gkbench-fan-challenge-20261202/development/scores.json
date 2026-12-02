@@ -1,0 +1,358 @@
+{
+  "endgame": {
+    "mean_log": 9.153646865584802e-05,
+    "geometric_pct": 0.009154065824622748,
+    "seconds": 302.48461857275106,
+    "win": 2,
+    "tie": 22,
+    "loss": 0,
+    "pairs": [
+      {
+        "id": "AS-ZHXMKCST",
+        "seed": 161362944,
+        "fan": 49618,
+        "challenger": 49618,
+        "seconds": 26.456386080943048
+      },
+      {
+        "id": "AS-ZHXMKCST",
+        "seed": 2108542350,
+        "fan": 38540,
+        "challenger": 38552,
+        "seconds": 24.444770249014255
+      },
+      {
+        "id": "AS-VP36Q7DC",
+        "seed": 1682436429,
+        "fan": 159116,
+        "challenger": 159116,
+        "seconds": 21.59627804387128
+      },
+      {
+        "id": "AS-VP36Q7DC",
+        "seed": 35221202,
+        "fan": 176812,
+        "challenger": 176812,
+        "seconds": 22.879463124845643
+      },
+      {
+        "id": "AS-FFH4XRZH",
+        "seed": 924140615,
+        "fan": 408639,
+        "challenger": 408639,
+        "seconds": 12.404084751033224
+      },
+      {
+        "id": "AS-FFH4XRZH",
+        "seed": 1412963165,
+        "fan": 463349,
+        "challenger": 463349,
+        "seconds": 7.459700709150638
+      },
+      {
+        "id": "AS-MRYPVVTY",
+        "seed": 731543553,
+        "fan": 152057,
+        "challenger": 152057,
+        "seconds": 24.38241533288965
+      },
+      {
+        "id": "AS-MRYPVVTY",
+        "seed": 1974754535,
+        "fan": 129890,
+        "challenger": 129890,
+        "seconds": 13.56054620683426
+      },
+      {
+        "id": "AS-7Q2FNSWN",
+        "seed": 934812986,
+        "fan": 322973,
+        "challenger": 322973,
+        "seconds": 8.951771164895035
+      },
+      {
+        "id": "AS-7Q2FNSWN",
+        "seed": 692707326,
+        "fan": 348595,
+        "challenger": 348595,
+        "seconds": 5.432743624143768
+      },
+      {
+        "id": "AS-E62E7QCF",
+        "seed": 778469037,
+        "fan": 308860,
+        "challenger": 308860,
+        "seconds": 7.148931000032462
+      },
+      {
+        "id": "AS-E62E7QCF",
+        "seed": 354569474,
+        "fan": 296213,
+        "challenger": 296213,
+        "seconds": 5.758773709996603
+      },
+      {
+        "id": "AS-36CWNWTW",
+        "seed": 549190938,
+        "fan": 18310,
+        "challenger": 18310,
+        "seconds": 9.12548078992404
+      },
+      {
+        "id": "AS-36CWNWTW",
+        "seed": 227850386,
+        "fan": 19457,
+        "challenger": 19457,
+        "seconds": 5.901859960053116
+      },
+      {
+        "id": "AS-6A7VYVWD",
+        "seed": 96516742,
+        "fan": 442952,
+        "challenger": 443788,
+        "seconds": 30.77394083607942
+      },
+      {
+        "id": "AS-6A7VYVWD",
+        "seed": 1473662684,
+        "fan": 481092,
+        "challenger": 481092,
+        "seconds": 18.54256828688085
+      },
+      {
+        "id": "AS-VBZG5R3W",
+        "seed": 790745157,
+        "fan": 392327,
+        "challenger": 392327,
+        "seconds": 16.22727312427014
+      },
+      {
+        "id": "AS-VBZG5R3W",
+        "seed": 1171291870,
+        "fan": 400290,
+        "challenger": 400290,
+        "seconds": 8.59233491186751
+      },
+      {
+        "id": "AS-PMYWMAB3",
+        "seed": 1503892138,
+        "fan": 6982,
+        "challenger": 6982,
+        "seconds": 6.270257334108464
+      },
+      {
+        "id": "AS-PMYWMAB3",
+        "seed": 1794330388,
+        "fan": 4818,
+        "challenger": 4818,
+        "seconds": 4.438756249961443
+      },
+      {
+        "id": "AS-4PKV62N2",
+        "seed": 251682342,
+        "fan": 672518,
+        "challenger": 672518,
+        "seconds": 10.868906625080854
+      },
+      {
+        "id": "AS-4PKV62N2",
+        "seed": 1995332888,
+        "fan": 416284,
+        "challenger": 416284,
+        "seconds": 6.772677039843984
+      },
+      {
+        "id": "AS-C5BZYMZR",
+        "seed": 348971879,
+        "fan": 39005,
+        "challenger": 39005,
+        "seconds": 2.789934875036124
+      },
+      {
+        "id": "AS-C5BZYMZR",
+        "seed": 1393003490,
+        "fan": 38808,
+        "challenger": 38808,
+        "seconds": 1.704764541995246
+      }
+    ]
+  },
+  "proposer": {
+    "mean_log": 0.023246993093687763,
+    "geometric_pct": 2.351931053054596,
+    "seconds": 323.76452120236354,
+    "win": 5,
+    "tie": 12,
+    "loss": 7,
+    "pairs": [
+      {
+        "id": "AS-ZHXMKCST",
+        "seed": 161362944,
+        "fan": 49618,
+        "challenger": 49618,
+        "seconds": 7.129025039030239
+      },
+      {
+        "id": "AS-ZHXMKCST",
+        "seed": 2108542350,
+        "fan": 38540,
+        "challenger": 38540,
+        "seconds": 8.614025415037759
+      },
+      {
+        "id": "AS-VP36Q7DC",
+        "seed": 1682436429,
+        "fan": 159116,
+        "challenger": 142036,
+        "seconds": 19.598350000043865
+      },
+      {
+        "id": "AS-VP36Q7DC",
+        "seed": 35221202,
+        "fan": 176812,
+        "challenger": 229541,
+        "seconds": 26.33539808099158
+      },
+      {
+        "id": "AS-FFH4XRZH",
+        "seed": 924140615,
+        "fan": 408639,
+        "challenger": 298918,
+        "seconds": 10.635396626137663
+      },
+      {
+        "id": "AS-FFH4XRZH",
+        "seed": 1412963165,
+        "fan": 463349,
+        "challenger": 463349,
+        "seconds": 11.935583624057472
+      },
+      {
+        "id": "AS-MRYPVVTY",
+        "seed": 731543553,
+        "fan": 152057,
+        "challenger": 152057,
+        "seconds": 22.100381583964918
+      },
+      {
+        "id": "AS-MRYPVVTY",
+        "seed": 1974754535,
+        "fan": 129890,
+        "challenger": 120036,
+        "seconds": 33.673565664852504
+      },
+      {
+        "id": "AS-7Q2FNSWN",
+        "seed": 934812986,
+        "fan": 322973,
+        "challenger": 538304,
+        "seconds": 7.7544737089192495
+      },
+      {
+        "id": "AS-7Q2FNSWN",
+        "seed": 692707326,
+        "fan": 348595,
+        "challenger": 755595,
+        "seconds": 10.692309415142518
+      },
+      {
+        "id": "AS-E62E7QCF",
+        "seed": 778469037,
+        "fan": 308860,
+        "challenger": 237646,
+        "seconds": 6.937608414154965
+      },
+      {
+        "id": "AS-E62E7QCF",
+        "seed": 354569474,
+        "fan": 296213,
+        "challenger": 290775,
+        "seconds": 9.859996166138444
+      },
+      {
+        "id": "AS-36CWNWTW",
+        "seed": 549190938,
+        "fan": 18310,
+        "challenger": 18310,
+        "seconds": 7.3037658329703845
+      },
+      {
+        "id": "AS-36CWNWTW",
+        "seed": 227850386,
+        "fan": 19457,
+        "challenger": 19457,
+        "seconds": 12.158686999988277
+      },
+      {
+        "id": "AS-6A7VYVWD",
+        "seed": 96516742,
+        "fan": 442952,
+        "challenger": 442952,
+        "seconds": 25.288872996985447
+      },
+      {
+        "id": "AS-6A7VYVWD",
+        "seed": 1473662684,
+        "fan": 481092,
+        "challenger": 517344,
+        "seconds": 35.73872299899813
+      },
+      {
+        "id": "AS-VBZG5R3W",
+        "seed": 790745157,
+        "fan": 392327,
+        "challenger": 241168,
+        "seconds": 12.980515208968427
+      },
+      {
+        "id": "AS-VBZG5R3W",
+        "seed": 1171291870,
+        "fan": 400290,
+        "challenger": 400290,
+        "seconds": 16.987389458867256
+      },
+      {
+        "id": "AS-PMYWMAB3",
+        "seed": 1503892138,
+        "fan": 6982,
+        "challenger": 5326,
+        "seconds": 6.0485238340334035
+      },
+      {
+        "id": "AS-PMYWMAB3",
+        "seed": 1794330388,
+        "fan": 4818,
+        "challenger": 7809,
+        "seconds": 5.448719292122405
+      },
+      {
+        "id": "AS-4PKV62N2",
+        "seed": 251682342,
+        "fan": 672518,
+        "challenger": 672518,
+        "seconds": 11.139059918932617
+      },
+      {
+        "id": "AS-4PKV62N2",
+        "seed": 1995332888,
+        "fan": 416284,
+        "challenger": 416284,
+        "seconds": 9.151741961133666
+      },
+      {
+        "id": "AS-C5BZYMZR",
+        "seed": 348971879,
+        "fan": 39005,
+        "challenger": 39005,
+        "seconds": 3.59077550197253
+      },
+      {
+        "id": "AS-C5BZYMZR",
+        "seed": 1393003490,
+        "fan": 38808,
+        "challenger": 38808,
+        "seconds": 2.661633458919823
+      }
+    ]
+  }
+}

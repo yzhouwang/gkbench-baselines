@@ -1,0 +1,2527 @@
+{
+  "description": "One prehashed eligible decision per early/middle/late third of each of 72 archived baseline games. No action, score, native-call count or conflict statistic enters selection. Evaluate both arms on identical scrubbed input and predecision bank, with fixed work and no time cutoff.",
+  "deals": [
+    {
+      "id": "AS-QEZVB549",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-QEZVB549/0.json",
+      "sha256": "95f78c1c64f2514c28e5c82831c04483105e814661cfcc5bf8d98942e9077f77",
+      "steps": [
+        8,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-QEZVB549/1.json",
+      "sha256": "bf7792db735f20fdd3e6fb80886806d3eaa1c639f4d4fea298f04c0897fd1768",
+      "steps": [
+        5,
+        20,
+        31
+      ]
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-Q77KYVZB/0.json",
+      "sha256": "3581bd31c457beb7a42bc7d57eea6ad54cee3c2c893d49365b39fe51b4f8665a",
+      "steps": [
+        10,
+        17,
+        22
+      ]
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-Q77KYVZB/1.json",
+      "sha256": "e77c829c332f692edafe35c4ed06323c7a198f86af0ad3f1decca25eafed9d8f",
+      "steps": [
+        10,
+        19,
+        27
+      ]
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-ERXY3JPJ/0.json",
+      "sha256": "0af57112d3c97ba44a687ab83c82f3c2d4c80ff4bc85f19e4fe30cecfc7365d6",
+      "steps": [
+        4,
+        10,
+        19
+      ]
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-ERXY3JPJ/1.json",
+      "sha256": "4b0f65c7aae67bc84f6e8238a5a3909da0ea5ecf05a63d8781663afc4f3d6ba7",
+      "steps": [
+        2,
+        8,
+        22
+      ]
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-CYT9RHWR/0.json",
+      "sha256": "008b5697c03c66448a2cc6d89498e3fd4caec4809185ecd9986ee3a3b5867c94",
+      "steps": [
+        3,
+        29,
+        47
+      ]
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-CYT9RHWR/1.json",
+      "sha256": "1bf4994203b3ab4a91efd7c6b762b93184ae6b7071390db927e9fbb85019c04e",
+      "steps": [
+        12,
+        29,
+        47
+      ]
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-MB4Q2JJD/0.json",
+      "sha256": "8c3f34baabee98e2d843a51e166f983d6d5b877af41c2f126f10fa67e4eb6286",
+      "steps": [
+        15,
+        31,
+        44
+      ]
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-MB4Q2JJD/1.json",
+      "sha256": "2885862cae9c9e5c15a42cdf2489033f34a56e88d75165aa9d8fef75b300620c",
+      "steps": [
+        10,
+        28,
+        36
+      ]
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-4C22RWE6/0.json",
+      "sha256": "7ce81c193c687975576b37bacad16af00e2ea19fcc309e7a262f44149c036dc7",
+      "steps": [
+        15,
+        24,
+        46
+      ]
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-4C22RWE6/1.json",
+      "sha256": "b52064bf4d7e93dbc50fec6033a79fe8479c03b25977b552f2881859950e4eac",
+      "steps": [
+        12,
+        29,
+        48
+      ]
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-2JMM58RD/0.json",
+      "sha256": "3e032d437f194f75fc8e417f67691d92e94d47553d74124fd4f9c74033b3d41e",
+      "steps": [
+        6,
+        21,
+        31
+      ]
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-2JMM58RD/1.json",
+      "sha256": "09ff2f589ee5201aa6432419274df6ded97ea0b3d36e700469d91a89a2007f00",
+      "steps": [
+        4,
+        20,
+        40
+      ]
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-E5EKDP7T/0.json",
+      "sha256": "7338b10869fd855c107c808a359af411dcfb3662c69e16df59e4086c3e0853de",
+      "steps": [
+        1,
+        10,
+        26
+      ]
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-E5EKDP7T/1.json",
+      "sha256": "ebb14b86c2eb035e9f3559a9429ae6e021cb853c7369b37500cc63fbf06f1a38",
+      "steps": [
+        2,
+        15,
+        25
+      ]
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-XEXCARE4/0.json",
+      "sha256": "110e2605445ae15ce76346bea3637793021d4bc45a7307018a20f3c57967a122",
+      "steps": [
+        11,
+        14,
+        28
+      ]
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-XEXCARE4/1.json",
+      "sha256": "f3311ec6f171ca7d28d490456e96fe4570cd0f74524b50701b83515fb8f79538",
+      "steps": [
+        4,
+        13,
+        28
+      ]
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-BZW6C5KQ/0.json",
+      "sha256": "bbc49e46bf663194711ffe45a8c48bc20517aba42c8f349438e52e79e0f8e55f",
+      "steps": [
+        11,
+        24,
+        38
+      ]
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-BZW6C5KQ/1.json",
+      "sha256": "56bee29aab51de3f7173c069ce3d2ebc72353722b8861a0c17bb9184b21ef370",
+      "steps": [
+        7,
+        28,
+        34
+      ]
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-Z8SVEZ7F/0.json",
+      "sha256": "a3fdea15c53d6fdc9436acfb50af9fd78e35def1119431993380e89db85b5771",
+      "steps": [
+        0,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-Z8SVEZ7F/1.json",
+      "sha256": "5d4a52bc3f3501a442bdbacb36dd3ec819439e123f2aca1f8baee35377b01882",
+      "steps": [
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-2REWJHRC/0.json",
+      "sha256": "7358d92e7ee3a53834e876d20df4e3cdf84357c9124ee928f00fbc7f4ef06789",
+      "steps": [
+        5,
+        18,
+        28
+      ]
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-2REWJHRC/1.json",
+      "sha256": "5e5a3181fa5bbff3718b8e9f52cb3a233bf7d24c9342459974c368fdcc25f1a9",
+      "steps": [
+        6,
+        18,
+        29
+      ]
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-WDKWQYW5/0.json",
+      "sha256": "02d8b7e6af9a79f3ff33d31b15923ed4f7cd6237a64bd5d2e9582538351d6c48",
+      "steps": [
+        2,
+        22,
+        27
+      ]
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-WDKWQYW5/1.json",
+      "sha256": "8a3545876ec15f4df3420342c3a52b9cd72e20f6e3dcc32315da0248677837ae",
+      "steps": [
+        5,
+        16,
+        23
+      ]
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-ADDTACFE/0.json",
+      "sha256": "54532cb4db336d51103d7c9bdb94a0b29fc08b8bd82edbb400e60d33d6190502",
+      "steps": [
+        5,
+        19,
+        35
+      ]
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-ADDTACFE/1.json",
+      "sha256": "913e883e6696eeb9cab49679b66d2b17fb8f0848c39146c64b9d754b5f5f8d3b",
+      "steps": [
+        2,
+        13,
+        29
+      ]
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-JFRNX2SA/0.json",
+      "sha256": "82bb37e65059f3d4d663ed2eb90e50a445f447feed73f5ba0e4e72552915ab1c",
+      "steps": [
+        0,
+        14,
+        16
+      ]
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-JFRNX2SA/1.json",
+      "sha256": "fc16cf4a56e694d348da1f9ad9120ff4e29e8e14a26c2c20d1a2acafdd4b7050",
+      "steps": [
+        0,
+        8,
+        16
+      ]
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-BR7PEFC9/0.json",
+      "sha256": "e88a6060abc911edfc247c6deed0422d8e293a51ae802aa96abf0949fe0e42f1",
+      "steps": [
+        9,
+        20,
+        28
+      ]
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-BR7PEFC9/1.json",
+      "sha256": "fb30c4e41da98551a45a3cd6ee6d6ed888a873bb0c353ccc936a52e4b9989c48",
+      "steps": [
+        4,
+        22,
+        25
+      ]
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-43ZNEAEE/0.json",
+      "sha256": "c6a797f5545916967688e0e98a6ca81632c31feb8283e38a43def230f4e841fa",
+      "steps": [
+        4,
+        18,
+        30
+      ]
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-43ZNEAEE/1.json",
+      "sha256": "9f976f7b830ca6da2561234f98353daf8a4952b4b5770b53baff57b230c17ce8",
+      "steps": [
+        3,
+        19,
+        34
+      ]
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-7TCTMKPT/0.json",
+      "sha256": "3c309b2e992d7d4afef91c569f5bffad24027bf55a6796c09505ae39111efc97",
+      "steps": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-7TCTMKPT/1.json",
+      "sha256": "af60dca2a7121c2cbb82fda4914be68b16d76ae999d7030e8cfd511629026808",
+      "steps": [
+        4,
+        5,
+        15
+      ]
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-W28877PB/0.json",
+      "sha256": "a7b61a5c8750a93b0ab8e1b1b525f1f671f7b6f3935e1eaec301da28d2cf1ae5",
+      "steps": [
+        3,
+        12,
+        17
+      ]
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-W28877PB/1.json",
+      "sha256": "434731388cbadf9225eb06efd9bcf5eb45f0e5982f30d63ee3c7c0c94e9c2c4e",
+      "steps": [
+        3,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-N6ZVR6HK/0.json",
+      "sha256": "1f3399d717eda633d563c629104045fc7c1a04e5d199efdc1542718e44200314",
+      "steps": [
+        10,
+        15,
+        26
+      ]
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-N6ZVR6HK/1.json",
+      "sha256": "f3dcde6998c3f99b823c943136c183892a193a04606491247e2d639757d4a63d",
+      "steps": [
+        0,
+        22,
+        26
+      ]
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-EXZDZJEK/0.json",
+      "sha256": "8559e7a4b5a159fc280223c926ee7e8e1f408dd1a6f93b118809b59e33bcab2a",
+      "steps": [
+        7,
+        18,
+        31
+      ]
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-EXZDZJEK/1.json",
+      "sha256": "64b51fc8474cc66d9f86bbb64307ea4faa52fbcc0ec06a0c1ef2d43c9e6ee947",
+      "steps": [
+        1,
+        22,
+        32
+      ]
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-NA4M272M/0.json",
+      "sha256": "31469bfa74afec71f02fa2746acea2f3be8e4608d5780b88810e2565e5bb3646",
+      "steps": [
+        2,
+        6,
+        10
+      ]
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-NA4M272M/1.json",
+      "sha256": "724449b88be7626333f1c3bd30aa2fa8c27114b63b82593c00cfd9915cd4432b",
+      "steps": [
+        3,
+        7,
+        13
+      ]
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-9TDYDN3G/0.json",
+      "sha256": "edb668be467089e56e976f1566ce08e9c7e1a7602bb3d9a31c3f75ac9c9f797c",
+      "steps": [
+        10,
+        16,
+        42
+      ]
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-9TDYDN3G/1.json",
+      "sha256": "dc17f9aae5ba46a2dd54ef355527be78d9c706286994169b861efb5c31b62bae",
+      "steps": [
+        1,
+        25,
+        33
+      ]
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-PTREZQAQ/0.json",
+      "sha256": "6438d5d7784dd84a7d81ae5166682f1a9f47b62398c660e962cf396d661849a8",
+      "steps": [
+        5,
+        7,
+        18
+      ]
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/primary/wall/A-fan_budget/AS-PTREZQAQ/1.json",
+      "sha256": "0a71174c090ea29caa25c4b2e51c69d06cd05debcd43c6888694fcaa3480183c",
+      "steps": [
+        0,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-ZHXMKCST/0.json",
+      "sha256": "e19240d75c3b2b698edfd47b8745024f1e58e27c87734576334bbc98ba798a0b",
+      "steps": [
+        4,
+        16,
+        25
+      ]
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-ZHXMKCST/1.json",
+      "sha256": "3c81d61d107ad74274a274f787d622df890936df19b8a4262351ae689acea302",
+      "steps": [
+        1,
+        14,
+        23
+      ]
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-VP36Q7DC/0.json",
+      "sha256": "eb95c82f65ec0580977ef281858fc60118c477cbe091075b66088bddee61d715",
+      "steps": [
+        8,
+        12,
+        30
+      ]
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-VP36Q7DC/1.json",
+      "sha256": "971f89908e8b326ca6d996f86cfe20db971802ccbdae0d5fa0789f4351b4a4c9",
+      "steps": [
+        9,
+        17,
+        29
+      ]
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-FFH4XRZH/0.json",
+      "sha256": "89536074c0720d2bab99279880c2e0b2c9129e4aec016a42aafff60810ce7e61",
+      "steps": [
+        7,
+        18,
+        29
+      ]
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-FFH4XRZH/1.json",
+      "sha256": "8a1a0629d01ed41d72a25fbd65571be4abfccf4ace71eaa6f3455da1c3b0f7a2",
+      "steps": [
+        5,
+        19,
+        34
+      ]
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-MRYPVVTY/0.json",
+      "sha256": "9d49ed48e4b97bdcd45a750950117e6265fcea0883ce196177f84ad026962d8a",
+      "steps": [
+        3,
+        18,
+        28
+      ]
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-MRYPVVTY/1.json",
+      "sha256": "cea062340fc4ae0ac4433973291dcb1aac6a26b8bd534848eeb112ba89e4a97e",
+      "steps": [
+        7,
+        15,
+        23
+      ]
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-7Q2FNSWN/0.json",
+      "sha256": "f7a8f4d9f0db2f0953cbbfab9ed585eb53142fc95bea7661cd12042708f46d9a",
+      "steps": [
+        8,
+        17,
+        22
+      ]
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-7Q2FNSWN/1.json",
+      "sha256": "a66fcaf42b8e1a8cc9fc641282de0f069a27752ad87df487ce52a1c5eaba3366",
+      "steps": [
+        8,
+        15,
+        22
+      ]
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-E62E7QCF/0.json",
+      "sha256": "64f1e940d45874902f1f7855743cb087d8672678ec2c573daaee9b56434f787e",
+      "steps": [
+        6,
+        11,
+        17
+      ]
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-E62E7QCF/1.json",
+      "sha256": "c8fb1a4e1c0871e2b1b84fad0345f222541eda12233b40e1eae6395f8cd3101e",
+      "steps": [
+        0,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-36CWNWTW/0.json",
+      "sha256": "98b31283c912963279166d4ff781c2cd47f0e78b523a4a9536d752e1ad876d76",
+      "steps": [
+        2,
+        11,
+        17
+      ]
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-36CWNWTW/1.json",
+      "sha256": "2b2123576bb74c8ce61c6f6c23eb3774b8069792a78d2dd5faa1d5d28e6036b8",
+      "steps": [
+        7,
+        15,
+        24
+      ]
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-6A7VYVWD/0.json",
+      "sha256": "d873c9d82b02d1023d9e35db6cc880ae9b6ba0bb7b932f82b229b94e57770682",
+      "steps": [
+        11,
+        23,
+        37
+      ]
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-6A7VYVWD/1.json",
+      "sha256": "c7e3f82f8c488cbd49c4204f82b3606d372090f17f97ef8b3d1a7aa50ceec02f",
+      "steps": [
+        9,
+        19,
+        39
+      ]
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-VBZG5R3W/0.json",
+      "sha256": "132f6f66674bb1423a3b7a6d3f30af26fa6fa45cf8f5197175a64f12d9ded3d7",
+      "steps": [
+        10,
+        17,
+        29
+      ]
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-VBZG5R3W/1.json",
+      "sha256": "51e077fe778d4014c2f13ba80cd47a2a29423430a57e3b4de69fcd8f45eeffb2",
+      "steps": [
+        8,
+        15,
+        27
+      ]
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-PMYWMAB3/0.json",
+      "sha256": "2a9effaf30a4ff749b63a18029dbae0b82e6b06aa1d8ca37b033cb5bb480085e",
+      "steps": [
+        6,
+        7,
+        18
+      ]
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-PMYWMAB3/1.json",
+      "sha256": "ec8e39cbae85e99df84ea595efcd86410545089c9c2ceb776108b6227c2cb639",
+      "steps": [
+        3,
+        11,
+        18
+      ]
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-4PKV62N2/0.json",
+      "sha256": "4e6c1d3b8051b434fc76d82fecb533e85f469fdb991945c97d07fdf6b9b73cd5",
+      "steps": [
+        8,
+        15,
+        25
+      ]
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-4PKV62N2/1.json",
+      "sha256": "50566b9e92df5393004ef9affb40962232a69a03b6b7866ce4a2317a380ce1af",
+      "steps": [
+        9,
+        11,
+        29
+      ]
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 0,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-C5BZYMZR/0.json",
+      "sha256": "2b526c0da37feeab0f959cfe7c9585bff666a981edb83a2d17f5dc8aaf3675ad",
+      "steps": [
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 1,
+      "path": "gkbench-six-20261201/headroom/receipts/confirm/wall/A-fan_budget/AS-C5BZYMZR/1.json",
+      "sha256": "18f60361f54a9213801d74051b942fff112e9164a0ca69882012348210ed3327",
+      "steps": [
+        2,
+        6,
+        12
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "AS-QEZVB549",
+      "slot": 0,
+      "step": 8,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 0,
+      "step": 24,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 0,
+      "step": 36,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 1,
+      "step": 5,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 1,
+      "step": 20,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-QEZVB549",
+      "slot": 1,
+      "step": 31,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-Q7C672CX"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 0,
+      "step": 10,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 0,
+      "step": 17,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 0,
+      "step": 22,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 1,
+      "step": 10,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 1,
+      "step": 19,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "slot": 1,
+      "step": 27,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-Q77KYVZB"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 0,
+      "step": 4,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 0,
+      "step": 10,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 0,
+      "step": 19,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 1,
+      "step": 2,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 1,
+      "step": 8,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-ERXY3JPJ",
+      "slot": 1,
+      "step": 22,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-ERXY3JPJ"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 0,
+      "step": 3,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 0,
+      "step": 29,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 0,
+      "step": 47,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 1,
+      "step": 12,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 1,
+      "step": 29,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "slot": 1,
+      "step": 47,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-CA5H82FC"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 0,
+      "step": 15,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 0,
+      "step": 31,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 0,
+      "step": 44,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 1,
+      "step": 10,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 1,
+      "step": 28,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-MB4Q2JJD",
+      "slot": 1,
+      "step": 36,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-MB4Q2JJD"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 0,
+      "step": 15,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 0,
+      "step": 24,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 0,
+      "step": 46,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 1,
+      "step": 12,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 1,
+      "step": 29,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-4C22RWE6",
+      "slot": 1,
+      "step": 48,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-4C22RWE6"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 0,
+      "step": 6,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 0,
+      "step": 21,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 0,
+      "step": 31,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 1,
+      "step": 4,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 1,
+      "step": 20,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-2JMM58RD",
+      "slot": 1,
+      "step": 40,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-2JMM58RD"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 0,
+      "step": 1,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 0,
+      "step": 10,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 0,
+      "step": 26,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 1,
+      "step": 2,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 1,
+      "step": 15,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-E5EKDP7T",
+      "slot": 1,
+      "step": 25,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E5EKDP7T"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 0,
+      "step": 11,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 0,
+      "step": 14,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 0,
+      "step": 28,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 1,
+      "step": 4,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 1,
+      "step": 13,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-XEXCARE4",
+      "slot": 1,
+      "step": 28,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-XEXCARE4"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 0,
+      "step": 11,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 0,
+      "step": 24,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 0,
+      "step": 38,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 1,
+      "step": 7,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 1,
+      "step": 28,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "slot": 1,
+      "step": 34,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-4G64XFQM"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 0,
+      "step": 0,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 0,
+      "step": 7,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 0,
+      "step": 9,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 1,
+      "step": 2,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 1,
+      "step": 8,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-Z8SVEZ7F",
+      "slot": 1,
+      "step": 10,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-Z8SVEZ7F"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 0,
+      "step": 5,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 0,
+      "step": 18,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 0,
+      "step": 28,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 1,
+      "step": 6,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 1,
+      "step": 18,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-2REWJHRC",
+      "slot": 1,
+      "step": 29,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-2REWJHRC"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 0,
+      "step": 2,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 0,
+      "step": 22,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 0,
+      "step": 27,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 1,
+      "step": 5,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 1,
+      "step": 16,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-WDKWQYW5",
+      "slot": 1,
+      "step": 23,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-33KDB8M8"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 0,
+      "step": 5,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 0,
+      "step": 19,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 0,
+      "step": 35,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 1,
+      "step": 2,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 1,
+      "step": 13,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-ADDTACFE",
+      "slot": 1,
+      "step": 29,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-ADDTACFE"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 0,
+      "step": 0,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 0,
+      "step": 14,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 0,
+      "step": 16,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 1,
+      "step": 0,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 1,
+      "step": 8,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-JFRNX2SA",
+      "slot": 1,
+      "step": 16,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-JFRNX2SA"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 0,
+      "step": 9,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 0,
+      "step": 20,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 0,
+      "step": 28,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 1,
+      "step": 4,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 1,
+      "step": 22,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-BR7PEFC9",
+      "slot": 1,
+      "step": 25,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-BR7PEFC9"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 0,
+      "step": 4,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 0,
+      "step": 18,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 0,
+      "step": 30,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 1,
+      "step": 3,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 1,
+      "step": 19,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-43ZNEAEE",
+      "slot": 1,
+      "step": 34,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-43ZNEAEE"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 0,
+      "step": 4,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 0,
+      "step": 8,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 0,
+      "step": 12,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 1,
+      "step": 4,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 1,
+      "step": 5,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "slot": 1,
+      "step": 15,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-7TCTMKPT"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 0,
+      "step": 3,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 0,
+      "step": 12,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 0,
+      "step": 17,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 1,
+      "step": 3,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 1,
+      "step": 14,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-W28877PB",
+      "slot": 1,
+      "step": 17,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-W28877PB"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 0,
+      "step": 10,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 0,
+      "step": 15,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 0,
+      "step": 26,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 1,
+      "step": 0,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 1,
+      "step": 22,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-N6ZVR6HK",
+      "slot": 1,
+      "step": 26,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-N6ZVR6HK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 0,
+      "step": 7,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 0,
+      "step": 18,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 0,
+      "step": 31,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 1,
+      "step": 1,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 1,
+      "step": 22,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-EXZDZJEK",
+      "slot": 1,
+      "step": 32,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-EXZDZJEK"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 0,
+      "step": 2,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 0,
+      "step": 6,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 0,
+      "step": 10,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 1,
+      "step": 3,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 1,
+      "step": 7,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-NA4M272M",
+      "slot": 1,
+      "step": 13,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-NA4M272M"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 0,
+      "step": 10,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 0,
+      "step": 16,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 0,
+      "step": 42,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 1,
+      "step": 1,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 1,
+      "step": 25,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "slot": 1,
+      "step": 33,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-9TDYDN3G"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 0,
+      "step": 5,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 0,
+      "step": 7,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 0,
+      "step": 18,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 1,
+      "step": 0,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 1,
+      "step": 10,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "slot": 1,
+      "step": 13,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-PTREZQAQ"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 0,
+      "step": 4,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 0,
+      "step": 16,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 0,
+      "step": 25,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 1,
+      "step": 1,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 1,
+      "step": 14,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-ZHXMKCST",
+      "slot": 1,
+      "step": 23,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-ZHXMKCST"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 0,
+      "step": 8,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 0,
+      "step": 12,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 0,
+      "step": 30,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 1,
+      "step": 9,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 1,
+      "step": 17,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-VP36Q7DC",
+      "slot": 1,
+      "step": 29,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-VP36Q7DC"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 0,
+      "step": 7,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 0,
+      "step": 18,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 0,
+      "step": 29,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 1,
+      "step": 5,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 1,
+      "step": 19,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-FFH4XRZH",
+      "slot": 1,
+      "step": 34,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-DPRQCNRY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 0,
+      "step": 3,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 0,
+      "step": 18,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 0,
+      "step": 28,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 1,
+      "step": 7,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 1,
+      "step": 15,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-MRYPVVTY",
+      "slot": 1,
+      "step": 23,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-MRYPVVTY"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 0,
+      "step": 8,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 0,
+      "step": 17,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 0,
+      "step": 22,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 1,
+      "step": 8,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 1,
+      "step": 15,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-7Q2FNSWN",
+      "slot": 1,
+      "step": 22,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-7Q2FNSWN"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 0,
+      "step": 6,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 0,
+      "step": 11,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 0,
+      "step": 17,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 1,
+      "step": 0,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 1,
+      "step": 12,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-E62E7QCF",
+      "slot": 1,
+      "step": 15,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-E62E7QCF"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 0,
+      "step": 2,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 0,
+      "step": 11,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 0,
+      "step": 17,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 1,
+      "step": 7,
+      "third": 0,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 1,
+      "step": 15,
+      "third": 1,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-36CWNWTW",
+      "slot": 1,
+      "step": 24,
+      "third": 2,
+      "specialty": "REVIEW",
+      "family": "AS-36CWNWTW"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 0,
+      "step": 11,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 0,
+      "step": 23,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 0,
+      "step": 37,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 1,
+      "step": 9,
+      "third": 0,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 1,
+      "step": 19,
+      "third": 1,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-6A7VYVWD",
+      "slot": 1,
+      "step": 39,
+      "third": 2,
+      "specialty": "FULL_POWER",
+      "family": "AS-6A7VYVWD"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 0,
+      "step": 10,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 0,
+      "step": 17,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 0,
+      "step": 29,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 1,
+      "step": 8,
+      "third": 0,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 1,
+      "step": 15,
+      "third": 1,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-VBZG5R3W",
+      "slot": 1,
+      "step": 27,
+      "third": 2,
+      "specialty": "PARAMETER_BUFF",
+      "family": "AS-VBZG5R3W"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 0,
+      "step": 6,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 0,
+      "step": 7,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 0,
+      "step": 18,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 1,
+      "step": 3,
+      "third": 0,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 1,
+      "step": 11,
+      "third": 1,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-PMYWMAB3",
+      "slot": 1,
+      "step": 18,
+      "third": 2,
+      "specialty": "CONCENTRATION",
+      "family": "AS-PMYWMAB3"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 0,
+      "step": 8,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 0,
+      "step": 15,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 0,
+      "step": 25,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 1,
+      "step": 9,
+      "third": 0,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 1,
+      "step": 11,
+      "third": 1,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-4PKV62N2",
+      "slot": 1,
+      "step": 29,
+      "third": 2,
+      "specialty": "LESSON_BUFF",
+      "family": "AS-4PKV62N2"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 0,
+      "step": 3,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 0,
+      "step": 6,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 0,
+      "step": 10,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 1,
+      "step": 2,
+      "third": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 1,
+      "step": 6,
+      "third": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    },
+    {
+      "id": "AS-C5BZYMZR",
+      "slot": 1,
+      "step": 12,
+      "third": 2,
+      "specialty": "CARD_PLAY_AGGRESSIVE",
+      "family": "AS-C5BZYMZR"
+    }
+  ]
+}

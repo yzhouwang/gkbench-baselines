@@ -1,0 +1,75 @@
+{
+  "contrasts": {
+    "complete_pairs": 60,
+    "positive_pairs": 60,
+    "nonpositive_pairs": 0,
+    "wins": 28,
+    "ties": 5,
+    "losses": 27,
+    "raw_mean_delta": 41774.7,
+    "families": 20,
+    "pct": 2.7528890172353693,
+    "ci_pct": [
+      -9.244195746435983,
+      15.571629065492342
+    ],
+    "by_collection_pct": {
+      "hajime": -3.160192090073909,
+      "u-yzhouwang-723768": -10.237755000689212,
+      "nia": 26.355686655599893,
+      "hif": 10.588150464348788,
+      "idolroad": -5.698371020671851
+    }
+  },
+  "cpu": {
+    "priced": {
+      "games": 60,
+      "moves": 1805,
+      "free": 1793,
+      "decision_cpu_s": 1277.530777533,
+      "scorer_lifetime_cpu_s": 1411.089717,
+      "decision_wall_s": 613.7305322757456,
+      "game_wall_s": 735.1083867771085,
+      "per_free_wall_p50_p95_max_s": [
+        0.25317277503199875,
+        0.9128885447978973,
+        3.2573018110124394
+      ],
+      "mean_decision_cpu_per_game_s": 21.29217962555,
+      "soft": 0,
+      "hard": 0
+    },
+    "fan": {
+      "games": 60,
+      "moves": 1779,
+      "free": 1770,
+      "decision_cpu_s": 1326.7352625429999,
+      "scorer_lifetime_cpu_s": 1469.311579,
+      "decision_wall_s": 650.3465532090049,
+      "game_wall_s": 778.8705959827639,
+      "per_free_wall_p50_p95_max_s": [
+        0.25577391049591824,
+        1.0603724110580515,
+        2.60413302492816
+      ],
+      "mean_decision_cpu_per_game_s": 22.112254375716663,
+      "soft": 0,
+      "hard": 0
+    }
+  },
+  "cost_source": "decision_cpu_s",
+  "elapsed_cpu_pct": -3.708689020271305,
+  "divergent_games": 60,
+  "verified_games": 120,
+  "verified_moves": 3584,
+  "failures": [],
+  "mechanism": {
+    "priced_prefix_steps": 34899,
+    "priced_searches": 93062,
+    "native_fallbacks": 139,
+    "reused_suffixes": 72667,
+    "negative_vectors": 11,
+    "returned_cells": 55248,
+    "repaired_suffixes": 44510
+  }
+}

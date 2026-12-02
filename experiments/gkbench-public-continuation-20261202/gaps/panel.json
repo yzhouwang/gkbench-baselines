@@ -1,0 +1,226 @@
+{
+  "confirm_worlds": 8,
+  "endpoint": "Candidate: choose winner among all legal vs prior top two on four selection worlds under the old public tail; compare winners on eight fresh paired worlds. Ranking: same procedure inside recorded FanBudget's menu compared to its actual decision, both under old public tail. Continuation: fix a publicly selected preparation or default root, choose between old and learned tails on four selection worlds, verify on eight; also compare learned against old directly. Plan probe: hold each GNRPA candidate root fixed, compare a three-decision contingent plan and its pure tail, nominate on four worlds, evaluate on eight. Signed execution differences estimate these finite selection procedures. Use log1p for nominations, report geometric ratios on positive paired final scores; family and world bootstrap. No choices based on confirmation scores.",
+  "family_count": 12,
+  "root_select_worlds": 4,
+  "selection": "Each of twelve heldout HIF families contributes one early slot-0 and one later slot-1 screen, with at least three legal actions. Frozen namespaces public-gaps-r67-select-v1 / public-gaps-r67-test-v1. All legal roots evaluated under old UINet; additional continuation/plan comparisons fixed before audit.",
+  "setup_rule": "Prefer the playable card with greatest printed resource setup strength from existing frozen options.card_features, then smaller printed immediate score, then stable card identity and prior order. If none, use old policy top one and mark. A resource tag is a proxy, not proof of profitable preparation.",
+  "states": [
+    {
+      "family": "AS-BJQBSA96",
+      "id": "AS-EHY27TNR",
+      "index": 5,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-EHY27TNR/0.json",
+      "receipt_sha": "a34d594edc840334369687f55feb4d79058fd9ac99b9e960d7c1d1aedea8ce45",
+      "slot": 0,
+      "specialty": "FULL_POWER"
+    },
+    {
+      "family": "AS-BJQBSA96",
+      "id": "AS-EHY27TNR",
+      "index": 36,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-EHY27TNR/1.json",
+      "receipt_sha": "81c3a4a597e4a744414d6650277411e95cd701473c2f9aab90efab1385c5ec5c",
+      "slot": 1,
+      "specialty": "FULL_POWER"
+    },
+    {
+      "family": "AS-EMJ6TDQ3",
+      "id": "AS-EMJ6TDQ3",
+      "index": 4,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-EMJ6TDQ3/0.json",
+      "receipt_sha": "1d731771adeb203a55a742ecbe77943383fba05de6f7dd35bd982efba0a1ff6d",
+      "slot": 0,
+      "specialty": "FULL_POWER"
+    },
+    {
+      "family": "AS-EMJ6TDQ3",
+      "id": "AS-EMJ6TDQ3",
+      "index": 32,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-EMJ6TDQ3/1.json",
+      "receipt_sha": "9c6de1e252a872fd57de449e029167019f5aaed0534652fb816fd6b8132803a7",
+      "slot": 1,
+      "specialty": "FULL_POWER"
+    },
+    {
+      "family": "AS-7GKYBAW3",
+      "id": "AS-7GKYBAW3",
+      "index": 7,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-7GKYBAW3/0.json",
+      "receipt_sha": "78f1efa3e57efdabac2bb9c17ebe48f5efed13b2f6524b2149e7b9760880549d",
+      "slot": 0,
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "family": "AS-7GKYBAW3",
+      "id": "AS-7GKYBAW3",
+      "index": 17,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-7GKYBAW3/1.json",
+      "receipt_sha": "5b710e0c2ea97af9899e000edbc7fa45885e35574cb59341b44261a442441063",
+      "slot": 1,
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "family": "AS-3G6FFZZT",
+      "id": "AS-GBQHME2Q",
+      "index": 13,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-GBQHME2Q/0.json",
+      "receipt_sha": "79d7bfcda7b3f73bbbb9b5128c7bf8168a7b56a1e02d4e15d26e2c6c66a8af1d",
+      "slot": 0,
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "family": "AS-3G6FFZZT",
+      "id": "AS-GBQHME2Q",
+      "index": 30,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-GBQHME2Q/1.json",
+      "receipt_sha": "a3a6065610e1a93aee223fb24a0260d5751482a1d6860ab992428758c09d1297",
+      "slot": 1,
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "family": "AS-KETSQ8T3",
+      "id": "AS-KETSQ8T3",
+      "index": 10,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-KETSQ8T3/0.json",
+      "receipt_sha": "b7a2b1bf20ecadfae64d049b3b580c83981cca0d7be97d69376e93faf50c520b",
+      "slot": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "family": "AS-KETSQ8T3",
+      "id": "AS-KETSQ8T3",
+      "index": 17,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-KETSQ8T3/1.json",
+      "receipt_sha": "97abe939152c3900cbb3fd8793a25a6783c7f5138e0272f31431622d641e70e7",
+      "slot": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "family": "AS-M48JJPBF",
+      "id": "AS-MH9GC58S",
+      "index": 13,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-MH9GC58S/0.json",
+      "receipt_sha": "5973342b84ae81e25594e48d2c27fd2642079b7e967c1ad9e7a3c20b7cd698f7",
+      "slot": 0,
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "family": "AS-M48JJPBF",
+      "id": "AS-MH9GC58S",
+      "index": 17,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-MH9GC58S/1.json",
+      "receipt_sha": "00f2eeb28a4e2014fe25e29a4535c64430fa95260e1b6b11bc1e5e6f9e3fd288",
+      "slot": 1,
+      "specialty": "CARD_PLAY_AGGRESSIVE"
+    },
+    {
+      "family": "AS-7SHFNPVN",
+      "id": "AS-7SHFNPVN",
+      "index": 1,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-7SHFNPVN/0.json",
+      "receipt_sha": "5f9aded045f5f8500934be2c5b029a0918d978d5f94675857b7ed42d97e076d0",
+      "slot": 0,
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "family": "AS-7SHFNPVN",
+      "id": "AS-7SHFNPVN",
+      "index": 15,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-7SHFNPVN/1.json",
+      "receipt_sha": "82bb34ff32411dc02825d0d7eea3598237dc95b54baf3272a8b5f2a895cd70bb",
+      "slot": 1,
+      "specialty": "CONCENTRATION"
+    },
+    {
+      "family": "AS-4G377XCN",
+      "id": "AS-4G377XCN",
+      "index": 4,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-4G377XCN/0.json",
+      "receipt_sha": "bdf6e652e1992aabf211303a67f0d1c32d7c172dea4769aac8d314b1f0361612",
+      "slot": 0,
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "family": "AS-4G377XCN",
+      "id": "AS-4G377XCN",
+      "index": 11,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-4G377XCN/1.json",
+      "receipt_sha": "1009c8d550d022cc27b1c53c8bcf0516a0735de85545322ff4a4be4c41a15c73",
+      "slot": 1,
+      "specialty": "PARAMETER_BUFF"
+    },
+    {
+      "family": "AS-TSYPQ8GG",
+      "id": "AS-TSYPQ8GG",
+      "index": 0,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-TSYPQ8GG/0.json",
+      "receipt_sha": "9248199bd40bb42e0f914741f1713042ed7b37efe574fee2a9c63d57cc1a9a2a",
+      "slot": 0,
+      "specialty": "REVIEW"
+    },
+    {
+      "family": "AS-TSYPQ8GG",
+      "id": "AS-TSYPQ8GG",
+      "index": 13,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-TSYPQ8GG/1.json",
+      "receipt_sha": "ca857a7608dc7e32c100c4bf33142f50ef605bc4353ab178cc2ab0ef09862f0a",
+      "slot": 1,
+      "specialty": "REVIEW"
+    },
+    {
+      "family": "AS-DWC69G88",
+      "id": "AS-QQ75KAGJ",
+      "index": 0,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-QQ75KAGJ/0.json",
+      "receipt_sha": "52df77ff724c4a0299cab7751449f16ce4a5a159666fdc4000d74cf9f4a4080a",
+      "slot": 0,
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "family": "AS-DWC69G88",
+      "id": "AS-QQ75KAGJ",
+      "index": 28,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-QQ75KAGJ/1.json",
+      "receipt_sha": "fd4eea1ab4e234148f2cc8a4ae3a30fde0a12207f181c1c6750d686776e47ae2",
+      "slot": 1,
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "family": "AS-PRET3SPC",
+      "id": "AS-QE8JDT5F",
+      "index": 14,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-QE8JDT5F/0.json",
+      "receipt_sha": "976cb60979d81a57f3f3176dc47c0dfd9da6eabe0fa07abb02a2a0181fe65855",
+      "slot": 0,
+      "specialty": "REVIEW"
+    },
+    {
+      "family": "AS-PRET3SPC",
+      "id": "AS-QE8JDT5F",
+      "index": 36,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-QE8JDT5F/1.json",
+      "receipt_sha": "94312600a3985d85647ff15aefd05f8a60fdf4a58bc854006756f7d51567b826",
+      "slot": 1,
+      "specialty": "REVIEW"
+    },
+    {
+      "family": "AS-4M43YAMC",
+      "id": "AS-4M43YAMC",
+      "index": 11,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-4M43YAMC/0.json",
+      "receipt_sha": "600794c4fec7170c933f3bfc4a2febace503373f386cd4ba25f6e01232ffd175",
+      "slot": 0,
+      "specialty": "LESSON_BUFF"
+    },
+    {
+      "family": "AS-4M43YAMC",
+      "id": "AS-4M43YAMC",
+      "index": 39,
+      "receipt": "gkbench-first-conflict-20261202/match/receipts/wall/base/AS-4M43YAMC/1.json",
+      "receipt_sha": "cd126e56700da0cdc773da6ac29eafb5c8aebbde241c39833f111fc2a4a034bd",
+      "slot": 1,
+      "specialty": "LESSON_BUFF"
+    }
+  ]
+}

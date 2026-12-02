@@ -1,0 +1,9 @@
+{
+  "gkbench-fan-challenge-20261202/endgame/validated.py": "8a62cd917766d3f1e13e927f9c7ea4597cfd89241377bc362716123365e5bcae",
+  "gkbench-public-continuation-20261202/planner/batch_rollout.py": "2d004782ef90588f16b4fc7a44f848311a32b465822b9785da367e39d82c3d4a",
+  "gkbench-public-continuation-20261202/planner/conditional.py": "f3cd7168aee419052edddaf47b64df301f9b59526936ddecdb39f0b23762ad04",
+  "gkbench-p4-20261201/reveal/neural/net.py": "e20629d65075063f20e6fdc402cbaf2475743343f5f77bda1309e60ccbcfb659",
+  "gkbench-p4-20261201/reveal/validation.py": "fb6469d529b9236818aac6f86f8f1e6493020e5565c9ad1dd29d20940326272a",
+  "gkbench-p4-20261201/reveal/options.py": "0e1de7c2b7197efce2a1cdf9385285adc25a7a5d3e8f59b49a634118a242cbe8",
+  "gkbench-p4-20261201/reveal/reference.py": "7770584daf019ea2d7a387b9a8d6873d6eef1b77b0f68014a38fed7d20352c9f"
+}

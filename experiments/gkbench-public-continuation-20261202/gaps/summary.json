@@ -1,0 +1,466 @@
+{
+  "summary": {
+    "all_vs_top2": {
+      "pct": -1.182627003255158,
+      "ci": [
+        -4.575466170683321,
+        1.930365202103741
+      ],
+      "positive": 192,
+      "delta": -5880.260416666667,
+      "wtl": [
+        24,
+        144,
+        24
+      ]
+    },
+    "conditional_vs_fixed": {
+      "pct": 0.20315616173413087,
+      "ci": [
+        -0.22571500799047342,
+        0.6902811208122788
+      ],
+      "positive": 192,
+      "delta": 985.265625,
+      "wtl": [
+        4,
+        186,
+        2
+      ]
+    },
+    "conditional_vs_plain": {
+      "pct": 0.15887936938110314,
+      "ci": [
+        -2.0815077837388634,
+        2.3472184524577964
+      ],
+      "positive": 192,
+      "delta": 2985.2291666666665,
+      "wtl": [
+        33,
+        131,
+        28
+      ]
+    },
+    "learned_forced_root": {
+      "pct": -0.6761163597528277,
+      "ci": [
+        -3.330548656705518,
+        1.8555338594988622
+      ],
+      "positive": 192,
+      "delta": -7156.880208333333,
+      "wtl": [
+        41,
+        100,
+        51
+      ]
+    },
+    "rerank_vs_fan_menu": {
+      "pct": -0.45597235613466824,
+      "ci": [
+        -3.5617959235104366,
+        2.1628571538030092
+      ],
+      "positive": 192,
+      "delta": -2290.5364583333335,
+      "wtl": [
+        34,
+        122,
+        36
+      ]
+    },
+    "select_tail": {
+      "pct": -1.0415482581163564,
+      "ci": [
+        -3.091563099289593,
+        0.921608204181881
+      ],
+      "positive": 192,
+      "delta": -6306.328125,
+      "wtl": [
+        16,
+        146,
+        30
+      ]
+    }
+  },
+  "diagnostics": {
+    "screens": 24,
+    "legal_roots": 125,
+    "resource_screens": 24,
+    "outside_top2": 6,
+    "fan_reranks": 9,
+    "tail_switches": 10,
+    "order_flagged": 1,
+    "pinned_cases": 1,
+    "selected_plans": 12,
+    "option_hits": 134,
+    "option_opportunities": 178,
+    "post_draw_hits": 77,
+    "post_draw_opportunities": 120,
+    "unseen_hand_hits": 68
+  },
+  "screens": [
+    {
+      "tag": "AS-EHY27TNR.0.5",
+      "resource": true,
+      "fixed_root": "[\"play\",3]",
+      "setup_name": "p_card-03-act-2_102",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",4]",
+      "archived_fan_action": "[\"play\",4]",
+      "root_winner": "[\"play\",4]",
+      "root_top2": "[\"play\",4]",
+      "root_menu_rerank": "[\"play\",4]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-EHY27TNR.1.36",
+      "resource": true,
+      "fixed_root": "[\"play\",3]",
+      "setup_name": "p_card-03-act-3_057",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",3]",
+      "archived_fan_action": "[\"play\",3]",
+      "root_winner": "[\"play\",3]",
+      "root_top2": "[\"play\",3]",
+      "root_menu_rerank": "[\"play\",3]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-EMJ6TDQ3.0.4",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-03-men-2_077",
+      "test_postsetup_public_hands": 6,
+      "test_postsetup_followup_actions": 5,
+      "old_direct_choice": "[\"drink\",0]",
+      "archived_fan_action": "[\"drink\",0]",
+      "root_winner": "[\"drink\",1]",
+      "root_top2": "[\"drink\",0]",
+      "root_menu_rerank": "[\"drink\",0]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-EMJ6TDQ3.1.32",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-03-men-2_079",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",1]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-7GKYBAW3.0.7",
+      "resource": true,
+      "fixed_root": "[\"play\",4]",
+      "setup_name": "p_card-03-act-2_102",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",3]",
+      "archived_fan_action": "[\"play\",4]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",3]",
+      "root_menu_rerank": "[\"play\",3]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-7GKYBAW3.1.17",
+      "resource": true,
+      "fixed_root": "[\"play\",4]",
+      "setup_name": "p_card-01-men-2_011",
+      "test_postsetup_public_hands": 5,
+      "test_postsetup_followup_actions": 3,
+      "old_direct_choice": "[\"play\",4]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-GBQHME2Q.0.13",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-01-men-2_043",
+      "test_postsetup_public_hands": 7,
+      "test_postsetup_followup_actions": 2,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",2]",
+      "root_menu_rerank": "[\"play\",2]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-GBQHME2Q.1.30",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-01-men-2_104",
+      "test_postsetup_public_hands": 8,
+      "test_postsetup_followup_actions": 4,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",1]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-KETSQ8T3.0.10",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-02-ido-3_248",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",1]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-KETSQ8T3.1.17",
+      "resource": true,
+      "fixed_root": "[\"play\",2]",
+      "setup_name": "p_card-02-men-2_008",
+      "test_postsetup_public_hands": 7,
+      "test_postsetup_followup_actions": 2,
+      "old_direct_choice": "[\"play\",0]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": "1",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-MH9GC58S.0.13",
+      "resource": true,
+      "fixed_root": "[\"play\",3]",
+      "setup_name": "p_card-02-men-2_100",
+      "test_postsetup_public_hands": 4,
+      "test_postsetup_followup_actions": 2,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",3]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-MH9GC58S.1.17",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-02-men-2_052",
+      "test_postsetup_public_hands": 8,
+      "test_postsetup_followup_actions": 4,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",1]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": "1",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-7SHFNPVN.0.1",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-03-ido-3_222",
+      "test_postsetup_public_hands": 7,
+      "test_postsetup_followup_actions": 2,
+      "old_direct_choice": "[\"play\",0]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-7SHFNPVN.1.15",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-03-men-0_044",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",0]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"end\"]",
+      "root_top2": "[\"end\"]",
+      "root_menu_rerank": "[\"end\"]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-4G377XCN.0.4",
+      "resource": true,
+      "fixed_root": "[\"play\",2]",
+      "setup_name": "p_card-01-men-2_110",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",2]",
+      "archived_fan_action": "[\"play\",2]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",2]",
+      "root_menu_rerank": "[\"play\",2]",
+      "selected_contingent_plan": "1",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-4G377XCN.1.11",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-01-act-0_023",
+      "test_postsetup_public_hands": 6,
+      "test_postsetup_followup_actions": 3,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-TSYPQ8GG.0.0",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-02-men-2_058",
+      "test_postsetup_public_hands": 8,
+      "test_postsetup_followup_actions": 4,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"drink\",0]",
+      "root_top2": "[\"drink\",0]",
+      "root_menu_rerank": "[\"drink\",0]",
+      "selected_contingent_plan": "0",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-TSYPQ8GG.1.13",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-02-men-0_034",
+      "test_postsetup_public_hands": 0,
+      "test_postsetup_followup_actions": 0,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",1]",
+      "root_top2": "[\"play\",1]",
+      "root_menu_rerank": "[\"play\",1]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-QQ75KAGJ.0.0",
+      "resource": true,
+      "fixed_root": "[\"play\",2]",
+      "setup_name": "p_card-01-men-2_040",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",2]",
+      "archived_fan_action": "[\"play\",2]",
+      "root_winner": "[\"drink\",0]",
+      "root_top2": "[\"play\",2]",
+      "root_menu_rerank": "[\"play\",2]",
+      "selected_contingent_plan": "1",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-QQ75KAGJ.1.28",
+      "resource": true,
+      "fixed_root": "[\"play\",4]",
+      "setup_name": "p_card-01-men-2_040",
+      "test_postsetup_public_hands": 3,
+      "test_postsetup_followup_actions": 3,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",2]",
+      "root_menu_rerank": "[\"play\",2]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-QE8JDT5F.0.14",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-02-men-2_101",
+      "test_postsetup_public_hands": 4,
+      "test_postsetup_followup_actions": 3,
+      "old_direct_choice": "[\"play\",1]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-QE8JDT5F.1.36",
+      "resource": true,
+      "fixed_root": "[\"play\",0]",
+      "setup_name": "p_card-02-act-2_062",
+      "test_postsetup_public_hands": 3,
+      "test_postsetup_followup_actions": 3,
+      "old_direct_choice": "[\"play\",2]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",2]",
+      "root_top2": "[\"play\",2]",
+      "root_menu_rerank": "[\"play\",2]",
+      "selected_contingent_plan": "1",
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-4M43YAMC.0.11",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-01-act-3_185",
+      "test_postsetup_public_hands": 1,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",0]",
+      "archived_fan_action": "[\"play\",1]",
+      "root_winner": "[\"drink\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    },
+    {
+      "tag": "AS-4M43YAMC.1.39",
+      "resource": true,
+      "fixed_root": "[\"play\",1]",
+      "setup_name": "p_card-01-men-2_104",
+      "test_postsetup_public_hands": 6,
+      "test_postsetup_followup_actions": 1,
+      "old_direct_choice": "[\"play\",3]",
+      "archived_fan_action": "[\"play\",0]",
+      "root_winner": "[\"play\",0]",
+      "root_top2": "[\"play\",0]",
+      "root_menu_rerank": "[\"play\",0]",
+      "selected_contingent_plan": null,
+      "stardust_ranks": []
+    }
+  ]
+}

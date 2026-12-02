@@ -1,0 +1,1039 @@
+{
+  "complete": {
+    "fan": 186,
+    "draw": 186,
+    "context": 186
+  },
+  "failures": {
+    "fan": [],
+    "draw": [],
+    "context": []
+  },
+  "actions": 15647,
+  "families": 31,
+  "new_seeds": 186,
+  "overlap_training_families": 0,
+  "first_used_family_count": 0,
+  "new_family_to_label_fit": 31,
+  "sectors": [
+    "hajime",
+    "hif",
+    "idolroad",
+    "nia",
+    "u-yzhouwang-723768"
+  ],
+  "stock_kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "host": "SuperX-Workstation",
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "costs": {
+    "fan": {
+      "games": 186,
+      "moves": 5212,
+      "free": 5175,
+      "decision_cpu_s": 3660.872828563,
+      "scorer_lifetime_cpu_s": 4098.463356,
+      "decision_wall_s": 1816.049288473092,
+      "game_wall_s": 2183.5105578966904,
+      "per_free_wall_p50_p95_max_s": [
+        0.21332664601504803,
+        1.1521499432157727,
+        3.1588539839722216
+      ],
+      "mean_decision_cpu_per_game_s": 19.682111981521505,
+      "soft": 0,
+      "hard": 0
+    },
+    "draw": {
+      "games": 186,
+      "moves": 5241,
+      "free": 5204,
+      "decision_cpu_s": 3797.2743844210004,
+      "scorer_lifetime_cpu_s": 4237.891998000001,
+      "decision_wall_s": 1894.7799823491368,
+      "game_wall_s": 2265.829102882417,
+      "per_free_wall_p50_p95_max_s": [
+        0.2199500614660792,
+        1.180767713667591,
+        4.970241314964369
+      ],
+      "mean_decision_cpu_per_game_s": 20.4154536796828,
+      "soft": 0,
+      "hard": 0
+    },
+    "context": {
+      "games": 186,
+      "moves": 5194,
+      "free": 5165,
+      "decision_cpu_s": 3777.588177796,
+      "scorer_lifetime_cpu_s": 4218.536390999998,
+      "decision_wall_s": 1889.4082463585073,
+      "game_wall_s": 2255.780233911006,
+      "per_free_wall_p50_p95_max_s": [
+        0.21882131893653423,
+        1.2147753015160565,
+        3.2476940869819373
+      ],
+      "mean_decision_cpu_per_game_s": 20.30961385911828,
+      "soft": 0,
+      "hard": 0
+    }
+  },
+  "contrasts": {
+    "context/fan": {
+      "main": {
+        "pairs": 186,
+        "families": 31,
+        "positive_pairs": 186,
+        "nonpositive": 0,
+        "pct": -0.8692289944446933,
+        "ci_pct": [
+          -7.1279861806951725,
+          4.796948920475097
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 18,
+            "pct": 1.569321544770684,
+            "ci_pct": [
+              -20.61482245514843,
+              20.176963491261475
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -3.29215504178644,
+            "ci_pct": [
+              -14.344596956151074,
+              7.3458694621963865
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 42,
+            "pct": 0.9965199551307634,
+            "ci_pct": [
+              -5.460701659000338,
+              8.33014023990097
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 42,
+            "pct": 1.9433117963115616,
+            "ci_pct": [
+              -10.414884606051258,
+              15.994499340478477
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -5.342939187335775,
+            "ci_pct": [
+              -15.78821945287981,
+              4.918864157525521
+            ]
+          }
+        },
+        "all_families_equal_pct": -1.1795860394966744,
+        "all_families_equal_ci_pct": [
+          -6.3490209704481035,
+          3.9805336802625586
+        ],
+        "raw_mean_delta": -10369.39247311828,
+        "wins": 75,
+        "ties": 28,
+        "losses": 83,
+        "median_game_ratio_pct": 0.0
+      },
+      "cost_metric": "decision_cpu_s",
+      "cpu_change_pct": 3.188183657251331,
+      "changed_games": 168,
+      "predeclared_gate": false,
+      "within_five_percent": true,
+      "by_plan": {
+        "PLAN1": {
+          "pairs": 24,
+          "families": 4,
+          "positive_pairs": 24,
+          "nonpositive": 0,
+          "pct": -10.996327226800819,
+          "ci_pct": [
+            -29.149678233124774,
+            13.748668544837663
+          ],
+          "by_collection": {
+            "hif": {
+              "families": 3,
+              "pairs": 18,
+              "pct": -6.387812757054874,
+              "ci_pct": [
+                -21.734759679301384,
+                9.411472728838598
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -15.3779651942091,
+              "ci_pct": [
+                -45.08191766652989,
+                34.83978071008427
+              ]
+            }
+          },
+          "all_families_equal_pct": -8.721149870550303,
+          "all_families_equal_ci_pct": [
+            -22.901842917227267,
+            7.569417030546267
+          ],
+          "raw_mean_delta": -71782.875,
+          "wins": 9,
+          "ties": 0,
+          "losses": 15,
+          "median_game_ratio_pct": -5.613908794410555
+        },
+        "PLAN2": {
+          "pairs": 108,
+          "families": 18,
+          "positive_pairs": 108,
+          "nonpositive": 0,
+          "pct": -1.5122928960901811,
+          "ci_pct": [
+            -11.860977844649797,
+            8.103450292731965
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -12.615876418480513,
+              "ci_pct": [
+                -46.72475596225493,
+                22.847426454691906
+              ]
+            },
+            "u-yzhouwang-723768": {
+              "families": 7,
+              "pairs": 42,
+              "pct": -3.29215504178644,
+              "ci_pct": [
+                -14.09944364739085,
+                7.423662735059936
+              ]
+            },
+            "nia": {
+              "families": 3,
+              "pairs": 18,
+              "pct": 2.5996815707952114,
+              "ci_pct": [
+                -3.886554286647358,
+                9.69123968124025
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 9.918472112163949,
+              "ci_pct": [
+                -8.617703358854325,
+                35.856560982962435
+              ]
+            },
+            "idolroad": {
+              "families": 5,
+              "pairs": 30,
+              "pct": -2.770243655366241,
+              "ci_pct": [
+                -14.486912356281877,
+                8.052399164567166
+              ]
+            }
+          },
+          "all_families_equal_pct": -1.34378784524314,
+          "all_families_equal_ci_pct": [
+            -7.705101371283769,
+            5.014008578359241
+          ],
+          "raw_mean_delta": -4839.287037037037,
+          "wins": 48,
+          "ties": 16,
+          "losses": 44,
+          "median_game_ratio_pct": 0.0
+        },
+        "PLAN3": {
+          "pairs": 54,
+          "families": 9,
+          "positive_pairs": 54,
+          "nonpositive": 0,
+          "pct": 2.1164146947133777,
+          "ci_pct": [
+            -5.247342070731611,
+            10.270692670015071
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 9.503388883348975,
+              "ci_pct": [
+                0.0,
+                26.469564753878128
+              ]
+            },
+            "nia": {
+              "families": 4,
+              "pairs": 24,
+              "pct": -0.18939065033337757,
+              "ci_pct": [
+                -9.515405989399007,
+                11.489719724479647
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 7.445025173862863,
+              "ci_pct": [
+                -16.499497675646236,
+                37.540664648176495
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -7.404121895775746,
+              "ci_pct": [
+                -12.290326409416842,
+                -2.646139655795076
+              ]
+            }
+          },
+          "all_families_equal_pct": 2.7103064788944424,
+          "all_families_equal_ci_pct": [
+            -4.830033487078351,
+            11.246030923514757
+          ],
+          "raw_mean_delta": 5865.277777777777,
+          "wins": 18,
+          "ties": 12,
+          "losses": 24,
+          "median_game_ratio_pct": 0.0
+        }
+      },
+      "fully_counterbalanced_slots": {
+        "pairs": 124,
+        "families": 31,
+        "positive_pairs": 124,
+        "nonpositive": 0,
+        "pct": 0.37891879559333647,
+        "ci_pct": [
+          -4.6071982348579334,
+          5.697132773575284
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 12,
+            "pct": 7.2396942624928755,
+            "ci_pct": [
+              -2.3430224952958776,
+              22.145126311801782
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -4.0943417637821256,
+            "ci_pct": [
+              -15.430138360047676,
+              7.826865091201609
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -2.8452473475450524,
+            "ci_pct": [
+              -9.939030098222362,
+              5.077488107064993
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 28,
+            "pct": 2.8542443443216374,
+            "ci_pct": [
+              -8.986153571591236,
+              17.748450986784746
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -0.8422869825417919,
+            "ci_pct": [
+              -12.483672721211974,
+              12.245968321978184
+            ]
+          }
+        },
+        "all_families_equal_pct": -0.47375858851600294,
+        "all_families_equal_ci_pct": [
+          -5.613299661937708,
+          4.942747435169283
+        ],
+        "raw_mean_delta": 12082.556451612903,
+        "wins": 46,
+        "ties": 22,
+        "losses": 56,
+        "median_game_ratio_pct": 0.0
+      }
+    },
+    "context/draw": {
+      "main": {
+        "pairs": 186,
+        "families": 31,
+        "positive_pairs": 186,
+        "nonpositive": 0,
+        "pct": -3.0506665205313253,
+        "ci_pct": [
+          -9.869103204230607,
+          3.128596662543723
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 18,
+            "pct": -6.884874494316724,
+            "ci_pct": [
+              -29.370199981756457,
+              12.865845686664567
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -5.229046600361851,
+            "ci_pct": [
+              -16.055470450651395,
+              4.836349782018482
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -0.4153698070829977,
+            "ci_pct": [
+              -4.99667847951077,
+              4.4373766612163426
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 42,
+            "pct": 2.123624566879655,
+            "ci_pct": [
+              -10.384767561741986,
+              16.309960225426074
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -4.564463245634962,
+            "ci_pct": [
+              -20.049574402990057,
+              8.082090608917685
+            ]
+          }
+        },
+        "all_families_equal_pct": -2.54456469215959,
+        "all_families_equal_ci_pct": [
+          -8.253561922552082,
+          2.9589753564527346
+        ],
+        "raw_mean_delta": -13678.306451612903,
+        "wins": 63,
+        "ties": 40,
+        "losses": 83,
+        "median_game_ratio_pct": 0.0
+      },
+      "cost_metric": "decision_cpu_s",
+      "cpu_change_pct": -0.518429921887309,
+      "changed_games": 155,
+      "predeclared_gate": false,
+      "within_five_percent": true,
+      "by_plan": {
+        "PLAN1": {
+          "pairs": 24,
+          "families": 4,
+          "positive_pairs": 24,
+          "nonpositive": 0,
+          "pct": -21.17086111524835,
+          "ci_pct": [
+            -41.086296234023614,
+            -2.0172080604942604
+          ],
+          "by_collection": {
+            "hif": {
+              "families": 3,
+              "pairs": 18,
+              "pct": -4.3924368710011965,
+              "ci_pct": [
+                -20.573763348043343,
+                13.17026377520943
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -35.00479529085831,
+              "ci_pct": [
+                -62.312522647038,
+                -5.833704888818449
+              ]
+            }
+          },
+          "all_families_equal_pct": -13.18605024347465,
+          "all_families_equal_ci_pct": [
+            -28.467914258654098,
+            2.88550427377129
+          ],
+          "raw_mean_delta": -160704.20833333334,
+          "wins": 7,
+          "ties": 1,
+          "losses": 16,
+          "median_game_ratio_pct": -6.207818193632484
+        },
+        "PLAN2": {
+          "pairs": 108,
+          "families": 18,
+          "positive_pairs": 108,
+          "nonpositive": 0,
+          "pct": -3.9861212193952444,
+          "ci_pct": [
+            -13.25235826628026,
+            4.908057694007922
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -26.538444499672188,
+              "ci_pct": [
+                -52.15917017526151,
+                0.2547840017684975
+              ]
+            },
+            "u-yzhouwang-723768": {
+              "families": 7,
+              "pairs": 42,
+              "pct": -5.229046600361851,
+              "ci_pct": [
+                -15.864290763029274,
+                4.9566268412428105
+              ]
+            },
+            "nia": {
+              "families": 3,
+              "pairs": 18,
+              "pct": -1.889362185451519,
+              "ci_pct": [
+                -9.485418165051078,
+                5.925361275245385
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 15.179013418870193,
+              "ci_pct": [
+                -8.555761044553103,
+                44.27205853262056
+              ]
+            },
+            "idolroad": {
+              "families": 5,
+              "pairs": 30,
+              "pct": 3.7158786010278613,
+              "ci_pct": [
+                -5.683582321528339,
+                13.548622007402166
+              ]
+            }
+          },
+          "all_families_equal_pct": -1.5244921339113642,
+          "all_families_equal_ci_pct": [
+            -7.579215803268241,
+            4.472938953238322
+          ],
+          "raw_mean_delta": 13097.87962962963,
+          "wins": 39,
+          "ties": 20,
+          "losses": 49,
+          "median_game_ratio_pct": 0.0
+        },
+        "PLAN3": {
+          "pairs": 54,
+          "families": 9,
+          "positive_pairs": 54,
+          "nonpositive": 0,
+          "pct": -0.6173046828945993,
+          "ci_pct": [
+            -6.709093404904983,
+            6.653628590768244
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 4.833549227973539,
+              "ci_pct": [
+                -3.8640889171834774,
+                20.234695279632394
+              ]
+            },
+            "nia": {
+              "families": 4,
+              "pairs": 24,
+              "pct": 0.7046389794667899,
+              "ci_pct": [
+                -4.845823926898545,
+                7.133021178408344
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": -0.03912622953848024,
+              "ci_pct": [
+                -18.103792548806126,
+                24.217383447810423
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": -7.559289769903753,
+              "ci_pct": [
+                -16.222239275133088,
+                4.818989598647271
+              ]
+            }
+          },
+          "all_families_equal_pct": 0.4801339288589437,
+          "all_families_equal_ci_pct": [
+            -5.017507401756665,
+            6.978137356769867
+          ],
+          "raw_mean_delta": -1885.8333333333333,
+          "wins": 17,
+          "ties": 19,
+          "losses": 18,
+          "median_game_ratio_pct": 0.0
+        }
+      },
+      "fully_counterbalanced_slots": {
+        "pairs": 124,
+        "families": 31,
+        "positive_pairs": 124,
+        "nonpositive": 0,
+        "pct": -1.0320839274568772,
+        "ci_pct": [
+          -7.474303410408929,
+          5.528204989039642
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 12,
+            "pct": 1.5122649669914745,
+            "ci_pct": [
+              -17.01451610732616,
+              22.494505241004692
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -3.286536679725672,
+            "ci_pct": [
+              -11.628434987095106,
+              5.92233724452305
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 28,
+            "pct": 0.05541541826814201,
+            "ci_pct": [
+              -5.506928163590133,
+              6.2460103501625275
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 28,
+            "pct": 5.1886083205790055,
+            "ci_pct": [
+              -10.81223825990558,
+              25.68880914862155
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -8.112303269463483,
+            "ci_pct": [
+              -25.305888268570914,
+              4.540552662934899
+            ]
+          }
+        },
+        "all_families_equal_pct": -1.355707552098331,
+        "all_families_equal_ci_pct": [
+          -7.771939736371055,
+          4.835921192841165
+        ],
+        "raw_mean_delta": -18650.83870967742,
+        "wins": 42,
+        "ties": 26,
+        "losses": 56,
+        "median_game_ratio_pct": 0.0
+      }
+    },
+    "draw/fan": {
+      "main": {
+        "pairs": 186,
+        "families": 31,
+        "positive_pairs": 186,
+        "nonpositive": 0,
+        "pct": 2.250079962177979,
+        "ci_pct": [
+          -2.073361337064749,
+          7.201188333637851
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 18,
+            "pct": 9.079294038616101,
+            "ci_pct": [
+              -2.0143682512231624,
+              24.65161114298279
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 42,
+            "pct": 2.043760761177284,
+            "ci_pct": [
+              -3.974534112521687,
+              8.6879054948405
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 42,
+            "pct": 1.4177787872271301,
+            "ci_pct": [
+              -5.661611273674249,
+              9.878064272853935
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -0.176563230430593,
+            "ci_pct": [
+              -9.14469448306069,
+              9.202609474372325
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 42,
+            "pct": -0.8157086638538826,
+            "ci_pct": [
+              -11.329311889804842,
+              16.15013870361742
+            ]
+          }
+        },
+        "all_families_equal_pct": 1.4006182911720073,
+        "all_families_equal_ci_pct": [
+          -2.8041860834296473,
+          6.247882730890722
+        ],
+        "raw_mean_delta": 3308.9139784946237,
+        "wins": 76,
+        "ties": 30,
+        "losses": 80,
+        "median_game_ratio_pct": 0.0
+      },
+      "cost_metric": "decision_cpu_s",
+      "cpu_change_pct": 3.7259299146849,
+      "changed_games": 163,
+      "predeclared_gate": false,
+      "within_five_percent": true,
+      "by_plan": {
+        "PLAN1": {
+          "pairs": 24,
+          "families": 4,
+          "positive_pairs": 24,
+          "nonpositive": 0,
+          "pct": 12.907072222776295,
+          "ci_pct": [
+            -13.815701478737004,
+            54.578183566134854
+          ],
+          "by_collection": {
+            "hif": {
+              "families": 3,
+              "pairs": 18,
+              "pct": -2.0870481589007897,
+              "ci_pct": [
+                -12.361640589163878,
+                8.19613368991177
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": 30.197350996093796,
+              "ci_pct": [
+                -22.913036941827663,
+                138.99542745086165
+              ]
+            }
+          },
+          "all_families_equal_pct": 5.143067888797146,
+          "all_families_equal_ci_pct": [
+            -10.12632210678922,
+            24.98174385207191
+          ],
+          "raw_mean_delta": 88921.33333333333,
+          "wins": 11,
+          "ties": 2,
+          "losses": 11,
+          "median_game_ratio_pct": 0.0
+        },
+        "PLAN2": {
+          "pairs": 108,
+          "families": 18,
+          "positive_pairs": 108,
+          "nonpositive": 0,
+          "pct": 2.576532012583154,
+          "ci_pct": [
+            -4.040654916371227,
+            9.643258307272802
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 1,
+              "pairs": 6,
+              "pct": 18.952182521005216,
+              "ci_pct": [
+                -1.7565486285900715,
+                45.41831901901981
+              ]
+            },
+            "u-yzhouwang-723768": {
+              "families": 7,
+              "pairs": 42,
+              "pct": 2.043760761177284,
+              "ci_pct": [
+                -3.890246346003096,
+                8.688964145561618
+              ]
+            },
+            "nia": {
+              "families": 3,
+              "pairs": 18,
+              "pct": 4.5754913597973434,
+              "ci_pct": [
+                -3.2187158871180648,
+                16.00370611286451
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": -4.56727415052193,
+              "ci_pct": [
+                -23.638142197054847,
+                18.831046219859836
+              ]
+            },
+            "idolroad": {
+              "families": 5,
+              "pairs": 30,
+              "pct": -6.25374083880134,
+              "ci_pct": [
+                -15.301208204184439,
+                2.6822008131388015
+              ]
+            }
+          },
+          "all_families_equal_pct": 0.18350175854279976,
+          "all_families_equal_ci_pct": [
+            -4.494014422143431,
+            5.030747315053085
+          ],
+          "raw_mean_delta": -17937.166666666668,
+          "wins": 40,
+          "ties": 20,
+          "losses": 48,
+          "median_game_ratio_pct": 0.0
+        },
+        "PLAN3": {
+          "pairs": 54,
+          "families": 9,
+          "positive_pairs": 54,
+          "nonpositive": 0,
+          "pct": 2.7506995748961716,
+          "ci_pct": [
+            -3.303141623111393,
+            9.03156782331776
+          ],
+          "by_collection": {
+            "hajime": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 4.454527858462837,
+              "ci_pct": [
+                -5.862768887777004,
+                18.634829729073925
+              ]
+            },
+            "nia": {
+              "families": 4,
+              "pairs": 24,
+              "pct": -0.8877740279496525,
+              "ci_pct": [
+                -10.03458898453862,
+                10.854010977804753
+              ]
+            },
+            "hif": {
+              "families": 2,
+              "pairs": 12,
+              "pct": 7.487080815827077,
+              "ci_pct": [
+                -5.854707348091092,
+                20.698734844800587
+              ]
+            },
+            "idolroad": {
+              "families": 1,
+              "pairs": 6,
+              "pct": 0.16785664426611563,
+              "ci_pct": [
+                -13.513616112667235,
+                12.365976462116683
+              ]
+            }
+          },
+          "all_families_equal_pct": 2.2195159011377164,
+          "all_families_equal_ci_pct": [
+            -3.668203644174428,
+            8.939105570018873
+          ],
+          "raw_mean_delta": 7751.111111111111,
+          "wins": 25,
+          "ties": 8,
+          "losses": 21,
+          "median_game_ratio_pct": 0.0
+        }
+      },
+      "fully_counterbalanced_slots": {
+        "pairs": 124,
+        "families": 31,
+        "positive_pairs": 124,
+        "nonpositive": 0,
+        "pct": 1.4257173223855226,
+        "ci_pct": [
+          -3.9768219386778796,
+          7.985652494440641
+        ],
+        "by_collection": {
+          "hajime": {
+            "families": 3,
+            "pairs": 12,
+            "pct": 5.642105707486454,
+            "ci_pct": [
+              -8.87374042652528,
+              25.082620562157526
+            ]
+          },
+          "u-yzhouwang-723768": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -0.8352560815461053,
+            "ci_pct": [
+              -7.10923499272494,
+              7.0080199443006945
+            ]
+          },
+          "nia": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -2.8990562416710435,
+            "ci_pct": [
+              -8.988029846185203,
+              4.230420407942483
+            ]
+          },
+          "hif": {
+            "families": 7,
+            "pairs": 28,
+            "pct": -2.219217473762011,
+            "ci_pct": [
+              -14.959827227461078,
+              10.769304691439958
+            ]
+          },
+          "idolroad": {
+            "families": 7,
+            "pairs": 28,
+            "pct": 7.911849513696309,
+            "ci_pct": [
+              -6.586387577711596,
+              35.08277609322109
+            ]
+          }
+        },
+        "all_families_equal_pct": 0.894069937242566,
+        "all_families_equal_ci_pct": [
+          -4.43104181724445,
+          7.477791111001543
+        ],
+        "raw_mean_delta": 30733.395161290322,
+        "wins": 48,
+        "ties": 19,
+        "losses": 57,
+        "median_game_ratio_pct": 0.0
+      }
+    }
+  }
+}

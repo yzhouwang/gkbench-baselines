@@ -1,0 +1,210 @@
+{
+  "exploratory": true,
+  "screens": 55,
+  "extended_menus": 7,
+  "changed_against_top_two": 0,
+  "details": [
+    {
+      "key": "AS-QTXG26TY-0",
+      "changes_B": true,
+      "changes_D": false,
+      "chosen_D": [
+        "play",
+        1
+      ],
+      "top1": [
+        "play",
+        2
+      ],
+      "top2": [
+        "play",
+        1
+      ],
+      "hint": [
+        "drink",
+        0
+      ],
+      "totals": [
+        25.705843102076393,
+        26.76314516914458,
+        25.705843102076393
+      ]
+    },
+    {
+      "key": "AS-DASSKHGM-1",
+      "changes_B": false,
+      "changes_D": false,
+      "chosen_D": [
+        "drink",
+        0
+      ],
+      "top1": [
+        "drink",
+        0
+      ],
+      "top2": [
+        "play",
+        1
+      ],
+      "hint": [
+        "play",
+        2
+      ],
+      "totals": [
+        34.60912309024309,
+        34.51545915451947,
+        34.538933558056485
+      ]
+    },
+    {
+      "key": "AS-DASSKHGM-2",
+      "changes_B": false,
+      "changes_D": false,
+      "chosen_D": [
+        "play",
+        2
+      ],
+      "top1": [
+        "play",
+        2
+      ],
+      "top2": [
+        "play",
+        3
+      ],
+      "hint": [
+        "play",
+        1
+      ],
+      "totals": [
+        33.662269052925346,
+        33.62153487937145,
+        33.54777696316633
+      ]
+    },
+    {
+      "key": "AS-357NNR8Y-2",
+      "changes_B": true,
+      "changes_D": false,
+      "chosen_D": [
+        "play",
+        0
+      ],
+      "top1": [
+        "play",
+        2
+      ],
+      "top2": [
+        "play",
+        0
+      ],
+      "hint": [
+        "play",
+        1
+      ],
+      "totals": [
+        53.734771787649514,
+        54.15641698352128,
+        53.64408608977176
+      ]
+    },
+    {
+      "key": "AS-D9NF48GA-3",
+      "changes_B": true,
+      "changes_D": false,
+      "chosen_D": [
+        "end"
+      ],
+      "top1": [
+        "play",
+        1
+      ],
+      "top2": [
+        "end"
+      ],
+      "hint": [
+        "play",
+        0
+      ],
+      "totals": [
+        47.76923274183274,
+        47.85236059723103,
+        47.60459520304716
+      ]
+    },
+    {
+      "key": "AS-283S67SS-0",
+      "changes_B": false,
+      "changes_D": false,
+      "chosen_D": [
+        "end"
+      ],
+      "top1": [
+        "end"
+      ],
+      "top2": [
+        "play",
+        1
+      ],
+      "hint": [
+        "play",
+        0
+      ],
+      "totals": [
+        54.75109361056654,
+        51.76057725008741,
+        51.27879557639595
+      ]
+    },
+    {
+      "key": "AS-283S67SS-2",
+      "changes_B": true,
+      "changes_D": false,
+      "chosen_D": [
+        "play",
+        2
+      ],
+      "top1": [
+        "play",
+        0
+      ],
+      "top2": [
+        "play",
+        2
+      ],
+      "hint": [
+        "play",
+        1
+      ],
+      "totals": [
+        53.220331310121864,
+        54.608922209764955,
+        53.91860454144562
+      ]
+    }
+  ],
+  "natural": {
+    "pct": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ],
+    "wtl": [
+      0,
+      80,
+      0
+    ]
+  },
+  "conditional": {
+    "pct": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ],
+    "wtl": [
+      0,
+      640,
+      0
+    ]
+  }
+}

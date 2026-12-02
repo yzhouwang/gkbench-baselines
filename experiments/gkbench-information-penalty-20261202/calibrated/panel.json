@@ -1,0 +1,531 @@
+{
+  "rules": 67,
+  "slope": 0.12203969855314946,
+  "questions": [
+    {
+      "collection": "hajime",
+      "family": "AS-HXJN46AG",
+      "id": "AS-HXJN46AG",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        709846020,
+        820928076
+      ],
+      "sha256": "5c7f285e005e6be951642441ad369bc3775318fcacb8df5954b839dc7ef5d058",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-X8NXKZXW",
+      "id": "AS-X8NXKZXW",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        1023601175,
+        474077320
+      ],
+      "sha256": "3ab25b6650d716c91dcc8850b9705c23a8ee1aa7cc283fa4469610e6538c060f",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-2GZ97QF6",
+      "id": "AS-2GZ97QF6",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        1414597640,
+        144074867
+      ],
+      "sha256": "c1b94fd10e92fbac6658bee8e31d36c47f2d591feb94fcfb59410c6b6913521f",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-HSAEP7SF",
+      "id": "AS-HSAEP7SF",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        1971451043,
+        996424667
+      ],
+      "sha256": "889390a37f390f3e7d1312df8ff3164f470dd96835cd28644c5a7a71664fa9c7",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-FT88GCGB",
+      "id": "AS-FT88GCGB",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1974821751,
+        616522794
+      ],
+      "sha256": "cabfc7f2df9f71c702ce07e3e3fddae5b722ced1619209429563462aba245ab4",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-DR267RJK",
+      "id": "AS-DR267RJK",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        742489291,
+        292010690
+      ],
+      "sha256": "264a9e051be4d43f92bd22f2139672c09c9aca6af910303c957bb22ea92ab228",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-6TYZBTZB",
+      "id": "AS-6TYZBTZB",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        2069298959,
+        71304054
+      ],
+      "sha256": "e643efa77560e3c46fabf247050fa6ce18ce1e81e140f2237c9834bdb0163bb1",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-MA9NSBSV",
+      "id": "AS-MA9NSBSV",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        944101446,
+        502957025
+      ],
+      "sha256": "243f8d6dd3fe30a9c057123b812c69affeaa7f159cd97e67443238a91a018411",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-K752VB84",
+      "id": "AS-K752VB84",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "mid2",
+      "seeds": [
+        1233193493,
+        1819138545
+      ],
+      "sha256": "2eed0e24d7c713468b5d931f8c7d987eabf8568d1b8711ab8e29b24c3947966d",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-PBJNC3VW",
+      "id": "AS-PBJNC3VW",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        514961134,
+        318348146
+      ],
+      "sha256": "12863a5a58b7dabec6490ad611e570ed37e1270bca739967c5e2bc14e7cea882",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-42WKBMEY",
+      "id": "AS-5FKYASRK",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1850388435,
+        1817694747
+      ],
+      "sha256": "606fc4f21b5d13341bfccd4bbe16d1f5a9d4d323f96728f65c89fa12ad0b0193",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-NRSEXHK5",
+      "id": "AS-NRSEXHK5",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        1464446718,
+        23692655
+      ],
+      "sha256": "b95f4d3aec7b8f883d1652ad36e48bf3dc534d54442947a9558f58c8dd08b9b4",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-B22XDKBJ",
+      "id": "AS-B22XDKBJ",
+      "kind": "main",
+      "older_targeted_family": false,
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        811171460,
+        1900116857
+      ],
+      "sha256": "b113af1d3fee983c16bf2939ce14ed0ce1c4dec1a4af7588920e05aa8c441c94",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-KZ38TFRV",
+      "id": "AS-KZ38TFRV",
+      "kind": "selection",
+      "older_targeted_family": false,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        370681839,
+        857793699
+      ],
+      "sha256": "c9e561c53a7d58ce9c5871caa828bdfbd4e300a93d9927722f2f2c4fd56f133a",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-FS37PVF9",
+      "id": "AS-FS37PVF9",
+      "kind": "selection",
+      "older_targeted_family": false,
+      "plan": "PLAN2",
+      "round": "mid2",
+      "seeds": [
+        1469845074,
+        730227667
+      ],
+      "sha256": "1058a9d4f297d93ea48487350b2f8a6ec2b1956a70ac490358559f4e34ad5cad",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-HMK49N2E",
+      "id": "AS-HMK49N2E",
+      "kind": "main",
+      "older_targeted_family": false,
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        856549938,
+        347065291
+      ],
+      "sha256": "f0137162eea785d34645042aa75ea140aaf682fa7684ad9383ad8768e3e6e754",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-ZX7R4C8Y",
+      "id": "AS-ZX7R4C8Y",
+      "kind": "tower",
+      "older_targeted_family": false,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1744648335,
+        1388236257
+      ],
+      "sha256": "a2b929a976986c797944d42d5b39144c584d38d3e002f50081b4c14084c8acda",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-4RMXG4JC",
+      "id": "AS-4RMXG4JC",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        299939131,
+        1259213730
+      ],
+      "sha256": "5bf4e9490f99b8474f0aa1bf08d7da5daf57cbe46e269d0234b75dbf35b34a50",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-3D65HGWG",
+      "id": "AS-QZMB3S6V",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        275542994,
+        546749843
+      ],
+      "sha256": "60ad9a6c2def40176045d840cfd25de8b20f3334c9966e866b0944cbccf1b425",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-DPRQCNRY",
+      "id": "AS-N9SYYT2Q",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        865973545,
+        608496717
+      ],
+      "sha256": "9ad13b446ccef70a1cc798cc7eac40827ab9f7747d77a03bb62ccd8aa1cf95b8",
+      "previous_panel": "fanbench"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-5CRWDT5C",
+      "id": "AS-5CRWDT5C",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "mid1",
+      "seeds": [
+        1975871011,
+        1302939661
+      ],
+      "sha256": "24545c7d384adedd1f34481ad6b5a5e4e1d17e9be0a3bced0977f204cdef07bf",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-PMYWMAB3",
+      "id": "AS-PMYWMAB3",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        156383521,
+        90753469
+      ],
+      "sha256": "220f3884dbb49774c78be069f572fc32d26d03b962938567cdcdeb0099bdb20b",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "hajime",
+      "family": "AS-EEMMKQ5W",
+      "id": "AS-EEMMKQ5W",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        866246345,
+        1986139000
+      ],
+      "sha256": "2ba7449aa0fcb9423cd459c072e3f248ff8dce2bdca7efef68317b3b437e962b",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-5QSNKR7D",
+      "id": "AS-5QSNKR7D",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        507313807,
+        1663736594
+      ],
+      "sha256": "f484b6dddd652d12ae327050a6ecf86516bd434b6863a57c3b2999f28f1832f7",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-TVZKFQVX",
+      "id": "AS-TVZKFQVX",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "mid1",
+      "seeds": [
+        407369060,
+        1250130385
+      ],
+      "sha256": "39c5bfc151e0365f930999df760bf2761c92e445caae2635b0089cf9ccffe4fa",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "u-yzhouwang-723768",
+      "family": "AS-Q7QMCGZ7",
+      "id": "AS-Q7QMCGZ7",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        2131411350,
+        530164737
+      ],
+      "sha256": "c199dff8c1277559824ee6169586cbb2213a9349ae3d0749a5827f1ce5314d84",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-KZTBY95B",
+      "id": "AS-KZTBY95B",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        1522350205,
+        529134950
+      ],
+      "sha256": "542194754c6abdc6aaaba483c268663aefce70cd3eed6fe26155aea2358cca61",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-GJRH258B",
+      "id": "AS-GJRH258B",
+      "kind": "mid",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "mid2",
+      "seeds": [
+        329963999,
+        163671831
+      ],
+      "sha256": "9decfdf89d32622d82102c9f152632bd2aa9d923cf9386dce42f2ae876e98075",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "nia",
+      "family": "AS-3K2D3QKC",
+      "id": "AS-W8QQPMJB",
+      "kind": "final",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1326113394,
+        1529523753
+      ],
+      "sha256": "a1cc66098f400faf41602b635fbeaca1712b4db1f89a7acaa5ef95b20a397a09",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-3FADM2S2",
+      "id": "AS-3FADM2S2",
+      "kind": "selection",
+      "older_targeted_family": false,
+      "plan": "PLAN1",
+      "round": "mid1",
+      "seeds": [
+        489887991,
+        1526251862
+      ],
+      "sha256": "59fc3813fffc97cad3cb518b0ae029310a8c34b80e86d47010d0505a295e6d3c",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-KVF2C7SE",
+      "id": "AS-KVF2C7SE",
+      "kind": "main",
+      "older_targeted_family": false,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        861293394,
+        85782799
+      ],
+      "sha256": "28048668ef5f645abff4526bccdab32fd037ff8f8c32e1afe5586eb84f536135",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "hif",
+      "family": "AS-AQWKE2ED",
+      "id": "AS-AQWKE2ED",
+      "kind": "selection",
+      "older_targeted_family": false,
+      "plan": "PLAN3",
+      "round": "mid2",
+      "seeds": [
+        974035397,
+        2053509404
+      ],
+      "sha256": "241564640d083152530be47f06c5f18d7def7a1a0d82619c0776bb18613b89e1",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-HGYD625C",
+      "id": "AS-HGYD625C",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN1",
+      "round": "final",
+      "seeds": [
+        405077609,
+        699274492
+      ],
+      "sha256": "bd07a3bdb31855ae851d1c2df694f8686a5eebdb0d64304f518bb533ea84849e",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-8HDJD8WS",
+      "id": "AS-QB4PAJXY",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN3",
+      "round": "final",
+      "seeds": [
+        860400619,
+        1974158161
+      ],
+      "sha256": "3d94efbaff079675d0ff64d906f5b92672127d19ab7eaf27da2200b42c9278bb",
+      "previous_panel": "fanreplica"
+    },
+    {
+      "collection": "idolroad",
+      "family": "AS-9CKM7E56",
+      "id": "AS-E8PE4Z99",
+      "kind": "tower",
+      "older_targeted_family": true,
+      "plan": "PLAN2",
+      "round": "final",
+      "seeds": [
+        1652798831,
+        1219419167
+      ],
+      "sha256": "7c7cec22602cecbe71d309505c017e826a79a6cc487e7193f4b091e4f874d741",
+      "previous_panel": "fanreplica"
+    }
+  ]
+}

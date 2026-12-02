@@ -1,0 +1,67 @@
+{
+  "games": 8,
+  "geo_pct": 21.231716459781904,
+  "wins": 5,
+  "ties": 3,
+  "losses": 0,
+  "vetoes": 5,
+  "hard": 0,
+  "pairs": [
+    {
+      "id": "AS-4C22RWE6",
+      "fan": 613641,
+      "card_only": 613641,
+      "vetoes": 1,
+      "hard": 0
+    },
+    {
+      "id": "AS-7TCTMKPT",
+      "fan": 5851,
+      "card_only": 8698,
+      "vetoes": 0,
+      "hard": 0
+    },
+    {
+      "id": "AS-9TDYDN3G",
+      "fan": 749963,
+      "card_only": 749963,
+      "vetoes": 0,
+      "hard": 0
+    },
+    {
+      "id": "AS-BZW6C5KQ",
+      "fan": 338224,
+      "card_only": 338224,
+      "vetoes": 0,
+      "hard": 0
+    },
+    {
+      "id": "AS-CYT9RHWR",
+      "fan": 633376,
+      "card_only": 837348,
+      "vetoes": 1,
+      "hard": 0
+    },
+    {
+      "id": "AS-PTREZQAQ",
+      "fan": 18012,
+      "card_only": 18403,
+      "vetoes": 0,
+      "hard": 0
+    },
+    {
+      "id": "AS-Q77KYVZB",
+      "fan": 412937,
+      "card_only": 514616,
+      "vetoes": 0,
+      "hard": 0
+    },
+    {
+      "id": "AS-W28877PB",
+      "fan": 7094,
+      "card_only": 13227,
+      "vetoes": 3,
+      "hard": 0
+    }
+  ]
+}

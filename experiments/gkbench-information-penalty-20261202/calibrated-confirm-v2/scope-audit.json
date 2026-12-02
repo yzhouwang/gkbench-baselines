@@ -1,0 +1,85 @@
+{
+  "panel_sha256": "320f0705b2bac2f5b822fe16bf08e1c4abcf29233d9384355f96148aa12e816b",
+  "disjoint_slope_fit_count": 10,
+  "disjoint_card_fit_count": 24,
+  "disjoint_previous_panel_families": 35,
+  "family_ids": [
+    "AS-29ZXQ8ET",
+    "AS-3HKH2T8B",
+    "AS-4B9TC274",
+    "AS-55GGG5KS",
+    "AS-56BZ83EB",
+    "AS-65FTXKDB",
+    "AS-7XC7F7EZ",
+    "AS-8YXR2DCQ",
+    "AS-9JDXTM52",
+    "AS-A46436QG",
+    "AS-B2HC6WS6",
+    "AS-D7HGXSYH",
+    "AS-E8K6Z53Y",
+    "AS-FA6DRFDQ",
+    "AS-J6CJVSPJ",
+    "AS-PPSHVGN8",
+    "AS-QTXG26TY",
+    "AS-RBR82XW7",
+    "AS-RDZQQRY9",
+    "AS-TZ4HX4PD",
+    "AS-V2CGM7PW",
+    "AS-VCAKEATR",
+    "AS-WNK6ARRZ",
+    "AS-XEMW7R9D",
+    "AS-XYS7BQBN"
+  ],
+  "same_rows_preserved": 23,
+  "replacements": {
+    "AS-DDCRRSTM": "AS-A46436QG",
+    "AS-ZAC8DF5R": "AS-E8K6Z53Y"
+  },
+  "marked_wiring_gate_exposure": [
+    "AS-E8K6Z53Y",
+    "AS-A46436QG"
+  ],
+  "unchanged_source_digests": {
+    "fan": [
+      "gkbench-baselines-release/algorithms/ghl_fan_budget.py",
+      "gkbench-baselines-release/algorithms/ghl_fan_weights.json",
+      "gkbench-baselines-release/algorithms/ghl_neural_top_two.py",
+      "gkbench-baselines-release/algorithms/ghl_p3.py",
+      "gkbench-baselines-release/algorithms/ghl_public_history_p3.py",
+      "gkbench-baselines-release/algorithms/ghl_uinet_prior.py",
+      "gkbench-information-penalty-20261202/bench/play.py",
+      "gkbench-p4-20261201/bench/baseline.py",
+      "gkbench-p4-20261201/bench/runner.py",
+      "onnx",
+      "runtime"
+    ],
+    "priced": [
+      "gkbench-baselines-release/algorithms/ghl_fan_budget.py",
+      "gkbench-baselines-release/algorithms/ghl_fan_weights.json",
+      "gkbench-baselines-release/algorithms/ghl_neural_top_two.py",
+      "gkbench-baselines-release/algorithms/ghl_p3.py",
+      "gkbench-baselines-release/algorithms/ghl_public_history_p3.py",
+      "gkbench-baselines-release/algorithms/ghl_uinet_prior.py",
+      "gkbench-information-penalty-20261202/bench/play.py",
+      "gkbench-information-penalty-20261202/calibrated/calibrated_price.py",
+      "gkbench-information-penalty-20261202/calibrated/gate.json",
+      "gkbench-information-penalty-20261202/calibrated/gate.py",
+      "gkbench-information-penalty-20261202/fan/fan_price.py",
+      "gkbench-information-penalty-20261202/fan/parity.json",
+      "gkbench-information-penalty-20261202/native/build.py",
+      "gkbench-information-penalty-20261202/native/draw.h",
+      "gkbench-information-penalty-20261202/native/penalty_native.py",
+      "gkbench-information-penalty-20261202/value/card_value.py",
+      "gkbench-information-penalty-20261202/value/model.json",
+      "gkbench-p4-20261201/bench/baseline.py",
+      "gkbench-p4-20261201/bench/runner.py",
+      "onnx",
+      "runtime"
+    ]
+  },
+  "fresh_receipts_with_v2_sha": {
+    "fan": 100,
+    "priced": 100
+  },
+  "quarantined_v1_receipts_reused": 0
+}

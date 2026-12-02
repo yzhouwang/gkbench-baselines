@@ -1,0 +1,1506 @@
+{
+  "screens": 10,
+  "action_value_meta_equal": 10,
+  "rows": [
+    {
+      "key": "AS-E8K6Z53Y",
+      "index": 5,
+      "initial_bank": 0,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            0
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.4704149428961695,
+            "native_searches": 72,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                66296.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                65890.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "repaired_suffixes": 40,
+              "reused_suffixes": 38,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.31698999999999966
+        },
+        "baseline": {
+          "action": [
+            "play",
+            0
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.4704149428961695,
+            "native_searches": 72,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                66296
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                65890
+              ]
+            ]
+          },
+          "cpu": 0.6223699999999996
+        },
+        "on": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.4704149428961695,
+            "native_searches": 69,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                65364.264711978765
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                66563.6480969663
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 69,
+              "native_fallbacks": 0,
+              "reused_suffixes": 39,
+              "repaired_suffixes": 37,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.3476780000000006
+        }
+      },
+      "price_route_audits": 108,
+      "route_checks_with_events": 108
+    },
+    {
+      "key": "AS-A46436QG",
+      "index": 16,
+      "initial_bank": 128,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            4
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 3.502002975814623,
+            "native_searches": 438,
+            "world_actions": 96,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "expanded",
+            "width": 3,
+            "sampled_worlds": 32,
+            "final_credit": 64,
+            "blocks": 1,
+            "selected_roots": 3,
+            "completed_roots": 3,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                2286964.0
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                2233121.0
+              ],
+              [
+                [
+                  "play",
+                  4
+                ],
+                2292498.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "repaired_suffixes": 342,
+              "reused_suffixes": 509,
+              "negative_vectors": 0,
+              "returned_cells": 96
+            }
+          },
+          "cpu": 2.260572
+        },
+        "baseline": {
+          "action": [
+            "play",
+            4
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 3.502002975814623,
+            "native_searches": 438,
+            "world_actions": 96,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "expanded",
+            "width": 3,
+            "sampled_worlds": 32,
+            "final_credit": 64,
+            "blocks": 1,
+            "selected_roots": 3,
+            "completed_roots": 3,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                2286964
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                2233121
+              ],
+              [
+                [
+                  "play",
+                  4
+                ],
+                2292498
+              ]
+            ]
+          },
+          "cpu": 2.6836899999999995
+        },
+        "on": {
+          "action": [
+            "play",
+            3
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 3.502002975814623,
+            "native_searches": 396,
+            "world_actions": 96,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "expanded",
+            "width": 3,
+            "sampled_worlds": 32,
+            "final_credit": 64,
+            "blocks": 1,
+            "selected_roots": 3,
+            "completed_roots": 3,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                2276124.4581943667
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                2289380.263861298
+              ],
+              [
+                [
+                  "play",
+                  4
+                ],
+                2249637.972203863
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 109,
+              "priced_searches": 396,
+              "native_fallbacks": 0,
+              "repaired_suffixes": 300,
+              "reused_suffixes": 497,
+              "negative_vectors": 0,
+              "returned_cells": 96
+            }
+          },
+          "cpu": 2.932202
+        }
+      },
+      "price_route_audits": 893,
+      "route_checks_with_events": 893
+    },
+    {
+      "key": "AS-JH9ZBTX4",
+      "index": 12,
+      "initial_bank": 0,
+      "arms": {
+        "off": {
+          "action": [
+            "drink",
+            0
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.7255158018205714,
+            "native_searches": 64,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "drink",
+                  0
+                ],
+                607162.0
+              ],
+              [
+                [
+                  "drink",
+                  1
+                ],
+                607162.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "reused_suffixes": 68,
+              "repaired_suffixes": 32,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.18772000000000055
+        },
+        "baseline": {
+          "action": [
+            "drink",
+            0
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.7255158018205714,
+            "native_searches": 64,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "drink",
+                  0
+                ],
+                607162
+              ],
+              [
+                [
+                  "drink",
+                  1
+                ],
+                607162
+              ]
+            ]
+          },
+          "cpu": 0.17677499999999924
+        },
+        "on": {
+          "action": [
+            "drink",
+            0
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.7255158018205714,
+            "native_searches": 64,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "drink",
+                  0
+                ],
+                600734.4354771682
+              ],
+              [
+                [
+                  "drink",
+                  1
+                ],
+                600734.4354771682
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 64,
+              "priced_searches": 64,
+              "native_fallbacks": 0,
+              "reused_suffixes": 68,
+              "repaired_suffixes": 32,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.2015709999999995
+        }
+      },
+      "price_route_audits": 132,
+      "route_checks_with_events": 132
+    },
+    {
+      "key": "AS-Y9MJ7YVV",
+      "index": 4,
+      "initial_bank": 128,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            0
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 1.1075878174136464,
+            "native_searches": 20,
+            "world_actions": 16,
+            "cutoff": 0,
+            "early_stop": 1,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "screen",
+            "width": 2,
+            "sampled_worlds": 8,
+            "pilot_margins": [
+              0.2290467155194975,
+              0.2306991189278601
+            ],
+            "final_credit": 144,
+            "blocks": 2,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                240764.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                185422.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "reused_suffixes": 4,
+              "repaired_suffixes": 4,
+              "negative_vectors": 0,
+              "returned_cells": 16
+            }
+          },
+          "cpu": 0.1282639999999997
+        },
+        "baseline": {
+          "action": [
+            "play",
+            0
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 1.1075878174136464,
+            "native_searches": 20,
+            "world_actions": 16,
+            "cutoff": 0,
+            "early_stop": 1,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "screen",
+            "width": 2,
+            "sampled_worlds": 8,
+            "pilot_margins": [
+              0.2290467155194975,
+              0.2306991189278601
+            ],
+            "final_credit": 144,
+            "blocks": 2,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                240764
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                185422
+              ]
+            ]
+          },
+          "cpu": 0.12892500000000062
+        },
+        "on": {
+          "action": [
+            "play",
+            0
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 1.1075878174136464,
+            "native_searches": 18,
+            "world_actions": 16,
+            "cutoff": 0,
+            "early_stop": 1,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "screen",
+            "width": 2,
+            "sampled_worlds": 8,
+            "pilot_margins": [
+              0.18565043571159823,
+              0.12353809859253975
+            ],
+            "final_credit": 144,
+            "blocks": 2,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                230418.22059625422
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                194424.00592410297
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 18,
+              "native_fallbacks": 0,
+              "reused_suffixes": 4,
+              "negative_vectors": 0,
+              "returned_cells": 16,
+              "repaired_suffixes": 2
+            }
+          },
+          "cpu": 0.1204629999999991
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-52BVZE2C",
+      "index": 6,
+      "initial_bank": 0,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.2697811401391594,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                182412.0
+              ],
+              [
+                [
+                  "play",
+                  1
+                ],
+                300868.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "negative_vectors": 0,
+              "returned_cells": 32,
+              "reused_suffixes": 7
+            }
+          },
+          "cpu": 0.11171599999999948
+        },
+        "baseline": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.2697811401391594,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                182412
+              ],
+              [
+                [
+                  "play",
+                  1
+                ],
+                300868
+              ]
+            ]
+          },
+          "cpu": 0.11509000000000036
+        },
+        "on": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.2697811401391594,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                183518.41648731814
+              ],
+              [
+                [
+                  "play",
+                  1
+                ],
+                303519.2799214727
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 23,
+              "priced_searches": 32,
+              "native_fallbacks": 0,
+              "negative_vectors": 0,
+              "returned_cells": 32,
+              "reused_suffixes": 7
+            }
+          },
+          "cpu": 0.10987499999999883
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-ZAJF9HZA",
+      "index": 16,
+      "initial_bank": 128,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 2.1139107857655737,
+            "native_searches": 79,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 128,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                835596.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                861151.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "reused_suffixes": 59,
+              "repaired_suffixes": 47,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.2839919999999996
+        },
+        "baseline": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 2.1139107857655737,
+            "native_searches": 79,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 128,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                835596
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                861151
+              ]
+            ]
+          },
+          "cpu": 0.2559819999999995
+        },
+        "on": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 128,
+            "neff": 2.1139107857655737,
+            "native_searches": 69,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 128,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  0
+                ],
+                842068.2057137019
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                864588.2969477484
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 81,
+              "priced_searches": 69,
+              "native_fallbacks": 0,
+              "reused_suffixes": 60,
+              "repaired_suffixes": 37,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.2362340000000014
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-9RTFW9MY",
+      "index": 8,
+      "initial_bank": 0,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.998121795323472,
+            "native_searches": 82,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  2
+                ],
+                8225696.0
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                7619594.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "reused_suffixes": 62,
+              "repaired_suffixes": 50,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.8523990000000001
+        },
+        "baseline": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.998121795323472,
+            "native_searches": 82,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  2
+                ],
+                8225696
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                7619594
+              ]
+            ]
+          },
+          "cpu": 0.857564
+        },
+        "on": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 3.998121795323472,
+            "native_searches": 81,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  2
+                ],
+                8266688.250673446
+              ],
+              [
+                [
+                  "play",
+                  3
+                ],
+                7792872.339387772
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 81,
+              "native_fallbacks": 0,
+              "reused_suffixes": 63,
+              "repaired_suffixes": 49,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 1.1811589999999974
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-H2CM3PCN",
+      "index": 6,
+      "initial_bank": 48,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 48,
+            "neff": 1.7503393118675497,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 48,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                204551.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                206714.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.11428700000000092
+        },
+        "baseline": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 48,
+            "neff": 1.7503393118675497,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 48,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                204551
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                206714
+              ]
+            ]
+          },
+          "cpu": 0.09310899999999833
+        },
+        "on": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 48,
+            "neff": 1.7503393118675497,
+            "native_searches": 32,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 48,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                204690.19449578715
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                212275.14814927022
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 32,
+              "priced_searches": 32,
+              "native_fallbacks": 0,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.09520299999999793
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-967C926W",
+      "index": 28,
+      "initial_bank": 8,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 8,
+            "neff": 2.181919492176706,
+            "native_searches": 51,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 8,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16495088.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                17784017.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 0,
+              "reused_suffixes": 103,
+              "negative_vectors": 0,
+              "returned_cells": 32,
+              "repaired_suffixes": 19
+            }
+          },
+          "cpu": 0.20906599999999997
+        },
+        "baseline": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 8,
+            "neff": 2.181919492176706,
+            "native_searches": 51,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 8,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16495088
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                17784017
+              ]
+            ]
+          },
+          "cpu": 0.20917999999999992
+        },
+        "on": {
+          "action": [
+            "play",
+            2
+          ],
+          "stats": {
+            "initial_credit": 8,
+            "neff": 2.181919492176706,
+            "native_searches": 69,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 8,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16826058.905199748
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                18034014.814274263
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 69,
+              "priced_searches": 69,
+              "native_fallbacks": 0,
+              "reused_suffixes": 97,
+              "repaired_suffixes": 37,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 0.26647099999999924
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    },
+    {
+      "key": "AS-FQ4W53WN",
+      "index": 17,
+      "initial_bank": 0,
+      "arms": {
+        "off": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.1194653088678925,
+            "native_searches": 98,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16597225.0
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                14931981.0
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 0,
+              "priced_searches": 0,
+              "native_fallbacks": 14,
+              "reused_suffixes": 94,
+              "repaired_suffixes": 66,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 7.54908
+        },
+        "baseline": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.1194653088678925,
+            "native_searches": 98,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16597225
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                14931981
+              ]
+            ]
+          },
+          "cpu": 8.053979999999996
+        },
+        "on": {
+          "action": [
+            "play",
+            1
+          ],
+          "stats": {
+            "initial_credit": 0,
+            "neff": 2.1194653088678925,
+            "native_searches": 107,
+            "world_actions": 32,
+            "cutoff": 0,
+            "early_stop": 0,
+            "sampling_mode": "reverse",
+            "estimator_mode": "arithmetic",
+            "allocation": "ordinary",
+            "width": 2,
+            "sampled_worlds": 16,
+            "final_credit": 0,
+            "blocks": 1,
+            "selected_roots": 2,
+            "completed_roots": 2,
+            "root_values": [
+              [
+                [
+                  "play",
+                  1
+                ],
+                16052699.68534207
+              ],
+              [
+                [
+                  "play",
+                  2
+                ],
+                14667558.339113496
+              ]
+            ],
+            "info_price": {
+              "priced_prefix_steps": 42,
+              "priced_searches": 107,
+              "native_fallbacks": 22,
+              "reused_suffixes": 99,
+              "repaired_suffixes": 75,
+              "negative_vectors": 0,
+              "returned_cells": 32
+            }
+          },
+          "cpu": 8.573678999999998
+        }
+      },
+      "price_route_audits": 0,
+      "route_checks_with_events": 0
+    }
+  ],
+  "audited_proposals": 1133,
+  "audited_proposals_priced": 1133,
+  "changed_actions_on": 2
+}

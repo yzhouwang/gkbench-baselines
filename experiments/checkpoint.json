@@ -1,0 +1,102 @@
+{
+  "gkbench-first-conflict-20261202": {
+    "source_files": 68,
+    "source_bytes": 595337,
+    "source_index_sha256": "067258daf84e1bb3994e6f544d1aee6d9b5392450d5766cb06f5839a571a10d2",
+    "archived_files": 356,
+    "excluded_by_kind": {
+      ".pyc": 10,
+      ".log": 8
+    },
+    "archive_sha256": "cb85a55e9f9c68bad2ad20516566dacaf340778855b1d780e532a908c7586a14",
+    "member_index_sha256": "0bbe7624a89a00291abd5e076d7cec3dbfe70bfcdd2744b649745b4a9246b1f1"
+  },
+  "gkbench-public-continuation-20261202": {
+    "source_files": 85,
+    "source_bytes": 518644,
+    "source_index_sha256": "375586e98d291ee883e1db2752870c0baa505a861895ad47aec2c178cf82af95",
+    "archived_files": 436,
+    "excluded_by_kind": {
+      ".pyc": 17,
+      ".log": 14
+    },
+    "archive_sha256": "f0bb91952c2b765e7b7d0f60933773d1d9518982ed9529e60be4568a57a48fd7",
+    "member_index_sha256": "6b3a9f49b4e0cb941d866ae84e57859109e783b56a533bdbb8c7f3d9ea91d3e1"
+  },
+  "gkbench-fan-challenge-20261202": {
+    "source_files": 86,
+    "source_bytes": 16478032,
+    "source_index_sha256": "019e2bfa9557d32598c30df2b596f4c6d3da4c6f3b1e4967a93a7e3aae9bc184",
+    "archived_files": 883,
+    "excluded_by_kind": {
+      ".pyc": 20,
+      ".log": 22,
+      "deploy-list": 2
+    },
+    "archive_sha256": "45c2a96370b0b82e1fde882d69c68e3d79e9e9f77008e2c97709528955b1e24a",
+    "member_index_sha256": "f08a7c75a10686c0af6b8501815306b316e91e6408ba00d529c0c9a8f4230aba"
+  },
+  "gkbench-fan-validated-20261202": {
+    "source_files": 9,
+    "source_bytes": 31573,
+    "source_index_sha256": "be881142144c13d576479d3b7375a5a7b07bf5f330f30103e52a71187702088e",
+    "archived_files": 0,
+    "excluded_by_kind": {
+      "deploy-list": 1
+    }
+  },
+  "gkbench-anomaly-confirm-20261202": {
+    "source_files": 34,
+    "source_bytes": 248522,
+    "source_index_sha256": "434d3f292965455ebd188742bfcc3088bcef08157dff2e9272724b23c1bc0420",
+    "archived_files": 516,
+    "excluded_by_kind": {
+      ".pyc": 9,
+      ".log": 3,
+      "deploy-list": 1
+    },
+    "archive_sha256": "6b7691e8934e201fb2d2cd057cf0e50b50fc7f7c0bff8ba9ef84bce0234b57dd",
+    "member_index_sha256": "9a9ba303e928ac80a7d631c3a69e46b234c54ea7e72943cefc6bdfad592af2b8"
+  },
+  "gkbench-replan-ablation-20261202": {
+    "source_files": 42,
+    "source_bytes": 453962,
+    "source_index_sha256": "940f379beb6c32d1b8608401d06d23b4084c335e77311b1ff2a46c3a8efa956a",
+    "archived_files": 534,
+    "excluded_by_kind": {
+      ".pyc": 15,
+      ".log": 13,
+      "deploy-list": 1
+    },
+    "archive_sha256": "37e4b26b7f241cddd3b8169e8d9041fc3df497afe51af69371286cc3e3851a69",
+    "member_index_sha256": "2f4dbad9eb0b2205f3146fe7f0129a80da7309e33d6b76bf65fe582a2b79036a"
+  },
+  "gkbench-information-penalty-20261202": {
+    "source_files": 205,
+    "source_bytes": 3417949,
+    "source_index_sha256": "e7f7b34717e2e676617e7e1287018432cc658425833ef03a6d04dffe1a7842d9",
+    "archived_files": 1090,
+    "excluded_by_kind": {
+      ".pyc": 46,
+      ".log": 43,
+      "deploy-list": 5,
+      ".dylib": 2
+    },
+    "archive_sha256": "52395925f0042d33db64112c1113731fcd9ab0368ccb3ced6fbeab3d8b1c771f",
+    "member_index_sha256": "85357633726ef311f145477144800b5a74700863cbcbfa529e09a41a585d4774"
+  },
+  "gkbench-draw-value-20261202": {
+    "source_files": 99,
+    "source_bytes": 7671595,
+    "source_index_sha256": "3f65bd7312a4dac475d7166911d1c3c328088d5410ed5b54458c9d4522501348",
+    "archived_files": 1935,
+    "excluded_by_kind": {
+      ".pyc": 21,
+      "deploy-list": 1,
+      ".log": 11,
+      ".dylib": 2
+    },
+    "archive_sha256": "1140fb75f41d1960acef17a7d250666126e7c875aaf1f2ceab60f6c2f6ec5f19",
+    "member_index_sha256": "07b89dbd6c01661d4250a1f4dbf7c6b8554caedb374522610760e1f984d7d6ca"
+  }
+}

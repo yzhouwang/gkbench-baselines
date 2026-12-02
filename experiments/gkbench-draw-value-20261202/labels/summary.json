@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "games": 1400,
+    "natural_moves": 45936,
+    "identical_twin_poststates": 164,
+    "paired_labels": 6531,
+    "alternate_moves": 84255,
+    "nonzero_label": 4822
+  },
+  "by_split": {
+    "fit": 5027,
+    "dev": 1504
+  },
+  "by_family": {
+    "AS-2AWHXMYR": 291,
+    "AS-2GZ97QF6": 130,
+    "AS-2JMM58RD": 141,
+    "AS-2REWJHRC": 254,
+    "AS-33KDB8M8": 87,
+    "AS-357NNR8Y": 147,
+    "AS-43ZNEAEE": 268,
+    "AS-4C22RWE6": 280,
+    "AS-4G64XFQM": 312,
+    "AS-64HCWCMZ": 201,
+    "AS-6N5J7Z7V": 212,
+    "AS-7SXQZ4QQ": 264,
+    "AS-7TCTMKPT": 121,
+    "AS-9TDYDN3G": 227,
+    "AS-ADDTACFE": 182,
+    "AS-BCF42T82": 88,
+    "AS-BR7PEFC9": 223,
+    "AS-CA5H82FC": 181,
+    "AS-E5EKDP7T": 216,
+    "AS-ERXY3JPJ": 223,
+    "AS-EXZDZJEK": 304,
+    "AS-H9Y93R2D": 186,
+    "AS-HSAEP7SF": 209,
+    "AS-HXJN46AG": 153,
+    "AS-JFRNX2SA": 65,
+    "AS-MB4Q2JJD": 275,
+    "AS-ME9RCTF6": 80,
+    "AS-N6ZVR6HK": 149,
+    "AS-NA4M272M": 181,
+    "AS-PTREZQAQ": 129,
+    "AS-Q77KYVZB": 140,
+    "AS-Q7C672CX": 132,
+    "AS-W28877PB": 153,
+    "AS-XEXCARE4": 217,
+    "AS-Z8SVEZ7F": 110
+  },
+  "by_collection": {
+    "idolroad": 1312,
+    "hajime": 492,
+    "hif": 3967,
+    "nia": 429,
+    "u-yzhouwang-723768": 331
+  },
+  "by_plan": {
+    "PLAN1": 2144,
+    "PLAN3": 2511,
+    "PLAN2": 1876
+  },
+  "master_plus_upgrade_variants": 306,
+  "by_card_identity": {
+    "same": {
+      "pairs": 111,
+      "unequal_raw_final_scores": 7
+    },
+    "distinct": {
+      "pairs": 6420,
+      "unequal_raw_final_scores": 4815
+    }
+  },
+  "median_pool_size": 5,
+  "median_fraction_of_turns": 0.6666666666666666,
+  "median_absolute_change_in_public_scale": 0.0400366386951897,
+  "mean_absolute_change_in_public_scale": 0.22680256133417798,
+  "labels_sha256": "186a35bb2a23043269127477a0b08c0d86ebfe445c7d41d9de734687851c480b",
+  "manifest_sha256": "81f89483ed533d48e3363a9e9d5aa5d16284c3d788659051524bb7dd640fbec0"
+}

@@ -1,0 +1,25 @@
+{
+  "arm_counts": {
+    "fan": {
+      "native_searches": 394717,
+      "world_actions": 202800,
+      "proposer_evaluated": 0,
+      "proposer_changed": 0
+    },
+    "challenger": {
+      "native_searches": 494500,
+      "world_actions": 234056,
+      "proposer_evaluated": 1863,
+      "proposer_changed": 202
+    }
+  },
+  "games_selecting_new_move": 113,
+  "by_specialty": {
+    "REVIEW": 21,
+    "LESSON_BUFF": 13,
+    "PARAMETER_BUFF": 20,
+    "CARD_PLAY_AGGRESSIVE": 23,
+    "CONCENTRATION": 15,
+    "FULL_POWER": 21
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source_sha": "b318ff8ed4b320c84137fae4625b8655796b8a6515f57776a5ef6926d0982075",
+  "published_kernel": "71803f9a6fb916e134de8f32e999c6433ebdb626a08423d33ae428371f3b8037",
+  "ranked_screens": 10,
+  "identical_released_action_and_meta": 10,
+  "onscore_replayed": 1133,
+  "onscore_replayed_with_charge": 1133,
+  "different_on": 2,
+  "branches": [
+    "ordinary",
+    "expanded",
+    "ordinary",
+    "screen",
+    "ordinary",
+    "ordinary",
+    "ordinary",
+    "ordinary",
+    "ordinary",
+    "ordinary"
+  ]
+}

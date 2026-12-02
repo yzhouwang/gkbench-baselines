@@ -1,0 +1,207 @@
+{
+  "previous": {
+    "pairs": 186,
+    "families": 31,
+    "positive_pairs": 186,
+    "nonpositive": 0,
+    "pct": 4.0636565510928175,
+    "ci_pct": [
+      -1.4427936329484472,
+      10.427746609320812
+    ],
+    "by_collection": {
+      "hajime": {
+        "families": 3,
+        "pairs": 18,
+        "pct": 10.392312617482368,
+        "ci_pct": [
+          -5.928635605335896,
+          33.867386159357864
+        ]
+      },
+      "u-yzhouwang-723768": {
+        "families": 7,
+        "pairs": 42,
+        "pct": 0.9267848712385918,
+        "ci_pct": [
+          -5.132428451220327,
+          8.746782742031092
+        ]
+      },
+      "nia": {
+        "families": 7,
+        "pairs": 42,
+        "pct": -2.2892378525903823,
+        "ci_pct": [
+          -8.494056591877513,
+          4.60262973659279
+        ]
+      },
+      "hif": {
+        "families": 7,
+        "pairs": 42,
+        "pct": 4.022093410530126,
+        "ci_pct": [
+          -7.102821654761657,
+          19.584849714578844
+        ]
+      },
+      "idolroad": {
+        "families": 7,
+        "pairs": 42,
+        "pct": 7.766095746707773,
+        "ci_pct": [
+          -6.5370759909228315,
+          28.641366689206944
+        ]
+      }
+    },
+    "all_families_equal_pct": 3.273935490170375,
+    "all_families_equal_ci_pct": [
+      -1.8827992113853862,
+      9.268838774833666
+    ],
+    "raw_mean_delta": 26244.822580645163,
+    "wins": 79,
+    "ties": 30,
+    "losses": 77,
+    "median_game_ratio_pct": 0.0
+  },
+  "fresh": {
+    "pairs": 186,
+    "families": 31,
+    "positive_pairs": 186,
+    "nonpositive": 0,
+    "pct": 2.250079962177979,
+    "ci_pct": [
+      -2.073361337064749,
+      7.201188333637851
+    ],
+    "by_collection": {
+      "hajime": {
+        "families": 3,
+        "pairs": 18,
+        "pct": 9.079294038616101,
+        "ci_pct": [
+          -2.0143682512231624,
+          24.65161114298279
+        ]
+      },
+      "u-yzhouwang-723768": {
+        "families": 7,
+        "pairs": 42,
+        "pct": 2.043760761177284,
+        "ci_pct": [
+          -3.974534112521687,
+          8.6879054948405
+        ]
+      },
+      "nia": {
+        "families": 7,
+        "pairs": 42,
+        "pct": 1.4177787872271301,
+        "ci_pct": [
+          -5.661611273674249,
+          9.878064272853935
+        ]
+      },
+      "hif": {
+        "families": 7,
+        "pairs": 42,
+        "pct": -0.176563230430593,
+        "ci_pct": [
+          -9.14469448306069,
+          9.202609474372325
+        ]
+      },
+      "idolroad": {
+        "families": 7,
+        "pairs": 42,
+        "pct": -0.8157086638538826,
+        "ci_pct": [
+          -11.329311889804842,
+          16.15013870361742
+        ]
+      }
+    },
+    "all_families_equal_pct": 1.4006182911720073,
+    "all_families_equal_ci_pct": [
+      -2.8041860834296473,
+      6.247882730890722
+    ],
+    "raw_mean_delta": 3308.9139784946237,
+    "wins": 76,
+    "ties": 30,
+    "losses": 80,
+    "median_game_ratio_pct": 0.0
+  },
+  "combined_exploratory": {
+    "pairs": 372,
+    "families": 31,
+    "positive_pairs": 372,
+    "nonpositive": 0,
+    "pct": 3.152882671818081,
+    "ci_pct": [
+      -0.7420931417473151,
+      7.613236862557915
+    ],
+    "by_collection": {
+      "hajime": {
+        "families": 3,
+        "pairs": 36,
+        "pct": 9.73383948265544,
+        "ci_pct": [
+          -0.9583328598233717,
+          25.578644316937776
+        ]
+      },
+      "hif": {
+        "families": 7,
+        "pairs": 84,
+        "pct": 1.9011426049987745,
+        "ci_pct": [
+          -5.126796155725163,
+          10.141224269877192
+        ]
+      },
+      "idolroad": {
+        "families": 7,
+        "pairs": 84,
+        "pct": 3.386187842963241,
+        "ci_pct": [
+          -7.0437607867610375,
+          18.048933544617306
+        ]
+      },
+      "nia": {
+        "families": 7,
+        "pairs": 84,
+        "pct": -0.4529836680307389,
+        "ci_pct": [
+          -5.703912966530555,
+          5.62589639304499
+        ]
+      },
+      "u-yzhouwang-723768": {
+        "families": 7,
+        "pairs": 84,
+        "pct": 1.4837360851258652,
+        "ci_pct": [
+          -2.7212880202303213,
+          6.662370853818486
+        ]
+      }
+    },
+    "all_families_equal_pct": 2.332990340680888,
+    "all_families_equal_ci_pct": [
+      -1.30939707402269,
+      6.479857139191362
+    ],
+    "raw_mean_delta": 14776.868279569893,
+    "wins": 155,
+    "ties": 60,
+    "losses": 157,
+    "median_game_ratio_pct": 0.0
+  },
+  "note": "Per-family 12 independent opening seeds on the same 31 families. Two-wave descriptive summary of static vs stock only."
+}

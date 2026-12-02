@@ -1,0 +1,1112 @@
+{
+  "panel_sha": "45d6b4eed92426802b91c6d1eb3ec20bc647f2b585fe46ee7eb9d3d6a5b6299d",
+  "families": 8,
+  "threads": 1,
+  "counted": [
+    {
+      "question": "AS-Q77KYVZB",
+      "move": 0,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.13767391699366271,
+          "cpu": 0.13425399999999987,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.1153989169979468,
+          "cpu": 0.1121319999999999,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.10863629099912941,
+          "cpu": 0.10670500000000027,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.11037945898715407,
+          "cpu": 0.10604700000000022,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-Q77KYVZB",
+      "move": 16,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.05957924999529496,
+          "cpu": 0.058340999999999976,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.05576537497108802,
+          "cpu": 0.05416199999999982,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.0585273330216296,
+          "cpu": 0.056162000000000045,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.06545158399967477,
+          "cpu": 0.06053400000000009,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-CYT9RHWR",
+      "move": 0,
+      "answer": [
+        "play",
+        1
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.09265925001818687,
+          "cpu": 0.09072499999999994,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.09469770797295496,
+          "cpu": 0.09045099999999984,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.09161270799813792,
+          "cpu": 0.08873400000000053,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.0809912079712376,
+          "cpu": 0.08035299999999967,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-CYT9RHWR",
+      "move": 18,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.04725858295569196,
+          "cpu": 0.04597300000000004,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.04100062500219792,
+          "cpu": 0.040291999999999994,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.039834292023442686,
+          "cpu": 0.03917099999999962,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.03706141602015123,
+          "cpu": 0.03710799999999992,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-4C22RWE6",
+      "move": 0,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.12788824999006465,
+          "cpu": 0.12294299999999936,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.14846054202644154,
+          "cpu": 0.14542400000000022,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.14408279198687524,
+          "cpu": 0.1283290000000008,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.11007637495640665,
+          "cpu": 0.10921500000000073,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-4C22RWE6",
+      "move": 25,
+      "answer": null,
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.09644125000340864,
+          "cpu": 0.09484600000000043,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.08461054100189358,
+          "cpu": 0.08427400000000063,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.08621191600104794,
+          "cpu": 0.08570899999999959,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.09015362500213087,
+          "cpu": 0.08952200000000055,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-BZW6C5KQ",
+      "move": 0,
+      "answer": [
+        "play",
+        1
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.12091787502868101,
+          "cpu": 0.12092699999999823,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.08110949996626005,
+          "cpu": 0.08108500000000163,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.08261612500064075,
+          "cpu": 0.08238100000000159,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.12329887499799952,
+          "cpu": 0.12329500000000237,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-BZW6C5KQ",
+      "move": 19,
+      "answer": null,
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.1323889580089599,
+          "cpu": 0.1319839999999992,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.13837441604118794,
+          "cpu": 0.1357469999999985,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.1668748750234954,
+          "cpu": 0.15167399999999986,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.14473179104970768,
+          "cpu": 0.14287099999999953,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-7TCTMKPT",
+      "move": 0,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.031107124988920987,
+          "cpu": 0.031157000000000323,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.029815540998242795,
+          "cpu": 0.029569000000002177,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.03236599999945611,
+          "cpu": 0.03137999999999863,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.03033912501996383,
+          "cpu": 0.03032699999999977,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-7TCTMKPT",
+      "move": 7,
+      "answer": [
+        "play",
+        1
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.014513292000629008,
+          "cpu": 0.014520000000000977,
+          "native": 2,
+          "used": 2
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.021936625009402633,
+          "cpu": 0.021777999999997633,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.021086833032313734,
+          "cpu": 0.02115399999999923,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.010933708981610835,
+          "cpu": 0.010895999999998907,
+          "native": 2,
+          "used": 2
+        }
+      ]
+    },
+    {
+      "question": "AS-W28877PB",
+      "move": 0,
+      "answer": [
+        "play",
+        0
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.05756362504325807,
+          "cpu": 0.05735400000000013,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.03860745800193399,
+          "cpu": 0.03803500000000071,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.039591124979779124,
+          "cpu": 0.03918899999999681,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.055017667007632554,
+          "cpu": 0.054816999999999894,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-W28877PB",
+      "move": 11,
+      "answer": null,
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.036886207992210984,
+          "cpu": 0.03683600000000098,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.03154979203827679,
+          "cpu": 0.031431999999998794,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.03575166600057855,
+          "cpu": 0.034808000000001726,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.0340167919639498,
+          "cpu": 0.033502999999999616,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-9TDYDN3G",
+      "move": 0,
+      "answer": null,
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.09432083298452199,
+          "cpu": 0.09262599999999921,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.08804312499705702,
+          "cpu": 0.08581299999999814,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.08402583299903199,
+          "cpu": 0.08369300000000024,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.08333079103613272,
+          "cpu": 0.08293499999999909,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-9TDYDN3G",
+      "move": 21,
+      "answer": null,
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.052021290990523994,
+          "cpu": 0.05201499999999726,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.04741016699699685,
+          "cpu": 0.04732100000000017,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.05292437499156222,
+          "cpu": 0.05218400000000045,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.04844700003741309,
+          "cpu": 0.0484999999999971,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-PTREZQAQ",
+      "move": 0,
+      "answer": [
+        "play",
+        0
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.08240800001658499,
+          "cpu": 0.08188400000000229,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.05518333299551159,
+          "cpu": 0.054730999999996754,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.05935233400668949,
+          "cpu": 0.05766900000000419,
+          "native": 4,
+          "used": 4
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.0839644999941811,
+          "cpu": 0.0826150000000041,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    },
+    {
+      "question": "AS-PTREZQAQ",
+      "move": 11,
+      "answer": [
+        "play",
+        2
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.05889354198006913,
+          "cpu": 0.05836099999999789,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.053010083036497235,
+          "cpu": 0.05256299999999925,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.05459025001619011,
+          "cpu": 0.05413099999999815,
+          "native": 6,
+          "used": 6
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.05899479199433699,
+          "cpu": 0.05662699999999887,
+          "native": 6,
+          "used": 6
+        }
+      ]
+    }
+  ],
+  "full": [
+    {
+      "question": "AS-Q77KYVZB",
+      "move": 16,
+      "answer": [
+        [
+          "play",
+          2
+        ],
+        [
+          [
+            [
+              "play",
+              2
+            ],
+            6600430
+          ],
+          [
+            [
+              "play",
+              4
+            ],
+            6058248
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.9876557919778861,
+          "cpu": 0.9376759999999997,
+          "native": 111
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.8887349169817753,
+          "cpu": 0.8541169999999996,
+          "native": 111
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.9401823339867406,
+          "cpu": 0.8982679999999998,
+          "native": 111
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.9655511250020936,
+          "cpu": 0.931762,
+          "native": 111
+        }
+      ]
+    },
+    {
+      "question": "AS-CYT9RHWR",
+      "move": 18,
+      "answer": [
+        [
+          "play",
+          0
+        ],
+        [
+          [
+            [
+              "play",
+              0
+            ],
+            9835916
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            8865270
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.5891782090184279,
+          "cpu": 0.5816909999999993,
+          "native": 90
+        },
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.8167055000085384,
+          "cpu": 0.8081990000000001,
+          "native": 90
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.551045875006821,
+          "cpu": 0.5466809999999995,
+          "native": 90
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.5766984589863569,
+          "cpu": 0.5687709999999999,
+          "native": 90
+        }
+      ]
+    },
+    {
+      "question": "AS-4C22RWE6",
+      "move": 25,
+      "answer": [
+        [
+          "play",
+          1
+        ],
+        [
+          [
+            [
+              "play",
+              1
+            ],
+            10084698
+          ],
+          [
+            [
+              "play",
+              3
+            ],
+            10027517
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 1.9634904579725116,
+          "cpu": 1.9449319999999997,
+          "native": 151
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 2.263936375034973,
+          "cpu": 2.095623999999999,
+          "native": 151
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 1.9722527919802815,
+          "cpu": 1.9506720000000008,
+          "native": 151
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 2.119770291959867,
+          "cpu": 2.106301000000002,
+          "native": 151
+        }
+      ]
+    },
+    {
+      "question": "AS-BZW6C5KQ",
+      "move": 19,
+      "answer": [
+        [
+          "play",
+          1
+        ],
+        [
+          [
+            [
+              "play",
+              1
+            ],
+            5982587
+          ],
+          [
+            [
+              "play",
+              3
+            ],
+            4270510
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 1.324202082992997,
+          "cpu": 1.284911000000001,
+          "native": 59
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 1.2739853330422193,
+          "cpu": 1.2576839999999976,
+          "native": 59
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 1.300910208025016,
+          "cpu": 1.2780730000000027,
+          "native": 59
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 1.25721887499094,
+          "cpu": 1.2481259999999992,
+          "native": 59
+        }
+      ]
+    },
+    {
+      "question": "AS-7TCTMKPT",
+      "move": 7,
+      "answer": [
+        [
+          "drink",
+          0
+        ],
+        [
+          [
+            [
+              "drink",
+              0
+            ],
+            152880
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            132371
+          ],
+          [
+            [
+              "play",
+              1
+            ],
+            121505
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.2295380420400761,
+          "cpu": 0.229846000000002,
+          "native": 83
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.24761999998008832,
+          "cpu": 0.2449949999999994,
+          "native": 87
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.22854300000471994,
+          "cpu": 0.2279030000000013,
+          "native": 87
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.22585358296055347,
+          "cpu": 0.2258029999999991,
+          "native": 83
+        }
+      ]
+    },
+    {
+      "question": "AS-W28877PB",
+      "move": 11,
+      "answer": [
+        [
+          "play",
+          3
+        ],
+        [
+          [
+            [
+              "end"
+            ],
+            144339
+          ],
+          [
+            [
+              "play",
+              3
+            ],
+            219857
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.26219512498937547,
+          "cpu": 0.2588279999999976,
+          "native": 44
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.25842425000155345,
+          "cpu": 0.25544299999999964,
+          "native": 44
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.24995162500999868,
+          "cpu": 0.24727999999999994,
+          "native": 44
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.2559382499894127,
+          "cpu": 0.253819,
+          "native": 44
+        }
+      ]
+    },
+    {
+      "question": "AS-9TDYDN3G",
+      "move": 21,
+      "answer": [
+        [
+          "play",
+          0
+        ],
+        [
+          [
+            [
+              "play",
+              0
+            ],
+            12624762
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            11964751
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 0.7248086250037886,
+          "cpu": 0.7114350000000016,
+          "native": 88
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.7713260420132428,
+          "cpu": 0.7500409999999995,
+          "native": 88
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 0.9424719589878805,
+          "cpu": 0.8306749999999994,
+          "native": 88
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.7605281249852851,
+          "cpu": 0.7028300000000023,
+          "native": 88
+        }
+      ]
+    },
+    {
+      "question": "AS-PTREZQAQ",
+      "move": 11,
+      "answer": [
+        [
+          "play",
+          4
+        ],
+        [
+          [
+            [
+              "play",
+              0
+            ],
+            316243
+          ],
+          [
+            [
+              "play",
+              4
+            ],
+            348568
+          ],
+          [
+            [
+              "play",
+              2
+            ],
+            348350
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "fast": true,
+          "repeat": 0,
+          "wall": 1.0760259170201607,
+          "cpu": 1.0670870000000008,
+          "native": 154
+        },
+        {
+          "fast": false,
+          "repeat": 0,
+          "wall": 0.9790604159934446,
+          "cpu": 0.9490020000000001,
+          "native": 154
+        },
+        {
+          "fast": false,
+          "repeat": 1,
+          "wall": 1.0002378330100328,
+          "cpu": 0.9554340000000039,
+          "native": 154
+        },
+        {
+          "fast": true,
+          "repeat": 1,
+          "wall": 0.9819066249765456,
+          "cpu": 0.9585519999999974,
+          "native": 154
+        }
+      ]
+    }
+  ]
+}

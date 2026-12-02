@@ -1,0 +1,208 @@
+{
+  "study": "information-penalty-v1",
+  "score": "equal-family log ratios in positive completed pairs",
+  "paired_deals": 20,
+  "families": 10,
+  "bootstrap": 20000,
+  "contrasts": {
+    "on/off": {
+      "complete_pairs": 20,
+      "positive_pairs": 20,
+      "nonpositive_pairs": 0,
+      "wins": 11,
+      "ties": 2,
+      "losses": 7,
+      "raw_mean_delta": 123830.75,
+      "families": 10,
+      "pct": 6.910592621411704,
+      "ci_pct": [
+        -8.129265986407443,
+        22.985356171991064
+      ],
+      "by_collection_pct": {
+        "hajime": -16.50693929970829,
+        "u-yzhouwang-723768": 34.288588010464046,
+        "nia": -3.251104472028859,
+        "hif": 31.043901059693447,
+        "idolroad": -1.7457451561591324
+      },
+      "cpu_pct": 3.8681592202986392,
+      "cpu_metric": "decision_cpu_s",
+      "divergence_games": 20
+    },
+    "on/fan": {
+      "complete_pairs": 20,
+      "positive_pairs": 20,
+      "nonpositive_pairs": 0,
+      "wins": 10,
+      "ties": 2,
+      "losses": 8,
+      "raw_mean_delta": 19165.8,
+      "families": 10,
+      "pct": -3.5101086378596906,
+      "ci_pct": [
+        -13.123547754173948,
+        6.44227074056796
+      ],
+      "by_collection_pct": {
+        "hajime": -3.495207744962513,
+        "u-yzhouwang-723768": 4.660066273702319,
+        "nia": -1.3153779640644927,
+        "hif": 4.297138572443969,
+        "idolroad": -19.544205859755138
+      },
+      "cpu_pct": -45.048455789618366,
+      "cpu_metric": "decision_cpu_s",
+      "divergence_games": 20
+    },
+    "off/fan": {
+      "complete_pairs": 20,
+      "positive_pairs": 20,
+      "nonpositive_pairs": 0,
+      "wins": 8,
+      "ties": 2,
+      "losses": 10,
+      "raw_mean_delta": -104664.95,
+      "families": 10,
+      "pct": -9.747117665106247,
+      "ci_pct": [
+        -21.13875637670746,
+        2.5977485351575424
+      ],
+      "by_collection_pct": {
+        "hajime": 15.5842071731601,
+        "u-yzhouwang-723768": -22.06332062591425,
+        "nia": 2.000773752920752,
+        "hif": -20.41053591274402,
+        "idolroad": -18.114697151674253
+      },
+      "cpu_pct": -47.09490894718521,
+      "cpu_metric": "decision_cpu_s",
+      "divergence_games": 20
+    },
+    "on/matched": {
+      "complete_pairs": 20,
+      "positive_pairs": 20,
+      "nonpositive_pairs": 0,
+      "wins": 10,
+      "ties": 2,
+      "losses": 8,
+      "raw_mean_delta": 143062.65,
+      "families": 10,
+      "pct": 5.618133812003475,
+      "ci_pct": [
+        -8.85442309556443,
+        22.538584252044014
+      ],
+      "by_collection_pct": {
+        "hajime": -10.306193959848594,
+        "u-yzhouwang-723768": 29.445175792479862,
+        "nia": 9.426667008081598,
+        "hif": 19.5948698319617,
+        "idolroad": -13.501534450790844
+      },
+      "cpu_pct": -22.966458510045594,
+      "cpu_metric": "decision_cpu_s",
+      "divergence_games": 20
+    },
+    "matched/off": {
+      "complete_pairs": 20,
+      "positive_pairs": 20,
+      "nonpositive_pairs": 0,
+      "wins": 6,
+      "ties": 7,
+      "losses": 7,
+      "raw_mean_delta": -19231.9,
+      "families": 10,
+      "pct": 1.2237091896631687,
+      "ci_pct": [
+        -11.710801328125754,
+        15.292912080601212
+      ],
+      "by_collection_pct": {
+        "hajime": -6.91323694869625,
+        "u-yzhouwang-723768": 3.741670702158037,
+        "nia": -11.585632484972015,
+        "hif": 9.57317922066252,
+        "idolroad": 13.590748945649006
+      },
+      "cpu_pct": 34.83497864867555,
+      "cpu_metric": "decision_cpu_s",
+      "divergence_games": 13
+    }
+  },
+  "costs": {
+    "fan": {
+      "games": 20,
+      "moves": 570,
+      "free": 568,
+      "decision_cpu_s": 230.50764600000002,
+      "scorer_lifetime_cpu_s": 262.944376,
+      "decision_wall_s": 157.09494154370623,
+      "game_wall_s": 194.96106825204333,
+      "per_free_wall_p50_p95_max_s": [
+        0.21540841652313247,
+        0.8195015146629884,
+        1.5101845000172034
+      ],
+      "mean_decision_cpu_per_game_s": 11.5253823,
+      "soft": 0,
+      "hard": 0
+    },
+    "on": {
+      "games": 20,
+      "moves": 564,
+      "free": 562,
+      "decision_cpu_s": 126.667511,
+      "scorer_lifetime_cpu_s": 159.00749900000002,
+      "decision_wall_s": 75.79546890285565,
+      "game_wall_s": 111.28057191410335,
+      "per_free_wall_p50_p95_max_s": [
+        0.11562845797743648,
+        0.3193133541557471,
+        0.7313593329745345
+      ],
+      "mean_decision_cpu_per_game_s": 6.33337555,
+      "soft": 0,
+      "hard": 0
+    },
+    "off": {
+      "games": 20,
+      "moves": 551,
+      "free": 548,
+      "decision_cpu_s": 121.95027999999999,
+      "scorer_lifetime_cpu_s": 154.667512,
+      "decision_wall_s": 73.23513107286999,
+      "game_wall_s": 109.1754101641709,
+      "per_free_wall_p50_p95_max_s": [
+        0.10958364602993242,
+        0.3052545352024026,
+        0.7180774169974029
+      ],
+      "mean_decision_cpu_per_game_s": 6.097513999999999,
+      "soft": 0,
+      "hard": 0
+    },
+    "matched": {
+      "games": 20,
+      "moves": 563,
+      "free": 562,
+      "decision_cpu_s": 164.43163400000003,
+      "scorer_lifetime_cpu_s": 198.159533,
+      "decision_wall_s": 96.68036099907476,
+      "game_wall_s": 135.41604324994842,
+      "per_free_wall_p50_p95_max_s": [
+        0.13522089598700404,
+        0.46845418092852914,
+        0.8469498340273276
+      ],
+      "mean_decision_cpu_per_game_s": 8.221581700000002,
+      "soft": 0,
+      "hard": 0
+    }
+  },
+  "failed": [],
+  "verified_games": 80,
+  "verified_moves": 2248,
+  "stock_kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c"
+}

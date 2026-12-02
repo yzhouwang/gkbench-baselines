@@ -1,0 +1,10 @@
+{
+  "rules": 67,
+  "stock_kernel_sha": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+  "verified_games": {
+    "uinet": 960,
+    "public_random": 960
+  },
+  "moves": 48187,
+  "failed": []
+}

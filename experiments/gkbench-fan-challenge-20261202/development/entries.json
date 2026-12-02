@@ -1,0 +1,26 @@
+{
+  "endgame": [
+    "endgame.challenger",
+    "Challenger"
+  ],
+  "proposer": [
+    "proposer.challenger",
+    "Challenger"
+  ],
+  "router": [
+    "development.router",
+    "Challenger"
+  ],
+  "validated": [
+    "endgame.validated",
+    "Challenger"
+  ],
+  "guarded": [
+    "endgame.validated_guarded",
+    "Challenger"
+  ],
+  "card_only": [
+    "card_only.challenger",
+    "Challenger"
+  ]
+}

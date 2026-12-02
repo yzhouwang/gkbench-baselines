@@ -1,0 +1,170 @@
+{
+  "deploy_fit_max_abs_error": 2.0816681711721685e-17,
+  "heldout_nonzero": 1059,
+  "direction_context_ci_and_context_vs_static_ci_points": [
+    [
+      53.185021280103385,
+      61.606104504753375
+    ],
+    [
+      -3.162032251169897,
+      3.3013876840821665
+    ]
+  ],
+  "cuts": {
+    "all": {
+      "mse_static": 0.996825746551915,
+      "mse_context": 0.9938408160309474,
+      "direction_static": 0.5759507295910888,
+      "direction_context": 0.5742102287173524,
+      "families": 8,
+      "pairs": 1504
+    },
+    "PLAN1": {
+      "mse_static": 0.996062178282139,
+      "mse_context": 0.9943164400084752,
+      "direction_static": 0.5754755996691481,
+      "direction_context": 0.5903122415219189,
+      "families": 2,
+      "pairs": 572
+    },
+    "PLAN2": {
+      "mse_static": 0.9971648861498346,
+      "mse_context": 0.9935696483691925,
+      "direction_static": 0.5596225471816023,
+      "direction_context": 0.5610173728283966,
+      "families": 3,
+      "pairs": 338
+    },
+    "PLAN3": {
+      "mse_static": 0.9969956524671796,
+      "mse_context": 0.9937949010410172,
+      "direction_static": 0.5925956652818694,
+      "direction_context": 0.576668409403264,
+      "families": 3,
+      "pairs": 594
+    }
+  },
+  "examples": [
+    {
+      "qid": "AS-R7RWQNQ4",
+      "plan": "PLAN1",
+      "turn": 17,
+      "limit": 20,
+      "card_a": "振る舞いの基本",
+      "card_b": "シュプレヒコール+",
+      "pairs": 64,
+      "actual": 104224.0,
+      "actual_ci": [
+        75003.271484375,
+        134935.36874999997
+      ],
+      "static": -3516.3040346187227,
+      "context": -15685.488643428747,
+      "public_features": {
+        "turns_left": 0.15,
+        "last_two_turns": 0.0,
+        "stamina_fraction": 0.31666666666666665,
+        "available_plays": 0.3333333333333333,
+        "hand_size": 0.375,
+        "hand_playable": 1.0,
+        "grave_size": 0.125,
+        "hand_act": 0.6666666666666666,
+        "hand_men": 0.3333333333333333,
+        "hand_ido": 0.0,
+        "lesson_buff": 2.0,
+        "parameter_buff": 1.9657204716496515,
+        "parameter_buff_multiple": 0.0,
+        "review": 0.0,
+        "aggressive": 0.0,
+        "enthusiastic": 0.0,
+        "full_power_point": 0.0,
+        "extra_turn": 0.0,
+        "stamina_consumption_down": 0.0,
+        "stance_Concentration": 0.0,
+        "stance_Preservation": 0.0,
+        "stance_FullPower": 0.0
+      }
+    },
+    {
+      "qid": "AS-Q7C672CX",
+      "plan": "PLAN2",
+      "turn": 6,
+      "limit": 10,
+      "card_a": "眠気",
+      "card_b": "届いて！+",
+      "pairs": 64,
+      "actual": -13845.5625,
+      "actual_ci": [
+        -25994.38359375,
+        -1589.3847656250045
+      ],
+      "static": 488.82076450954474,
+      "context": 1091.9244173550758,
+      "public_features": {
+        "turns_left": 0.4,
+        "last_two_turns": 0.0,
+        "stamina_fraction": 0.6666666666666666,
+        "available_plays": 0.3333333333333333,
+        "hand_size": 0.375,
+        "hand_playable": 1.0,
+        "grave_size": 0.4375,
+        "hand_act": 0.3333333333333333,
+        "hand_men": 0.0,
+        "hand_ido": 0.0,
+        "lesson_buff": 0.0,
+        "parameter_buff": 0.0,
+        "parameter_buff_multiple": 0.0,
+        "review": 2.0,
+        "aggressive": 2.0,
+        "enthusiastic": 0.0,
+        "full_power_point": 0.0,
+        "extra_turn": 0.881373587019543,
+        "stamina_consumption_down": 0.48121182505960347,
+        "stance_Concentration": 0.0,
+        "stance_Preservation": 0.0,
+        "stance_FullPower": 0.0
+      }
+    },
+    {
+      "qid": "AS-HXJN46AG",
+      "plan": "PLAN3",
+      "turn": 7,
+      "limit": 10,
+      "card_a": "結果としての今+",
+      "card_b": "巻き返し+",
+      "pairs": 64,
+      "actual": -11530.609375,
+      "actual_ci": [
+        -16302.81328125,
+        -6650.0242187500035
+      ],
+      "static": -255.4490824759761,
+      "context": -668.6287327605477,
+      "public_features": {
+        "turns_left": 0.3,
+        "last_two_turns": 0.0,
+        "stamina_fraction": 0.8333333333333334,
+        "available_plays": 0.3333333333333333,
+        "hand_size": 0.375,
+        "hand_playable": 1.0,
+        "grave_size": 0.3125,
+        "hand_act": 0.0,
+        "hand_men": 0.6666666666666666,
+        "hand_ido": 0.3333333333333333,
+        "lesson_buff": 0.0,
+        "parameter_buff": 0.0,
+        "parameter_buff_multiple": 0.0,
+        "review": 0.0,
+        "aggressive": 0.0,
+        "enthusiastic": 1.015973134179692,
+        "full_power_point": 0.881373587019543,
+        "extra_turn": 0.0,
+        "stamina_consumption_down": 0.48121182505960347,
+        "stance_Concentration": 1.0,
+        "stance_Preservation": 0.0,
+        "stance_FullPower": 0.0
+      }
+    }
+  ]
+}

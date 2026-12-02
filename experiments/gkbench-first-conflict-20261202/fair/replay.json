@@ -1,0 +1,52 @@
+{
+ "stock_kernel_sha256": "4aade8e9d068f494fbcd098f6d73cbb6b5ebe4f619f3751ff75abcce4789217c",
+ "pairs": 64,
+ "continuations": 128,
+ "legal_steps": 2474,
+ "unforced_steps": 2342,
+ "pairs_rejoining": 8,
+ "reuse_unforced_upper_bound": 96,
+ "by_case": {
+  "AS-4G377XCN.1.t12": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-MH9GC58S.0.t5": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-EMJ6TDQ3.1.t25": {
+   "pairs": 8,
+   "pairs_rejoining": 8,
+   "reuse_unforced_upper_bound": 96
+  },
+  "AS-4M43YAMC.0.t22": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-7GKYBAW3.0.t8": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-GBQHME2Q.0.t28": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-KETSQ8T3.0.t4": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  },
+  "AS-EHY27TNR.1.t26": {
+   "pairs": 8,
+   "pairs_rejoining": 0,
+   "reuse_unforced_upper_bound": 0
+  }
+ },
+ "analysis_complete": true
+}

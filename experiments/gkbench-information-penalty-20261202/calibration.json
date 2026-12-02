@@ -1,0 +1,1892 @@
+{
+  "off_cap": 10000,
+  "on_cap": 10000,
+  "worlds": 16,
+  "shots": [
+    {
+      "id": "AS-E8K6Z53Y",
+      "family": "AS-E8K6Z53Y",
+      "i": 5,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.14143037499161437,
+      "cpu": 0.21197299999999997,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          64373.0,
+          61769.0
+        ],
+        "objective_sums": [
+          67516.85354620632,
+          66255.24872517082
+        ],
+        "winning_path_events": [
+          32,
+          32
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 23753,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-E8K6Z53Y",
+      "family": "AS-E8K6Z53Y",
+      "i": 5,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.07515099999727681,
+      "cpu": 0.14447300000000007,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          65116.0,
+          63977.0
+        ],
+        "objective_sums": [
+          65116.0,
+          63977.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 23525,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-E8K6Z53Y",
+      "family": "AS-E8K6Z53Y",
+      "i": 5,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.07495654199738055,
+      "cpu": 0.14319499999999996,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          65116.0,
+          63977.0
+        ],
+        "objective_sums": [
+          65116.0,
+          63977.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 23525,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-E8K6Z53Y",
+      "family": "AS-E8K6Z53Y",
+      "i": 5,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.08169095800258219,
+      "cpu": 0.15356900000000007,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          64373.0,
+          61769.0
+        ],
+        "objective_sums": [
+          67516.85354620632,
+          66255.24872517082
+        ],
+        "winning_path_events": [
+          32,
+          32
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 23753,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-A46436QG",
+      "family": "AS-A46436QG",
+      "i": 16,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.11876583297271281,
+      "cpu": 0.22002200000000016,
+      "action": [
+        "play",
+        4
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            4
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          1137218.0,
+          1104976.0
+        ],
+        "objective_sums": [
+          1137218.0,
+          1104976.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 17922,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-A46436QG",
+      "family": "AS-A46436QG",
+      "i": 16,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.11273575003724545,
+      "cpu": 0.21120600000000023,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            4
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          1108046.0,
+          1120936.0
+        ],
+        "objective_sums": [
+          1140115.3162442222,
+          1148029.84638382
+        ],
+        "winning_path_events": [
+          32,
+          38
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 17994,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-A46436QG",
+      "family": "AS-A46436QG",
+      "i": 16,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.11159912502625957,
+      "cpu": 0.20687900000000026,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            4
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          1108046.0,
+          1120936.0
+        ],
+        "objective_sums": [
+          1140115.3162442222,
+          1148029.84638382
+        ],
+        "winning_path_events": [
+          32,
+          38
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 17994,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-A46436QG",
+      "family": "AS-A46436QG",
+      "i": 16,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.11318766704062,
+      "cpu": 0.21232400000000018,
+      "action": [
+        "play",
+        4
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            4
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          1137218.0,
+          1104976.0
+        ],
+        "objective_sums": [
+          1137218.0,
+          1104976.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 17922,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "i": 12,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.04113425000105053,
+      "cpu": 0.0789559999999998,
+      "action": [
+        "drink",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "drink",
+            0
+          ],
+          [
+            "drink",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          643165.0,
+          643165.0
+        ],
+        "objective_sums": [
+          643576.9936465425,
+          643576.9936465425
+        ],
+        "winning_path_events": [
+          16,
+          16
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 82784,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "i": 12,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.04043595801340416,
+      "cpu": 0.08039500000000022,
+      "action": [
+        "drink",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "drink",
+            0
+          ],
+          [
+            "drink",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          646263.0,
+          646263.0
+        ],
+        "objective_sums": [
+          646263.0,
+          646263.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 82705,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "i": 12,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.0342810419970192,
+      "cpu": 0.071936,
+      "action": [
+        "drink",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "drink",
+            0
+          ],
+          [
+            "drink",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          646263.0,
+          646263.0
+        ],
+        "objective_sums": [
+          646263.0,
+          646263.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 82705,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-JH9ZBTX4",
+      "family": "AS-JH9ZBTX4",
+      "i": 12,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.03633787500439212,
+      "cpu": 0.073766,
+      "action": [
+        "drink",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "drink",
+            0
+          ],
+          [
+            "drink",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          643165.0,
+          643165.0
+        ],
+        "objective_sums": [
+          643576.9936465425,
+          643576.9936465425
+        ],
+        "winning_path_events": [
+          16,
+          16
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 82784,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "family": "AS-Y9MJ7YVV",
+      "i": 4,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.07522766699548811,
+      "cpu": 0.14246900000000018,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          487418.0,
+          389808.0
+        ],
+        "objective_sums": [
+          487418.0,
+          389808.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 26222,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "family": "AS-Y9MJ7YVV",
+      "i": 4,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.0729475420084782,
+      "cpu": 0.13932699999999976,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          468711.0,
+          360582.0
+        ],
+        "objective_sums": [
+          492584.55585252534,
+          387935.125277357
+        ],
+        "winning_path_events": [
+          32,
+          32
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 26730,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "family": "AS-Y9MJ7YVV",
+      "i": 4,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.07834833301603794,
+      "cpu": 0.14735799999999966,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          468711.0,
+          360582.0
+        ],
+        "objective_sums": [
+          492584.55585252534,
+          387935.125277357
+        ],
+        "winning_path_events": [
+          32,
+          32
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 26730,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-Y9MJ7YVV",
+      "family": "AS-Y9MJ7YVV",
+      "i": 4,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.07695604098262265,
+      "cpu": 0.14723099999999967,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          487418.0,
+          389808.0
+        ],
+        "objective_sums": [
+          487418.0,
+          389808.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 26222,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-52BVZE2C",
+      "family": "AS-52BVZE2C",
+      "i": 6,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.046596832980867475,
+      "cpu": 0.0893859999999993,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            1
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          296769.0,
+          178911.0
+        ],
+        "objective_sums": [
+          300689.22508486,
+          185949.50959909568
+        ],
+        "winning_path_events": [
+          34,
+          34
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 54846,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-52BVZE2C",
+      "family": "AS-52BVZE2C",
+      "i": 6,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.0422218749881722,
+      "cpu": 0.08373099999999933,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            1
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          302425.0,
+          176607.0
+        ],
+        "objective_sums": [
+          302425.0,
+          176607.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 54659,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-52BVZE2C",
+      "family": "AS-52BVZE2C",
+      "i": 6,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.040822707989718765,
+      "cpu": 0.08243100000000059,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            1
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          302425.0,
+          176607.0
+        ],
+        "objective_sums": [
+          302425.0,
+          176607.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 54659,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-52BVZE2C",
+      "family": "AS-52BVZE2C",
+      "i": 6,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.0409117920207791,
+      "cpu": 0.08172300000000021,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            1
+          ],
+          [
+            "play",
+            0
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          296769.0,
+          178911.0
+        ],
+        "objective_sums": [
+          300689.22508486,
+          185949.50959909568
+        ],
+        "winning_path_events": [
+          34,
+          34
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 54846,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "i": 16,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.049808583047706634,
+      "cpu": 0.09186500000000031,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          873168.0,
+          865641.0
+        ],
+        "objective_sums": [
+          873168.0,
+          865641.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 49572,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "i": 16,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.0437622910249047,
+      "cpu": 0.08435599999999965,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          871981.0,
+          864307.0
+        ],
+        "objective_sums": [
+          875513.761421625,
+          867337.9357631594
+        ],
+        "winning_path_events": [
+          44,
+          48
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 49318,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "i": 16,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.04032591701252386,
+      "cpu": 0.08064300000000024,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          871981.0,
+          864307.0
+        ],
+        "objective_sums": [
+          875513.761421625,
+          867337.9357631594
+        ],
+        "winning_path_events": [
+          44,
+          48
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 49318,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-ZAJF9HZA",
+      "family": "AS-ZAJF9HZA",
+      "i": 16,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.04260058398358524,
+      "cpu": 0.08364199999999933,
+      "action": [
+        "play",
+        0
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            0
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          873168.0,
+          865641.0
+        ],
+        "objective_sums": [
+          873168.0,
+          865641.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 49572,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-9RTFW9MY",
+      "family": "AS-9RTFW9MY",
+      "i": 8,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.15226570895174518,
+      "cpu": 0.2990650000000006,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            3
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          7408793.0,
+          7499856.0
+        ],
+        "objective_sums": [
+          7597668.521029638,
+          7802608.354886369
+        ],
+        "winning_path_events": [
+          122,
+          122
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 14297,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-9RTFW9MY",
+      "family": "AS-9RTFW9MY",
+      "i": 8,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.14691337500698864,
+      "cpu": 0.29033700000000007,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            3
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          7549468.0,
+          7590082.0
+        ],
+        "objective_sums": [
+          7549468.0,
+          7590082.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 14551,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-9RTFW9MY",
+      "family": "AS-9RTFW9MY",
+      "i": 8,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.15164691698737442,
+      "cpu": 0.2989500000000005,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            3
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          7549468.0,
+          7590082.0
+        ],
+        "objective_sums": [
+          7549468.0,
+          7590082.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 14551,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-9RTFW9MY",
+      "family": "AS-9RTFW9MY",
+      "i": 8,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.15476604201830924,
+      "cpu": 0.30572900000000036,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            3
+          ],
+          [
+            "play",
+            2
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          7408793.0,
+          7499856.0
+        ],
+        "objective_sums": [
+          7597668.521029638,
+          7802608.354886369
+        ],
+        "winning_path_events": [
+          122,
+          122
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 14297,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-H2CM3PCN",
+      "family": "AS-H2CM3PCN",
+      "i": 6,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.037450750009156764,
+      "cpu": 0.07240800000000025,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          206714.0,
+          204551.0
+        ],
+        "objective_sums": [
+          206714.0,
+          204551.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 51230,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-H2CM3PCN",
+      "family": "AS-H2CM3PCN",
+      "i": 6,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.034290083043742925,
+      "cpu": 0.0690950000000008,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          204034.0,
+          198554.0
+        ],
+        "objective_sums": [
+          212275.14814927027,
+          204690.19449578715
+        ],
+        "winning_path_events": [
+          37,
+          36
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 52102,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-H2CM3PCN",
+      "family": "AS-H2CM3PCN",
+      "i": 6,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.03139291697880253,
+      "cpu": 0.06572200000000006,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          204034.0,
+          198554.0
+        ],
+        "objective_sums": [
+          212275.14814927027,
+          204690.19449578715
+        ],
+        "winning_path_events": [
+          37,
+          36
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 52102,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-H2CM3PCN",
+      "family": "AS-H2CM3PCN",
+      "i": 6,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.03266358299879357,
+      "cpu": 0.06671799999999983,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          206714.0,
+          204551.0
+        ],
+        "objective_sums": [
+          206714.0,
+          204551.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 51230,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-967C926W",
+      "family": "AS-967C926W",
+      "i": 28,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.042128542030695826,
+      "cpu": 0.08258499999999991,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          17346301.0,
+          16130109.0
+        ],
+        "objective_sums": [
+          18228197.629916552,
+          17018307.7125473
+        ],
+        "winning_path_events": [
+          49,
+          48
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 32158,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-967C926W",
+      "family": "AS-967C926W",
+      "i": 28,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.040177833987399936,
+      "cpu": 0.08112099999999955,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          17464147.0,
+          16495088.0
+        ],
+        "objective_sums": [
+          17464147.0,
+          16495088.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 30211,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-967C926W",
+      "family": "AS-967C926W",
+      "i": 28,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.04306599998380989,
+      "cpu": 0.08586000000000027,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          17464147.0,
+          16495088.0
+        ],
+        "objective_sums": [
+          17464147.0,
+          16495088.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 30211,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-967C926W",
+      "family": "AS-967C926W",
+      "i": 28,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.0407906660111621,
+      "cpu": 0.08326000000000011,
+      "action": [
+        "play",
+        2
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 16,
+        "cutoff": 0,
+        "refusal": null,
+        "raw_sums": [
+          17346301.0,
+          16130109.0
+        ],
+        "objective_sums": [
+          18228197.629916552,
+          17018307.7125473
+        ],
+        "winning_path_events": [
+          49,
+          48
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 320000,
+        "rollouts": 32158,
+        "scored_calls": 32
+      }
+    },
+    {
+      "id": "AS-FQ4W53WN",
+      "family": "AS-66R4NQP2",
+      "i": 17,
+      "arm": "off",
+      "repeat": 0,
+      "seconds": 0.2184929590439424,
+      "cpu": 0.4329849999999995,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 2,
+        "cutoff": 0,
+        "refusal": [
+          [
+            0,
+            0
+          ],
+          [
+            536,
+            59
+          ]
+        ],
+        "raw_sums": [
+          1627214.0,
+          2031817.0
+        ],
+        "objective_sums": [
+          1627214.0,
+          2031817.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 59303,
+        "rollouts": 2484,
+        "scored_calls": 6
+      }
+    },
+    {
+      "id": "AS-FQ4W53WN",
+      "family": "AS-66R4NQP2",
+      "i": 17,
+      "arm": "on",
+      "repeat": 0,
+      "seconds": 0.6462764169555157,
+      "cpu": 1.2355609999999988,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 8,
+        "cutoff": 0,
+        "refusal": [
+          [
+            0,
+            0
+          ],
+          [
+            536,
+            59
+          ]
+        ],
+        "raw_sums": [
+          6613325.0,
+          8699906.0
+        ],
+        "objective_sums": [
+          6532022.795652696,
+          8712999.838673571
+        ],
+        "winning_path_events": [
+          29,
+          31
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 177741,
+        "rollouts": 7552,
+        "scored_calls": 18
+      }
+    },
+    {
+      "id": "AS-FQ4W53WN",
+      "family": "AS-66R4NQP2",
+      "i": 17,
+      "arm": "on",
+      "repeat": 1,
+      "seconds": 0.640054167015478,
+      "cpu": 1.2264110000000006,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": true,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 8,
+        "cutoff": 0,
+        "refusal": [
+          [
+            0,
+            0
+          ],
+          [
+            536,
+            59
+          ]
+        ],
+        "raw_sums": [
+          6613325.0,
+          8699906.0
+        ],
+        "objective_sums": [
+          6532022.795652696,
+          8712999.838673571
+        ],
+        "winning_path_events": [
+          29,
+          31
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 177741,
+        "rollouts": 7552,
+        "scored_calls": 18
+      }
+    },
+    {
+      "id": "AS-FQ4W53WN",
+      "family": "AS-66R4NQP2",
+      "i": 17,
+      "arm": "off",
+      "repeat": 1,
+      "seconds": 0.21868991694645956,
+      "cpu": 0.43494800000000033,
+      "action": [
+        "play",
+        1
+      ],
+      "metrics": {
+        "enabled": false,
+        "root_menu": [
+          [
+            "play",
+            2
+          ],
+          [
+            "play",
+            1
+          ]
+        ],
+        "requested_worlds": 16,
+        "completed_worlds": 2,
+        "cutoff": 0,
+        "refusal": [
+          [
+            0,
+            0
+          ],
+          [
+            536,
+            59
+          ]
+        ],
+        "raw_sums": [
+          1627214.0,
+          2031817.0
+        ],
+        "objective_sums": [
+          1627214.0,
+          2031817.0
+        ],
+        "winning_path_events": [
+          0,
+          0
+        ],
+        "transitions_per_search": 10000,
+        "expansions": 59303,
+        "rollouts": 2484,
+        "scored_calls": 6
+      }
+    }
+  ],
+  "cpu": {
+    "on": 4.92657,
+    "off": 3.2670410000000003
+  },
+  "ratio": 1.5079608734631733,
+  "mean_worlds": {
+    "on": 15.2,
+    "off": 14.6
+  }
+}

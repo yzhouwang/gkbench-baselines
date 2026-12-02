@@ -1,0 +1,51 @@
+{
+  "model_sha": "f60d4797586ca67229007dcac8d1a05844650c7f6c5b339e777e4234c3f6e5f9",
+  "rows": [
+    {
+      "id": "AS-2AWHXMYR",
+      "family": "AS-2AWHXMYR",
+      "plan": "PLAN1",
+      "decision": 12,
+      "seed": 861665537,
+      "action": [
+        "play",
+        1
+      ],
+      "zero_parity": true,
+      "paths": 86,
+      "priced_paths": 86,
+      "public_table_ms": 0.02863333333333884
+    },
+    {
+      "id": "AS-2GZ97QF6",
+      "family": "AS-2GZ97QF6",
+      "plan": "PLAN3",
+      "decision": 15,
+      "seed": 639335181,
+      "action": [
+        "play",
+        0
+      ],
+      "zero_parity": true,
+      "paths": 32,
+      "priced_paths": 32,
+      "public_table_ms": 0.020033333333350594
+    },
+    {
+      "id": "AS-33KDB8M8",
+      "family": "AS-33KDB8M8",
+      "plan": "PLAN2",
+      "decision": 16,
+      "seed": 1282716492,
+      "action": [
+        "play",
+        0
+      ],
+      "zero_parity": true,
+      "paths": 24,
+      "priced_paths": 24,
+      "public_table_ms": 0.0192000000000192
+    }
+  ],
+  "max_table_ms": 0.02863333333333884
+}

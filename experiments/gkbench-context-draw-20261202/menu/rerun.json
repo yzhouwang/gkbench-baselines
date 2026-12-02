@@ -1,0 +1,6 @@
+{
+  "screens": 62,
+  "whole_trajectories": 828,
+  "legal_steps": 6255,
+  "scope": "every eligible action, original and first select/test suffix"
+}

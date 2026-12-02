@@ -1,0 +1,33 @@
+{
+  "screens": 153,
+  "ranking_required": false,
+  "actions_equal": 153,
+  "certified": 0,
+  "fallback": 153,
+  "certified_heldout": 0,
+  "fams": 36,
+  "split_head_output_max_drift": 0.0,
+  "repetitions": 4,
+  "base_ms": [
+    17.942151763071898,
+    17.863799094771235
+  ],
+  "new_ms": [
+    35.41275259803921,
+    35.24145151797386
+  ],
+  "speedup": [
+    0.5066579253730574,
+    0.5068973701511793
+  ],
+  "lower95": [
+    0.5041797659167006,
+    0.5052270183783365
+  ],
+  "upper95": [
+    0.5092730086025455,
+    0.5087354870922532
+  ],
+  "weights": "d327d117d6b46b471d1c5347f6507f3132a50a3d92a7de8319cf2f7f1cc99829",
+  "source": "841a7dd16fac31de6edb30f24beba73c1b172d22ddc24aa81bf1f9354e73a1eb"
+}

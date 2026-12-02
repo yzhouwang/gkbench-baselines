@@ -1,0 +1,8 @@
+{
+  "decision_cpu": {
+    "fan": 3660.872828563,
+    "draw": 3797.2743844210004,
+    "context": 3777.588177796
+  },
+  "additional_control_needed": false
+}

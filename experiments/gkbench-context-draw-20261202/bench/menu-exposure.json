@@ -1,0 +1,35 @@
+{
+  "fan": {
+    "nonforced": 5175,
+    "width_2": 5143,
+    "has_excluded_legal": 4979,
+    "excluded_legal_actions": 13801,
+    "legal_action_instances": 24183,
+    "complete_shortlist": 5175,
+    "over_two_legal_moves": 4982,
+    "forced": 37,
+    "width_3": 32
+  },
+  "draw": {
+    "nonforced": 5204,
+    "width_2": 5165,
+    "has_excluded_legal": 4996,
+    "excluded_legal_actions": 13802,
+    "legal_action_instances": 24249,
+    "complete_shortlist": 5204,
+    "over_two_legal_moves": 5001,
+    "width_3": 39,
+    "forced": 37
+  },
+  "context": {
+    "nonforced": 5165,
+    "width_2": 5133,
+    "has_excluded_legal": 4955,
+    "excluded_legal_actions": 13806,
+    "legal_action_instances": 24168,
+    "complete_shortlist": 5165,
+    "over_two_legal_moves": 4958,
+    "forced": 29,
+    "width_3": 32
+  }
+}

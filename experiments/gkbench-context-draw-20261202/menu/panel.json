@@ -1,0 +1,1808 @@
+{
+  "families_attempted": 31,
+  "screens": [
+    {
+      "rank": "04cb109abe41b868a01489cefac06025a5bbbce02ebdc1493d456d1a3a503a46",
+      "id": "AS-KAS533NW",
+      "plan": "PLAN3",
+      "family": "AS-KAS533NW",
+      "collection": "hajime",
+      "seed": 1857002707,
+      "slot": 2,
+      "index": 6,
+      "deck": 1,
+      "turn": 4,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "c2ad7ac4b428bda7d824312d505492859757da2fc438599a104f839db7b03ebe"
+    },
+    {
+      "rank": "053e3c5b713b4d81fc67de076d3916f95bab30366d65134e92eb235ffe694e79",
+      "id": "AS-KAS533NW",
+      "plan": "PLAN3",
+      "family": "AS-KAS533NW",
+      "collection": "hajime",
+      "seed": 1240064262,
+      "slot": 5,
+      "index": 7,
+      "deck": 1,
+      "turn": 4,
+      "limit": 9,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "c650f90d574e8026226127a20e01b5c0916a0e953dc02f64888575d9acd6b80c"
+    },
+    {
+      "rank": "20d0e12bc963e1d0bfbe5bb728ae375cae5b636f755a06cf9bbc6a44cd0df68c",
+      "id": "AS-DDCRRSTM",
+      "plan": "PLAN2",
+      "family": "AS-DDCRRSTM",
+      "collection": "hajime",
+      "seed": 1642541486,
+      "slot": 1,
+      "index": 11,
+      "deck": 1,
+      "turn": 7,
+      "limit": 11,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "drink",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "016cdf9532ddd35cc16c2a9e36e379bb4deab6a13349cde0b847217decc569de"
+    },
+    {
+      "rank": "6b572e4d18eed19e5fc0f26d56624b5c3fdfcf9766fa2b7145b27dd15154ef22",
+      "id": "AS-DDCRRSTM",
+      "plan": "PLAN2",
+      "family": "AS-DDCRRSTM",
+      "collection": "hajime",
+      "seed": 1782730639,
+      "slot": 2,
+      "index": 13,
+      "deck": 0,
+      "turn": 8,
+      "limit": 11,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "9c4700bca90a1c267b283004ea719b64704dd3f347f20ea5a38ab59d558536e4"
+    },
+    {
+      "rank": "14619132b065558d1f1085f3531e747d1d778942865ce9194562c8cbc237a701",
+      "id": "AS-ZAC8DF5R",
+      "plan": "PLAN3",
+      "family": "AS-ZAC8DF5R",
+      "collection": "hajime",
+      "seed": 1574469234,
+      "slot": 0,
+      "index": 7,
+      "deck": 1,
+      "turn": 7,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "e3640ad82c23bd5a14becdb1597ea7ff1c997e1bdb0153af2cfbf88b660c3c9a"
+    },
+    {
+      "rank": "215d75de802d5b23c70c499c86da650b64d447ed467c52d80463371903ca753d",
+      "id": "AS-ZAC8DF5R",
+      "plan": "PLAN3",
+      "family": "AS-ZAC8DF5R",
+      "collection": "hajime",
+      "seed": 1092895878,
+      "slot": 2,
+      "index": 4,
+      "deck": 0,
+      "turn": 4,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "7fee6d826ab6e22316ad67d7d93126f1a2537573a8f021197cce24895cb9f664"
+    },
+    {
+      "rank": "07ca42eaceb8c48d3db4b453d959e394f04b742b95cc95be85650959386b69ec",
+      "id": "AS-QYAGV8TN",
+      "plan": "PLAN2",
+      "family": "AS-QYAGV8TN",
+      "collection": "u-yzhouwang-723768",
+      "seed": 2100399106,
+      "slot": 2,
+      "index": 18,
+      "deck": 0,
+      "turn": 10,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 8,
+      "public_sha": "6480731e50bff74f5f5096fbca4f070d5fc4de0cf18b647ffc09a928d3938dec"
+    },
+    {
+      "rank": "5a5a84708067d38eb23f921814649a5b8404f978a547e1e5b1caf2566f18f1a1",
+      "id": "AS-QYAGV8TN",
+      "plan": "PLAN2",
+      "family": "AS-QYAGV8TN",
+      "collection": "u-yzhouwang-723768",
+      "seed": 2078400394,
+      "slot": 0,
+      "index": 19,
+      "deck": 1,
+      "turn": 10,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 32,
+      "public_sha": "11742985efab9052d957c96b0cd359051f136e5fa5ed897cefcfaecc47a35881"
+    },
+    {
+      "rank": "1a7fee46bda1b87c697d70b45be04cb5110afac90148b31ed04ce85930f64a0c",
+      "id": "AS-QX4ANP3B",
+      "plan": "PLAN2",
+      "family": "AS-QX4ANP3B",
+      "collection": "u-yzhouwang-723768",
+      "seed": 824728896,
+      "slot": 3,
+      "index": 22,
+      "deck": 1,
+      "turn": 11,
+      "limit": 13,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "current": [
+        "drink",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "56c1150750add1c0fb3bb3b1cceae26463cbbf460e841ef9f55e79d1eedda225"
+    },
+    {
+      "rank": "4511f3a1645c89d1747a859cf9ca28a7bb50208f6218659942cd6936b3f79157",
+      "id": "AS-QX4ANP3B",
+      "plan": "PLAN2",
+      "family": "AS-QX4ANP3B",
+      "collection": "u-yzhouwang-723768",
+      "seed": 800235525,
+      "slot": 4,
+      "index": 22,
+      "deck": 1,
+      "turn": 11,
+      "limit": 13,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "82d70ca6c99a9eee275d256cc7d4d0ec844b865a0341c86b1318fcfb86b02e4e"
+    },
+    {
+      "rank": "0df4803e13094fe3b11ae50a7c45caad2e336c49e932830a98d6b16d8f228e06",
+      "id": "AS-Y9MJ7YVV",
+      "plan": "PLAN2",
+      "family": "AS-Y9MJ7YVV",
+      "collection": "u-yzhouwang-723768",
+      "seed": 409654619,
+      "slot": 0,
+      "index": 13,
+      "deck": 1,
+      "turn": 8,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "679590d84143287e93a4444068f267890d48566f29baa7f4f3223bece84beb80"
+    },
+    {
+      "rank": "24eb8f0c9a40413496346c5f8afd81197a50788f4ee8b8cb6191a3eae6e0867c",
+      "id": "AS-Y9MJ7YVV",
+      "plan": "PLAN2",
+      "family": "AS-Y9MJ7YVV",
+      "collection": "u-yzhouwang-723768",
+      "seed": 235722360,
+      "slot": 4,
+      "index": 9,
+      "deck": 0,
+      "turn": 5,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "f8e062fc1774298813fcf40efb24e6fbe5049846969219bb9e5855bfb2da231c"
+    },
+    {
+      "rank": "0ff880f2a9ff0d3c6e7951fa50df72134bf9ab3d3daa7838eba058cef0fcb5b0",
+      "id": "AS-JH9ZBTX4",
+      "plan": "PLAN2",
+      "family": "AS-JH9ZBTX4",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1447049963,
+      "slot": 4,
+      "index": 10,
+      "deck": 0,
+      "turn": 6,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "f0211b44ba61e04a81d2accfa695f513d3bd28daa019ca4bb2570a500ba00a88"
+    },
+    {
+      "rank": "392312be09d1d9ba1cca1fdbd87dbecb294d4a0b9da2128baae4c5a09bc99acb",
+      "id": "AS-JH9ZBTX4",
+      "plan": "PLAN2",
+      "family": "AS-JH9ZBTX4",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1487854891,
+      "slot": 0,
+      "index": 16,
+      "deck": 0,
+      "turn": 10,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "5875d03457bf7d9ecaeeec2135347e45b38f392dc99ec48831cacd521a36f481"
+    },
+    {
+      "rank": "0ad59e81529be478641b23823b7f9c705e5323ad24b74a46d4a315c185f54b47",
+      "id": "AS-C5BZYMZR",
+      "plan": "PLAN2",
+      "family": "AS-C5BZYMZR",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1863079020,
+      "slot": 5,
+      "index": 12,
+      "deck": 1,
+      "turn": 10,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "b030c8deafb9377b938f27d96567aea8acac161e36b4fd87b286b8a70185ed7d"
+    },
+    {
+      "rank": "5ea2d2468a99c668a75bd7231fb0c6e455c76bbf8ac6045b43c82fe895986cee",
+      "id": "AS-C5BZYMZR",
+      "plan": "PLAN2",
+      "family": "AS-C5BZYMZR",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1021129814,
+      "slot": 0,
+      "index": 12,
+      "deck": 0,
+      "turn": 10,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "c871788162d105b5796d0f733a0d35aa92e86ae893e06d741d2eae5d5d3a3e94"
+    },
+    {
+      "rank": "0285c927e721defc177040243badde3d293231d96159cdaa3c730ac40415b2a3",
+      "id": "AS-E62E7QCF",
+      "plan": "PLAN2",
+      "family": "AS-E62E7QCF",
+      "collection": "u-yzhouwang-723768",
+      "seed": 1254633746,
+      "slot": 2,
+      "index": 16,
+      "deck": 1,
+      "turn": 11,
+      "limit": 13,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "19856959d18a2246674ebfb133dd5988d4cf02adf97b3644cc604647ea6246d0"
+    },
+    {
+      "rank": "40a4e8a68c887f194f537d9d60e225dffa297a100ea9e5659045b5d807ded999",
+      "id": "AS-E62E7QCF",
+      "plan": "PLAN2",
+      "family": "AS-E62E7QCF",
+      "collection": "u-yzhouwang-723768",
+      "seed": 511835624,
+      "slot": 0,
+      "index": 11,
+      "deck": 1,
+      "turn": 7,
+      "limit": 12,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "217943628795c490f07179d37da856a61e0c3a5ac73f9f8c2312e0871a8b412e"
+    },
+    {
+      "rank": "0c6065064d1693558d7aea8ba6a2302a8472c37c9cb80b2c3f659acae765b4a9",
+      "id": "AS-YJRZ6NNE",
+      "plan": "PLAN2",
+      "family": "AS-YJRZ6NNE",
+      "collection": "u-yzhouwang-723768",
+      "seed": 993752254,
+      "slot": 1,
+      "index": 21,
+      "deck": 0,
+      "turn": 12,
+      "limit": 13,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "4b17d2ff44de3998f4e1aba610c81456d5c89e0b581521b71419b977b353a62b"
+    },
+    {
+      "rank": "11f8937cfb54d5ed7b840d78ad1d574b1ffa9955040415906bd7dbf7e269b1a7",
+      "id": "AS-YJRZ6NNE",
+      "plan": "PLAN2",
+      "family": "AS-YJRZ6NNE",
+      "collection": "u-yzhouwang-723768",
+      "seed": 70370312,
+      "slot": 0,
+      "index": 15,
+      "deck": 0,
+      "turn": 8,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "530c88848411bdbf70b36049ba31d0bf2e845b26a11a1c9eb1dca75d6f517100"
+    },
+    {
+      "rank": "264bdfbeb5b184274399b24791dd0c2e18bbd47a89743178537c991342dd213b",
+      "id": "AS-8RQGT6SF",
+      "plan": "PLAN2",
+      "family": "AS-8RQGT6SF",
+      "collection": "nia",
+      "seed": 420982438,
+      "slot": 4,
+      "index": 19,
+      "deck": 0,
+      "turn": 7,
+      "limit": 13,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "378c84c63fe9049426d5a668be65143265237242107e11f3f215af00494e152e"
+    },
+    {
+      "rank": "3b6c27616074a1a2415639a73eab02414936cfac67c7da5899567220e9682f29",
+      "id": "AS-8RQGT6SF",
+      "plan": "PLAN2",
+      "family": "AS-8RQGT6SF",
+      "collection": "nia",
+      "seed": 1554782274,
+      "slot": 5,
+      "index": 32,
+      "deck": 0,
+      "turn": 13,
+      "limit": 15,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 32,
+      "public_sha": "88789195f1e40bdd6b2579f4ad6d95e1294ee4dda8f813510af438e148cc2d50"
+    },
+    {
+      "rank": "0992660bb3b9f5cfb36b1ff9bb16049ebbd193c4ff90b586697e7cd34d96e6e5",
+      "id": "AS-34BS4G4A",
+      "plan": "PLAN2",
+      "family": "AS-34BS4G4A",
+      "collection": "nia",
+      "seed": 172883868,
+      "slot": 4,
+      "index": 9,
+      "deck": 1,
+      "turn": 5,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "ba14f28e0a98967ed78b40e109440453e148afad43058042bd7c9e6432ecfc2a"
+    },
+    {
+      "rank": "47c9b4f87e7874ccec2147408ef1e47490f4ec9800d899dea8f243a878f24647",
+      "id": "AS-34BS4G4A",
+      "plan": "PLAN2",
+      "family": "AS-34BS4G4A",
+      "collection": "nia",
+      "seed": 1977991082,
+      "slot": 2,
+      "index": 7,
+      "deck": 1,
+      "turn": 4,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "6737f04f152128d69237db7d8916f464cc58eb6c6c3147730dd8c80f7e9eacf4"
+    },
+    {
+      "rank": "056bdc2f3638180a6023cee8a8adcea32b6f918d81d432def033a5c450e62132",
+      "id": "AS-ZAJF9HZA",
+      "plan": "PLAN3",
+      "family": "AS-ZAJF9HZA",
+      "collection": "nia",
+      "seed": 52878554,
+      "slot": 3,
+      "index": 10,
+      "deck": 0,
+      "turn": 3,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "2984099a29d9a3135fca2027621d687e4650c74d7ac69027b71b803107f21b9a"
+    },
+    {
+      "rank": "058bbf9e78540697c7d4f95167b945497d744639b19570fe3a3fd08bbbb786ac",
+      "id": "AS-ZAJF9HZA",
+      "plan": "PLAN3",
+      "family": "AS-ZAJF9HZA",
+      "collection": "nia",
+      "seed": 406042870,
+      "slot": 4,
+      "index": 18,
+      "deck": 0,
+      "turn": 7,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 16,
+      "public_sha": "dfe91e68c24f8aafa4630aeca9815cac1f6c714b25e6685c40b74b149546d5c0"
+    },
+    {
+      "rank": "012bc17f76591f6ab000c2146422c0269f42d5ffb28d81a5796f459ddb422b74",
+      "id": "AS-JW37GMX6",
+      "plan": "PLAN3",
+      "family": "AS-JW37GMX6",
+      "collection": "nia",
+      "seed": 1417787315,
+      "slot": 1,
+      "index": 37,
+      "deck": 0,
+      "turn": 12,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "1714f55b277cbeca5af4dccb675d4fd75056e941d4335da364fbaac80141c433"
+    },
+    {
+      "rank": "035a8cdf248da858fc896dabc943d842941d62b5ea658c96ff5f89c839808a73",
+      "id": "AS-JW37GMX6",
+      "plan": "PLAN3",
+      "family": "AS-JW37GMX6",
+      "collection": "nia",
+      "seed": 817745886,
+      "slot": 0,
+      "index": 32,
+      "deck": 1,
+      "turn": 11,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "6e0acbaae7fb32581ce41727d3ddb0ca330a506abbdb223a3ffcfe3a8c5234bc"
+    },
+    {
+      "rank": "02d9421e541f4c18eef6434b9dde046aa6fc917b03eb1c2686e305c7a503a2b8",
+      "id": "AS-Q7SBXDEP",
+      "plan": "PLAN3",
+      "family": "AS-Q7SBXDEP",
+      "collection": "nia",
+      "seed": 514048198,
+      "slot": 4,
+      "index": 20,
+      "deck": 1,
+      "turn": 9,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 80,
+      "public_sha": "22050e7544d405bff08f3055dda8fa3a78be2aaa79f1ae186e78d84a44ed7b06"
+    },
+    {
+      "rank": "0b3cb9f4e61a3d4106e436c69284e358f654f0348095ef1afd71707f57852038",
+      "id": "AS-Q7SBXDEP",
+      "plan": "PLAN3",
+      "family": "AS-Q7SBXDEP",
+      "collection": "nia",
+      "seed": 1051044397,
+      "slot": 0,
+      "index": 19,
+      "deck": 0,
+      "turn": 9,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 32,
+      "public_sha": "1ff67577b321263b6f723aa563213f9990ee605b54ce3872ee407b64651d9fd3"
+    },
+    {
+      "rank": "18e9e6b9f159187fd9979f105612c77617f54b01a6f2b49fb2736327f20733d3",
+      "id": "AS-36CWNWTW",
+      "plan": "PLAN2",
+      "family": "AS-36CWNWTW",
+      "collection": "nia",
+      "seed": 1007449621,
+      "slot": 3,
+      "index": 16,
+      "deck": 1,
+      "turn": 5,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "d4819899356060db84e443ec4c8a21522a6477fa84c3077e98a833fbb1a5605c"
+    },
+    {
+      "rank": "37b8e24975002177edcae4f913f232f88d85fe3ba5cb6ad5e15c144c956b6496",
+      "id": "AS-36CWNWTW",
+      "plan": "PLAN2",
+      "family": "AS-36CWNWTW",
+      "collection": "nia",
+      "seed": 654153330,
+      "slot": 0,
+      "index": 21,
+      "deck": 1,
+      "turn": 9,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 8,
+      "public_sha": "3b861947400884953e3aa144fcb70bea2f5d468aecd2e2c5475a6c25932298cf"
+    },
+    {
+      "rank": "0ca8b84b00fb6f29e58d066d89650a1abb598ab5c74993ce58adac5db3984a56",
+      "id": "AS-298N2RCH",
+      "plan": "PLAN3",
+      "family": "AS-298N2RCH",
+      "collection": "nia",
+      "seed": 1763665592,
+      "slot": 5,
+      "index": 34,
+      "deck": 1,
+      "turn": 10,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 48,
+      "public_sha": "d873bd38627b9e033f591adfc223f562c45908564d11f22f8c1fbf995b92a3bc"
+    },
+    {
+      "rank": "0fb9e75f80e54c7f5bb075e7c54782a92d2e61c81599b8c65d82e1cba4c39b53",
+      "id": "AS-298N2RCH",
+      "plan": "PLAN3",
+      "family": "AS-298N2RCH",
+      "collection": "nia",
+      "seed": 504692835,
+      "slot": 0,
+      "index": 29,
+      "deck": 1,
+      "turn": 9,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 8,
+      "public_sha": "c2f88e0bdb480e372f65e8d70cc7c98717eabc4c92eed04e9a56744d433f6c3a"
+    },
+    {
+      "rank": "0be86c6fd3556741d970072664ba0bffbda154087fa493bf67755b3068546ce3",
+      "id": "AS-9N5AKHAG",
+      "plan": "PLAN1",
+      "family": "AS-9N5AKHAG",
+      "collection": "hif",
+      "seed": 681866038,
+      "slot": 2,
+      "index": 14,
+      "deck": 0,
+      "turn": 5,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          3
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 0,
+      "public_sha": "6eac3e3b0d2ed902f0b2a2aab550f3202c04cac7070d35990a165191a5995e4a"
+    },
+    {
+      "rank": "15d73f78a10c8bd4faf88f905a433bf4a4263665993bbe4145f5892c3c650438",
+      "id": "AS-9N5AKHAG",
+      "plan": "PLAN1",
+      "family": "AS-9N5AKHAG",
+      "collection": "hif",
+      "seed": 382031247,
+      "slot": 4,
+      "index": 29,
+      "deck": 0,
+      "turn": 9,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "09d96f42b55838a290da180214cf773c93be0587bd4409e3ec16cc3a87efc890"
+    },
+    {
+      "rank": "03ad5a81762ad7ceef5efe022dfe4f180cecfb95d463f07cb2cb3930528af76b",
+      "id": "AS-5CF5HRHX",
+      "plan": "PLAN3",
+      "family": "AS-5CF5HRHX",
+      "collection": "hif",
+      "seed": 174706710,
+      "slot": 4,
+      "index": 16,
+      "deck": 1,
+      "turn": 6,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "cc68c845d036d0956b25b158df925e07f915b7266330fff7dc4399338ca373ea"
+    },
+    {
+      "rank": "04b6f5c94d1dde8ca3241f0eeda6bda5a351140031900385f7beb1d9826ae6e2",
+      "id": "AS-5CF5HRHX",
+      "plan": "PLAN3",
+      "family": "AS-5CF5HRHX",
+      "collection": "hif",
+      "seed": 11937087,
+      "slot": 1,
+      "index": 18,
+      "deck": 0,
+      "turn": 5,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "c036c9504f62d46f0f16ae27cba8d1d8aca9e4701bb236f99155c807d46d80eb"
+    },
+    {
+      "rank": "13f3479c1de96d6e16074828668e2f7514a0f9cd63173d9749f5abaa09b5b07b",
+      "id": "AS-MYVCHP48",
+      "plan": "PLAN2",
+      "family": "AS-6SBAY9F5",
+      "collection": "hif",
+      "seed": 643261682,
+      "slot": 0,
+      "index": 16,
+      "deck": 0,
+      "turn": 8,
+      "limit": 10,
+      "menu": [
+        [
+          "end"
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 0,
+      "public_sha": "b7aac1d68ffdb6e32603a92fab7d8492a30ba10a9ff2f8ffedf31ab4fa89a379"
+    },
+    {
+      "rank": "1578c42f6da02fcd4167c7e5f87c0274c84ce764ee111868b61d4896ba2bfbe7",
+      "id": "AS-MYVCHP48",
+      "plan": "PLAN2",
+      "family": "AS-6SBAY9F5",
+      "collection": "hif",
+      "seed": 601632712,
+      "slot": 4,
+      "index": 17,
+      "deck": 0,
+      "turn": 8,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 16,
+      "public_sha": "c8fc4e202afbe7cbffb072728c74fce7fbee652618afdb64019b3bd0f1b9f45d"
+    },
+    {
+      "rank": "09364b4b2ca549e3dd9bec3b7c0ea18361174678d2a43b802826022eb3962e96",
+      "id": "AS-6HSQ9JWD",
+      "plan": "PLAN1",
+      "family": "AS-6HSQ9JWD",
+      "collection": "hif",
+      "seed": 762436841,
+      "slot": 4,
+      "index": 31,
+      "deck": 1,
+      "turn": 12,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 112,
+      "public_sha": "54ad164f4d7aac61ff0dd16404eef41c31a9f682e20278ce12643f66bba67f35"
+    },
+    {
+      "rank": "0a707f8d8f3759f0bb717f64f8f1f398ffce94a01aac77ec628dd35e42afeb17",
+      "id": "AS-6HSQ9JWD",
+      "plan": "PLAN1",
+      "family": "AS-6HSQ9JWD",
+      "collection": "hif",
+      "seed": 353204983,
+      "slot": 1,
+      "index": 22,
+      "deck": 1,
+      "turn": 8,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 24,
+      "public_sha": "c4716edc21ed995f42e667ad4cfc65ff6e429ccacdd7d3ac0362f7254bf5a3aa"
+    },
+    {
+      "rank": "01d8951cd913070a589c2f4b2985f3d92bd5106ba9f8fbbf0ac208fd4ccde47b",
+      "id": "AS-C3C3APN8",
+      "plan": "PLAN3",
+      "family": "AS-C3C3APN8",
+      "collection": "hif",
+      "seed": 461101626,
+      "slot": 0,
+      "index": 32,
+      "deck": 0,
+      "turn": 7,
+      "limit": 9,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          0
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "95a5f71d0b9dc9f336b96410c9ec653af751032f5eb94bcea2ff8db9ec61bbef"
+    },
+    {
+      "rank": "02b5586f29b5ce53c4ffa247f7d33387870aa0976f354bcc04a69066dadf2035",
+      "id": "AS-C3C3APN8",
+      "plan": "PLAN3",
+      "family": "AS-C3C3APN8",
+      "collection": "hif",
+      "seed": 608196109,
+      "slot": 1,
+      "index": 34,
+      "deck": 0,
+      "turn": 7,
+      "limit": 9,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 32,
+      "public_sha": "dba11014e5fb7d45893a53402dddc820f00c46d47e71439ca81bbbd48e628d77"
+    },
+    {
+      "rank": "0046c0d568b3ff7546cbfbf2d6437714fbfaac08cd52f19ca60f8bd29f5fe3ef",
+      "id": "AS-T3CGSPTK",
+      "plan": "PLAN2",
+      "family": "AS-C52Q5Q28",
+      "collection": "hif",
+      "seed": 1725767008,
+      "slot": 2,
+      "index": 14,
+      "deck": 1,
+      "turn": 4,
+      "limit": 10,
+      "menu": [
+        [
+          "drink",
+          0
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 0,
+      "public_sha": "148e30dd8a9cbe8951797d19d3c6bcba67b7fcf928565c8a5019fba9b2e30c8b"
+    },
+    {
+      "rank": "22851401c3ecd894b93f0d0f7bced73042c48998dbdf41257a5b84cfb9742ba3",
+      "id": "AS-T3CGSPTK",
+      "plan": "PLAN2",
+      "family": "AS-C52Q5Q28",
+      "collection": "hif",
+      "seed": 2126377332,
+      "slot": 4,
+      "index": 23,
+      "deck": 1,
+      "turn": 7,
+      "limit": 10,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 16,
+      "public_sha": "32cc9ffe78fe381be9feceee3b136c195f49e96df24ef5cf84fc0b2041f68c27"
+    },
+    {
+      "rank": "013edd696fdc0eaff00646bbd7336d4e9a8e53ddf3c9ba8e87aa5650ec5e88a3",
+      "id": "AS-JTXYMVFM",
+      "plan": "PLAN1",
+      "family": "AS-JTXYMVFM",
+      "collection": "hif",
+      "seed": 490959855,
+      "slot": 0,
+      "index": 25,
+      "deck": 1,
+      "turn": 10,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "current": [
+        "play",
+        4
+      ],
+      "bank": 32,
+      "public_sha": "cc15ddf2a8faac5b9aea0b34c563ca4dfac4c1d55562db8c1d3553843c907a00"
+    },
+    {
+      "rank": "045b8c74c1b0e07fa276375ed011a4390027dc6140e2995f1bcbdeae36311ad8",
+      "id": "AS-JTXYMVFM",
+      "plan": "PLAN1",
+      "family": "AS-JTXYMVFM",
+      "collection": "hif",
+      "seed": 553851894,
+      "slot": 1,
+      "index": 35,
+      "deck": 0,
+      "turn": 12,
+      "limit": 12,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 112,
+      "public_sha": "9d3e466353b037101f1fc1279b14306a2762364b33b8843c816cf668c265c27c"
+    },
+    {
+      "rank": "071c3fb9a90b92b3b3e5f88f18750a27fb088405a47b67c0436e3809ada39ea8",
+      "id": "AS-JJPTG7TW",
+      "plan": "PLAN1",
+      "family": "AS-FSR3GV6G",
+      "collection": "idolroad",
+      "seed": 1774466937,
+      "slot": 3,
+      "index": 31,
+      "deck": 1,
+      "turn": 15,
+      "limit": 18,
+      "menu": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 16,
+      "public_sha": "170e76a5cefedc436000e550b52ce4725dee45d21b0eed2a1aba1d5aed0c694d"
+    },
+    {
+      "rank": "09f1c5ade9af0b82a24c3db6cf1a2e55a6336cafb5667c709d668b3f5894d635",
+      "id": "AS-JJPTG7TW",
+      "plan": "PLAN1",
+      "family": "AS-FSR3GV6G",
+      "collection": "idolroad",
+      "seed": 1048531910,
+      "slot": 5,
+      "index": 22,
+      "deck": 1,
+      "turn": 11,
+      "limit": 18,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "54cb432cd517116882d7f652d2e646df6297da96ae9436ee80dd8a0dfca6e1a1"
+    },
+    {
+      "rank": "0747781c69c2b769c7e7876bf4fd7f92709ba71f61253a1cd45af0af0285e0b9",
+      "id": "AS-JTZXPBPN",
+      "plan": "PLAN2",
+      "family": "AS-7WFEV32R",
+      "collection": "idolroad",
+      "seed": 1032866982,
+      "slot": 5,
+      "index": 21,
+      "deck": 1,
+      "turn": 13,
+      "limit": 19,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 0,
+      "public_sha": "fb59b9211cb3ed5bce070d7e4aaa96a8f433e8f0ad4bc40d2ecb007e9914d3b0"
+    },
+    {
+      "rank": "12b1810cf35dba927223a6e51c95fabbef10ab61d2ebc4db6f3459ae54e7399f",
+      "id": "AS-JTZXPBPN",
+      "plan": "PLAN2",
+      "family": "AS-7WFEV32R",
+      "collection": "idolroad",
+      "seed": 1299496498,
+      "slot": 1,
+      "index": 18,
+      "deck": 1,
+      "turn": 10,
+      "limit": 19,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "239c29b53f33e7d768bb70793c1036d9969467c3d48c029029adb40be81b91fe"
+    },
+    {
+      "rank": "00231e1bb8786a04259d49d3c18bb34b738893443201df04cb0db7a76ef932e8",
+      "id": "AS-TMZ5PRP5",
+      "plan": "PLAN2",
+      "family": "AS-3QYQ9RPC",
+      "collection": "idolroad",
+      "seed": 579199530,
+      "slot": 2,
+      "index": 38,
+      "deck": 0,
+      "turn": 21,
+      "limit": 21,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 128,
+      "public_sha": "d928ad347cdd7e189ebfd40c84990c58e92d6f9a7cbd14cb422fcebf4876406d"
+    },
+    {
+      "rank": "00bd360fe528b01ea30780aa5c94ae57f319dbc413520172d6d136d3f2896b86",
+      "id": "AS-TMZ5PRP5",
+      "plan": "PLAN2",
+      "family": "AS-3QYQ9RPC",
+      "collection": "idolroad",
+      "seed": 2115659619,
+      "slot": 3,
+      "index": 26,
+      "deck": 0,
+      "turn": 15,
+      "limit": 21,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 16,
+      "public_sha": "f20198f66c251e381076b1a6538089aaae77f7cb091d7a1c64e3ae78979e8ce3"
+    },
+    {
+      "rank": "00ab1b0a0d42640f94512aff429b50550869c2b22ad4055e0bfe6cfb49a6f961",
+      "id": "AS-MMCBQMRK",
+      "plan": "PLAN2",
+      "family": "AS-487GEMKY",
+      "collection": "idolroad",
+      "seed": 1122539136,
+      "slot": 5,
+      "index": 34,
+      "deck": 0,
+      "turn": 20,
+      "limit": 21,
+      "menu": [
+        [
+          "play",
+          2
+        ],
+        [
+          "play",
+          3
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "28f7e1ef45b3468f26e1d88382bf49caad29ddc69cfdc067e1c53077c463659c"
+    },
+    {
+      "rank": "077592b086433680723affec77a85bdf267d9d60f2bad6b504e8b6e7b78215f6",
+      "id": "AS-MMCBQMRK",
+      "plan": "PLAN2",
+      "family": "AS-487GEMKY",
+      "collection": "idolroad",
+      "seed": 1320198469,
+      "slot": 1,
+      "index": 26,
+      "deck": 0,
+      "turn": 13,
+      "limit": 21,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "e104f5449559ecf97621be4e5b3bff763aba930fae9b54b58a9b274c1ef6b7ac"
+    },
+    {
+      "rank": "010f9b9eb229ebd2e8d6910b354abeebdc9c4f8aaa2728b56bf22deeac16d434",
+      "id": "AS-KDQP25P9",
+      "plan": "PLAN2",
+      "family": "AS-KDQP25P9",
+      "collection": "idolroad",
+      "seed": 704358695,
+      "slot": 4,
+      "index": 33,
+      "deck": 0,
+      "turn": 18,
+      "limit": 19,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 32,
+      "public_sha": "7983a8ffc82f50b2d79d5527e4f39e856ae6bec8c92988d9373a491c5447b1a7"
+    },
+    {
+      "rank": "02bedf2ecd7af14aab39e5dd2bd72a8bba02acbc54020ca61f1cb0b7d5f9c33b",
+      "id": "AS-KDQP25P9",
+      "plan": "PLAN2",
+      "family": "AS-KDQP25P9",
+      "collection": "idolroad",
+      "seed": 797721304,
+      "slot": 2,
+      "index": 30,
+      "deck": 0,
+      "turn": 18,
+      "limit": 19,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          3
+        ],
+        [
+          "play",
+          4
+        ]
+      ],
+      "current": [
+        "play",
+        3
+      ],
+      "bank": 48,
+      "public_sha": "4d93da3918f14050041502c0cc0a7056013317421688af263938e33c10b3e5f6"
+    },
+    {
+      "rank": "04a54fc27237c4c19a2ce88a6ea8888e76e44832c8b109291935ea3f98b61022",
+      "id": "AS-8S4M7SXE",
+      "plan": "PLAN2",
+      "family": "AS-8S4M7SXE",
+      "collection": "idolroad",
+      "seed": 1856511499,
+      "slot": 0,
+      "index": 18,
+      "deck": 0,
+      "turn": 14,
+      "limit": 17,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        2
+      ],
+      "bank": 0,
+      "public_sha": "8f85dd6f61dab19e4510f4441cb49b2870c77f86573de687697b13cda430076d"
+    },
+    {
+      "rank": "0651b5e5a88c08ab824405fd3dd6896fd96caec8a96b79d01e770234cdb559b8",
+      "id": "AS-8S4M7SXE",
+      "plan": "PLAN2",
+      "family": "AS-8S4M7SXE",
+      "collection": "idolroad",
+      "seed": 120119507,
+      "slot": 1,
+      "index": 20,
+      "deck": 0,
+      "turn": 16,
+      "limit": 17,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        0
+      ],
+      "bank": 32,
+      "public_sha": "0450a8cb14dd75fcd396082a6764bdf2a7136edd13ccfff4fc693947c2003fe7"
+    },
+    {
+      "rank": "03870429993ca3c3b4006a2866f712120bfe89fbb14f18c2dfdc1d003ab6a919",
+      "id": "AS-VDRGQ3P2",
+      "plan": "PLAN3",
+      "family": "AS-66R4NQP2",
+      "collection": "idolroad",
+      "seed": 1072642232,
+      "slot": 5,
+      "index": 24,
+      "deck": 0,
+      "turn": 13,
+      "limit": 20,
+      "menu": [
+        [
+          "play",
+          0
+        ],
+        [
+          "play",
+          1
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "a78c02743bb0d8d4801f86e1edde9a0a10511148d8cabaeca9f7b433ba24fc83"
+    },
+    {
+      "rank": "04e0f291925845f76128611605822c1f9d78d72b81e20591895719778b6e9290",
+      "id": "AS-VDRGQ3P2",
+      "plan": "PLAN3",
+      "family": "AS-66R4NQP2",
+      "collection": "idolroad",
+      "seed": 1034397812,
+      "slot": 3,
+      "index": 26,
+      "deck": 0,
+      "turn": 14,
+      "limit": 20,
+      "menu": [
+        [
+          "play",
+          1
+        ],
+        [
+          "play",
+          2
+        ]
+      ],
+      "current": [
+        "play",
+        1
+      ],
+      "bank": 16,
+      "public_sha": "d51cbf315668a4523bb641d05d0fa0e7ddc3a14cc23505c2ebadb01217d0f23b"
+    }
+  ],
+  "no_qualifying_family": [],
+  "design_sha": "4841c719728cee16b19ff5e2e7234d7407a122e4e6b7b8edd77e63b8bf9db102"
+}

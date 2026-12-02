@@ -1,0 +1,7 @@
+{
+  "cpu_s": 3.642678,
+  "reproduced": {
+    "context-model.json.gz": "f60d4797586ca67229007dcac8d1a05844650c7f6c5b339e777e4234c3f6e5f9",
+    "training.json": "599a2dca0445f6cd2ed69e16b0bffd1174e8b3c72d158c1b9299a14543c6ff58"
+  }
+}

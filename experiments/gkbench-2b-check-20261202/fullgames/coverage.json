@@ -1,0 +1,75 @@
+{
+  "source": "f8f41e251a7b64e4cff06166b20dc75e547fb07d5dc06440c17d3f32647553a5",
+  "rows": [
+    {
+      "q": "AS-KAS533NW",
+      "slot": 0,
+      "free": 16,
+      "plan": "PLAN3",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-DDCRRSTM",
+      "slot": 0,
+      "free": 18,
+      "plan": "PLAN2",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-9N5AKHAG",
+      "slot": 0,
+      "free": 31,
+      "plan": "PLAN1",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-5CF5HRHX",
+      "slot": 0,
+      "free": 55,
+      "plan": "PLAN3",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-8RQGT6SF",
+      "slot": 0,
+      "free": 40,
+      "plan": "PLAN2",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-ZAJF9HZA",
+      "slot": 0,
+      "free": 24,
+      "plan": "PLAN3",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-JJPTG7TW",
+      "slot": 0,
+      "free": 37,
+      "plan": "PLAN1",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-VDRGQ3P2",
+      "slot": 0,
+      "free": 32,
+      "plan": "PLAN3",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-QYAGV8TN",
+      "slot": 0,
+      "free": 20,
+      "plan": "PLAN2",
+      "reference": "greedy"
+    },
+    {
+      "q": "AS-QX4ANP3B",
+      "slot": 0,
+      "free": 28,
+      "plan": "PLAN2",
+      "reference": "greedy"
+    }
+  ]
+}

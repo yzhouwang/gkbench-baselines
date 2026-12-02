@@ -1,0 +1,85 @@
+{
+  "all_families": 30,
+  "all_openings": 80,
+  "pairs": {
+    "on/off": {
+      "complete_pairs": 80,
+      "positive_pairs": 80,
+      "nonpositive_pairs": 0,
+      "wins": 41,
+      "ties": 5,
+      "losses": 34,
+      "raw_mean_delta": 11044.1,
+      "families": 30,
+      "pct": 4.127281186788934,
+      "ci_pct": [
+        -11.045814929099846,
+        19.61793915509835
+      ],
+      "by_collection_pct": {
+        "hajime": -19.311711614906724,
+        "u-yzhouwang-723768": 18.310212918483238,
+        "nia": 8.631095535625906,
+        "hif": 14.190788721408634,
+        "idolroad": 3.3724176356757063
+      },
+      "cpu_pct": -0.9848362532524413,
+      "cpu_metric": "decision_cpu_s"
+    },
+    "on/fan": {
+      "complete_pairs": 80,
+      "positive_pairs": 80,
+      "nonpositive_pairs": 0,
+      "wins": 35,
+      "ties": 6,
+      "losses": 39,
+      "raw_mean_delta": -87869.175,
+      "families": 30,
+      "pct": -6.85033821553543,
+      "ci_pct": [
+        -19.893101521062857,
+        4.375416988689042
+      ],
+      "by_collection_pct": {
+        "hajime": -16.862699374771317,
+        "u-yzhouwang-723768": -1.4082338454665304,
+        "nia": 4.014191220865565,
+        "hif": -3.527361980912392,
+        "idolroad": -14.734548701373873
+      },
+      "cpu_pct": -52.69615947356895,
+      "cpu_metric": "decision_cpu_s"
+    },
+    "off/fan": {
+      "complete_pairs": 80,
+      "positive_pairs": 80,
+      "nonpositive_pairs": 0,
+      "wins": 29,
+      "ties": 6,
+      "losses": 45,
+      "raw_mean_delta": -98913.275,
+      "families": 30,
+      "pct": -10.54250075216325,
+      "ci_pct": [
+        -19.310902857454483,
+        -1.8399554828985316
+      ],
+      "by_collection_pct": {
+        "hajime": 3.0351520513698835,
+        "u-yzhouwang-723768": -16.666732547878983,
+        "nia": -4.250076179381082,
+        "hif": -15.516269657746227,
+        "idolroad": -17.51624538846089
+      },
+      "cpu_pct": -52.225660458007496,
+      "cpu_metric": "decision_cpu_s"
+    }
+  },
+  "stock_baseline_cross_platform": {
+    "same_scores": 60,
+    "same_paths": 60,
+    "paired": 60,
+    "missing": [],
+    "differences": []
+  }
+}

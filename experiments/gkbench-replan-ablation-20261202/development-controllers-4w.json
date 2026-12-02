@@ -1,0 +1,638 @@
+{
+  "worlds": 4,
+  "rows": [
+    {
+      "q": "AS-7SHFNPVN",
+      "i": 5,
+      "prepare": {
+        "native_searches": 7,
+        "native_expansions": 17500,
+        "outside_top_two_nominated": 1,
+        "rules": 6,
+        "cpu": 0.2810459999999999,
+        "wall": 0.2678720419644378
+      },
+      "forced": [],
+      "hint": [
+        "play",
+        1
+      ],
+      "hit": {
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_hits": 1,
+        "post_draw_hits": 1,
+        "unseen_hand_hits": 0,
+        "depth": 1,
+        "cpu": 4.8000000000048004e-05,
+        "wall": 4.93330298922956e-05
+      },
+      "actions": {
+        "A": [
+          "play",
+          1
+        ],
+        "B": [
+          "play",
+          2
+        ],
+        "C": [
+          "play",
+          2
+        ]
+      },
+      "metrics": {
+        "A": {
+          "matched": true,
+          "cpu": 0.0,
+          "wall": 1.1249794624745846e-06
+        },
+        "B": {
+          "rollout_steps": 105,
+          "policy_cache_hits": 12,
+          "policy_batches": 23,
+          "policy_evaluations": 78,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              2
+            ],
+            [
+              "play",
+              1
+            ]
+          ],
+          "hint_rank": 2,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              2
+            ],
+            [
+              "play",
+              2
+            ]
+          ],
+          "total_log1p": [
+            37.50198132558846,
+            37.34939918024783
+          ],
+          "cpu": 1.2780959999999997,
+          "wall": 0.6428405829938129
+        },
+        "C": {
+          "rollout_steps": 105,
+          "policy_cache_hits": 12,
+          "policy_batches": 23,
+          "policy_evaluations": 78,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              2
+            ],
+            [
+              "play",
+              1
+            ]
+          ],
+          "hint_rank": 2,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              2
+            ],
+            [
+              "play",
+              2
+            ]
+          ],
+          "total_log1p": [
+            37.50198132558846,
+            37.34939918024783
+          ],
+          "cpu": 1.3061700000000003,
+          "wall": 0.6903687079902738
+        }
+      }
+    },
+    {
+      "q": "AS-EHY27TNR",
+      "i": 9,
+      "prepare": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.06942699999999924,
+        "wall": 0.0479692499502562
+      },
+      "forced": [],
+      "hint": [
+        "play",
+        0
+      ],
+      "hit": {
+        "option_opportunities": 1,
+        "post_draw_opportunities": 0,
+        "option_hits": 1,
+        "post_draw_hits": 0,
+        "unseen_hand_hits": 0,
+        "depth": 1,
+        "cpu": 3.400000000031156e-05,
+        "wall": 3.525003558024764e-05
+      },
+      "actions": {
+        "A": [
+          "play",
+          0
+        ],
+        "C": [
+          "drink",
+          0
+        ],
+        "B": [
+          "play",
+          3
+        ]
+      },
+      "metrics": {
+        "A": {
+          "matched": true,
+          "cpu": 2.000000000279556e-06,
+          "wall": 1.249951310455799e-06
+        },
+        "C": {
+          "rollout_steps": 251,
+          "policy_cache_hits": 9,
+          "policy_batches": 66,
+          "policy_evaluations": 230,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              3
+            ],
+            [
+              "drink",
+              0
+            ]
+          ],
+          "hint_rank": 5,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              3
+            ],
+            [
+              "drink",
+              0
+            ]
+          ],
+          "total_log1p": [
+            50.57058829813362,
+            51.14204782828307
+          ],
+          "cpu": 6.293095999999999,
+          "wall": 3.1860953330178745
+        },
+        "B": {
+          "rollout_steps": 248,
+          "policy_cache_hits": 12,
+          "policy_batches": 63,
+          "policy_evaluations": 220,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              3
+            ],
+            [
+              "play",
+              0
+            ]
+          ],
+          "hint_rank": 5,
+          "menu_changed": true,
+          "block_winners": [
+            [
+              "play",
+              3
+            ],
+            [
+              "play",
+              3
+            ]
+          ],
+          "total_log1p": [
+            50.57058829813362,
+            49.95927809965269
+          ],
+          "cpu": 5.796213,
+          "wall": 2.905809791991487
+        }
+      }
+    },
+    {
+      "q": "AS-QQ75KAGJ",
+      "i": 19,
+      "prepare": {
+        "native_searches": 7,
+        "native_expansions": 17500,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.06076699999999846,
+        "wall": 0.04036412498680875
+      },
+      "forced": [],
+      "hint": [
+        "play",
+        1
+      ],
+      "hit": {
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_hits": 1,
+        "post_draw_hits": 1,
+        "unseen_hand_hits": 1,
+        "depth": 1,
+        "cpu": 2.999999999886427e-05,
+        "wall": 3.0750001315027475e-05
+      },
+      "actions": {
+        "A": [
+          "play",
+          1
+        ],
+        "B": [
+          "drink",
+          1
+        ],
+        "C": [
+          "drink",
+          1
+        ]
+      },
+      "metrics": {
+        "A": {
+          "matched": true,
+          "cpu": 9.999999974752427e-07,
+          "wall": 1.2500095181167126e-06
+        },
+        "B": {
+          "rollout_steps": 103,
+          "policy_cache_hits": 5,
+          "policy_batches": 27,
+          "policy_evaluations": 90,
+          "near_ties": 15,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              1
+            ],
+            [
+              "drink",
+              1
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "drink",
+              1
+            ],
+            [
+              "drink",
+              1
+            ]
+          ],
+          "total_log1p": [
+            48.9306703528209,
+            50.79899584632187
+          ],
+          "cpu": 2.5737050000000004,
+          "wall": 1.2944499580189586
+        },
+        "C": {
+          "rollout_steps": 103,
+          "policy_cache_hits": 5,
+          "policy_batches": 27,
+          "policy_evaluations": 90,
+          "near_ties": 15,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              1
+            ],
+            [
+              "drink",
+              1
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "drink",
+              1
+            ],
+            [
+              "drink",
+              1
+            ]
+          ],
+          "total_log1p": [
+            48.9306703528209,
+            50.79899584632187
+          ],
+          "cpu": 2.595644,
+          "wall": 1.306229749985505
+        }
+      }
+    },
+    {
+      "q": "AS-GBQHME2Q",
+      "i": 18,
+      "prepare": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 1,
+        "rules": 6,
+        "cpu": 0.06274200000000008,
+        "wall": 0.04086604103213176
+      },
+      "forced": [],
+      "hint": [
+        "play",
+        0
+      ],
+      "hit": {
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_hits": 1,
+        "post_draw_hits": 1,
+        "unseen_hand_hits": 1,
+        "depth": 1,
+        "cpu": 3.6999999998954536e-05,
+        "wall": 3.879197174683213e-05
+      },
+      "actions": {
+        "A": [
+          "play",
+          0
+        ],
+        "C": [
+          "play",
+          3
+        ],
+        "B": [
+          "play",
+          3
+        ]
+      },
+      "metrics": {
+        "A": {
+          "matched": true,
+          "cpu": 9.999999974752427e-07,
+          "wall": 1.166015863418579e-06
+        },
+        "C": {
+          "rollout_steps": 156,
+          "policy_cache_hits": 9,
+          "policy_batches": 40,
+          "policy_evaluations": 139,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              0
+            ],
+            [
+              "play",
+              3
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              3
+            ],
+            [
+              "play",
+              3
+            ]
+          ],
+          "total_log1p": [
+            54.005224183548776,
+            54.32866921844672
+          ],
+          "cpu": 3.908297000000001,
+          "wall": 1.9814028750406578
+        },
+        "B": {
+          "rollout_steps": 156,
+          "policy_cache_hits": 9,
+          "policy_batches": 40,
+          "policy_evaluations": 139,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              0
+            ],
+            [
+              "play",
+              3
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              3
+            ],
+            [
+              "play",
+              3
+            ]
+          ],
+          "total_log1p": [
+            54.005224183548776,
+            54.32866921844672
+          ],
+          "cpu": 3.880141000000002,
+          "wall": 1.9532996250200085
+        }
+      }
+    },
+    {
+      "q": "AS-TSYPQ8GG",
+      "i": 9,
+      "prepare": {
+        "native_searches": 6,
+        "native_expansions": 15000,
+        "outside_top_two_nominated": 0,
+        "rules": 6,
+        "cpu": 0.039512999999999465,
+        "wall": 0.022265416977461427
+      },
+      "forced": [],
+      "hint": [
+        "play",
+        1
+      ],
+      "hit": {
+        "option_opportunities": 1,
+        "post_draw_opportunities": 1,
+        "option_hits": 1,
+        "post_draw_hits": 1,
+        "unseen_hand_hits": 1,
+        "depth": 1,
+        "cpu": 3.399999999942338e-05,
+        "wall": 3.479100996628404e-05
+      },
+      "actions": {
+        "A": [
+          "play",
+          1
+        ],
+        "B": [
+          "play",
+          1
+        ],
+        "C": [
+          "play",
+          1
+        ]
+      },
+      "metrics": {
+        "A": {
+          "matched": true,
+          "cpu": 1.0000000010279564e-06,
+          "wall": 1.2919772416353226e-06
+        },
+        "B": {
+          "rollout_steps": 24,
+          "policy_cache_hits": 2,
+          "policy_batches": 4,
+          "policy_evaluations": 14,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              1
+            ],
+            [
+              "play",
+              2
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              1
+            ],
+            [
+              "play",
+              1
+            ]
+          ],
+          "total_log1p": [
+            35.935300456648065,
+            35.80318052656523
+          ],
+          "cpu": 0.25183799999999934,
+          "wall": 0.12691424996592104
+        },
+        "C": {
+          "rollout_steps": 24,
+          "policy_cache_hits": 2,
+          "policy_batches": 4,
+          "policy_evaluations": 14,
+          "terminal_rollouts": 8,
+          "completed_worlds": 4,
+          "completed_blocks": 2,
+          "full_comparison": 1,
+          "hard_overrun": 0,
+          "menu": [
+            [
+              "play",
+              1
+            ],
+            [
+              "play",
+              2
+            ]
+          ],
+          "hint_rank": 1,
+          "menu_changed": false,
+          "block_winners": [
+            [
+              "play",
+              1
+            ],
+            [
+              "play",
+              1
+            ]
+          ],
+          "total_log1p": [
+            35.935300456648065,
+            35.80318052656523
+          ],
+          "cpu": 0.25489499999999765,
+          "wall": 0.1277176250005141
+        }
+      }
+    }
+  ],
+  "controller_sha": "e861cbdd646a5549672f9159df85b98467063fbfce3354810a096ff468914587"
+}
