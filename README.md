@@ -13,6 +13,10 @@
 | 终局得分搜索 / Final Score Rollout | B4 | 每个候选动作都由分流启发式推演到结束，比较平均得分。 / Play each candidate to the end using the subtype heuristic and choose by mean final score. | `ghl_search.py:FinalScoreRollout` |
 | 名次与饮料保留搜索 / Rank and Drink Rollout | B4v2 | 中间审查权衡名次和留存饮料的价值，最终审查用终局得分。 / Midterms value rank and saved drinks. Finals optimize score. | `ghl_search.py:RankAndDrinkRollout` |
 | Sense 增益估值 / Sense Buff Value | Sense B1v2 | 比较直接得分与好调、绝好调、集中在剩余回合的收益。 / Weigh current score against the value of Good Condition, Perfect Condition and Concentration on later turns. | `ghl_sense.py:SenseHeuristic` |
+| P3 多牌序路线搜索 / P3 Multi-World Route Search | `ghl-p3`、`ghl-p3t-e64` | 在公开局面允许的 16（E64 为 64）个牌序里，每个动作用原生 GNRPA 搜索终局分，按平均分选动作。 / Compare every legal move on 16 (E64: 64) possible deals with native GNRPA and choose by mean final score. | `ghl_p3.py:P3`、`ghl_p3.py:P3E64` |
+| 同观测一致搜索 / Public-History P3 | `ghl-p3-public-history` | 公开观测历史相同的模拟牌局共用下一步，不能各自偷看牌序。 / Simulated deals with identical public histories must share a move. | `ghl_public_history_p3.py:InfoP3` |
+| 神经候选双选搜索 / Neural Top-Two P3 | `ghl-neural-shortlist-p3` | UINet 2.1 选两个候选，再用 16 个共同牌序做同观测一致搜索。 / UINet 2.1 shortlists two moves, then Public-History P3 scores both on 16 common deals. | `ghl_neural_top_two.py:ShortlistP3` |
+| 共前缀反序双选＋熵分配 / FanBudget | `ghl-fan-entropy-allocation` | 双选搜索使用共享前四张、尾部反序的成对牌序；低熵局面 4+4 早停，节省的预算投给高熵局面的 24/32 牌序。 / Top-Two on paired deals that share the next four draws and reverse the tail; low-entropy decisions stop after 4+4 deals and the saved budget buys 24 or 32 deals on high-entropy ones. | `ghl_fan_budget.py:FanBudget` |
 | 随机合法动作 / Uniform Random | B0，对照组 | 在所有合法动作中均匀抽样，直接复用 SDK 的 `random`。 / Delegate to the SDK’s uniform random policy. | 内置 `random` 或 `ghl_random.py:UniformRandom` |
 
 B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集合的 704 局中，逐局路线和分数完全相同，因此共用一个目录条目。原 B3 入口仍记录其历史标识。 / B3 delegates standalone exams to B1. All 768 matched historical routes and scores agree. The legacy B3 entry retains its telemetry.
@@ -107,6 +111,34 @@ python -m gkbench eval --hosted --set hajime --only AS-X8NXKZXW,AS-DDCRRSTM \
 托管时请用稳定的 ASCII 标签，算法的中英说明会随 `about` 上传。当前服务端只保留运行标签中的 ASCII 字母、数字和部分标点。个人历史成绩仍使用原标签。 / Use a stable ASCII label for hosted evaluations. The bilingual description travels in `about`. The server sanitizes run labels, and the existing runs keep their original labels.
 
 以上入口支持从独立仓库运行。GKBench 固定评测机还提供向 `develop` 提交算法的 PR 流程，该流程按集合运行，并且需要安排额外依赖。[上游提交说明](https://github.com/matto49/gakumas-bench/blob/develop/submissions/README.md)
+
+## P3 系列、神经双选与 FanBudget / P3 family, Neural Top-Two and FanBudget
+
+这四个策略只读公开画面，用 GKMS 原生 GNRPA（每次 10,000 次状态转移）在裁判重采样的牌序上搜索，按规则 67 评测。 / All four read only the public screen and search the referee's resampled deals with native GNRPA (10,000 transitions each), on rules 67.
+
+- GKBench SDK `e58d7440336dda388e3c658ee4fe15891d6bb107`；GKMSProject rev383 `a9ba6865266b7bb525775c5f0d3866536c27b91a`（rules 67）；Python 3.12。需要 `GKMS_ROOT` 与原生库（`GKMSCLIGPU_LIB`）。 / Needs `GKMS_ROOT` and the native library.
+- 神经双选与 FanBudget 使用公开模型 GKMSUINet Ver2.1-Kummertranen。文件 `gkms_uinet.onnx` 的 SHA-256 为 `5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824`，加载前校验。用环境变量 `GKMS_UINET_MODEL` 指向它；已安装 `gkms_uinet` 包时会自动在包旁的 `model/` 目录寻找。 / Neural Top-Two and FanBudget use the public GKMSUINet Ver2.1-Kummertranen policy. Point `GKMS_UINET_MODEL` at `gkms_uinet.onnx`; the SHA-256 above is verified before loading.
+- FanBudget 的经验贝叶斯系数在 `algorithms/ghl_fan_weights.json`。 / FanBudget's empirical-Bayes weights are in `algorithms/ghl_fan_weights.json`.
+
+```sh
+export GKMS_ROOT=/path/to/GKMSProject
+export GKMS_UINET_MODEL=/path/to/gkms_uinet.onnx
+python -m gkbench eval --hosted --set hif --algo "$PWD/algorithms/ghl_fan_budget.py:FanBudget:threads=2" \
+  --budget 10 --label ghl-fan-budget-w16-t10000
+python -m gkbench eval --hosted --set hif --algo "$PWD/algorithms/ghl_neural_top_two.py:ShortlistP3:threads=2" \
+  --budget 10 --label ghl-neural-top-two-w16-t10000
+python -m gkbench eval --hosted --set hif --algo "$PWD/algorithms/ghl_public_history_p3.py:InfoP3:threads=4" \
+  --budget 10 --label ghl-p3-public-history-w16-t10000
+python -m unittest tests/test_p3_and_fan_budget.py   # needs gkbench, numpy and onnxruntime
+```
+
+官方运行 / Official runs on gakumas.wiki:
+
+- FanBudget（HIF 核心 960 局 / HIF core, 960 games）：[ghl-fan-budget-w16-t10000](https://gakumas.wiki/runs/template-hif-ghl-fan-budget-w16-t10000-yzhouwang-ce89eea9828a)
+- 神经双选 / Neural Top-Two：[ghl-neural-top-two-w16-t10000](https://gakumas.wiki/runs/template-hif-ghl-neural-top-two-w16-t10000-yzhouwang-bc0c83c193cb)
+- 同观测一致搜索 / Public-History P3：[HIF](https://gakumas.wiki/runs/template-hif-ghl-p3-public-history-w16-t10000-yzhouwang-00da70d50ac3) · [Idol Road](https://gakumas.wiki/runs/template-idolroad-ghl-p3-public-history-w16-t10000-yzhouwang-092452e894ec) · [NIA](https://gakumas.wiki/runs/template-nia-ghl-p3-public-history-w16-t10000-yzhouwang-3d9df8ed7c70) · [Hajime](https://gakumas.wiki/runs/template-hajime-ghl-p3-public-history-w16-t10000-yzhouwang-d683784d0fd6) · [个人集合 / Personal](https://gakumas.wiki/runs/template-u-yzhouwang-723768-ghl-p3-public-history-w16-t10000-yzhouwang-22a90d8a9f0a)
+
+HIF 核心的配对结果：FanBudget 相对神经双选在网站比值上为 +0.4%（95% 区间 −2.2% 至 +3.2%），在该集合上两者没有可检出的差别。 / On the HIF core FanBudget against Neural Top-Two is +0.4% on the site ratio (95% interval −2.2% to +3.2%): the two do not differ there.
 
 ## 来源与许可
 
