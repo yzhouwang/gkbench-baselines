@@ -1,0 +1,43 @@
+{
+ "units": "e2.json",
+ "rr_max": 512,
+ "deals": 2560,
+ "rows": 2560,
+ "duplicates": 0,
+ "rows_by_run": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/g.jsonl.gz": 2560
+ },
+ "rows_by_collection": {
+  "hajime": 512,
+  "hif": 512,
+  "idolroad": 512,
+  "nia": 512,
+  "u-yzhouwang-723768": 512
+ },
+ "refused": {},
+ "manifest": {
+  "code": {
+   "pipeline/common.py": "4a9799aabb47a734812e297d4a1c8866964d022273206108f7c89774d423fd78",
+   "pipeline/play_greedy_d.py": "a4e8268e2b17ffe7f6cd8f2ad8c84352bcb6ee8d89761290025aa88b50c2c4dc"
+  },
+  "model21_sha": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "nets": {
+   "M0-f100": "24084300978658a4a27f489f28582eb695482c6b5486065e32eab5233287debf",
+   "M0-f100-s2": "5a69b69ea5879f366f62a1c816f216983bec887341978873508c05ebcb93f92c",
+   "S0-f100": "cc6835aa44f324e0ab06ea656161ce3cb0ba3d24912cab77c8ab54504a4ca27c",
+   "S0-f100-s2": "f738d99a66fd945c521a7c5910c60a40ef22bfdefa8097a7a8f778a42ab259e4",
+   "S21": "aa7926e16069f8fac2013837745792905b3c66deb36b4c4f6284e06a281310a9"
+  },
+  "rr_max": 512,
+  "tool": "play_greedy_d",
+  "units": "e2.json",
+  "units_sha": "614fac66f616df170cd187560a9567003da8ca0b098a13240b078dd98521fca7"
+ },
+ "code_history": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/g.jsonl.gz": []
+ },
+ "inputs": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/g.jsonl.gz": "fbbc20e6e02f7fef54a0b0bbab0f37946e44e01ad6b6d54105369c63906fb7f0"
+ },
+ "output": "d5a16aad4d4e1a81b4dcd206f6d58fff4c044093a995ad70a7cb1bcdab2668e8"
+}

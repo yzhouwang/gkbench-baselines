@@ -12,7 +12,7 @@ here=$(cd "$(dirname "$0")" && pwd -P)
 repo=$(cd "$here/.." && pwd -P)
 host=${WS_HOST:-<workstation>}
 key="<ssh key>"
-ssh_cmd=(ssh -o ConnectTimeout=15 -o HostKeyAlias=<workstation> -i "$key" "<user>@<workstation>")
+ssh_cmd=(ssh -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o HostKeyAlias=<workstation> -i "$key" "<user>@<workstation>")
 mac_py=<workspace>/third_party/gkmsuinet/venv/bin/python
 while true; do
   if "${ssh_cmd[@]}" "cd ~/ghl/uinet22-20261203 && ~/ghl/fairjudge-20261202/venv/bin/python pipeline/done_keys.py $ws_out" > "$mac_out.peer.tmp" 2>/dev/null; then
@@ -23,7 +23,7 @@ while true; do
   if [ -n "$rows_dir" ]; then
     files=("$mac_out")
     [ -f "$mac_out.failed" ] && files+=("$mac_out.failed")
-    rsync -a -e "ssh -o ConnectTimeout=15 -o HostKeyAlias=<workstation> -i $key" "${files[@]}" \
+    rsync -a -e "ssh -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o HostKeyAlias=<workstation> -i $key" "${files[@]}" \
       "<user>@<workstation>:ghl/uinet22-20261203/$rows_dir/" 2>/dev/null || ok=0
   fi
   if [ "$ok" = 1 ]; then

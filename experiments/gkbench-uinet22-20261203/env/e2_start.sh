@@ -6,7 +6,7 @@
 #   4. copy the ONNX to the workstation (sha256 checked there);
 #   5. start E2/E3 (pipeline/play_eval.py on units/e2.json, rr < 1,024 a collection): the workstation forward on its
 #      24 threads under the watchdog and the throttle, the Mac in reverse with 14 workers (its 10 performance and 4
-#      efficiency cores: the user, 11:18, "also use efficiency cores for both workstation and the mac"), claims shared by
+#      efficiency cores: the user, 11:18, use the efficiency cores on both machines too), claims shared by
 #      env/peer_sync.sh. Progress lines carry no scores.
 #   env/e2_start.sh        (on the Mac, from the repo; WS_HOST picks the workstation's address)
 set -eu -o pipefail

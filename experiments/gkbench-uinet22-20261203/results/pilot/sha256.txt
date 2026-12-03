@@ -1,0 +1,4 @@
+7f13d1c950d8ba816dbecb067666d104b2cbd7a844930cfd2eab2275767deecd  out/dcopy/d.jsonl.gz
+cb8eb2b02367cc74e639bdb196493a95ec6a224dda5ff4a6c27e8b2e03d1a72e  out/dcopy-mac/d.jsonl.gz
+38831e2d9879c3586cab50cd85c6476cadf9bf75d2029d6e9220be0b78ac6bb8  <workstation home>/ghl/uinet22-20261203/out/dcopy-final/train.jsonl.zst
+33c1785a6fae88027c0f030fd1ee72c64868ded334f05c8b49ac163d9a333102  <workstation home>/ghl/uinet22-20261203/out/dcopy-final/val.jsonl.zst

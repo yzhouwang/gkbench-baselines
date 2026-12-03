@@ -1,0 +1,944 @@
+{
+ "units": 600,
+ "decisions": 16407,
+ "per_collection_decisions": {
+  "hajime": 2497,
+  "hif": 4022,
+  "idolroad": 4723,
+  "nia": 2675,
+  "u-yzhouwang-723768": 2490
+ },
+ "refs": {
+  "2.1 ensemble": {
+   "agreement": 0.6701039999999999,
+   "collections": {
+    "hajime": 0.62235,
+    "hif": 0.68424,
+    "idolroad": 0.69363,
+    "nia": 0.66355,
+    "u-yzhouwang-723768": 0.68675
+   }
+  },
+  "2.1 G3a": {
+   "agreement": 0.648568,
+   "collections": {
+    "hajime": 0.62675,
+    "hif": 0.65092,
+    "idolroad": 0.67627,
+    "nia": 0.64673,
+    "u-yzhouwang-723768": 0.64217
+   }
+  }
+ },
+ "arms": {
+  "S0-f25": {
+   "epochs": {
+    "1": {
+     "agreement": 0.5467359999999999,
+     "collections": {
+      "hajime": 0.33761,
+      "hif": 0.50671,
+      "idolroad": 0.65509,
+      "nia": 0.58206,
+      "u-yzhouwang-723768": 0.65221
+     }
+    },
+    "2": {
+     "agreement": 0.570712,
+     "collections": {
+      "hajime": 0.39688,
+      "hif": 0.5276,
+      "idolroad": 0.6625,
+      "nia": 0.60112,
+      "u-yzhouwang-723768": 0.66546
+     }
+    },
+    "3": {
+     "agreement": 0.605762,
+     "collections": {
+      "hajime": 0.48018,
+      "hif": 0.55768,
+      "idolroad": 0.67775,
+      "nia": 0.62766,
+      "u-yzhouwang-723768": 0.68554
+     }
+    },
+    "4": {
+     "agreement": 0.60378,
+     "collections": {
+      "hajime": 0.45735,
+      "hif": 0.5639,
+      "idolroad": 0.68071,
+      "nia": 0.60449,
+      "u-yzhouwang-723768": 0.71245
+     }
+    },
+    "5": {
+     "agreement": 0.6165339999999999,
+     "collections": {
+      "hajime": 0.52223,
+      "hif": 0.57011,
+      "idolroad": 0.68558,
+      "nia": 0.59551,
+      "u-yzhouwang-723768": 0.70924
+     }
+    },
+    "6": {
+     "agreement": 0.6138999999999999,
+     "collections": {
+      "hajime": 0.52703,
+      "hif": 0.55694,
+      "idolroad": 0.67097,
+      "nia": 0.59327,
+      "u-yzhouwang-723768": 0.72129
+     }
+    },
+    "7": {
+     "agreement": 0.611318,
+     "collections": {
+      "hajime": 0.50701,
+      "hif": 0.56663,
+      "idolroad": 0.67394,
+      "nia": 0.58692,
+      "u-yzhouwang-723768": 0.72209
+     }
+    },
+    "8": {
+     "agreement": 0.612938,
+     "collections": {
+      "hajime": 0.51622,
+      "hif": 0.56937,
+      "idolroad": 0.66907,
+      "nia": 0.58393,
+      "u-yzhouwang-723768": 0.7261
+     }
+    },
+    "9": {
+     "agreement": 0.6054020000000001,
+     "collections": {
+      "hajime": 0.50941,
+      "hif": 0.55569,
+      "idolroad": 0.6661,
+      "nia": 0.57533,
+      "u-yzhouwang-723768": 0.72048
+     }
+    },
+    "10": {
+     "agreement": 0.601774,
+     "collections": {
+      "hajime": 0.5002,
+      "hif": 0.55768,
+      "idolroad": 0.66271,
+      "nia": 0.5686,
+      "u-yzhouwang-723768": 0.71968
+     }
+    }
+   },
+   "chosen_epoch": 5,
+   "agreement": 0.6165339999999999,
+   "checkpoint": "S0-f25.e5.pt"
+  },
+  "S0-f50": {
+   "epochs": {
+    "1": {
+     "agreement": 0.570932,
+     "collections": {
+      "hajime": 0.42211,
+      "hif": 0.51815,
+      "idolroad": 0.66314,
+      "nia": 0.59664,
+      "u-yzhouwang-723768": 0.65462
+     }
+    },
+    "2": {
+     "agreement": 0.577226,
+     "collections": {
+      "hajime": 0.44013,
+      "hif": 0.55022,
+      "idolroad": 0.66885,
+      "nia": 0.57271,
+      "u-yzhouwang-723768": 0.65422
+     }
+    },
+    "3": {
+     "agreement": 0.618388,
+     "collections": {
+      "hajime": 0.4986,
+      "hif": 0.5731,
+      "idolroad": 0.67859,
+      "nia": 0.62318,
+      "u-yzhouwang-723768": 0.71847
+     }
+    },
+    "4": {
+     "agreement": 0.61019,
+     "collections": {
+      "hajime": 0.44854,
+      "hif": 0.56987,
+      "idolroad": 0.69278,
+      "nia": 0.61084,
+      "u-yzhouwang-723768": 0.72892
+     }
+    },
+    "5": {
+     "agreement": 0.624322,
+     "collections": {
+      "hajime": 0.4986,
+      "hif": 0.58478,
+      "idolroad": 0.68389,
+      "nia": 0.63065,
+      "u-yzhouwang-723768": 0.72369
+     }
+    },
+    "6": {
+     "agreement": 0.634718,
+     "collections": {
+      "hajime": 0.53584,
+      "hif": 0.58031,
+      "idolroad": 0.68918,
+      "nia": 0.63252,
+      "u-yzhouwang-723768": 0.73574
+     }
+    },
+    "7": {
+     "agreement": 0.625398,
+     "collections": {
+      "hajime": 0.497,
+      "hif": 0.57384,
+      "idolroad": 0.69151,
+      "nia": 0.62729,
+      "u-yzhouwang-723768": 0.73735
+     }
+    },
+    "8": {
+     "agreement": 0.6277799999999999,
+     "collections": {
+      "hajime": 0.51902,
+      "hif": 0.57409,
+      "idolroad": 0.68346,
+      "nia": 0.62056,
+      "u-yzhouwang-723768": 0.74177
+     }
+    },
+    "9": {
+     "agreement": 0.62417,
+     "collections": {
+      "hajime": 0.50541,
+      "hif": 0.57285,
+      "idolroad": 0.68198,
+      "nia": 0.62206,
+      "u-yzhouwang-723768": 0.73855
+     }
+    },
+    "10": {
+     "agreement": 0.62375,
+     "collections": {
+      "hajime": 0.50981,
+      "hif": 0.56987,
+      "idolroad": 0.68113,
+      "nia": 0.62019,
+      "u-yzhouwang-723768": 0.73775
+     }
+    }
+   },
+   "chosen_epoch": 6,
+   "agreement": 0.634718,
+   "checkpoint": "S0-f50.e6.pt"
+  },
+  "S0-f100": {
+   "epochs": {
+    "1": {
+     "agreement": 0.603336,
+     "collections": {
+      "hajime": 0.47377,
+      "hif": 0.55619,
+      "idolroad": 0.67372,
+      "nia": 0.60336,
+      "u-yzhouwang-723768": 0.70964
+     }
+    },
+    "2": {
+     "agreement": 0.627568,
+     "collections": {
+      "hajime": 0.51662,
+      "hif": 0.58503,
+      "idolroad": 0.68897,
+      "nia": 0.62393,
+      "u-yzhouwang-723768": 0.72329
+     }
+    },
+    "3": {
+     "agreement": 0.628102,
+     "collections": {
+      "hajime": 0.51181,
+      "hif": 0.59125,
+      "idolroad": 0.69596,
+      "nia": 0.60374,
+      "u-yzhouwang-723768": 0.73775
+     }
+    },
+    "4": {
+     "agreement": 0.64226,
+     "collections": {
+      "hajime": 0.56868,
+      "hif": 0.59125,
+      "idolroad": 0.68452,
+      "nia": 0.64075,
+      "u-yzhouwang-723768": 0.7261
+     }
+    },
+    "5": {
+     "agreement": 0.647674,
+     "collections": {
+      "hajime": 0.5811,
+      "hif": 0.60343,
+      "idolroad": 0.69447,
+      "nia": 0.62804,
+      "u-yzhouwang-723768": 0.73133
+     }
+    },
+    "6": {
+     "agreement": 0.640248,
+     "collections": {
+      "hajime": 0.55667,
+      "hif": 0.60219,
+      "idolroad": 0.68368,
+      "nia": 0.61533,
+      "u-yzhouwang-723768": 0.74337
+     }
+    },
+    "7": {
+     "agreement": 0.631616,
+     "collections": {
+      "hajime": 0.5038,
+      "hif": 0.60418,
+      "idolroad": 0.67775,
+      "nia": 0.62617,
+      "u-yzhouwang-723768": 0.74618
+     }
+    },
+    "8": {
+     "agreement": 0.631994,
+     "collections": {
+      "hajime": 0.51181,
+      "hif": 0.60219,
+      "idolroad": 0.68537,
+      "nia": 0.61682,
+      "u-yzhouwang-723768": 0.74378
+     }
+    },
+    "9": {
+     "agreement": 0.628794,
+     "collections": {
+      "hajime": 0.52183,
+      "hif": 0.59771,
+      "idolroad": 0.67245,
+      "nia": 0.61383,
+      "u-yzhouwang-723768": 0.73815
+     }
+    },
+    "10": {
+     "agreement": 0.6262800000000001,
+     "collections": {
+      "hajime": 0.51742,
+      "hif": 0.59647,
+      "idolroad": 0.66991,
+      "nia": 0.61346,
+      "u-yzhouwang-723768": 0.73414
+     }
+    }
+   },
+   "chosen_epoch": 5,
+   "agreement": 0.647674,
+   "checkpoint": "S0-f100.e5.pt"
+  },
+  "S0-f100-s2": {
+   "epochs": {
+    "1": {
+     "agreement": 0.6045480000000001,
+     "collections": {
+      "hajime": 0.47097,
+      "hif": 0.56191,
+      "idolroad": 0.67627,
+      "nia": 0.6172,
+      "u-yzhouwang-723768": 0.69639
+     }
+    },
+    "2": {
+     "agreement": 0.6315500000000001,
+     "collections": {
+      "hajime": 0.51902,
+      "hif": 0.58429,
+      "idolroad": 0.68304,
+      "nia": 0.64449,
+      "u-yzhouwang-723768": 0.72691
+     }
+    },
+    "3": {
+     "agreement": 0.63257,
+     "collections": {
+      "hajime": 0.52463,
+      "hif": 0.58951,
+      "idolroad": 0.68643,
+      "nia": 0.63738,
+      "u-yzhouwang-723768": 0.7249
+     }
+    },
+    "4": {
+     "agreement": 0.627648,
+     "collections": {
+      "hajime": 0.50461,
+      "hif": 0.60318,
+      "idolroad": 0.68092,
+      "nia": 0.61981,
+      "u-yzhouwang-723768": 0.72972
+     }
+    },
+    "5": {
+     "agreement": 0.633352,
+     "collections": {
+      "hajime": 0.53144,
+      "hif": 0.59,
+      "idolroad": 0.67436,
+      "nia": 0.62879,
+      "u-yzhouwang-723768": 0.74217
+     }
+    },
+    "6": {
+     "agreement": 0.6363620000000001,
+     "collections": {
+      "hajime": 0.52143,
+      "hif": 0.6084,
+      "idolroad": 0.67394,
+      "nia": 0.63065,
+      "u-yzhouwang-723768": 0.74739
+     }
+    },
+    "7": {
+     "agreement": 0.636588,
+     "collections": {
+      "hajime": 0.52383,
+      "hif": 0.59896,
+      "idolroad": 0.68537,
+      "nia": 0.62056,
+      "u-yzhouwang-723768": 0.75422
+     }
+    },
+    "8": {
+     "agreement": 0.630986,
+     "collections": {
+      "hajime": 0.51382,
+      "hif": 0.59871,
+      "idolroad": 0.6733,
+      "nia": 0.62131,
+      "u-yzhouwang-723768": 0.74779
+     }
+    },
+    "9": {
+     "agreement": 0.6238859999999999,
+     "collections": {
+      "hajime": 0.51101,
+      "hif": 0.58454,
+      "idolroad": 0.66949,
+      "nia": 0.61383,
+      "u-yzhouwang-723768": 0.74056
+     }
+    },
+    "10": {
+     "agreement": 0.6244259999999999,
+     "collections": {
+      "hajime": 0.51742,
+      "hif": 0.58329,
+      "idolroad": 0.67012,
+      "nia": 0.61234,
+      "u-yzhouwang-723768": 0.73896
+     }
+    }
+   },
+   "chosen_epoch": 7,
+   "agreement": 0.636588,
+   "checkpoint": "S0-f100-s2.e7.pt"
+  },
+  "M0-f25": {
+   "epochs": {
+    "1": {
+     "agreement": 0.552738,
+     "collections": {
+      "hajime": 0.37885,
+      "hif": 0.51765,
+      "idolroad": 0.66017,
+      "nia": 0.55963,
+      "u-yzhouwang-723768": 0.64739
+     }
+    },
+    "2": {
+     "agreement": 0.593642,
+     "collections": {
+      "hajime": 0.44934,
+      "hif": 0.53332,
+      "idolroad": 0.66928,
+      "nia": 0.6243,
+      "u-yzhouwang-723768": 0.69197
+     }
+    },
+    "3": {
+     "agreement": 0.602908,
+     "collections": {
+      "hajime": 0.48859,
+      "hif": 0.54873,
+      "idolroad": 0.67394,
+      "nia": 0.61533,
+      "u-yzhouwang-723768": 0.68795
+     }
+    },
+    "4": {
+     "agreement": 0.610802,
+     "collections": {
+      "hajime": 0.52223,
+      "hif": 0.55395,
+      "idolroad": 0.67097,
+      "nia": 0.61047,
+      "u-yzhouwang-723768": 0.69639
+     }
+    },
+    "5": {
+     "agreement": 0.620606,
+     "collections": {
+      "hajime": 0.52103,
+      "hif": 0.57086,
+      "idolroad": 0.67076,
+      "nia": 0.61869,
+      "u-yzhouwang-723768": 0.72169
+     }
+    },
+    "6": {
+     "agreement": 0.622258,
+     "collections": {
+      "hajime": 0.56428,
+      "hif": 0.56464,
+      "idolroad": 0.66949,
+      "nia": 0.59963,
+      "u-yzhouwang-723768": 0.71325
+     }
+    },
+    "7": {
+     "agreement": 0.6093200000000001,
+     "collections": {
+      "hajime": 0.49459,
+      "hif": 0.56614,
+      "idolroad": 0.67118,
+      "nia": 0.60224,
+      "u-yzhouwang-723768": 0.71245
+     }
+    },
+    "8": {
+     "agreement": 0.61571,
+     "collections": {
+      "hajime": 0.54225,
+      "hif": 0.55743,
+      "idolroad": 0.66949,
+      "nia": 0.58729,
+      "u-yzhouwang-723768": 0.72209
+     }
+    },
+    "9": {
+     "agreement": 0.61054,
+     "collections": {
+      "hajime": 0.54545,
+      "hif": 0.54848,
+      "idolroad": 0.65742,
+      "nia": 0.58729,
+      "u-yzhouwang-723768": 0.71406
+     }
+    },
+    "10": {
+     "agreement": 0.6094139999999999,
+     "collections": {
+      "hajime": 0.54345,
+      "hif": 0.55196,
+      "idolroad": 0.65552,
+      "nia": 0.58168,
+      "u-yzhouwang-723768": 0.71446
+     }
+    }
+   },
+   "chosen_epoch": 6,
+   "agreement": 0.622258,
+   "checkpoint": "M0-f25.e6.pt"
+  },
+  "M0-f50": {
+   "epochs": {
+    "1": {
+     "agreement": 0.591066,
+     "collections": {
+      "hajime": 0.49539,
+      "hif": 0.52387,
+      "idolroad": 0.66991,
+      "nia": 0.6015,
+      "u-yzhouwang-723768": 0.66466
+     }
+    },
+    "2": {
+     "agreement": 0.605628,
+     "collections": {
+      "hajime": 0.52703,
+      "hif": 0.5634,
+      "idolroad": 0.67817,
+      "nia": 0.59327,
+      "u-yzhouwang-723768": 0.66627
+     }
+    },
+    "3": {
+     "agreement": 0.615124,
+     "collections": {
+      "hajime": 0.50421,
+      "hif": 0.56763,
+      "idolroad": 0.66758,
+      "nia": 0.63178,
+      "u-yzhouwang-723768": 0.70442
+     }
+    },
+    "4": {
+     "agreement": 0.6186,
+     "collections": {
+      "hajime": 0.50421,
+      "hif": 0.58056,
+      "idolroad": 0.6769,
+      "nia": 0.60523,
+      "u-yzhouwang-723768": 0.7261
+     }
+    },
+    "5": {
+     "agreement": 0.6393260000000001,
+     "collections": {
+      "hajime": 0.56468,
+      "hif": 0.58379,
+      "idolroad": 0.68982,
+      "nia": 0.63103,
+      "u-yzhouwang-723768": 0.72731
+     }
+    },
+    "6": {
+     "agreement": 0.6300979999999999,
+     "collections": {
+      "hajime": 0.53464,
+      "hif": 0.57732,
+      "idolroad": 0.68473,
+      "nia": 0.62729,
+      "u-yzhouwang-723768": 0.72651
+     }
+    },
+    "7": {
+     "agreement": 0.62623,
+     "collections": {
+      "hajime": 0.5018,
+      "hif": 0.59075,
+      "idolroad": 0.68939,
+      "nia": 0.61869,
+      "u-yzhouwang-723768": 0.73052
+     }
+    },
+    "8": {
+     "agreement": 0.629352,
+     "collections": {
+      "hajime": 0.53344,
+      "hif": 0.57534,
+      "idolroad": 0.686,
+      "nia": 0.62467,
+      "u-yzhouwang-723768": 0.72731
+     }
+    },
+    "9": {
+     "agreement": 0.6221699999999999,
+     "collections": {
+      "hajime": 0.51862,
+      "hif": 0.56638,
+      "idolroad": 0.67711,
+      "nia": 0.62505,
+      "u-yzhouwang-723768": 0.72369
+     }
+    },
+    "10": {
+     "agreement": 0.61788,
+     "collections": {
+      "hajime": 0.51302,
+      "hif": 0.56464,
+      "idolroad": 0.67245,
+      "nia": 0.6172,
+      "u-yzhouwang-723768": 0.72209
+     }
+    }
+   },
+   "chosen_epoch": 5,
+   "agreement": 0.6393260000000001,
+   "checkpoint": "M0-f50.e5.pt"
+  },
+  "M0-f100": {
+   "epochs": {
+    "1": {
+     "agreement": 0.604524,
+     "collections": {
+      "hajime": 0.4978,
+      "hif": 0.55296,
+      "idolroad": 0.68431,
+      "nia": 0.6,
+      "u-yzhouwang-723768": 0.68755
+     }
+    },
+    "2": {
+     "agreement": 0.6345879999999999,
+     "collections": {
+      "hajime": 0.56107,
+      "hif": 0.57061,
+      "idolroad": 0.68008,
+      "nia": 0.6415,
+      "u-yzhouwang-723768": 0.71968
+     }
+    },
+    "3": {
+     "agreement": 0.632144,
+     "collections": {
+      "hajime": 0.56067,
+      "hif": 0.58205,
+      "idolroad": 0.68495,
+      "nia": 0.61458,
+      "u-yzhouwang-723768": 0.71847
+     }
+    },
+    "4": {
+     "agreement": 0.6429599999999999,
+     "collections": {
+      "hajime": 0.55346,
+      "hif": 0.58826,
+      "idolroad": 0.69363,
+      "nia": 0.64411,
+      "u-yzhouwang-723768": 0.73534
+     }
+    },
+    "5": {
+     "agreement": 0.640098,
+     "collections": {
+      "hajime": 0.54706,
+      "hif": 0.6002,
+      "idolroad": 0.69066,
+      "nia": 0.63888,
+      "u-yzhouwang-723768": 0.72369
+     }
+    },
+    "6": {
+     "agreement": 0.648832,
+     "collections": {
+      "hajime": 0.56268,
+      "hif": 0.5997,
+      "idolroad": 0.69342,
+      "nia": 0.63776,
+      "u-yzhouwang-723768": 0.7506
+     }
+    },
+    "7": {
+     "agreement": 0.6450419999999999,
+     "collections": {
+      "hajime": 0.54545,
+      "hif": 0.61412,
+      "idolroad": 0.68029,
+      "nia": 0.64037,
+      "u-yzhouwang-723768": 0.74498
+     }
+    },
+    "8": {
+     "agreement": 0.635288,
+     "collections": {
+      "hajime": 0.52263,
+      "hif": 0.60641,
+      "idolroad": 0.67076,
+      "nia": 0.63327,
+      "u-yzhouwang-723768": 0.74337
+     }
+    },
+    "9": {
+     "agreement": 0.632702,
+     "collections": {
+      "hajime": 0.52823,
+      "hif": 0.60144,
+      "idolroad": 0.67118,
+      "nia": 0.62692,
+      "u-yzhouwang-723768": 0.73574
+     }
+    },
+    "10": {
+     "agreement": 0.630072,
+     "collections": {
+      "hajime": 0.52143,
+      "hif": 0.60169,
+      "idolroad": 0.66631,
+      "nia": 0.62318,
+      "u-yzhouwang-723768": 0.73775
+     }
+    }
+   },
+   "chosen_epoch": 6,
+   "agreement": 0.648832,
+   "checkpoint": "M0-f100.e6.pt"
+  },
+  "M0-f100-s2": {
+   "epochs": {
+    "1": {
+     "agreement": 0.5973759999999999,
+     "collections": {
+      "hajime": 0.44213,
+      "hif": 0.55321,
+      "idolroad": 0.6678,
+      "nia": 0.61009,
+      "u-yzhouwang-723768": 0.71365
+     }
+    },
+    "2": {
+     "agreement": 0.6329940000000001,
+     "collections": {
+      "hajime": 0.53744,
+      "hif": 0.57708,
+      "idolroad": 0.69024,
+      "nia": 0.6329,
+      "u-yzhouwang-723768": 0.72731
+     }
+    },
+    "3": {
+     "agreement": 0.63133,
+     "collections": {
+      "hajime": 0.54025,
+      "hif": 0.57658,
+      "idolroad": 0.6913,
+      "nia": 0.63888,
+      "u-yzhouwang-723768": 0.70964
+     }
+    },
+    "4": {
+     "agreement": 0.6365719999999999,
+     "collections": {
+      "hajime": 0.53424,
+      "hif": 0.58677,
+      "idolroad": 0.69405,
+      "nia": 0.64411,
+      "u-yzhouwang-723768": 0.72369
+     }
+    },
+    "5": {
+     "agreement": 0.634864,
+     "collections": {
+      "hajime": 0.52703,
+      "hif": 0.58628,
+      "idolroad": 0.68113,
+      "nia": 0.64374,
+      "u-yzhouwang-723768": 0.73614
+     }
+    },
+    "6": {
+     "agreement": 0.6405139999999999,
+     "collections": {
+      "hajime": 0.52543,
+      "hif": 0.60244,
+      "idolroad": 0.69003,
+      "nia": 0.64411,
+      "u-yzhouwang-723768": 0.74056
+     }
+    },
+    "7": {
+     "agreement": 0.6376120000000001,
+     "collections": {
+      "hajime": 0.50821,
+      "hif": 0.59722,
+      "idolroad": 0.69172,
+      "nia": 0.64673,
+      "u-yzhouwang-723768": 0.74418
+     }
+    },
+    "8": {
+     "agreement": 0.6345940000000001,
+     "collections": {
+      "hajime": 0.50541,
+      "hif": 0.591,
+      "idolroad": 0.68939,
+      "nia": 0.64299,
+      "u-yzhouwang-723768": 0.74418
+     }
+    },
+    "9": {
+     "agreement": 0.62585,
+     "collections": {
+      "hajime": 0.49219,
+      "hif": 0.58951,
+      "idolroad": 0.6733,
+      "nia": 0.64935,
+      "u-yzhouwang-723768": 0.7249
+     }
+    },
+    "10": {
+     "agreement": 0.624862,
+     "collections": {
+      "hajime": 0.48899,
+      "hif": 0.58802,
+      "idolroad": 0.67076,
+      "nia": 0.65084,
+      "u-yzhouwang-723768": 0.7257
+     }
+    }
+   },
+   "chosen_epoch": 6,
+   "agreement": 0.6405139999999999,
+   "checkpoint": "M0-f100-s2.e6.pt"
+  },
+  "S21": {
+   "epochs": {
+    "1": {
+     "agreement": 0.6978820000000001,
+     "collections": {
+      "hajime": 0.63316,
+      "hif": 0.68523,
+      "idolroad": 0.72052,
+      "nia": 0.68785,
+      "u-yzhouwang-723768": 0.76265
+     }
+    },
+    "2": {
+     "agreement": 0.699168,
+     "collections": {
+      "hajime": 0.63636,
+      "hif": 0.69443,
+      "idolroad": 0.71988,
+      "nia": 0.6785,
+      "u-yzhouwang-723768": 0.76667
+     }
+    },
+    "3": {
+     "agreement": 0.695926,
+     "collections": {
+      "hajime": 0.62956,
+      "hif": 0.68821,
+      "idolroad": 0.71755,
+      "nia": 0.67925,
+      "u-yzhouwang-723768": 0.76506
+     }
+    },
+    "4": {
+     "agreement": 0.692534,
+     "collections": {
+      "hajime": 0.61874,
+      "hif": 0.68871,
+      "idolroad": 0.71734,
+      "nia": 0.67402,
+      "u-yzhouwang-723768": 0.76386
+     }
+    }
+   },
+   "chosen_epoch": 2,
+   "agreement": 0.699168,
+   "checkpoint": "S21.e2.pt"
+  }
+ },
+ "pick": "S21",
+ "pick_checkpoint": "S21.e2.pt",
+ "T": 2.3220970774292318,
+ "entropy_21": 0.8795419335365295,
+ "entropy_pick_T1": 0.5705586075782776,
+ "entropy_pick_T": 0.8795419335365295
+}

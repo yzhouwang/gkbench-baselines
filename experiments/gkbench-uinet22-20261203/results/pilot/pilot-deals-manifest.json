@@ -1,0 +1,24 @@
+{
+ "csv": {
+  "pilot-g-deals.csv": "8198f13b277a7fadc4d3ee7473942e5ab0e490e5dd2bdd6e123f596e9e8a0ac0",
+  "pilot-h-deals.csv": "86530e1d534a61adbfcecc0bc4182fee66ee22c00d8685566e39f455f35e7c36",
+  "pilot-f-deals.csv": "e56f6e0734ab43a4626e93f3c704fd93348bc1f5aa0fbad5254eb33d39be3d42"
+ },
+ "inputs": {
+  "out/pilot-final/g.jsonl.gz": "d5a16aad4d4e1a81b4dcd206f6d58fff4c044093a995ad70a7cb1bcdab2668e8",
+  "out/pilot-final/h.jsonl.gz": "2df3226bf658900e41f61d985ad5d2a7683b38bbfe6f89ac8f5c40bf317a75f3",
+  "out/pilot-final/f.jsonl.gz": "434182fb4bff8b7954bdc66ebd019852b4e4064980fabdf94ab331431842293e",
+  "out/pilot-final/choose.json": "b0301734fe276f9dc07abd396aa3acc9bef1f769665a1cb4ecab982e7ea96210",
+  "out/pilot-final/latency-S.json": "4d423d5d692ccc35744dc561fce7f58900f5cfe5587987eb605632620408a72e",
+  "out/pilot-final/latency-M.json": "98ef2088c726a5b7daeed2d9136efe3a63e9eca2378ae0e6c42636a4d9b836a0",
+  "out/pilot-final/stats.json": "b3639214180f4b2967a87bcbbb8d2e088bfe17a0f8804f9ba872f5b072a5cfbf",
+  "out/e2-final/e2.jsonl.gz": "228f0aa31fe82af7ba02482dd404ac76516ad41c6dd89ddbe11764ec0dec8be5",
+  "out/hifcore-final/hc.jsonl.gz": "683227896b9db34200c28680f47322d061db420949bbd641f3e7980a66c279c6"
+ },
+ "code": {
+  "eval/pilot_stats.py": "4bc908c68a17d8ddf6a019321d2827faf76bdd230c9c83cc1aa847dd130579d9",
+  "eval/stats.py": "e6629fae047bc66b32aea4fb6a313dd1cfabbe51edbd214bf8fac7b342939924",
+  "eval/pilot_deals_csv.py": "e6d54829acec445f1c2aba166ce2dab740f5975c7fa31a3762ad566a22259607"
+ },
+ "note": "pilot g/h/f merged by pipeline/merge_e2.py (see out/pilot-final/*-merge.json); the pick is S21"
+}

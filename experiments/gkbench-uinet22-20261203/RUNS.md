@@ -6,7 +6,7 @@ Times are HKT, 2026-12-03.
 
 Both machines share one unit list: val, eval-R, then train (3,533 units). The workstation (`ws`) runs it forward on 24
 threads (CPUs 0,2,…,14,16–31, nice 10). The Mac runs it in reverse with 8 workers (the user, in this session:
-"accelerate computing by simultaneously run from the Mac and workstation"). Rows are merged by key afterwards.
+run on the Mac and the workstation at once). Rows are merged by key afterwards.
 
 | Time | Machine | Event |
 |---|---|---|
@@ -67,14 +67,13 @@ Dropped units (the engine refuses a step; no label exists for them under these r
 
 ## All jobs to the workstation (08:45–09:07)
 
-- The user, 08:45: "I'll leave soon, so move all jobs to the workstation".
+- The user, 08:45: leaving soon, move all jobs to the workstation.
 - 08:45: the Mac's label run stopped (TaskStop) with 778 rows; its peer-sync loop and the Mac chain
   (`env/after_labels.sh`, still waiting) stopped too. The workstation's peer file was replaced by the Mac's 778 done keys
   with no claims, so the Mac's unfinished units go to the workstation's sweep at once, not after the 45-minute expiry.
   The Mac's rows, refused-unit file and manifest were copied to the workstation's `out/labels-mac/` (sha256
   636040f1…, the same on both).
-- Asked whether to install onnx on the workstation (none of its venvs has it), the user chose "No install; stop
-  before export". So the workstation runs the labels, the split, parity, A1/A2, the six training runs and the choice;
+- Asked whether to install onnx on the workstation (none of its venvs has it), the user chose no install, stop before export. So the workstation runs the labels, the split, parity, A1/A2, the six training runs and the choice;
   the ONNX export, E1–E4 and the half-data recall wait for the Mac.
 - Training environment (`env/ws_train.sh`): an existing venv's torch 2.14.1+cu130 (read-only), zstandard from the
   group venv through a symlink directory, the group tree's uinet package (same sha256 per file as the Mac's). On the
@@ -89,23 +88,23 @@ Dropped units (the engine refuses a step; no label exists for them under these r
 
 ## The Mac back (09:53)
 
-- The user, 09:53: "i'm back, check progess. mac is online now." Tailscale was stopped on the Mac, so the workstation
+- The user, 09:53: back, the Mac online again Tailscale was stopped on the Mac, so the workstation
   is reached on the LAN (<workstation LAN address>, same host key). The workstation chain was still waiting for the label run
   (2,605 of 3,533 units done: workstation 1,827, Mac 778; four refused).
 - `env/peer_sync.sh` now also copies the Mac's rows and refused units to the workstation's `out/labels-mac/` each cycle,
   after reading the Mac's keys and before sending them: every unit the workstation counts as the Mac's has its row
   there, so the waiting chain can split as soon as the workstation's run ends. Not sent if the copy fails.
 - 09:56: the Mac's run restarted (11 workers, reverse) under the current code (`--amend-code`; 778 rows under the old).
-- The user, ~09:58, asked whether to use Colab CPU runtimes and to drop the VRAM cap ("go as fast as you can"):
-  answered "Keep it off Colab" (the group's engine stays on the two machines) and "Stop the TTS for training".
+- The user, ~09:58, asked whether to use Colab CPU runtimes and to drop the VRAM cap (as fast as possible):
+  answered no Colab (the group's engine stays on the two machines) and to free the GPU for training.
 - 10:02: the waiting chain (`env/after_labels_ws.sh`, pid 1288271, still in its wait loop, nothing done) stopped; its
   replacement `env/after_labels_ws2.sh` (pid 1296887) started. Differences: the split is retried for up to 15 min;
-  parity on 12 threads; A1 and A2 at 6 workers each; the TTS is stopped with `control.py stop tts` right before
+  parity on 12 threads; A1 and A2 at 6 workers each; the TTS is stopped with `<its stop command>` right before
   training (only after parity passes); the six full-data runs train at once on the GPU (`train/train_par.sh`, no
   memory cap, same arguments and seeds); then the choice runs while the six half-data runs train (both Z, every
   epoch kept); the log then says the GPU is free and the user restarts the TTS
-  (`control.py start-tts --confirm-load-drama3`).
-- 11:18, the user: "what about also use efficiency cores for both workstaion and the mac". The workstation (i9-14900KF:
+  (`<its start command>`).
+- 11:18, the user: use the efficiency cores on both machines too. The workstation (i9-14900KF:
   8 performance cores = CPUs 0–15 with their hyperthreads, 16 efficiency cores = CPUs 16–31) already runs on all 16
   efficiency cores and one thread of each performance core; the eight idle threads are the performance cores'
   second hyperthreads (odd CPUs 1–15), kept free by the 24-thread cap. The Mac (M3 Max, 10 + 4 cores) runs 11 label
@@ -127,7 +126,7 @@ Dropped units (the engine refuses a step; no label exists for them under these r
 - Parity on every validation screen: 3,710 screens, worst |Δp| 9.5e-7, argmax 3,710/3,710.
 - CPU of the rows kept: 234.4 thread-hours (18.0 CPU-s a labelled decision; the plan estimated 132 thread-hours at
   10.9 s). Work lost to restarts and the Mac's stop is not counted. Under the 500 thread-hour stop rule.
-- 12:16:58 A1 and A2 started (6 workers each). 12:17:04 TTS stopped (`control.py stop tts`: "stopped matching owned
+- 12:16:58 A1 and A2 started (6 workers each). 12:17:04 TTS stopped (`<its stop command>`: "stopped matching owned
   session"); GPU 27,787 → 316 MiB. The six full-data runs started at once.
 
 ## Training, choice, export (12:17–12:27)
@@ -198,7 +197,7 @@ Dropped units (the engine refuses a step; no label exists for them under these r
 - 14:17: the Astra review of the results (`codex exec -m gpt-6.2-astra`, high, read-only, on the redacted bundle
   `reviews/make_bundle.py`: REPORT, PLAN, RUNS, results, the eval and pipeline code and the per-deal E2 file; CLAIMS.md
   left out because it names a group document the redactor does not cover) did not run: the Codex quota is out until
-  Dec 9, 13:10. Asked, the user chose "Fable 5.2 high now"; started on the same bundle and the same five questions.
+  Dec 9, 13:10. Asked, the user chose Fable 5.2 high now; started on the same bundle and the same five questions.
 - Self-check meanwhile: the E2 and E3 points, every collection's point and the CPU ratio recomputed from the per-deal
   file by a separate script (not `eval/stats.py`): identical (E2 +1.487 %, E3 +6.088 %, S3 1.0016).
 - 14:25–14:33: the Fable 5.2 high review (subagent, read-only, the same bundle and questions): the verdict stands, no
@@ -221,3 +220,54 @@ Dropped units (the engine refuses a step; no label exists for them under these r
 - Workstation (pgid 1353922, 24 workers, watchdog never restarted) 318 deals, Mac (14 workers, reverse) 191, 29 on
   both (identical in every score and move), 0 refused. `env/after_hifcore.sh` merged and read once at 14:50.
   Nothing was sent to gakumas.wiki.
+
+## Archive of 2.2 (15:00)
+
+- On the user's word (commit and push 2.2 to the earlier GKBench fork, which the user then named): a redacted snapshot of 30055d2 as `experiments/gkbench-uinet22-20261203/` in the public gkbench-baselines
+  repo, branch `research/rules67-post-fanbudget` (the FanBudget studies' branch), commit 51c2339. Left out: the
+  starting note, CLAIMS.md and claims/, reviews/make_bundle.py, weights, labels; machine paths, addresses, key names
+  and group note IDs became placeholders; the evidence archive holds the merged E2 and HIF core ledgers. The archive's
+  verifier passes (9 studies) and the HIF core statistics recompute from the archived ledger.
+
+## Size pilot (from 15:05; PILOT.md)
+
+- Design, generator and units committed before any label (81c5ace); converter, trainer, chooser, export, greedy runner
+  and analysis before any score (76c59c8, 2eb39dd). Amendments before any data: PILOT.md §8.
+- 15:12–15:20, before the full labels: a smoke test of the chooser on 18 early validation decisions of the pilot's own
+  labels (a smoke network, one epoch on 65 training decisions, linked as every arm); it showed the temperature bracket
+  was too narrow (PILOT.md §8). Before 15:25: the speed test, one epoch of S and of M on the complete validation
+  labels (16,407 decisions), timing only.
+- Labels 15:08–17:41: workstation (LAN <workstation LAN address>: Tailscale did not answer) 24 workers forward under the watchdog
+  (never restarted) and the throttle; Mac 14 workers reverse; `env/peer_sync.sh` with the Mac's rows copied over.
+  - 16:41–17:07: the Mac lost its link to the workstation (the workstation kept running, uptime 10 days; a VPN client
+    runs on the Mac). The sync's SSH hung for 25 min with no keep-alive; killed at 17:07, then the sync was restarted
+    with keep-alives (d542e62). Twelve units were played on both machines in that window; the workstation's row is
+    kept.
+  - Result: 10,986 training units (316,375 decisions) and 600 validation units (16,407 decisions); 14 units refused by
+    the engine (NativeUnsupported, one card enchant, families AS-DKZPWSS9 and AS-FQ4W53WN), dropped. 80.6 CPU
+    thread-hours (estimate 54; stop line 150).
+- 17:41 `env/after_dcopy_mac.sh` copied the Mac's rows (sha256 cb8eb2b0…) and wrote FINAL; 17:42 the workstation's
+  chain converted (train.jsonl.zst, val.jsonl.zst) and started the nine runs (`train/train_d.sh`).
+- 17:44: CUDA out of memory with nine runs at once (M0-f50 died at epoch 1; M ~12 GB, S ~6 GB a run). My first stop
+  command (`pkill -f` with the chain's name) matched its own shell and killed only itself, so `env/after_train_ws.sh`
+  started on top of the old runs, in the same folder, for ~30 s. 17:46: every training process stopped (patterns that
+  cannot match their own shell), the folder moved to `pilot-ckpt-aborted-1746`, and the lanes restarted from scratch.
+- 17:46–19:02: the nine runs in lanes (none failed; every arm wrote all its epochs). 19:02–19:10 `train/choose_d.py`
+  on the validation decisions (no game score): pick S21 (epoch 2), T 2.32 (out/dcopy-final/choose.json).
+- 19:10–21:55: the Mac's chain (`env/after_choose_mac.sh`, started 15:26 with WS_HOST=<workstation LAN address>) kept waiting:
+  the Mac had left the office LAN (now <workstation LAN address>), so that address timed out. Nothing ran in that window. 21:55:
+  the chain, still at its first wait, was stopped and restarted with the Tailscale address (<workstation>, reachable
+  again).
+- 21:55–21:57: choose.json and the chosen checkpoints fetched; `train/build_d.py` exported the five full-data arms
+  (T 1) and the pick (S21 at T 2.32); parity on 500 validation screens, worst |dp| ≤ 7.1e-4, argmax 100 %.
+- 21:57–22:09 G on the workstation (24 workers; 2,560 written, 0 failed); 21:57–22:02 H on the Mac (14 workers; 480,
+  0 failed); 22:09–22:32 F on both (workstation forward, Mac reverse, peer files): 1,280 deals, 11 played on both
+  machines, identical in every score and move list.
+- 22:32 merges (no refusal); 22:33 latency on the Mac (S ×0.39, M ×1.28 of 2.1's median); 22:34 `eval/pilot_stats.py`,
+  run once: every replay check passes. Results: PILOT_REPORT.md.
+- 22:34: the analysis read once (PILOT_REPORT.md). 22:38–22:52: review by Fable 5.2 high on a redacted bundle
+  (`reviews/make_bundle.py`, now also redacting LAN addresses; per-deal CSVs by `eval/pilot_deals_csv.py`): no P0,
+  every number reproduced; its findings and my answers are in `reviews/pilot-review-fable.md`.
+- 22:54: after the read, the 8 zero-score games replayed on the Mac (`pipeline/zero_check_d.py`,
+  `out/pilot-zero/zero.json`): all 0 again, real final scores (the scratch S network burns stamina or never scores).
+  The report was revised: the size effect is unresolved (about +3 % to +4 %), not absent; robustness views added.

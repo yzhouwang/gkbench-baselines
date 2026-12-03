@@ -1,0 +1,909 @@
+{
+ "deals": {
+  "G": 2560,
+  "H": 480,
+  "F": 1280,
+  "F_outside_G": 0
+ },
+ "pick": "S21",
+ "checks": "2.1 alone (G, H, F), FanBudget(2.1) (F) and the pick alone (F vs G) equal their ledgers",
+ "P1_size": {
+  "M_vs_S_seed_mean": {
+   "point": 4.421,
+   "lo": -0.125,
+   "hi": 10.608,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": 12.768,
+     "lo": -2.757,
+     "hi": 46.234
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 6.419,
+     "lo": -0.393,
+     "hi": 15.692
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 1.021,
+     "lo": -6.677,
+     "hi": 9.5
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 0.788,
+     "lo": -6.042,
+     "hi": 7.366
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 1.603,
+     "lo": -0.921,
+     "hi": 4.402
+    }
+   }
+  },
+  "reading": "inconclusive",
+  "seed1": {
+   "point": 5.338,
+   "lo": -0.171,
+   "hi": 12.761,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": 15.79,
+     "lo": -2.443,
+     "hi": 56.562
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 5.984,
+     "lo": -3.8,
+     "hi": 20.09
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 2.654,
+     "lo": -5.935,
+     "hi": 12.609
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 1.174,
+     "lo": -6.69,
+     "hi": 9.056
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 1.758,
+     "lo": -2.195,
+     "hi": 5.888
+    }
+   }
+  },
+  "seed2": {
+   "point": 3.511,
+   "lo": -1.551,
+   "hi": 9.7,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": 9.824,
+     "lo": -4.952,
+     "hi": 39.82
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 6.855,
+     "lo": -1.238,
+     "hi": 17.361
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": -0.586,
+     "lo": -14.024,
+     "hi": 11.254
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 0.403,
+     "lo": -7.247,
+     "hi": 7.655
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 1.448,
+     "lo": -1.587,
+     "hi": 4.861
+    }
+   }
+  },
+  "S_seed2_vs_seed1": {
+   "point": 2.408,
+   "lo": -1.35,
+   "hi": 6.617,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": 0.598,
+     "lo": -9.982,
+     "hi": 12.022
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 2.786,
+     "lo": -6.281,
+     "hi": 15.322
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 7.233,
+     "lo": -3.004,
+     "hi": 21.113
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 0.257,
+     "lo": -4.984,
+     "hi": 5.961
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 1.321,
+     "lo": -2.6,
+     "hi": 5.616
+    }
+   }
+  },
+  "M_seed2_vs_seed1": {
+   "point": 0.632,
+   "lo": -2.433,
+   "hi": 3.561,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": -4.585,
+     "lo": -14.195,
+     "hi": 2.84
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 3.631,
+     "lo": -3.336,
+     "hi": 11.189
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 3.848,
+     "lo": -2.971,
+     "hi": 10.732
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": -0.507,
+     "lo": -6.596,
+     "hi": 5.798
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 1.013,
+     "lo": -1.35,
+     "hi": 3.337
+    }
+   }
+  }
+ },
+ "P2_learning_curve": {
+  "agreement": {
+   "S0-f25": 0.6165,
+   "S0-f50": 0.6347,
+   "S0-f100": 0.6477,
+   "S0-f100-s2": 0.6366,
+   "M0-f25": 0.6223,
+   "M0-f50": 0.6393,
+   "M0-f100": 0.6488,
+   "M0-f100-s2": 0.6405,
+   "S21": 0.6992
+  },
+  "chosen_epoch": {
+   "S0-f25": 5,
+   "S0-f50": 6,
+   "S0-f100": 5,
+   "S0-f100-s2": 7,
+   "M0-f25": 6,
+   "M0-f50": 5,
+   "M0-f100": 6,
+   "M0-f100-s2": 6,
+   "S21": 2
+  },
+  "refs": {
+   "2.1 ensemble": 0.6701,
+   "2.1 G3a": 0.6486
+  },
+  "gap_M_minus_S": {
+   "f25": 0.0057,
+   "f50": 0.0046,
+   "f100": 0.0025
+  },
+  "seed_spread_f100": 0.0111,
+  "reading": "more labels do not favour M"
+ },
+ "P3_standalone": {
+  "G_pick_vs_21": {
+   "point": 5.485,
+   "lo": 2.578,
+   "hi": 8.669,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": -1.257,
+     "lo": -5.626,
+     "hi": 3.362
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 1.93,
+     "lo": -3.067,
+     "hi": 7.682
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 19.734,
+     "lo": 8.679,
+     "hi": 33.825
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 3.009,
+     "lo": -1.867,
+     "hi": 8.253
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 5.207,
+     "lo": 0.644,
+     "hi": 10.816
+    }
+   }
+  },
+  "H_pick_vs_21_deal_equal": {
+   "point": -3.405,
+   "lo": -6.968,
+   "hi": 0.245,
+   "mean_log": -0.0346386210902366,
+   "deals": 480
+  },
+  "H_pick_vs_21_family_equal": {
+   "point": -4.604,
+   "lo": -10.67,
+   "hi": 1.125,
+   "collections": {
+    "hif": {
+     "families": 89,
+     "deals": 480,
+     "point": -4.604,
+     "lo": -10.67,
+     "hi": 1.125
+    }
+   }
+  },
+  "G_fan21_vs_21": {
+   "point": 23.033,
+   "lo": 15.777,
+   "hi": 31.418,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 512,
+     "point": 14.405,
+     "lo": 1.689,
+     "hi": 28.959
+    },
+    "hif": {
+     "families": 49,
+     "deals": 512,
+     "point": 14.633,
+     "lo": 7.096,
+     "hi": 23.924
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 512,
+     "point": 62.828,
+     "lo": 30.692,
+     "hi": 111.776
+    },
+    "nia": {
+     "families": 10,
+     "deals": 512,
+     "point": 21.419,
+     "lo": 7.146,
+     "hi": 41.539
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 512,
+     "point": 8.729,
+     "lo": 3.119,
+     "hi": 14.951
+    }
+   }
+  },
+  "H_fan21_vs_21_deal_equal": {
+   "point": 13.748,
+   "lo": 9.413,
+   "hi": 18.476,
+   "mean_log": 0.12881227643353024,
+   "deals": 480
+  },
+  "captured_share": {
+   "G": 0.2576,
+   "H": -0.2689
+  },
+  "G_arms_vs_21": {
+   "S0-f100": {
+    "point": -14.489,
+    "lo": -22.856,
+    "hi": -6.987,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -28.1,
+      "lo": -55.419,
+      "hi": 1.133
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -25.501,
+      "lo": -35.625,
+      "hi": -16.915
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -5.48,
+      "lo": -17.224,
+      "hi": 8.341
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -11.034,
+      "lo": -19.063,
+      "hi": -2.457
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 1.504,
+      "lo": -4.452,
+      "hi": 8.141
+     }
+    }
+   },
+   "S0-f100-s2": {
+    "point": -12.43,
+    "lo": -20.73,
+    "hi": -5.453,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -27.67,
+      "lo": -54.989,
+      "hi": -0.677
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -23.425,
+      "lo": -31.818,
+      "hi": -15.288
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": 1.357,
+      "lo": -8.016,
+      "hi": 12.656
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -10.805,
+      "lo": -19.21,
+      "hi": -2.723
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 2.845,
+      "lo": -0.986,
+      "hi": 7.186
+     }
+    }
+   },
+   "M0-f100": {
+    "point": -9.924,
+    "lo": -14.999,
+    "hi": -4.827,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -16.746,
+      "lo": -32.135,
+      "hi": 0.972
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -21.043,
+      "lo": -27.821,
+      "hi": -13.801
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -2.971,
+      "lo": -15.434,
+      "hi": 11.453
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -9.989,
+      "lo": -20.44,
+      "hi": -0.019
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 3.288,
+      "lo": -1.395,
+      "hi": 8.315
+     }
+    }
+   },
+   "M0-f100-s2": {
+    "point": -9.355,
+    "lo": -15.439,
+    "hi": -3.414,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -20.564,
+      "lo": -39.463,
+      "hi": 0.335
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -18.176,
+      "lo": -24.732,
+      "hi": -11.087
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": 0.763,
+      "lo": -13.21,
+      "hi": 16.185
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -10.445,
+      "lo": -22.454,
+      "hi": -1.076
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 4.334,
+      "lo": -0.651,
+      "hi": 9.854
+     }
+    }
+   },
+   "S21": {
+    "point": 5.485,
+    "lo": 2.578,
+    "hi": 8.669,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -1.257,
+      "lo": -5.626,
+      "hi": 3.362
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": 1.93,
+      "lo": -3.067,
+      "hi": 7.682
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": 19.734,
+      "lo": 8.679,
+      "hi": 33.825
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": 3.009,
+      "lo": -1.867,
+      "hi": 8.253
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 5.207,
+      "lo": 0.644,
+      "hi": 10.816
+     }
+    }
+   }
+  },
+  "G_arms_vs_22": {
+   "S0-f100": {
+    "point": -19.593,
+    "lo": -28.105,
+    "hi": -12.055,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -32.358,
+      "lo": -60.431,
+      "hi": -1.383
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -28.027,
+      "lo": -37.56,
+      "hi": -20.041
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -18.89,
+      "lo": -30.014,
+      "hi": -5.986
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -13.283,
+      "lo": -20.323,
+      "hi": -6.004
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": -1.847,
+      "lo": -6.681,
+      "hi": 3.561
+     }
+    }
+   },
+   "S0-f100-s2": {
+    "point": -17.657,
+    "lo": -26.193,
+    "hi": -10.53,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -31.954,
+      "lo": -60.095,
+      "hi": -3.091
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -26.022,
+      "lo": -34.062,
+      "hi": -18.269
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -13.023,
+      "lo": -21.759,
+      "hi": -3.932
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -13.06,
+      "lo": -20.873,
+      "hi": -5.245
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": -0.55,
+      "lo": -4.621,
+      "hi": 3.403
+     }
+    }
+   },
+   "M0-f100": {
+    "point": -15.301,
+    "lo": -20.407,
+    "hi": -10.287,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -21.677,
+      "lo": -39.16,
+      "hi": -1.524
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -23.72,
+      "lo": -30.137,
+      "hi": -16.96
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -16.737,
+      "lo": -26.024,
+      "hi": -6.475
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -12.265,
+      "lo": -21.544,
+      "hi": -3.626
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": -0.122,
+      "lo": -3.465,
+      "hi": 3.338
+     }
+    }
+   },
+   "M0-f100-s2": {
+    "point": -14.766,
+    "lo": -21.086,
+    "hi": -8.757,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -25.269,
+      "lo": -46.128,
+      "hi": -2.188
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -20.95,
+      "lo": -27.304,
+      "hi": -14.324
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": -13.533,
+      "lo": -25.0,
+      "hi": -1.425
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": -12.709,
+      "lo": -23.675,
+      "hi": -3.413
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 0.89,
+      "lo": -2.572,
+      "hi": 4.539
+     }
+    }
+   },
+   "S21": {
+    "point": -0.812,
+    "lo": -3.0,
+    "hi": 1.367,
+    "collections": {
+     "hajime": {
+      "families": 4,
+      "deals": 512,
+      "point": -7.105,
+      "lo": -13.826,
+      "hi": -1.445
+     },
+     "hif": {
+      "families": 49,
+      "deals": 512,
+      "point": -1.527,
+      "lo": -6.041,
+      "hi": 3.397
+     },
+     "idolroad": {
+      "families": 11,
+      "deals": 512,
+      "point": 2.747,
+      "lo": -2.294,
+      "hi": 8.376
+     },
+     "nia": {
+      "families": 10,
+      "deals": 512,
+      "point": 0.405,
+      "lo": -3.36,
+      "hi": 4.731
+     },
+     "u-yzhouwang-723768": {
+      "families": 7,
+      "deals": 512,
+      "point": 1.734,
+      "lo": -1.439,
+      "hi": 5.014
+     }
+    }
+   }
+  },
+  "H_arms_vs_21_deal_equal": {
+   "S0-f100": {
+    "point": -27.657,
+    "lo": -31.466,
+    "hi": -23.761,
+    "mean_log": -0.32375534281334,
+    "deals": 480
+   },
+   "S0-f100-s2": {
+    "point": -30.775,
+    "lo": -34.617,
+    "hi": -26.837,
+    "mean_log": -0.3678126218629594,
+    "deals": 480
+   },
+   "M0-f100": {
+    "point": -26.674,
+    "lo": -30.349,
+    "hi": -22.872,
+    "mean_log": -0.3102497524168468,
+    "deals": 480
+   },
+   "M0-f100-s2": {
+    "point": -27.819,
+    "lo": -31.873,
+    "hi": -23.803,
+    "mean_log": -0.32599297472432454,
+    "deals": 480
+   },
+   "S21": {
+    "point": -3.405,
+    "lo": -6.968,
+    "hi": 0.245,
+    "mean_log": -0.0346386210902366,
+    "deals": 480
+   }
+  }
+ },
+ "P4_proposer": {
+  "fan_pick_vs_fan21": {
+   "point": -0.907,
+   "lo": -3.221,
+   "hi": 1.212,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 256,
+     "point": -2.876,
+     "lo": -10.581,
+     "hi": 2.638
+    },
+    "hif": {
+     "families": 49,
+     "deals": 256,
+     "point": -1.499,
+     "lo": -6.351,
+     "hi": 3.467
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 256,
+     "point": 1.326,
+     "lo": -2.847,
+     "hi": 5.298
+    },
+    "nia": {
+     "families": 10,
+     "deals": 256,
+     "point": -1.06,
+     "lo": -4.877,
+     "hi": 2.748
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 256,
+     "point": -0.38,
+     "lo": -4.48,
+     "hi": 3.809
+    }
+   }
+  },
+  "cpu_ratio": 0.983,
+  "reading": "no proposer upgrade"
+ },
+ "P5_latency": {
+  "S": {
+   "2.1": {
+    "median_ms": 10.974,
+    "p95_ms": 16.888
+   },
+   "2.2": {
+    "median_ms": 4.283,
+    "p95_ms": 7.279
+   },
+   "median_ratio": 0.3903,
+   "screens": 500
+  },
+  "M": {
+   "2.1": {
+    "median_ms": 12.037,
+    "p95_ms": 22.658
+   },
+   "2.2": {
+    "median_ms": 15.439,
+    "p95_ms": 28.522
+   },
+   "median_ratio": 1.2826,
+   "screens": 500
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "units": "e2.json",
+ "rr_max": 256,
+ "deals": 1280,
+ "rows": 1280,
+ "duplicates": 11,
+ "rows_by_run": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/f.jsonl.gz": 778,
+  "<workspace>/uinet22-20261203/out/pilot-f-mac/f.jsonl.gz": 513
+ },
+ "rows_by_collection": {
+  "hajime": 256,
+  "hif": 256,
+  "idolroad": 256,
+  "nia": 256,
+  "u-yzhouwang-723768": 256
+ },
+ "refused": {},
+ "manifest": {
+  "code": {
+   "pipeline/common.py": "4a9799aabb47a734812e297d4a1c8866964d022273206108f7c89774d423fd78",
+   "pipeline/play_eval.py": "dbaae70713116040da5c3c72f8fa71b3569fbd4a1f10e4c8bd63f979056759f9"
+  },
+  "fusion_freeze_sha": "6e0b23be0b5d35093b70311b0ba625385216b5f5d7025e334f561b2a64224b6a",
+  "model21_sha": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "model_sha": "0955c5472389c5a59f34a8d48df01f6a390d6b609126c84da324ed957cff88da",
+  "rr_max": 256,
+  "tool": "play_eval",
+  "units": "e2.json",
+  "units_sha": "614fac66f616df170cd187560a9567003da8ca0b098a13240b078dd98521fca7"
+ },
+ "code_history": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/f.jsonl.gz": [],
+  "<workspace>/uinet22-20261203/out/pilot-f-mac/f.jsonl.gz": []
+ },
+ "inputs": {
+  "<workspace>/uinet22-20261203/out/pilot-ws/f.jsonl.gz": "99c00a40608d27f756580c53bc832548e5a78a1f9c2db9bdf498034eab578abf",
+  "<workspace>/uinet22-20261203/out/pilot-f-mac/f.jsonl.gz": "ec8798e1e3691507f6b6a091e07a78cbb581841e5644fda5ab0d5d50bcd10841"
+ },
+ "output": "434182fb4bff8b7954bdc66ebd019852b4e4064980fabdf94ab331431842293e"
+}

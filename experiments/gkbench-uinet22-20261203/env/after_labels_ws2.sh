@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
 # The steps after the labels on the workstation, second version (replaces env/after_labels_ws.sh before it did any
-# work). The user, 2026-12-03 ~09:58: no Colab ("Keep it off Colab"), no VRAM cap, "go as fast as you can", and
-# "Stop the TTS for training". So:
+# work). The user, 2026-12-03 ~09:58: no Colab, no VRAM cap, as fast as possible, and
+# to free the GPU for training. So:
 #   1. wait for the label run's DONE line; the Mac's rows arrive in out/labels-mac before its keys (env/peer_sync.sh);
 #   2. split (retried for up to 15 min if a Mac row is still on its way), training files (all, half), sha256;
 #   3. encoder parity on every validation screen (12 threads; stops the chain on a failure, before the TTS is touched);
 #   4. the audits A1 and A2 (6 workers each, watchdog at 3,000 MiB and the memory throttle);
-#   5. stop the drama 3 TTS (control.py stop tts; GPU memory before and after logged);
+#   5. stop the GPU's TTS service (<its stop command>; GPU memory before and after logged);
 #   6. the six full-data runs at once on the GPU (CPUs 20-25);
 #   7. the choice and temperature (CPUs 26-31) while the six half-data runs (both Z, every epoch kept, CPUs 20-25)
 #      train for the learning-curve check;
-#   8. log that the GPU is free: the user restarts the TTS (control.py start-tts --confirm-load-drama3).
+#   8. log that the GPU is free: the user restarts the TTS (<its start command>).
 # The ONNX export (no onnx package here, the user's choice) and the evaluation follow from the Mac.
 set -eu -o pipefail
 repo="$HOME/ghl/uinet22-20261203"
@@ -18,7 +18,7 @@ cd "$repo"
 models="$HOME/ghl/uinet22-models"
 M="$models/v21"
 fin="$repo/out/labels-final"
-ctl="$HOME/eidolon-sc/deploy/private-5090/control.py"
+ctl="<GPU service control script>"
 mkdir -p "$fin" out/audit
 say() { echo "$(date '+%F %T') $*"; }
 gpu() { nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader; }
@@ -62,7 +62,7 @@ cat out/audit/a1.log.supervise out/audit/a2.log.supervise
 say "audits started"
 
 say "GPU before the TTS stop: $(gpu)"
-python3 "$ctl" stop tts
+<its stop command>
 sleep 5
 say "TTS stopped; GPU: $(gpu)"
 
@@ -76,5 +76,5 @@ UINET22_THREADS=6 taskset -c 26-31 ./env/ws_train.sh train/choose.py "$fin/label
 say "choice done"
 wait "$half"; cat out/half-train.log
 say "half-data training done; GPU: $(gpu)"
-say "GPU free: the TTS can be restarted (python3 $ctl start-tts --confirm-load-drama3)"
+say "GPU free: the TTS can be restarted (<its start command>)"
 echo "DONE after_labels_ws2"

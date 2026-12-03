@@ -216,11 +216,11 @@ choice g by the labels' best r. Both moves were replayed in 16 new worlds with t
 
 | Plan | Done | Why / effect |
 |---|---|---|
-| Training on the Mac's MPS (anaconda torch 2.6) | On the workstation's RTX 5090 (CUDA, torch 2.14.1 from an existing venv, used read-only), six runs at once, 47–54 s an epoch | The user: "go as fast as you can", and chose to stop the TTS for training. The arguments and seeds are the plan's; the numbers are not bit-identical to what MPS would give |
-| GPU: none, the TTS keeps it | TTS stopped 12:17:04 (`control.py stop tts`), GPU free from 12:26:25 | The user's OK ("Stop the TTS for training"). The user restarts it |
+| Training on the Mac's MPS (anaconda torch 2.6) | On the workstation's RTX 5090 (CUDA, torch 2.14.1 from an existing venv, used read-only), six runs at once, 47–54 s an epoch | The user: as fast as possible, and chose to stop the TTS for training. The arguments and seeds are the plan's; the numbers are not bit-identical to what MPS would give |
+| GPU: none, the TTS keeps it | TTS stopped 12:17:04 (`<its stop command>`), GPU free from 12:26:25 | The user's OK (to free the GPU for training). The user restarts it |
 | Labels: 132 thread-hours at 10.9 s a decision | 234.4 at 18.0 s | Long idolroad and hif units, and the workstation's memory growth (watchdog restarts, `--recycle 1`). Under the 500 stop rule |
 | Audits at 12 workers each | 6 each, beside training and E2 | CPU kept for the training chain and E2 |
-| E2 split between both machines | The workstation's 24 threads and all 14 Mac cores (10 performance + 4 efficiency) | The user: "also use efficiency cores". A deal's four games always run on one machine |
+| E2 split between both machines | The workstation's 24 threads and all 14 Mac cores (10 performance + 4 efficiency) | The user: use the efficiency cores too. A deal's four games always run on one machine |
 | Audit summary: mean gate z | Median z and the zero-SE share | A mean over floor-inflated z (≈1e12) is meaningless; the summary only, same rows |
 | Train units: all | 7 of 2,930 refused by the engine (all idolroad, 3 families) | An effect the native kernel does not support; no label exists for them under these rules (table below) |
 | E4 "on a quiet Mac", load logged before and after | Run at ~14:14, after both E2 runs had ended; nothing of this job was running | The chain's log came out empty (0 bytes), so the load-average lines are lost; the other outputs are complete |

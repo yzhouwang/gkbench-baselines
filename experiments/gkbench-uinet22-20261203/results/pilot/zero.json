@@ -1,0 +1,956 @@
+[
+ {
+  "key": "uinet22:e2:AS-BSD63849:3",
+  "arm": "S0-f100",
+  "score": 0,
+  "decisions": 17,
+  "forced": 0,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "drink",
+     2
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     0
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 17
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-BSD63849:5",
+  "arm": "S0-f100-s2",
+  "score": 0,
+  "decisions": 18,
+  "forced": 0,
+  "moves": [
+   {
+    "n_legal": 6,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 7,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     2
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 18
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-BSD63849:7",
+  "arm": "S0-f100",
+  "score": 0,
+  "decisions": 15,
+  "forced": 0,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 7,
+    "move": [
+     "drink",
+     2
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     1
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 15
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-EEMMKQ5W:102",
+  "arm": "S0-f100-s2",
+  "score": 0,
+  "decisions": 19,
+  "forced": 5,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     4
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     2
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 24
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-EEMMKQ5W:126",
+  "arm": "S0-f100-s2",
+  "score": 0,
+  "decisions": 15,
+  "forced": 8,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     3
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 23
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-EEMMKQ5W:14",
+  "arm": "S0-f100",
+  "score": 0,
+  "decisions": 15,
+  "forced": 7,
+  "moves": [
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 7,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     4
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 3,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     3
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 22
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-EEMMKQ5W:22",
+  "arm": "S0-f100",
+  "score": 0,
+  "decisions": 13,
+  "forced": 7,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 20
+  }
+ },
+ {
+  "key": "uinet22:e2:AS-EEMMKQ5W:22",
+  "arm": "S0-f100-s2",
+  "score": 0,
+  "decisions": 13,
+  "forced": 7,
+  "moves": [
+   {
+    "n_legal": 7,
+    "move": [
+     "drink",
+     1
+    ]
+   },
+   {
+    "n_legal": 6,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 5,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "drink",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 4,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     1
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     0
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "play",
+     2
+    ]
+   },
+   {
+    "n_legal": 2,
+    "move": [
+     "end"
+    ]
+   }
+  ],
+  "last_screen": {
+   "v": "uiobs.v2",
+   "i": 20
+  }
+ }
+]

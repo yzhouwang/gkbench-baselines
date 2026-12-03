@@ -1,8 +1,6 @@
 # A small local round on GKBench's HIF core (2026-12-03, fixed before any game)
 
-The user, after the report: "test out how does it score on its own and how much better to use for fan budget. using
-gkbench", then "try it locally here, don't submit first", then "do a small benchmark round split the labor between
-this laptop and workstation". Nothing is created or submitted on gakumas.wiki.
+The user, after the report: to test on GKBench how 2.2 scores alone and how much it adds inside FanBudget, then to try it locally without submitting first, then to run a small benchmark round split between the laptop and the workstation. Nothing is created or submitted on gakumas.wiki.
 
 - **Questions:** the board's 120 HIF core questions (`gkbench-six-20261201/hosted/hif-core.json`, sha256 97acb9b2…),
   the site's ranking scope. Their 89 families were excluded from every label, validation and evaluation split, so

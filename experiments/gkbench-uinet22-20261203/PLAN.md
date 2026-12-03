@@ -75,7 +75,7 @@ go round-robin over a collection's families and questions (`pipeline/make_units.
   2.1's knowledge where the labels are not confident.
 - **Size S**, the three members of 2.1 (G3a, G3b, G2; recovered exactly from the release, logits within 7.6e-6 on
   200 screens). 2.2 is the same three-member ensemble with the same latency.
-- **Target: the gate** (`--gate Z`, GKMSProject dca1d5a's `uinet/train.py`, run read-only against the
+- **Target: the gate** (`--gate Z`, the group's private trainer (`uinet/train.py` at a pinned commit), run read-only against the
   rules-67 engine):
   - by default the target is 2.1's ensemble (all three recovered members as teachers);
   - where the labels' best move r leads the ensemble's choice by at least Z paired standard errors over the 16
@@ -215,11 +215,11 @@ All in, 10.9 CPU-s per labelled decision.
 | GPU | none |
 
 - Both stop rules are far off: labels 132 of 500 thread-hours, and the whole job under a day.
-- The workstation's GPU stays with the eidolon-sc TTS. It has no torch, and training a size-S fine-tune on the
+- The workstation's GPU stays with another GPU service (a TTS). It has no torch, and training a size-S fine-tune on the
   Mac is faster than installing one.
 - Label units run in one pool of 24 workers on the workstation (CPUs 0,2,…,14 and 16–31), validation and eval-R
   first. The driver ends with a done-line. Each worker holds 1.0–1.8 GB; 51 GB are free.
-- **Amendment (03:33, the user: "accelerate computing by simultaneously run from the Mac and workstation").** The
+- **Amendment (03:33, the user: run on the Mac and the workstation at once).** The
   Mac (M3 Max) runs the same unit list in reverse with 8 workers at nice 10, under caffeinate.
   - Each worker records a unit as started, with the time; `env/peer_sync.sh` shares done and started keys every 90 s,
     so neither machine starts a unit the other has taken.

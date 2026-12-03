@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# The steps after the labels, on the workstation alone (the user, 2026-12-03 ~08:45: "I'll leave soon, so move all
-# jobs to the workstation"; asked about installing onnx here, the user chose "No install; stop before export"):
+# The steps after the labels, on the workstation alone (the user, 2026-12-03 ~08:45: leaving soon, move all jobs to the workstation; asked about installing onnx here, the user chose no install, stop before export):
 #   1. wait for the label run's DONE line (the Mac's run was stopped at 08:45; its 778 rows are in out/labels-mac);
 #   2. split by unit split (workstation file first; every unit present or listed as refused);
 #   3. training files: all train units, and half of them (learning-curve check, PLAN.md §9);

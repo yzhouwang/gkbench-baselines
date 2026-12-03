@@ -1,0 +1,39 @@
+{
+ "units": "hifcore.json",
+ "rr_max": 480,
+ "deals": 480,
+ "rows": 480,
+ "duplicates": 0,
+ "rows_by_run": {
+  "<workspace>/uinet22-20261203/out/pilot-h-mac/h.jsonl.gz": 480
+ },
+ "rows_by_collection": {
+  "hif": 480
+ },
+ "refused": {},
+ "manifest": {
+  "code": {
+   "pipeline/common.py": "4a9799aabb47a734812e297d4a1c8866964d022273206108f7c89774d423fd78",
+   "pipeline/play_greedy_d.py": "a4e8268e2b17ffe7f6cd8f2ad8c84352bcb6ee8d89761290025aa88b50c2c4dc"
+  },
+  "model21_sha": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "nets": {
+   "M0-f100": "24084300978658a4a27f489f28582eb695482c6b5486065e32eab5233287debf",
+   "M0-f100-s2": "5a69b69ea5879f366f62a1c816f216983bec887341978873508c05ebcb93f92c",
+   "S0-f100": "cc6835aa44f324e0ab06ea656161ce3cb0ba3d24912cab77c8ab54504a4ca27c",
+   "S0-f100-s2": "f738d99a66fd945c521a7c5910c60a40ef22bfdefa8097a7a8f778a42ab259e4",
+   "S21": "aa7926e16069f8fac2013837745792905b3c66deb36b4c4f6284e06a281310a9"
+  },
+  "rr_max": 480,
+  "tool": "play_greedy_d",
+  "units": "hifcore.json",
+  "units_sha": "72c91e48c5d9e5aefe9f4f166388f05143aff860dd422a7be8632808aafb66fb"
+ },
+ "code_history": {
+  "<workspace>/uinet22-20261203/out/pilot-h-mac/h.jsonl.gz": []
+ },
+ "inputs": {
+  "<workspace>/uinet22-20261203/out/pilot-h-mac/h.jsonl.gz": "3cae4eb8f323b90d10ebaf19d27c0671c7abe790cb863911e7484d03f1d005fa"
+ },
+ "output": "2df3226bf658900e41f61d985ad5d2a7683b38bbfe6f89ac8f5c40bf317a75f3"
+}

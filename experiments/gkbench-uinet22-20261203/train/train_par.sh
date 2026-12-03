@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # PLAN.md §4's fine-tuning runs, in parallel on one GPU (the workstation, with the TTS stopped on the user's OK,
-# 2026-12-03 ~09:58: "Stop the TTS for training"): one process per (Z, member), each pinned to its own CPU, the same
+# 2026-12-03 ~09:58: to free the GPU for training): one process per (Z, member), each pinned to its own CPU, the same
 # arguments and seeds as train/train_all.sh, no CUDA memory cap. Logs CKDIR/z{Z}-m{i}.log; commands to
 # CKDIR/commands.txt. Fails if any run fails.
 #   train/train_par.sh TRAIN.jsonl.zst CKDIR "CPU CPU ..." Z [Z ...]      (absolute paths: the trainer changes the cwd)

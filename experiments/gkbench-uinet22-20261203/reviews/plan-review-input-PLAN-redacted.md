@@ -177,7 +177,7 @@ All in, 10.9 CPU-s per labelled decision.
 | GPU | none |
 
 - Both stop rules are far off: labels 132 of 500 thread-hours, and the whole job under a day.
-- The workstation's GPU stays with the eidolon-sc TTS. It has no torch, and training a size-S fine-tune on the
+- The workstation's GPU stays with another GPU service (a TTS). It has no torch, and training a size-S fine-tune on the
   Mac is faster than installing one.
 - Label units run in one pool of 24 workers (CPUs 0,2,…,14 and 16–31), validation and eval-R first. One gzip
   JSONL is appended per split and the driver ends with a done-line. Each worker holds 1.0–1.8 GB; 51 GB are free.
