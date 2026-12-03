@@ -1,0 +1,1627 @@
+{
+"split": "train",
+"deals": 1,
+"domain": "pilot",
+"units": [
+{
+"key": "uinet22:pilot:AS-HSAEP7SF:0",
+"idx": 0,
+"question": "AS-HSAEP7SF",
+"collection": "hajime",
+"family": "AS-HSAEP7SF",
+"split": "train",
+"deal": 0,
+"seed": 1562530649
+},
+{
+"key": "uinet22:pilot:AS-KAS533NW:0",
+"idx": 1,
+"question": "AS-KAS533NW",
+"collection": "hajime",
+"family": "AS-KAS533NW",
+"split": "train",
+"deal": 0,
+"seed": 531704739
+},
+{
+"key": "uinet22:pilot:AS-2GZ97QF6:0",
+"idx": 2,
+"question": "AS-2GZ97QF6",
+"collection": "hajime",
+"family": "AS-2GZ97QF6",
+"split": "train",
+"deal": 0,
+"seed": 1268770696
+},
+{
+"key": "uinet22:pilot:AS-5CRWDT5C:0",
+"idx": 3,
+"question": "AS-5CRWDT5C",
+"collection": "hajime",
+"family": "AS-5CRWDT5C",
+"split": "train",
+"deal": 0,
+"seed": 2108184578
+},
+{
+"key": "uinet22:pilot:AS-X8NXKZXW:0",
+"idx": 4,
+"question": "AS-X8NXKZXW",
+"collection": "hajime",
+"family": "AS-X8NXKZXW",
+"split": "train",
+"deal": 0,
+"seed": 1150736610
+},
+{
+"key": "uinet22:pilot:AS-RBR82XW7:0",
+"idx": 5,
+"question": "AS-RBR82XW7",
+"collection": "hajime",
+"family": "AS-RBR82XW7",
+"split": "train",
+"deal": 0,
+"seed": 137839399
+},
+{
+"key": "uinet22:pilot:AS-ZAC8DF5R:0",
+"idx": 6,
+"question": "AS-ZAC8DF5R",
+"collection": "hajime",
+"family": "AS-ZAC8DF5R",
+"split": "train",
+"deal": 0,
+"seed": 189053909
+},
+{
+"key": "uinet22:pilot:AS-A46436QG:0",
+"idx": 7,
+"question": "AS-A46436QG",
+"collection": "hajime",
+"family": "AS-A46436QG",
+"split": "train",
+"deal": 0,
+"seed": 370537853
+},
+{
+"key": "uinet22:pilot:AS-DDCRRSTM:0",
+"idx": 8,
+"question": "AS-DDCRRSTM",
+"collection": "hajime",
+"family": "AS-DDCRRSTM",
+"split": "train",
+"deal": 0,
+"seed": 852464536
+},
+{
+"key": "uinet22:pilot:AS-65FTXKDB:0",
+"idx": 9,
+"question": "AS-65FTXKDB",
+"collection": "u-yzhouwang-723768",
+"family": "AS-65FTXKDB",
+"split": "train",
+"deal": 0,
+"seed": 1657937447
+},
+{
+"key": "uinet22:pilot:AS-3HKH2T8B:0",
+"idx": 10,
+"question": "AS-3HKH2T8B",
+"collection": "u-yzhouwang-723768",
+"family": "AS-3HKH2T8B",
+"split": "train",
+"deal": 0,
+"seed": 941073917
+},
+{
+"key": "uinet22:pilot:AS-9JDXTM52:0",
+"idx": 11,
+"question": "AS-9JDXTM52",
+"collection": "u-yzhouwang-723768",
+"family": "AS-9JDXTM52",
+"split": "train",
+"deal": 0,
+"seed": 255522970
+},
+{
+"key": "uinet22:pilot:AS-Q7QMCGZ7:0",
+"idx": 12,
+"question": "AS-Q7QMCGZ7",
+"collection": "u-yzhouwang-723768",
+"family": "AS-Q7QMCGZ7",
+"split": "train",
+"deal": 0,
+"seed": 758563235
+},
+{
+"key": "uinet22:pilot:AS-6TYZBTZB:0",
+"idx": 13,
+"question": "AS-6TYZBTZB",
+"collection": "u-yzhouwang-723768",
+"family": "AS-6TYZBTZB",
+"split": "train",
+"deal": 0,
+"seed": 2134948625
+},
+{
+"key": "uinet22:pilot:AS-QYAGV8TN:0",
+"idx": 14,
+"question": "AS-QYAGV8TN",
+"collection": "u-yzhouwang-723768",
+"family": "AS-QYAGV8TN",
+"split": "train",
+"deal": 0,
+"seed": 1169189829
+},
+{
+"key": "uinet22:pilot:AS-XEMW7R9D:0",
+"idx": 15,
+"question": "AS-XEMW7R9D",
+"collection": "u-yzhouwang-723768",
+"family": "AS-XEMW7R9D",
+"split": "train",
+"deal": 0,
+"seed": 1546090760
+},
+{
+"key": "uinet22:pilot:AS-DR267RJK:0",
+"idx": 16,
+"question": "AS-DR267RJK",
+"collection": "u-yzhouwang-723768",
+"family": "AS-DR267RJK",
+"split": "train",
+"deal": 0,
+"seed": 136421984
+},
+{
+"key": "uinet22:pilot:AS-HZ2FZKTH:0",
+"idx": 17,
+"question": "AS-HZ2FZKTH",
+"collection": "u-yzhouwang-723768",
+"family": "AS-HZ2FZKTH",
+"split": "train",
+"deal": 0,
+"seed": 2010243716
+},
+{
+"key": "uinet22:pilot:AS-YJRZ6NNE:0",
+"idx": 18,
+"question": "AS-YJRZ6NNE",
+"collection": "u-yzhouwang-723768",
+"family": "AS-YJRZ6NNE",
+"split": "train",
+"deal": 0,
+"seed": 749057712
+},
+{
+"key": "uinet22:pilot:AS-TVZKFQVX:0",
+"idx": 19,
+"question": "AS-TVZKFQVX",
+"collection": "u-yzhouwang-723768",
+"family": "AS-TVZKFQVX",
+"split": "train",
+"deal": 0,
+"seed": 1853543047
+},
+{
+"key": "uinet22:pilot:AS-B44PBXXX:0",
+"idx": 20,
+"question": "AS-B44PBXXX",
+"collection": "u-yzhouwang-723768",
+"family": "AS-B44PBXXX",
+"split": "train",
+"deal": 0,
+"seed": 213305392
+},
+{
+"key": "uinet22:pilot:AS-QX4ANP3B:0",
+"idx": 21,
+"question": "AS-QX4ANP3B",
+"collection": "u-yzhouwang-723768",
+"family": "AS-QX4ANP3B",
+"split": "train",
+"deal": 0,
+"seed": 1856822146
+},
+{
+"key": "uinet22:pilot:AS-JH9ZBTX4:0",
+"idx": 22,
+"question": "AS-JH9ZBTX4",
+"collection": "u-yzhouwang-723768",
+"family": "AS-JH9ZBTX4",
+"split": "train",
+"deal": 0,
+"seed": 761291925
+},
+{
+"key": "uinet22:pilot:AS-FA6DRFDQ:0",
+"idx": 23,
+"question": "AS-FA6DRFDQ",
+"collection": "nia",
+"family": "AS-FA6DRFDQ",
+"split": "train",
+"deal": 0,
+"seed": 1053152940
+},
+{
+"key": "uinet22:pilot:AS-PBJNC3VW:0",
+"idx": 24,
+"question": "AS-PBJNC3VW",
+"collection": "nia",
+"family": "AS-PBJNC3VW",
+"split": "train",
+"deal": 0,
+"seed": 1519051610
+},
+{
+"key": "uinet22:pilot:AS-JW37GMX6:0",
+"idx": 25,
+"question": "AS-JW37GMX6",
+"collection": "nia",
+"family": "AS-JW37GMX6",
+"split": "train",
+"deal": 0,
+"seed": 1003580880
+},
+{
+"key": "uinet22:pilot:AS-DASSKHGM:0",
+"idx": 26,
+"question": "AS-DASSKHGM",
+"collection": "nia",
+"family": "AS-DASSKHGM",
+"split": "train",
+"deal": 0,
+"seed": 1691513566
+},
+{
+"key": "uinet22:pilot:AS-WM2JSZNP:0",
+"idx": 27,
+"question": "AS-WM2JSZNP",
+"collection": "nia",
+"family": "AS-WM2JSZNP",
+"split": "train",
+"deal": 0,
+"seed": 1957341374
+},
+{
+"key": "uinet22:pilot:AS-J6CJVSPJ:0",
+"idx": 28,
+"question": "AS-J6CJVSPJ",
+"collection": "nia",
+"family": "AS-J6CJVSPJ",
+"split": "train",
+"deal": 0,
+"seed": 1125873413
+},
+{
+"key": "uinet22:pilot:AS-NRSEXHK5:0",
+"idx": 29,
+"question": "AS-NRSEXHK5",
+"collection": "nia",
+"family": "AS-NRSEXHK5",
+"split": "train",
+"deal": 0,
+"seed": 2005840072
+},
+{
+"key": "uinet22:pilot:AS-42WKBMEY:0",
+"idx": 30,
+"question": "AS-42WKBMEY",
+"collection": "nia",
+"family": "AS-42WKBMEY",
+"split": "train",
+"deal": 0,
+"seed": 7163794
+},
+{
+"key": "uinet22:pilot:AS-KZTBY95B:0",
+"idx": 31,
+"question": "AS-KZTBY95B",
+"collection": "nia",
+"family": "AS-KZTBY95B",
+"split": "train",
+"deal": 0,
+"seed": 1969788567
+},
+{
+"key": "uinet22:pilot:AS-VCAKEATR:0",
+"idx": 32,
+"question": "AS-VCAKEATR",
+"collection": "nia",
+"family": "AS-VCAKEATR",
+"split": "train",
+"deal": 0,
+"seed": 2094808918
+},
+{
+"key": "uinet22:pilot:AS-KDKGZGR3:0",
+"idx": 33,
+"question": "AS-KDKGZGR3",
+"collection": "nia",
+"family": "AS-KDKGZGR3",
+"split": "train",
+"deal": 0,
+"seed": 1410194636
+},
+{
+"key": "uinet22:pilot:AS-K752VB84:0",
+"idx": 34,
+"question": "AS-K752VB84",
+"collection": "nia",
+"family": "AS-K752VB84",
+"split": "train",
+"deal": 0,
+"seed": 68380360
+},
+{
+"key": "uinet22:pilot:AS-XB8F8P23:0",
+"idx": 35,
+"question": "AS-XB8F8P23",
+"collection": "nia",
+"family": "AS-XB8F8P23",
+"split": "train",
+"deal": 0,
+"seed": 189206307
+},
+{
+"key": "uinet22:pilot:AS-Q7SBXDEP:0",
+"idx": 36,
+"question": "AS-Q7SBXDEP",
+"collection": "nia",
+"family": "AS-Q7SBXDEP",
+"split": "train",
+"deal": 0,
+"seed": 1794173413
+},
+{
+"key": "uinet22:pilot:AS-298N2RCH:0",
+"idx": 37,
+"question": "AS-298N2RCH",
+"collection": "nia",
+"family": "AS-298N2RCH",
+"split": "train",
+"deal": 0,
+"seed": 35259586
+},
+{
+"key": "uinet22:pilot:AS-ZAJF9HZA:0",
+"idx": 38,
+"question": "AS-ZAJF9HZA",
+"collection": "nia",
+"family": "AS-ZAJF9HZA",
+"split": "train",
+"deal": 0,
+"seed": 1057306090
+},
+{
+"key": "uinet22:pilot:AS-52BVZE2C:0",
+"idx": 39,
+"question": "AS-52BVZE2C",
+"collection": "nia",
+"family": "AS-52BVZE2C",
+"split": "train",
+"deal": 0,
+"seed": 1971547552
+},
+{
+"key": "uinet22:pilot:AS-H4QM4JEN:0",
+"idx": 40,
+"question": "AS-H4QM4JEN",
+"collection": "nia",
+"family": "AS-H4QM4JEN",
+"split": "train",
+"deal": 0,
+"seed": 1156373997
+},
+{
+"key": "uinet22:pilot:AS-56BZ83EB:0",
+"idx": 41,
+"question": "AS-56BZ83EB",
+"collection": "nia",
+"family": "AS-56BZ83EB",
+"split": "train",
+"deal": 0,
+"seed": 1779025408
+},
+{
+"key": "uinet22:pilot:AS-68FWQEB6:0",
+"idx": 42,
+"question": "AS-68FWQEB6",
+"collection": "hif",
+"family": "AS-68FWQEB6",
+"split": "train",
+"deal": 0,
+"seed": 31510579
+},
+{
+"key": "uinet22:pilot:AS-5BCW7MC9:0",
+"idx": 43,
+"question": "AS-5BCW7MC9",
+"collection": "hif",
+"family": "AS-5BCW7MC9",
+"split": "train",
+"deal": 0,
+"seed": 382131829
+},
+{
+"key": "uinet22:pilot:AS-Q8A7HQSR:0",
+"idx": 44,
+"question": "AS-Q8A7HQSR",
+"collection": "hif",
+"family": "AS-Q8A7HQSR",
+"split": "train",
+"deal": 0,
+"seed": 410804582
+},
+{
+"key": "uinet22:pilot:AS-BA4RDVEG:0",
+"idx": 45,
+"question": "AS-BA4RDVEG",
+"collection": "hif",
+"family": "AS-BA4RDVEG",
+"split": "train",
+"deal": 0,
+"seed": 46212094
+},
+{
+"key": "uinet22:pilot:AS-XYS7BQBN:0",
+"idx": 46,
+"question": "AS-XYS7BQBN",
+"collection": "hif",
+"family": "AS-XYS7BQBN",
+"split": "train",
+"deal": 0,
+"seed": 267287623
+},
+{
+"key": "uinet22:pilot:AS-C3C3APN8:0",
+"idx": 47,
+"question": "AS-C3C3APN8",
+"collection": "hif",
+"family": "AS-C3C3APN8",
+"split": "train",
+"deal": 0,
+"seed": 1074732598
+},
+{
+"key": "uinet22:pilot:AS-2CRAZXA5:0",
+"idx": 48,
+"question": "AS-2CRAZXA5",
+"collection": "hif",
+"family": "AS-2CRAZXA5",
+"split": "train",
+"deal": 0,
+"seed": 832527000
+},
+{
+"key": "uinet22:pilot:AS-HNNWB5JP:0",
+"idx": 49,
+"question": "AS-HNNWB5JP",
+"collection": "hif",
+"family": "AS-HNNWB5JP",
+"split": "train",
+"deal": 0,
+"seed": 344541113
+},
+{
+"key": "uinet22:pilot:AS-G2Q2JWHC:0",
+"idx": 50,
+"question": "AS-G2Q2JWHC",
+"collection": "hif",
+"family": "AS-G2Q2JWHC",
+"split": "train",
+"deal": 0,
+"seed": 1175933756
+},
+{
+"key": "uinet22:pilot:AS-VW3MWW4R:0",
+"idx": 51,
+"question": "AS-VW3MWW4R",
+"collection": "hif",
+"family": "AS-VW3MWW4R",
+"split": "train",
+"deal": 0,
+"seed": 1480292904
+},
+{
+"key": "uinet22:pilot:AS-8XWEB6CH:0",
+"idx": 52,
+"question": "AS-8XWEB6CH",
+"collection": "hif",
+"family": "AS-8XWEB6CH",
+"split": "train",
+"deal": 0,
+"seed": 1145737578
+},
+{
+"key": "uinet22:pilot:AS-5C9QCB5M:0",
+"idx": 53,
+"question": "AS-5C9QCB5M",
+"collection": "hif",
+"family": "AS-5C9QCB5M",
+"split": "train",
+"deal": 0,
+"seed": 1636435093
+},
+{
+"key": "uinet22:pilot:AS-ACRGS75W:0",
+"idx": 54,
+"question": "AS-ACRGS75W",
+"collection": "hif",
+"family": "AS-ACRGS75W",
+"split": "train",
+"deal": 0,
+"seed": 633764074
+},
+{
+"key": "uinet22:pilot:AS-AY2CAP3X:0",
+"idx": 55,
+"question": "AS-AY2CAP3X",
+"collection": "hif",
+"family": "AS-AY2CAP3X",
+"split": "train",
+"deal": 0,
+"seed": 413877771
+},
+{
+"key": "uinet22:pilot:AS-2AXJNW8X:0",
+"idx": 56,
+"question": "AS-2AXJNW8X",
+"collection": "hif",
+"family": "AS-2AXJNW8X",
+"split": "train",
+"deal": 0,
+"seed": 751949783
+},
+{
+"key": "uinet22:pilot:AS-B22XDKBJ:0",
+"idx": 57,
+"question": "AS-B22XDKBJ",
+"collection": "hif",
+"family": "AS-B22XDKBJ",
+"split": "train",
+"deal": 0,
+"seed": 950451714
+},
+{
+"key": "uinet22:pilot:AS-EMJ6TDQ3:0",
+"idx": 58,
+"question": "AS-EMJ6TDQ3",
+"collection": "hif",
+"family": "AS-EMJ6TDQ3",
+"split": "train",
+"deal": 0,
+"seed": 933524457
+},
+{
+"key": "uinet22:pilot:AS-VBR4JKEJ:0",
+"idx": 59,
+"question": "AS-VBR4JKEJ",
+"collection": "hif",
+"family": "AS-VBR4JKEJ",
+"split": "train",
+"deal": 0,
+"seed": 1242166459
+},
+{
+"key": "uinet22:pilot:AS-9K9C74X9:0",
+"idx": 60,
+"question": "AS-9K9C74X9",
+"collection": "hif",
+"family": "AS-9K9C74X9",
+"split": "train",
+"deal": 0,
+"seed": 1276096864
+},
+{
+"key": "uinet22:pilot:AS-7GKYBAW3:0",
+"idx": 61,
+"question": "AS-7GKYBAW3",
+"collection": "hif",
+"family": "AS-7GKYBAW3",
+"split": "train",
+"deal": 0,
+"seed": 1575887831
+},
+{
+"key": "uinet22:pilot:AS-FAC52443:0",
+"idx": 62,
+"question": "AS-FAC52443",
+"collection": "hif",
+"family": "AS-FAC52443",
+"split": "train",
+"deal": 0,
+"seed": 1519522815
+},
+{
+"key": "uinet22:pilot:AS-2FTNGCRA:0",
+"idx": 63,
+"question": "AS-2FTNGCRA",
+"collection": "hif",
+"family": "AS-2FTNGCRA",
+"split": "train",
+"deal": 0,
+"seed": 643069745
+},
+{
+"key": "uinet22:pilot:AS-VRAWFSJK:0",
+"idx": 64,
+"question": "AS-VRAWFSJK",
+"collection": "hif",
+"family": "AS-VRAWFSJK",
+"split": "train",
+"deal": 0,
+"seed": 1053982490
+},
+{
+"key": "uinet22:pilot:AS-9MGTQ3FR:0",
+"idx": 65,
+"question": "AS-9MGTQ3FR",
+"collection": "hif",
+"family": "AS-9MGTQ3FR",
+"split": "train",
+"deal": 0,
+"seed": 1173362516
+},
+{
+"key": "uinet22:pilot:AS-3FADM2S2:0",
+"idx": 66,
+"question": "AS-3FADM2S2",
+"collection": "hif",
+"family": "AS-3FADM2S2",
+"split": "train",
+"deal": 0,
+"seed": 1252625398
+},
+{
+"key": "uinet22:pilot:AS-A9N5F6S9:0",
+"idx": 67,
+"question": "AS-A9N5F6S9",
+"collection": "hif",
+"family": "AS-A9N5F6S9",
+"split": "train",
+"deal": 0,
+"seed": 2014205763
+},
+{
+"key": "uinet22:pilot:AS-2MVMV8MT:0",
+"idx": 68,
+"question": "AS-2MVMV8MT",
+"collection": "hif",
+"family": "AS-2MVMV8MT",
+"split": "train",
+"deal": 0,
+"seed": 1751861809
+},
+{
+"key": "uinet22:pilot:AS-M62D442T:0",
+"idx": 69,
+"question": "AS-M62D442T",
+"collection": "hif",
+"family": "AS-M62D442T",
+"split": "train",
+"deal": 0,
+"seed": 1187726211
+},
+{
+"key": "uinet22:pilot:AS-MC4EA7S2:0",
+"idx": 70,
+"question": "AS-MC4EA7S2",
+"collection": "hif",
+"family": "AS-MC4EA7S2",
+"split": "train",
+"deal": 0,
+"seed": 688614969
+},
+{
+"key": "uinet22:pilot:AS-YMESH3GA:0",
+"idx": 71,
+"question": "AS-YMESH3GA",
+"collection": "hif",
+"family": "AS-YMESH3GA",
+"split": "train",
+"deal": 0,
+"seed": 708228635
+},
+{
+"key": "uinet22:pilot:AS-DWC69G88:0",
+"idx": 72,
+"question": "AS-DWC69G88",
+"collection": "hif",
+"family": "AS-DWC69G88",
+"split": "train",
+"deal": 0,
+"seed": 1203063336
+},
+{
+"key": "uinet22:pilot:AS-N7JK4S6Q:0",
+"idx": 73,
+"question": "AS-N7JK4S6Q",
+"collection": "hif",
+"family": "AS-N7JK4S6Q",
+"split": "train",
+"deal": 0,
+"seed": 908097618
+},
+{
+"key": "uinet22:pilot:AS-BB7HDTFN:0",
+"idx": 74,
+"question": "AS-BB7HDTFN",
+"collection": "hif",
+"family": "AS-BB7HDTFN",
+"split": "train",
+"deal": 0,
+"seed": 1649857619
+},
+{
+"key": "uinet22:pilot:AS-9QQH3R7N:0",
+"idx": 75,
+"question": "AS-9QQH3R7N",
+"collection": "hif",
+"family": "AS-9QQH3R7N",
+"split": "train",
+"deal": 0,
+"seed": 211475148
+},
+{
+"key": "uinet22:pilot:AS-CVD67TFP:0",
+"idx": 76,
+"question": "AS-CVD67TFP",
+"collection": "hif",
+"family": "AS-CVD67TFP",
+"split": "train",
+"deal": 0,
+"seed": 1744163677
+},
+{
+"key": "uinet22:pilot:AS-CECBCH7C:0",
+"idx": 77,
+"question": "AS-CECBCH7C",
+"collection": "hif",
+"family": "AS-CECBCH7C",
+"split": "train",
+"deal": 0,
+"seed": 753120069
+},
+{
+"key": "uinet22:pilot:AS-3Q35NAKM:0",
+"idx": 78,
+"question": "AS-3Q35NAKM",
+"collection": "hif",
+"family": "AS-3Q35NAKM",
+"split": "train",
+"deal": 0,
+"seed": 1379329763
+},
+{
+"key": "uinet22:pilot:AS-34VMEWTF:0",
+"idx": 79,
+"question": "AS-34VMEWTF",
+"collection": "hif",
+"family": "AS-34VMEWTF",
+"split": "train",
+"deal": 0,
+"seed": 333673331
+},
+{
+"key": "uinet22:pilot:AS-4PQXZKG9:0",
+"idx": 80,
+"question": "AS-4PQXZKG9",
+"collection": "hif",
+"family": "AS-4PQXZKG9",
+"split": "train",
+"deal": 0,
+"seed": 180801840
+},
+{
+"key": "uinet22:pilot:AS-GSHRB376:0",
+"idx": 81,
+"question": "AS-GSHRB376",
+"collection": "hif",
+"family": "AS-GSHRB376",
+"split": "train",
+"deal": 0,
+"seed": 1247257304
+},
+{
+"key": "uinet22:pilot:AS-J2RACWER:0",
+"idx": 82,
+"question": "AS-J2RACWER",
+"collection": "hif",
+"family": "AS-J2RACWER",
+"split": "train",
+"deal": 0,
+"seed": 1007029449
+},
+{
+"key": "uinet22:pilot:AS-2KZXYJ3G:0",
+"idx": 83,
+"question": "AS-2KZXYJ3G",
+"collection": "hif",
+"family": "AS-2KZXYJ3G",
+"split": "train",
+"deal": 0,
+"seed": 1737628379
+},
+{
+"key": "uinet22:pilot:AS-HMK49N2E:0",
+"idx": 84,
+"question": "AS-HMK49N2E",
+"collection": "hif",
+"family": "AS-HMK49N2E",
+"split": "train",
+"deal": 0,
+"seed": 279648234
+},
+{
+"key": "uinet22:pilot:AS-CDDGNNPT:0",
+"idx": 85,
+"question": "AS-CDDGNNPT",
+"collection": "hif",
+"family": "AS-CDDGNNPT",
+"split": "train",
+"deal": 0,
+"seed": 834445264
+},
+{
+"key": "uinet22:pilot:AS-WK7PSMJB:0",
+"idx": 86,
+"question": "AS-WK7PSMJB",
+"collection": "hif",
+"family": "AS-WK7PSMJB",
+"split": "train",
+"deal": 0,
+"seed": 1308213589
+},
+{
+"key": "uinet22:pilot:AS-88X92JA8:0",
+"idx": 87,
+"question": "AS-88X92JA8",
+"collection": "hif",
+"family": "AS-88X92JA8",
+"split": "train",
+"deal": 0,
+"seed": 1665371060
+},
+{
+"key": "uinet22:pilot:AS-JN5EHX5R:0",
+"idx": 88,
+"question": "AS-JN5EHX5R",
+"collection": "hif",
+"family": "AS-JN5EHX5R",
+"split": "train",
+"deal": 0,
+"seed": 1099845175
+},
+{
+"key": "uinet22:pilot:AS-227HBGHS:0",
+"idx": 89,
+"question": "AS-227HBGHS",
+"collection": "hif",
+"family": "AS-227HBGHS",
+"split": "train",
+"deal": 0,
+"seed": 464910327
+},
+{
+"key": "uinet22:pilot:AS-6X7ZQGME:0",
+"idx": 90,
+"question": "AS-6X7ZQGME",
+"collection": "hif",
+"family": "AS-6X7ZQGME",
+"split": "train",
+"deal": 0,
+"seed": 1497135301
+},
+{
+"key": "uinet22:pilot:AS-QSBM9BMJ:0",
+"idx": 91,
+"question": "AS-QSBM9BMJ",
+"collection": "hif",
+"family": "AS-QSBM9BMJ",
+"split": "train",
+"deal": 0,
+"seed": 1976553090
+},
+{
+"key": "uinet22:pilot:AS-3NY4FZ5Z:0",
+"idx": 92,
+"question": "AS-3NY4FZ5Z",
+"collection": "hif",
+"family": "AS-3NY4FZ5Z",
+"split": "train",
+"deal": 0,
+"seed": 1044491719
+},
+{
+"key": "uinet22:pilot:AS-KETSQ8T3:0",
+"idx": 93,
+"question": "AS-KETSQ8T3",
+"collection": "hif",
+"family": "AS-KETSQ8T3",
+"split": "train",
+"deal": 0,
+"seed": 1992915774
+},
+{
+"key": "uinet22:pilot:AS-SCASSX2G:0",
+"idx": 94,
+"question": "AS-SCASSX2G",
+"collection": "hif",
+"family": "AS-SCASSX2G",
+"split": "train",
+"deal": 0,
+"seed": 1827130717
+},
+{
+"key": "uinet22:pilot:AS-2RNVYBWF:0",
+"idx": 95,
+"question": "AS-2RNVYBWF",
+"collection": "hif",
+"family": "AS-2RNVYBWF",
+"split": "train",
+"deal": 0,
+"seed": 532441878
+},
+{
+"key": "uinet22:pilot:AS-YZCDXQTZ:0",
+"idx": 96,
+"question": "AS-YZCDXQTZ",
+"collection": "hif",
+"family": "AS-YZCDXQTZ",
+"split": "train",
+"deal": 0,
+"seed": 20410246
+},
+{
+"key": "uinet22:pilot:AS-RVRTBE4F:0",
+"idx": 97,
+"question": "AS-RVRTBE4F",
+"collection": "hif",
+"family": "AS-RVRTBE4F",
+"split": "train",
+"deal": 0,
+"seed": 895796240
+},
+{
+"key": "uinet22:pilot:AS-MBSZ77BC:0",
+"idx": 98,
+"question": "AS-MBSZ77BC",
+"collection": "hif",
+"family": "AS-MBSZ77BC",
+"split": "train",
+"deal": 0,
+"seed": 21099194
+},
+{
+"key": "uinet22:pilot:AS-2B4ESEP7:0",
+"idx": 99,
+"question": "AS-2B4ESEP7",
+"collection": "hif",
+"family": "AS-2B4ESEP7",
+"split": "train",
+"deal": 0,
+"seed": 1207927505
+},
+{
+"key": "uinet22:pilot:AS-C3T4ZDTD:0",
+"idx": 100,
+"question": "AS-C3T4ZDTD",
+"collection": "hif",
+"family": "AS-C3T4ZDTD",
+"split": "train",
+"deal": 0,
+"seed": 1423080913
+},
+{
+"key": "uinet22:pilot:AS-RGC75Q3K:0",
+"idx": 101,
+"question": "AS-RGC75Q3K",
+"collection": "hif",
+"family": "AS-RGC75Q3K",
+"split": "train",
+"deal": 0,
+"seed": 1477831212
+},
+{
+"key": "uinet22:pilot:AS-FD4JEXVS:0",
+"idx": 102,
+"question": "AS-FD4JEXVS",
+"collection": "hif",
+"family": "AS-FD4JEXVS",
+"split": "train",
+"deal": 0,
+"seed": 452318284
+},
+{
+"key": "uinet22:pilot:AS-N5AZ37XZ:0",
+"idx": 103,
+"question": "AS-N5AZ37XZ",
+"collection": "hif",
+"family": "AS-N5AZ37XZ",
+"split": "train",
+"deal": 0,
+"seed": 800980581
+},
+{
+"key": "uinet22:pilot:AS-MMQJH47C:0",
+"idx": 104,
+"question": "AS-MMQJH47C",
+"collection": "hif",
+"family": "AS-MMQJH47C",
+"split": "train",
+"deal": 0,
+"seed": 656361609
+},
+{
+"key": "uinet22:pilot:AS-XSHAKXS7:0",
+"idx": 105,
+"question": "AS-XSHAKXS7",
+"collection": "hif",
+"family": "AS-XSHAKXS7",
+"split": "train",
+"deal": 0,
+"seed": 535230177
+},
+{
+"key": "uinet22:pilot:AS-C3V932WC:0",
+"idx": 106,
+"question": "AS-C3V932WC",
+"collection": "hif",
+"family": "AS-C3V932WC",
+"split": "train",
+"deal": 0,
+"seed": 207131916
+},
+{
+"key": "uinet22:pilot:AS-2TV9P3TF:0",
+"idx": 107,
+"question": "AS-2TV9P3TF",
+"collection": "hif",
+"family": "AS-2TV9P3TF",
+"split": "train",
+"deal": 0,
+"seed": 795701208
+},
+{
+"key": "uinet22:pilot:AS-326RMJEV:0",
+"idx": 108,
+"question": "AS-326RMJEV",
+"collection": "hif",
+"family": "AS-326RMJEV",
+"split": "train",
+"deal": 0,
+"seed": 40503766
+},
+{
+"key": "uinet22:pilot:AS-ZK5923MZ:0",
+"idx": 109,
+"question": "AS-ZK5923MZ",
+"collection": "hif",
+"family": "AS-ZK5923MZ",
+"split": "train",
+"deal": 0,
+"seed": 1335045074
+},
+{
+"key": "uinet22:pilot:AS-3HVEWDMR:0",
+"idx": 110,
+"question": "AS-3HVEWDMR",
+"collection": "hif",
+"family": "AS-3HVEWDMR",
+"split": "train",
+"deal": 0,
+"seed": 1139538783
+},
+{
+"key": "uinet22:pilot:AS-JTXYMVFM:0",
+"idx": 111,
+"question": "AS-JTXYMVFM",
+"collection": "hif",
+"family": "AS-JTXYMVFM",
+"split": "train",
+"deal": 0,
+"seed": 391342937
+},
+{
+"key": "uinet22:pilot:AS-Q9WDV689:0",
+"idx": 112,
+"question": "AS-Q9WDV689",
+"collection": "hif",
+"family": "AS-Q9WDV689",
+"split": "train",
+"deal": 0,
+"seed": 1925869517
+},
+{
+"key": "uinet22:pilot:AS-BYTQCV2K:0",
+"idx": 113,
+"question": "AS-BYTQCV2K",
+"collection": "hif",
+"family": "AS-BYTQCV2K",
+"split": "train",
+"deal": 0,
+"seed": 932435963
+},
+{
+"key": "uinet22:pilot:AS-9RBJ2A3Q:0",
+"idx": 114,
+"question": "AS-9RBJ2A3Q",
+"collection": "hif",
+"family": "AS-9RBJ2A3Q",
+"split": "train",
+"deal": 0,
+"seed": 430420264
+},
+{
+"key": "uinet22:pilot:AS-TSYPQ8GG:0",
+"idx": 115,
+"question": "AS-TSYPQ8GG",
+"collection": "hif",
+"family": "AS-TSYPQ8GG",
+"split": "train",
+"deal": 0,
+"seed": 5552790
+},
+{
+"key": "uinet22:pilot:AS-KVF2C7SE:0",
+"idx": 116,
+"question": "AS-KVF2C7SE",
+"collection": "hif",
+"family": "AS-KVF2C7SE",
+"split": "train",
+"deal": 0,
+"seed": 1545080426
+},
+{
+"key": "uinet22:pilot:AS-AAGAP92F:0",
+"idx": 117,
+"question": "AS-AAGAP92F",
+"collection": "hif",
+"family": "AS-AAGAP92F",
+"split": "train",
+"deal": 0,
+"seed": 511829651
+},
+{
+"key": "uinet22:pilot:AS-5CF5HRHX:0",
+"idx": 118,
+"question": "AS-5CF5HRHX",
+"collection": "hif",
+"family": "AS-5CF5HRHX",
+"split": "train",
+"deal": 0,
+"seed": 870764057
+},
+{
+"key": "uinet22:pilot:AS-R2ES7F35:0",
+"idx": 119,
+"question": "AS-R2ES7F35",
+"collection": "hif",
+"family": "AS-R2ES7F35",
+"split": "train",
+"deal": 0,
+"seed": 550388355
+},
+{
+"key": "uinet22:pilot:AS-NDTA6NHT:0",
+"idx": 120,
+"question": "AS-NDTA6NHT",
+"collection": "hif",
+"family": "AS-NDTA6NHT",
+"split": "train",
+"deal": 0,
+"seed": 858797988
+},
+{
+"key": "uinet22:pilot:AS-9RTFW9MY:0",
+"idx": 121,
+"question": "AS-9RTFW9MY",
+"collection": "hif",
+"family": "AS-9RTFW9MY",
+"split": "train",
+"deal": 0,
+"seed": 193349521
+},
+{
+"key": "uinet22:pilot:AS-SAGG7R4F:0",
+"idx": 122,
+"question": "AS-SAGG7R4F",
+"collection": "hif",
+"family": "AS-SAGG7R4F",
+"split": "train",
+"deal": 0,
+"seed": 14892079
+},
+{
+"key": "uinet22:pilot:AS-FVEZRFFM:0",
+"idx": 123,
+"question": "AS-FVEZRFFM",
+"collection": "hif",
+"family": "AS-FVEZRFFM",
+"split": "train",
+"deal": 0,
+"seed": 256679937
+},
+{
+"key": "uinet22:pilot:AS-3TJXEB7T:0",
+"idx": 124,
+"question": "AS-3TJXEB7T",
+"collection": "hif",
+"family": "AS-3TJXEB7T",
+"split": "train",
+"deal": 0,
+"seed": 2137118826
+},
+{
+"key": "uinet22:pilot:AS-KKYQ7MPQ:0",
+"idx": 125,
+"question": "AS-KKYQ7MPQ",
+"collection": "hif",
+"family": "AS-KKYQ7MPQ",
+"split": "train",
+"deal": 0,
+"seed": 1915928424
+},
+{
+"key": "uinet22:pilot:AS-7ZRFY785:0",
+"idx": 126,
+"question": "AS-7ZRFY785",
+"collection": "hif",
+"family": "AS-7ZRFY785",
+"split": "train",
+"deal": 0,
+"seed": 480768334
+},
+{
+"key": "uinet22:pilot:AS-P9N9PS57:0",
+"idx": 127,
+"question": "AS-P9N9PS57",
+"collection": "hif",
+"family": "AS-P9N9PS57",
+"split": "train",
+"deal": 0,
+"seed": 1449013074
+},
+{
+"key": "uinet22:pilot:AS-BKWSZCWM:0",
+"idx": 128,
+"question": "AS-BKWSZCWM",
+"collection": "hif",
+"family": "AS-BKWSZCWM",
+"split": "train",
+"deal": 0,
+"seed": 1157722773
+},
+{
+"key": "uinet22:pilot:AS-H2CM3PCN:0",
+"idx": 129,
+"question": "AS-H2CM3PCN",
+"collection": "hif",
+"family": "AS-H2CM3PCN",
+"split": "train",
+"deal": 0,
+"seed": 1770515967
+},
+{
+"key": "uinet22:pilot:AS-5XW2NQX6:0",
+"idx": 130,
+"question": "AS-5XW2NQX6",
+"collection": "hif",
+"family": "AS-5XW2NQX6",
+"split": "train",
+"deal": 0,
+"seed": 1182673952
+},
+{
+"key": "uinet22:pilot:AS-PWVAS77D:0",
+"idx": 131,
+"question": "AS-PWVAS77D",
+"collection": "hif",
+"family": "AS-PWVAS77D",
+"split": "train",
+"deal": 0,
+"seed": 1307310748
+},
+{
+"key": "uinet22:pilot:AS-AJJQRDCN:0",
+"idx": 132,
+"question": "AS-AJJQRDCN",
+"collection": "hif",
+"family": "AS-AJJQRDCN",
+"split": "train",
+"deal": 0,
+"seed": 1755684372
+},
+{
+"key": "uinet22:pilot:AS-NP9CE9RZ:0",
+"idx": 133,
+"question": "AS-NP9CE9RZ",
+"collection": "hif",
+"family": "AS-NP9CE9RZ",
+"split": "train",
+"deal": 0,
+"seed": 2030542085
+},
+{
+"key": "uinet22:pilot:AS-BJQBSA96:0",
+"idx": 134,
+"question": "AS-BJQBSA96",
+"collection": "hif",
+"family": "AS-BJQBSA96",
+"split": "train",
+"deal": 0,
+"seed": 1092229667
+},
+{
+"key": "uinet22:pilot:AS-8YXR2DCQ:0",
+"idx": 135,
+"question": "AS-8YXR2DCQ",
+"collection": "hif",
+"family": "AS-8YXR2DCQ",
+"split": "train",
+"deal": 0,
+"seed": 783887307
+},
+{
+"key": "uinet22:pilot:AS-2GST7F74:0",
+"idx": 136,
+"question": "AS-2GST7F74",
+"collection": "hif",
+"family": "AS-2GST7F74",
+"split": "train",
+"deal": 0,
+"seed": 1985836941
+},
+{
+"key": "uinet22:pilot:AS-4M43YAMC:0",
+"idx": 137,
+"question": "AS-4M43YAMC",
+"collection": "hif",
+"family": "AS-4M43YAMC",
+"split": "train",
+"deal": 0,
+"seed": 4652718
+},
+{
+"key": "uinet22:pilot:AS-FVAKJSW5:0",
+"idx": 138,
+"question": "AS-FVAKJSW5",
+"collection": "hif",
+"family": "AS-FVAKJSW5",
+"split": "train",
+"deal": 0,
+"seed": 2071848693
+},
+{
+"key": "uinet22:pilot:AS-ZWQH4TSR:0",
+"idx": 139,
+"question": "AS-ZWQH4TSR",
+"collection": "hif",
+"family": "AS-ZWQH4TSR",
+"split": "train",
+"deal": 0,
+"seed": 672546565
+},
+{
+"key": "uinet22:pilot:AS-4T4FSXKG:0",
+"idx": 140,
+"question": "AS-4T4FSXKG",
+"collection": "hif",
+"family": "AS-4T4FSXKG",
+"split": "train",
+"deal": 0,
+"seed": 380975101
+},
+{
+"key": "uinet22:pilot:AS-9EBT4Q3D:0",
+"idx": 141,
+"question": "AS-9EBT4Q3D",
+"collection": "idolroad",
+"family": "AS-9EBT4Q3D",
+"split": "train",
+"deal": 0,
+"seed": 2069820737
+},
+{
+"key": "uinet22:pilot:AS-V2CGM7PW:0",
+"idx": 142,
+"question": "AS-V2CGM7PW",
+"collection": "idolroad",
+"family": "AS-V2CGM7PW",
+"split": "train",
+"deal": 0,
+"seed": 752830425
+},
+{
+"key": "uinet22:pilot:AS-8HQKX6F5:0",
+"idx": 143,
+"question": "AS-8HQKX6F5",
+"collection": "idolroad",
+"family": "AS-8HQKX6F5",
+"split": "train",
+"deal": 0,
+"seed": 1769128082
+},
+{
+"key": "uinet22:pilot:AS-FSR3GV6G:0",
+"idx": 144,
+"question": "AS-FSR3GV6G",
+"collection": "idolroad",
+"family": "AS-FSR3GV6G",
+"split": "train",
+"deal": 0,
+"seed": 1333477424
+},
+{
+"key": "uinet22:pilot:AS-46HDK26E:0",
+"idx": 145,
+"question": "AS-46HDK26E",
+"collection": "idolroad",
+"family": "AS-46HDK26E",
+"split": "train",
+"deal": 0,
+"seed": 1435774784
+},
+{
+"key": "uinet22:pilot:AS-4B9TC274:0",
+"idx": 146,
+"question": "AS-4B9TC274",
+"collection": "idolroad",
+"family": "AS-4B9TC274",
+"split": "train",
+"deal": 0,
+"seed": 575918794
+},
+{
+"key": "uinet22:pilot:AS-7XC7F7EZ:0",
+"idx": 147,
+"question": "AS-7XC7F7EZ",
+"collection": "idolroad",
+"family": "AS-7XC7F7EZ",
+"split": "train",
+"deal": 0,
+"seed": 590600752
+},
+{
+"key": "uinet22:pilot:AS-25XDKMS6:0",
+"idx": 148,
+"question": "AS-25XDKMS6",
+"collection": "idolroad",
+"family": "AS-25XDKMS6",
+"split": "train",
+"deal": 0,
+"seed": 334707015
+},
+{
+"key": "uinet22:pilot:AS-HGYD625C:0",
+"idx": 149,
+"question": "AS-HGYD625C",
+"collection": "idolroad",
+"family": "AS-HGYD625C",
+"split": "train",
+"deal": 0,
+"seed": 185070204
+},
+{
+"key": "uinet22:pilot:AS-AEKWSA99:0",
+"idx": 150,
+"question": "AS-AEKWSA99",
+"collection": "idolroad",
+"family": "AS-AEKWSA99",
+"split": "train",
+"deal": 0,
+"seed": 1770440740
+},
+{
+"key": "uinet22:pilot:AS-52QWJHW5:0",
+"idx": 151,
+"question": "AS-52QWJHW5",
+"collection": "idolroad",
+"family": "AS-52QWJHW5",
+"split": "train",
+"deal": 0,
+"seed": 577365038
+},
+{
+"key": "uinet22:pilot:AS-KDQP25P9:0",
+"idx": 152,
+"question": "AS-KDQP25P9",
+"collection": "idolroad",
+"family": "AS-KDQP25P9",
+"split": "train",
+"deal": 0,
+"seed": 370620452
+},
+{
+"key": "uinet22:pilot:AS-RM4NBAFA:0",
+"idx": 153,
+"question": "AS-RM4NBAFA",
+"collection": "idolroad",
+"family": "AS-RM4NBAFA",
+"split": "train",
+"deal": 0,
+"seed": 1068776481
+},
+{
+"key": "uinet22:pilot:AS-HMT9N34W:0",
+"idx": 154,
+"question": "AS-HMT9N34W",
+"collection": "idolroad",
+"family": "AS-HMT9N34W",
+"split": "train",
+"deal": 0,
+"seed": 2115712575
+},
+{
+"key": "uinet22:pilot:AS-3QYQ9RPC:0",
+"idx": 155,
+"question": "AS-3QYQ9RPC",
+"collection": "idolroad",
+"family": "AS-3QYQ9RPC",
+"split": "train",
+"deal": 0,
+"seed": 1706883460
+},
+{
+"key": "uinet22:pilot:AS-4RMXG4JC:0",
+"idx": 156,
+"question": "AS-4RMXG4JC",
+"collection": "idolroad",
+"family": "AS-4RMXG4JC",
+"split": "train",
+"deal": 0,
+"seed": 81837992
+},
+{
+"key": "uinet22:pilot:AS-66R4NQP2:0",
+"idx": 157,
+"question": "AS-66R4NQP2",
+"collection": "idolroad",
+"family": "AS-66R4NQP2",
+"split": "train",
+"deal": 0,
+"seed": 1479681038
+},
+{
+"key": "uinet22:pilot:AS-BK5TXSBG:0",
+"idx": 158,
+"question": "AS-BK5TXSBG",
+"collection": "idolroad",
+"family": "AS-BK5TXSBG",
+"split": "train",
+"deal": 0,
+"seed": 1229708593
+},
+{
+"key": "uinet22:pilot:AS-7WFEV32R:0",
+"idx": 159,
+"question": "AS-7WFEV32R",
+"collection": "idolroad",
+"family": "AS-7WFEV32R",
+"split": "train",
+"deal": 0,
+"seed": 713768641
+},
+{
+"key": "uinet22:pilot:AS-3D65HGWG:0",
+"idx": 160,
+"question": "AS-3D65HGWG",
+"collection": "idolroad",
+"family": "AS-3D65HGWG",
+"split": "train",
+"deal": 0,
+"seed": 550635793
+},
+{
+"key": "uinet22:pilot:AS-8HDJD8WS:0",
+"idx": 161,
+"question": "AS-8HDJD8WS",
+"collection": "idolroad",
+"family": "AS-8HDJD8WS",
+"split": "train",
+"deal": 0,
+"seed": 446631175
+}
+]
+}

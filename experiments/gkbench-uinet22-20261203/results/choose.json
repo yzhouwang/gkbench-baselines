@@ -1,0 +1,163 @@
+{
+ "decisions": 3708,
+ "per_collection_decisions": {
+  "hajime": 631,
+  "hif": 557,
+  "idolroad": 871,
+  "nia": 602,
+  "u-yzhouwang-723768": 1047
+ },
+ "ref": {
+  "recall2": 0.7662914368196687,
+  "collections": {
+   "hajime": 0.6862123613312203,
+   "hif": 0.7737881508078994,
+   "idolroad": 0.7841561423650976,
+   "nia": 0.7840531561461794,
+   "u-yzhouwang-723768": 0.8032473734479465
+  }
+ },
+ "candidates": {
+  "z1-e1": {
+   "recall2": 0.7859851024873864,
+   "collections": {
+    "hajime": 0.7036450079239303,
+    "hif": 0.7989228007181328,
+    "idolroad": 0.7967853042479908,
+    "nia": 0.813953488372093,
+    "u-yzhouwang-723768": 0.8166189111747851
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m0.e1.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m1.e1.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m2.e1.pt"
+   ]
+  },
+  "z1-e2": {
+   "recall2": 0.7846619115648719,
+   "collections": {
+    "hajime": 0.7115689381933439,
+    "hif": 0.8025134649910234,
+    "idolroad": 0.7921928817451206,
+    "nia": 0.8023255813953488,
+    "u-yzhouwang-723768": 0.8147086914995224
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m0.e2.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m1.e2.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m2.e2.pt"
+   ]
+  },
+  "z1-e3": {
+   "recall2": 0.78319195133814,
+   "collections": {
+    "hajime": 0.7179080824088748,
+    "hif": 0.7953321364452424,
+    "idolroad": 0.7944890929965557,
+    "nia": 0.7973421926910299,
+    "u-yzhouwang-723768": 0.8108882521489972
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m0.e3.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m1.e3.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m2.e3.pt"
+   ]
+  },
+  "z1-e4": {
+   "recall2": 0.7818516627059582,
+   "collections": {
+    "hajime": 0.7147385103011094,
+    "hif": 0.7899461400359067,
+    "idolroad": 0.7956371986222732,
+    "nia": 0.7990033222591362,
+    "u-yzhouwang-723768": 0.8099331423113658
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m0.e4.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m1.e4.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z1-m2.e4.pt"
+   ]
+  },
+  "z2-e1": {
+   "recall2": 0.7824408812555778,
+   "collections": {
+    "hajime": 0.7020602218700476,
+    "hif": 0.7935368043087971,
+    "idolroad": 0.7898966704936854,
+    "nia": 0.8205980066445183,
+    "u-yzhouwang-723768": 0.8061127029608405
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m0.e1.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m1.e1.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m2.e1.pt"
+   ]
+  },
+  "z2-e2": {
+   "recall2": 0.7794521786981609,
+   "collections": {
+    "hajime": 0.705229793977813,
+    "hif": 0.7863554757630161,
+    "idolroad": 0.7841561423650976,
+    "nia": 0.8106312292358804,
+    "u-yzhouwang-723768": 0.8108882521489972
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m0.e2.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m1.e2.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m2.e2.pt"
+   ]
+  },
+  "z2-e3": {
+   "recall2": 0.7824458486342518,
+   "collections": {
+    "hajime": 0.7147385103011094,
+    "hif": 0.7899461400359067,
+    "idolroad": 0.7841561423650976,
+    "nia": 0.8172757475083057,
+    "u-yzhouwang-723768": 0.8061127029608405
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m0.e3.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m1.e3.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m2.e3.pt"
+   ]
+  },
+  "z2-e4": {
+   "recall2": 0.7832018352931509,
+   "collections": {
+    "hajime": 0.7194928684627575,
+    "hif": 0.7863554757630161,
+    "idolroad": 0.7841561423650976,
+    "nia": 0.8189368770764119,
+    "u-yzhouwang-723768": 0.8070678127984718
+   },
+   "members": [
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m0.e4.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m1.e4.pt",
+    "<workstation home>/ghl/uinet22-models/v22-ckpt/z2-m2.e4.pt"
+   ]
+  }
+ },
+ "chosen": "z1-e1",
+ "decision": "go",
+ "T": 0.6856765449047089,
+ "entropy_21": 0.8761271238327026,
+ "entropy_chosen_T1": 1.0243802070617676,
+ "entropy_chosen_T": 0.8761271238327026,
+ "bands_21": {
+  "lt_1_25": 0.0847,
+  "mid": 0.4285,
+  "gt_2_5": 0.4868
+ },
+ "bands_chosen_T1": {
+  "lt_1_25": 0.0491,
+  "mid": 0.3083,
+  "gt_2_5": 0.6427
+ },
+ "bands_chosen_T": {
+  "lt_1_25": 0.0971,
+  "mid": 0.411,
+  "gt_2_5": 0.4919
+ }
+}

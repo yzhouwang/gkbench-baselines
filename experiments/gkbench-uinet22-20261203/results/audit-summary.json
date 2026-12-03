@@ -1,0 +1,148 @@
+{
+ "a1": {
+  "n": 96,
+  "pooled_collection_equal": {
+   "agree": 0.5693,
+   "recall2_F_v21": 0.7185,
+   "recall2_F_v22": 0.7371,
+   "recall2_R_v21": 0.7557,
+   "recall2_R_v22": 0.7594,
+   "regret_F": 0.0503
+  },
+  "by_collection": {
+   "hajime": {
+    "agree": 0.7778,
+    "recall2_F_v21": 0.7222,
+    "recall2_F_v22": 0.7778,
+    "recall2_R_v21": 0.8333,
+    "recall2_R_v22": 0.8889,
+    "regret_F": 0.0212,
+    "n": 18
+   },
+   "hif": {
+    "agree": 0.6667,
+    "recall2_F_v21": 0.6667,
+    "recall2_F_v22": 0.7778,
+    "recall2_R_v21": 0.5556,
+    "recall2_R_v22": 0.5556,
+    "regret_F": 0.0623,
+    "n": 9
+   },
+   "idolroad": {
+    "agree": 0.4783,
+    "recall2_F_v21": 0.6522,
+    "recall2_F_v22": 0.6522,
+    "recall2_R_v21": 0.6957,
+    "recall2_R_v22": 0.6957,
+    "regret_F": 0.0376,
+    "n": 23
+   },
+   "nia": {
+    "agree": 0.3684,
+    "recall2_F_v21": 0.7368,
+    "recall2_F_v22": 0.7368,
+    "recall2_R_v21": 0.8421,
+    "recall2_R_v22": 0.8421,
+    "regret_F": 0.0658,
+    "n": 19
+   },
+   "u-yzhouwang-723768": {
+    "agree": 0.5556,
+    "recall2_F_v21": 0.8148,
+    "recall2_F_v22": 0.7407,
+    "recall2_R_v21": 0.8519,
+    "recall2_R_v22": 0.8148,
+    "regret_F": 0.0647,
+    "n": 27
+   }
+  }
+ },
+ "a2": {
+  "n": 256,
+  "pooled_collection_equal": {
+   "holds": 0.7419,
+   "holds_1se": 0.5356,
+   "logdiff": 0.0656,
+   "zero_se": 0.0849
+  },
+  "by_collection": {
+   "hajime": {
+    "holds": 0.76,
+    "holds_1se": 0.52,
+    "logdiff": 0.0661,
+    "zero_se": 0.0,
+    "n": 50
+   },
+   "hif": {
+    "holds": 0.7273,
+    "holds_1se": 0.4242,
+    "logdiff": 0.0334,
+    "zero_se": 0.0909,
+    "n": 33
+   },
+   "idolroad": {
+    "holds": 0.8226,
+    "holds_1se": 0.6452,
+    "logdiff": 0.1582,
+    "zero_se": 0.1935,
+    "n": 62
+   },
+   "nia": {
+    "holds": 0.7458,
+    "holds_1se": 0.6271,
+    "logdiff": 0.0611,
+    "zero_se": 0.1017,
+    "n": 59
+   },
+   "u-yzhouwang-723768": {
+    "holds": 0.6538,
+    "holds_1se": 0.4615,
+    "logdiff": 0.0095,
+    "zero_se": 0.0385,
+    "n": 52
+   }
+  },
+  "z_gate_median": {
+   "hajime": 2.039,
+   "hif": 1.921,
+   "idolroad": 2.799,
+   "nia": 2.214,
+   "u-yzhouwang-723768": 1.853,
+   "all": 2.1
+  },
+  "by_legal_moves": {
+   "2": {
+    "holds": 0.6667,
+    "holds_1se": 0.6667,
+    "logdiff": 0.1508,
+    "zero_se": 0.0,
+    "n": 3
+   },
+   "3": {
+    "holds": 0.8571,
+    "holds_1se": 0.6429,
+    "logdiff": 0.1103,
+    "zero_se": 0.25,
+    "n": 28
+   },
+   "4+": {
+    "holds": 0.7333,
+    "holds_1se": 0.5378,
+    "logdiff": 0.0656,
+    "zero_se": 0.0711,
+    "n": 225
+   }
+  }
+ },
+ "refused": {
+  "a1": 0,
+  "a2": 0
+ },
+ "inputs": {
+  "uinet22-20261203/out/audit/a1.jsonl.gz": "3ebbb888ec77b4af08b708e3a756a0c9a7900000b5cd591a211479137e3f881d",
+  "uinet22-20261203/out/audit/a2.jsonl.gz": "1da1c6554227aa515d34bcd7248cc17a203eddcad2598e9480c2d7a49e6f38d0",
+  "uinet22-20261203/out/labels-final/labels-val.jsonl.gz": "66d12f6c129b7bc75e1f9bff2336c9037c531deb9713bbc8eebd885c04ee2d6b",
+  "uinet22-20261203/out/labels-final/labels-train.jsonl.gz": "9c0397858e22ddb8928fe1253891fabfa830d92aca103e381de5db66f0978b9e"
+ },
+ "v22": "uinet22-models/v22/uinet22.onnx"
+}

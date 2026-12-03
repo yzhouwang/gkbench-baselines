@@ -1,0 +1,87 @@
+{
+"split": "train",
+"deals": 1,
+"domain": "pilot",
+"units": [
+{
+"key": "uinet22:pilot:AS-65FTXKDB:0",
+"idx": 9,
+"question": "AS-65FTXKDB",
+"collection": "u-yzhouwang-723768",
+"family": "AS-65FTXKDB",
+"split": "train",
+"deal": 0,
+"seed": 1657937447
+},
+{
+"key": "uinet22:pilot:AS-3HKH2T8B:0",
+"idx": 10,
+"question": "AS-3HKH2T8B",
+"collection": "u-yzhouwang-723768",
+"family": "AS-3HKH2T8B",
+"split": "train",
+"deal": 0,
+"seed": 941073917
+},
+{
+"key": "uinet22:pilot:AS-FA6DRFDQ:0",
+"idx": 23,
+"question": "AS-FA6DRFDQ",
+"collection": "nia",
+"family": "AS-FA6DRFDQ",
+"split": "train",
+"deal": 0,
+"seed": 1053152940
+},
+{
+"key": "uinet22:pilot:AS-PBJNC3VW:0",
+"idx": 24,
+"question": "AS-PBJNC3VW",
+"collection": "nia",
+"family": "AS-PBJNC3VW",
+"split": "train",
+"deal": 0,
+"seed": 1519051610
+},
+{
+"key": "uinet22:pilot:AS-68FWQEB6:0",
+"idx": 42,
+"question": "AS-68FWQEB6",
+"collection": "hif",
+"family": "AS-68FWQEB6",
+"split": "train",
+"deal": 0,
+"seed": 31510579
+},
+{
+"key": "uinet22:pilot:AS-5BCW7MC9:0",
+"idx": 43,
+"question": "AS-5BCW7MC9",
+"collection": "hif",
+"family": "AS-5BCW7MC9",
+"split": "train",
+"deal": 0,
+"seed": 382131829
+},
+{
+"key": "uinet22:pilot:AS-9EBT4Q3D:0",
+"idx": 141,
+"question": "AS-9EBT4Q3D",
+"collection": "idolroad",
+"family": "AS-9EBT4Q3D",
+"split": "train",
+"deal": 0,
+"seed": 2069820737
+},
+{
+"key": "uinet22:pilot:AS-V2CGM7PW:0",
+"idx": 142,
+"question": "AS-V2CGM7PW",
+"collection": "idolroad",
+"family": "AS-V2CGM7PW",
+"split": "train",
+"deal": 0,
+"seed": 752830425
+}
+]
+}

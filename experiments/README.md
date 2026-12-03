@@ -15,6 +15,10 @@
 | [局面卡价与 UINet 对照](gkbench-context-draw-20261202/RESULTS.md) | 在上述 31 个留出题族更换全部 186 副牌序。局面卡价较原版 −0.87%，固定卡价 +2.25%，两者区间均跨零。分别检测了候选提名、公开续行和推理耗时。 |
 | [工作站 2B 先导对照](gkbench-2b-check-20261202/RESULTS.md) | 按用户要求停止。v3、v6a、cont3 在同一副初与同一副 HIF 上各走到终局，共 6 份正式格式的终分。v6a 在这两副上均为三个 2B 中最高。HIF 衡量跨赛制迁移。 |
 
+### 2026-12-03 · UINet 2.2
+
+[UINet 2.2 重训](gkbench-uinet22-20261203/README.md)：保持 2.1 结构，用 FanBudget 自身对局的公平 16 世界标签微调三个成员。留出题族上 FanBudget(2.2) 较 FanBudget(2.1) +1.49% [+0.45, +2.51]（5,120 对牌序），单网络 +6.09%，预设五条通过线全部达到。HIF 核心 120 题的本地 480 局上，单网络 −0.74%、FanBudget +0.71%，区间均跨零，看不出可测提升。发布版仍用 2.1，权重未发布。
+
 ## 还原实验记录
 
 较早研究的批量原始记录保存在各自的 `evidence.tar.gz` 中。局面卡价研究使用 `raw-evidence.tar.gz`。包内路径均相对于所属研究。使用包含此索引的本地提交，在仓库根目录运行下面的示例。它会创建全新的临时目录，按原工作区的同级关系放置基线和实验，只还原 Git 内的文件。
@@ -64,5 +68,7 @@ These ten local rules-67 studies use the FanBudget release at `36c111f` as their
 | Static draw value | Learning from paired card swaps gained 4.06% on 186 paired deals, with a 95% interval of −1.44% to +10.43% and 0.62% lower decision CPU. |
 | Contextual draw value | All 186 deals were renewed within the same 31 families. Contextual pricing scored −0.87% against stock FanBudget and static pricing +2.25%. Both intervals included zero. The study also isolates UINet's proposal, continuation and latency roles. |
 | Workstation 2B pilot | The user stopped the pilot after all three Qwen checkpoints finished one Hajime and one HIF deal each. V6a led the three on those two deals. HIF tested transfer to another format. |
+
+**2026-12-03 · UINet 2.2.** [Retraining FanBudget's proposer](gkbench-uinet22-20261203/README.md) with fair 16-world labels from FanBudget's own play passed all five preset bars on held-out families (FanBudget(2.2) vs FanBudget(2.1) +1.49% [+0.45, +2.51] on 5,120 paired deals; the network alone +6.09%). A local round of 480 practice deals on the 120 HIF core questions showed no measurable upgrade (−0.74% alone, +0.71% inside FanBudget, both intervals including zero). The release keeps 2.1; the weights are not published.
 
 The restoration example above exports a trusted commit into a fresh temporary directory, places the baseline beside the study directories, and expands each evidence archive inside its own study using Python 3.12+. Reading results needs no inference. Re-running a study requires the sibling December 1 experiments it imports, the pinned GKBench SDK, rules-67 engine, master data and native library, plus the appropriate model weights where used. No benchmark is launched by the example.

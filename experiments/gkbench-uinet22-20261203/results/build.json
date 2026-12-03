@@ -1,0 +1,22 @@
+{
+ "name": "uinet22",
+ "T": 0.6856765449047089,
+ "members": [
+  "uinet22-models/v22/z1-m0.e1.pt",
+  "uinet22-models/v22/z1-m1.e1.pt",
+  "uinet22-models/v22/z1-m2.e1.pt"
+ ],
+ "member_onnx": {
+  "uinet22-models/v22/uinet22-m0.onnx": "9b6de65bd4875e406e40262286493bc08028256fd8940daa287a2fcba26588e5",
+  "uinet22-models/v22/uinet22-m1.onnx": "a8f4cdfc0a4d2cbcc7d0bca94a6f20487c8cda7d070f51fc26a11a2376b9f6dc",
+  "uinet22-models/v22/uinet22-m2.onnx": "b68179df77a761159f1f3b0b6c3c5f01f1bea0540f7ee67cce803bd1ccc46edd"
+ },
+ "onnx": "uinet22-models/v22/uinet22.onnx",
+ "sha256": "935c7bae5593f9af5dea1cf9c54daaecdadae9930015ff3e3d45889d5bc47651",
+ "screens": 500,
+ "worst_abs_dp": 0.00026154518127441406,
+ "argmax": 1.0,
+ "top2": 0.996,
+ "band": 1.0,
+ "passed": true
+}

@@ -1,0 +1,92 @@
+{
+ "deals": 480,
+ "families": 89,
+ "questions": 120,
+ "mean_score": {
+  "greedy21": 602635.0,
+  "greedy22": 602168.5,
+  "fan21": 704936.7,
+  "fan22": 735172.1
+ },
+ "comparisons": {
+  "greedy22 vs greedy21": {
+   "family_equal": {
+    "point": -1.69,
+    "lo": -7.78,
+    "hi": 4.2
+   },
+   "deal_equal": {
+    "point": -0.74,
+    "lo": -4.7,
+    "hi": 3.45
+   },
+   "wins": 220,
+   "ties": 37,
+   "losses": 223
+  },
+  "fan22 vs fan21": {
+   "family_equal": {
+    "point": 0.71,
+    "lo": -3.6,
+    "hi": 4.85
+   },
+   "deal_equal": {
+    "point": 0.71,
+    "lo": -2.2,
+    "hi": 3.65
+   },
+   "wins": 180,
+   "ties": 127,
+   "losses": 173
+  },
+  "fan22 vs greedy22": {
+   "family_equal": {
+    "point": 14.8,
+    "lo": 6.96,
+    "hi": 23.92
+   },
+   "deal_equal": {
+    "point": 15.4,
+    "lo": 10.85,
+    "hi": 20.41
+   },
+   "wins": 305,
+   "ties": 1,
+   "losses": 174
+  },
+  "fan21 vs greedy21": {
+   "family_equal": {
+    "point": 12.06,
+    "lo": 5.72,
+    "hi": 19.57
+   },
+   "deal_equal": {
+    "point": 13.75,
+    "lo": 9.41,
+    "hi": 18.48
+   },
+   "wins": 292,
+   "ties": 3,
+   "losses": 185
+  }
+ },
+ "projection_to_site_share": {
+  "greedy22": {
+   "site_share_of_21_arm": 0.438,
+   "projected": 0.435,
+   "range": [
+    0.417,
+    0.453
+   ]
+  },
+  "fan22": {
+   "site_share_of_21_arm": 0.516,
+   "projected": 0.52,
+   "range": [
+    0.505,
+    0.535
+   ]
+  }
+ },
+ "fan_cpu_ratio_22_over_21": 1.0037
+}

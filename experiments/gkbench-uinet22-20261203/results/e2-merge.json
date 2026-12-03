@@ -1,0 +1,41 @@
+{
+ "units": "e2.json",
+ "rr_max": 1024,
+ "deals": 5120,
+ "rows": 5120,
+ "duplicates": 18,
+ "rows_by_run": {
+  "uinet22-20261203/out/e2-ws/e2.jsonl.gz": 3219,
+  "uinet22-20261203/out/e2-mac/e2.jsonl.gz": 1919
+ },
+ "rows_by_collection": {
+  "hajime": 1024,
+  "hif": 1024,
+  "idolroad": 1024,
+  "nia": 1024,
+  "u-yzhouwang-723768": 1024
+ },
+ "refused": {},
+ "manifest": {
+  "code": {
+   "pipeline/common.py": "4a9799aabb47a734812e297d4a1c8866964d022273206108f7c89774d423fd78",
+   "pipeline/play_eval.py": "dbaae70713116040da5c3c72f8fa71b3569fbd4a1f10e4c8bd63f979056759f9"
+  },
+  "fusion_freeze_sha": "6e0b23be0b5d35093b70311b0ba625385216b5f5d7025e334f561b2a64224b6a",
+  "model21_sha": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "model_sha": "935c7bae5593f9af5dea1cf9c54daaecdadae9930015ff3e3d45889d5bc47651",
+  "rr_max": 1024,
+  "tool": "play_eval",
+  "units": "e2.json",
+  "units_sha": "614fac66f616df170cd187560a9567003da8ca0b098a13240b078dd98521fca7"
+ },
+ "code_history": {
+  "uinet22-20261203/out/e2-ws/e2.jsonl.gz": [],
+  "uinet22-20261203/out/e2-mac/e2.jsonl.gz": []
+ },
+ "inputs": {
+  "uinet22-20261203/out/e2-ws/e2.jsonl.gz": "5b20bac987ea45d95587c03687d6e4364b9e6efbdb3679b2a6f19e0161592282",
+  "uinet22-20261203/out/e2-mac/e2.jsonl.gz": "25c0dfd7de54358f4985fe6b63e9091cacef2143a6f8cc2e7256ef936cc6fad0"
+ },
+ "output": "228f0aa31fe82af7ba02482dd404ac76516ad41c6dd89ddbe11764ec0dec8be5"
+}

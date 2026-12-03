@@ -1,0 +1,23 @@
+{
+ "reading": 1,
+ "bars": {
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true
+ },
+ "verdict": "ship: all five bars pass (recommendation; the swap is the user's)",
+ "E2": {
+  "point": 1.487,
+  "lo": 0.448,
+  "hi": 2.508
+ },
+ "E3": {
+  "point": 6.088,
+  "lo": 3.485,
+  "hi": 9.07
+ },
+ "S3_cpu_ratio": 1.0016,
+ "S4_latency_ratio": 1.0378
+}

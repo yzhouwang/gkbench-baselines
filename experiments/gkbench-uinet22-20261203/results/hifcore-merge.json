@@ -1,0 +1,37 @@
+{
+ "units": "hifcore.json",
+ "rr_max": 480,
+ "deals": 480,
+ "rows": 480,
+ "duplicates": 29,
+ "rows_by_run": {
+  "uinet22-20261203/out/hifcore-ws/hc.jsonl.gz": 318,
+  "uinet22-20261203/out/hifcore-mac/hc.jsonl.gz": 191
+ },
+ "rows_by_collection": {
+  "hif": 480
+ },
+ "refused": {},
+ "manifest": {
+  "code": {
+   "pipeline/common.py": "4a9799aabb47a734812e297d4a1c8866964d022273206108f7c89774d423fd78",
+   "pipeline/play_eval.py": "dbaae70713116040da5c3c72f8fa71b3569fbd4a1f10e4c8bd63f979056759f9"
+  },
+  "fusion_freeze_sha": "6e0b23be0b5d35093b70311b0ba625385216b5f5d7025e334f561b2a64224b6a",
+  "model21_sha": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "model_sha": "935c7bae5593f9af5dea1cf9c54daaecdadae9930015ff3e3d45889d5bc47651",
+  "rr_max": 480,
+  "tool": "play_eval",
+  "units": "hifcore.json",
+  "units_sha": "72c91e48c5d9e5aefe9f4f166388f05143aff860dd422a7be8632808aafb66fb"
+ },
+ "code_history": {
+  "uinet22-20261203/out/hifcore-ws/hc.jsonl.gz": [],
+  "uinet22-20261203/out/hifcore-mac/hc.jsonl.gz": []
+ },
+ "inputs": {
+  "uinet22-20261203/out/hifcore-ws/hc.jsonl.gz": "8fd98420a035e3042d4b008fcec62436e9529f7ebe6072b7ce2483d5da72752c",
+  "uinet22-20261203/out/hifcore-mac/hc.jsonl.gz": "9caa77d0a0672c72ef502c839174221186a9653efe463e0fe6b5c4ff05341e26"
+ },
+ "output": "683227896b9db34200c28680f47322d061db420949bbd641f3e7980a66c279c6"
+}

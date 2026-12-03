@@ -1,0 +1,9 @@
+# never commit weights, labels, the group's code or tmp copies
+*.onnx
+*.pt
+*.npz
+*.zst
+labels/
+ckpt/
+out/
+__pycache__/

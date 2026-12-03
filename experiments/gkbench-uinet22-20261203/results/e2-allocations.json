@@ -1,0 +1,28 @@
+{
+ "fan21": {
+  "decisions": 140881,
+  "forced": 978,
+  "screen": 0.0974,
+  "ordinary": 0.8952,
+  "expanded": 0.0073,
+  "early_stop_of_screen": 0.8904,
+  "world_actions_per_decision": 30.95,
+  "mean_neff": 2.6364,
+  "cpu_s": 90254.7
+ },
+ "fan22": {
+  "decisions": 140744,
+  "forced": 909,
+  "screen": 0.1006,
+  "ordinary": 0.8916,
+  "expanded": 0.0078,
+  "early_stop_of_screen": 0.9111,
+  "world_actions_per_decision": 30.89,
+  "mean_neff": 2.6996,
+  "cpu_s": 90400.6
+ },
+ "by_order": {
+  "22-first": 2604,
+  "21-first": 2516
+ }
+}

@@ -98,5 +98,16 @@
     },
     "archive_sha256": "1140fb75f41d1960acef17a7d250666126e7c875aaf1f2ceab60f6c2f6ec5f19",
     "member_index_sha256": "07b89dbd6c01661d4250a1f4dbf7c6b8554caedb374522610760e1f984d7d6ca"
+  },
+  "gkbench-uinet22-20261203": {
+    "source_files": 83,
+    "source_bytes": 2791758,
+    "source_index_sha256": "73a3b301d53fbdfbd8b4ebf5e3245ecd5c9ad5e2a3ea7d7c8df3f92bc155ad32",
+    "archived_files": 8,
+    "excluded_by_kind": {
+      "withheld (private or redactor)": 4
+    },
+    "archive_sha256": "c9019bff492ffe131b7567da2eef05304a86e50a95220d88b1c6fc9bfed796fa",
+    "member_index_sha256": "e271a9a81195c352c23c8a2076de5fe2f61d95193c854e8412a1979da3f1bdad"
   }
 }
