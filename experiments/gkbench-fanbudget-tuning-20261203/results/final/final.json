@@ -1,0 +1,142 @@
+{
+ "settings": [
+  "low-seq-z2+ord-32",
+  "low-seq-z2",
+  "ord-32",
+  "rich-gate-2.0",
+  "income-40"
+ ],
+ "rr_max": 512,
+ "results": {
+  "control": {
+   "point_log": 0.0,
+   "gain": 0.0,
+   "collections_log": {
+    "hajime": 0.0,
+    "hif": 0.0,
+    "idolroad": 0.0,
+    "nia": 0.0,
+    "u-yzhouwang-723768": 0.0
+   },
+   "class_A": true,
+   "class_B": true,
+   "t_cpu_ratio": 1.0
+  },
+  "low-seq-z2+ord-32": {
+   "point_log": 0.018482688485012253,
+   "gain": 1.865455056341525,
+   "lo": 0.165,
+   "hi": 3.526,
+   "collections_log": {
+    "hajime": 0.014418828623396215,
+    "hif": 0.025102500584334806,
+    "idolroad": 0.033200964445554676,
+    "nia": 0.021942636870947274,
+    "u-yzhouwang-723768": -0.002251488099171711
+   },
+   "class_A": false,
+   "class_B": true,
+   "t_cpu_ratio": 1.7457183084641403,
+   "worst_step": 6.4834
+  },
+  "low-seq-z2": {
+   "point_log": -0.00025733826905411874,
+   "gain": -0.025730516040189944,
+   "lo": -0.286,
+   "hi": 0.245,
+   "collections_log": {
+    "hajime": -1.484544720612574e-05,
+    "hif": -0.0016469057740109985,
+    "idolroad": 0.0019992766315991843,
+    "nia": -0.0005590873776258555,
+    "u-yzhouwang-723768": -0.0010651293780267984
+   },
+   "class_A": true,
+   "class_B": true,
+   "t_cpu_ratio": 0.9969019141358272,
+   "worst_step": 3.8748
+  },
+  "ord-32": {
+   "point_log": 0.016047358144667463,
+   "gain": 1.617680851488057,
+   "lo": -0.039,
+   "hi": 3.25,
+   "collections_log": {
+    "hajime": 0.01313297850157895,
+    "hif": 0.020688609677728096,
+    "idolroad": 0.03221762108288445,
+    "nia": 0.013916894576578798,
+    "u-yzhouwang-723768": 0.0002806868845670104
+   },
+   "class_A": false,
+   "class_B": true,
+   "t_cpu_ratio": 1.9962521021319934,
+   "worst_step": 6.8202
+  },
+  "rich-gate-2.0": {
+   "point_log": 0.00011066249805375241,
+   "gain": 0.011066862137387723,
+   "lo": -0.137,
+   "hi": 0.161,
+   "collections_log": {
+    "hajime": 1.37536983146197e-06,
+    "hif": 0.00023267610174879558,
+    "idolroad": -0.0016876942333234092,
+    "nia": 0.0007946787097996364,
+    "u-yzhouwang-723768": 0.0012122765422122772
+   },
+   "class_A": true,
+   "class_B": true,
+   "t_cpu_ratio": 0.9949558671169436,
+   "worst_step": 3.3016
+  },
+  "income-40": {
+   "point_log": 0.006329356193575833,
+   "gain": 0.6349428895235043,
+   "lo": -0.622,
+   "hi": 1.944,
+   "collections_log": {
+    "hajime": 0.0021090405087955087,
+    "hif": 0.0012240911037552822,
+    "idolroad": 0.019106268764027167,
+    "nia": -0.0004545880863267779,
+    "u-yzhouwang-723768": 0.009661968677627983
+   },
+   "class_A": true,
+   "class_B": true,
+   "t_cpu_ratio": 1.1927322288059783,
+   "worst_step": 7.6869
+  }
+ },
+ "class_A_winner": "income-40",
+ "class_B_winner": "low-seq-z2+ord-32",
+ "final": "low-seq-z2+ord-32",
+ "switched_to_class_B": true,
+ "per_collection": {
+  "hajime": {
+   "choice": "low-seq-z2+ord-32",
+   "gain": 1.4523281357722295,
+   "secondary_arm": false
+  },
+  "hif": {
+   "choice": "low-seq-z2+ord-32",
+   "gain": 2.5420221309763846,
+   "secondary_arm": false
+  },
+  "idolroad": {
+   "choice": "low-seq-z2+ord-32",
+   "gain": 3.375826702462703,
+   "secondary_arm": false
+  },
+  "nia": {
+   "choice": "low-seq-z2+ord-32",
+   "gain": 2.21851470501353,
+   "secondary_arm": false
+  },
+  "u-yzhouwang-723768": {
+   "choice": "income-40",
+   "gain": 0.9708796190804447,
+   "secondary_arm": true
+  }
+ }
+}

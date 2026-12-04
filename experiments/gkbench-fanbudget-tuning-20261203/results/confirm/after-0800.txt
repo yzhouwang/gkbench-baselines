@@ -1,0 +1,9 @@
+# games logged at 08:00:00 HKT or later, before their machine's stop (08:00:13-14); host, log time, job key, rr, set,
+# and whether the job lies inside the analysed prefix (C1 rr < 837, C2 rr < 774). Colab blocks had all ended before 08:00.
+mac	08:00:00	control|fbtune:confirm:AS-ME9RCTF6:121	rr 850	C1	outside
+mac	08:00:01	low-seq-z2+ord-32|fbtune:confirm:AS-ZHZMPF7X:84	rr 847	C1	outside
+mac	08:00:01	low-seq-z2+ord-32|fbtune:confirm:AS-3K2D3QKC:84	rr 849	C1	outside
+mac	08:00:01	low-seq-z2+ord-32@22|fbtune:confirm:AS-3K2D3QKC:84	rr 849	C1	outside
+ws	08:00:00	low-seq-z2+ord-32@22|fbtune:confirm:AS-B2HC6WS6:210	rr 842	C1	outside
+ws	08:00:00	low-seq-z2+ord-32|fbtune:confirm:AS-B2HC6WS6:210	rr 842	C1	outside
+lap	08:00:01	low-seq-z2+ord-32|fbtune:confirm:AS-8RQGT6SF:86	rr 861	C1	outside

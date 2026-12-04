@@ -1,0 +1,27 @@
+{
+ "ranked_groups": [
+  "low",
+  "worlds",
+  "rich"
+ ],
+ "levels": [
+  "low-seq-z2",
+  "ord-32"
+ ],
+ "skipped_groups": [],
+ "new_cells": {
+  "low-seq-z2+ord-32": {
+   "low_rule": "seq",
+   "seq_z": 2.0,
+   "seq_min": 4,
+   "seq_cap": 16,
+   "ord_worlds": 32,
+   "income": 64,
+   "low_block": 8,
+   "low_rest": 16,
+   "rich_lo": 48,
+   "rich_hi": 64
+  }
+ },
+ "max_levels": 2
+}

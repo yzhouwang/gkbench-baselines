@@ -1,0 +1,12 @@
+{
+ "portable": {
+  "core": "a271714badf10e8114797f742da51f3e37e477072463aa66b4bf66cb85ef3a05",
+  "sdk": "7e6c662a5255889c0ed5b7a0a909d09898a780688d9cf957b133feb07c28b106",
+  "uinet": "9a8ad960d8c9f53d607184ba48bb7b2711386aac730e14251330915a37dea96b"
+ },
+ "native": {
+  "mac": "71803f9a6fb916e134de8f32e999c6433ebdb626a08423d33ae428371f3b8037",
+  "ws": "ce2bb7746d79a2063991a5513770251e4b47328056a70094f4a2340f098c77b4"
+ },
+ "recorded": "2026-12-03 23:05 HKT, after Step 0 (1,280/1,280 equal to fan21) and machine parity; the native files predate Step 0"
+}

@@ -1,0 +1,87 @@
+HARD STOP 2026-12-04 08:00:02 HKT
+ws: <workstation> 08:00:14: stopped confirm (groups 1554755); processes left (play.py, or in a stopped group): 0
+ws: ROWS out/confirm/confirm-ws.jsonl.gz 5688552 aae3854ea5ac8026 |   warnings.warn('resource_tracker: There appear to be %d '
+ws: EXIT 0
+lap: <laptop> 08:00:13: stopped confirm (groups 34236); processes left (play.py, or in a stopped group): 0
+lap: ROWS out/confirm/confirm-lap.jsonl.gz 2225704 c9782e547a4c604b |   warnings.warn('resource_tracker: There appear to be %d '
+lap: EXIT 0
+mac: <mac> 08:00:13: stopped confirm (groups 1478); processes left (play.py, or in a stopped group): 0
+mac: ROWS out/confirm/confirm-mac.jsonl.gz 3045554 f4f3a40b78919a68 |   warnings.warn('resource_tracker: There appear to be %d '
+mac: EXIT 0
+fbt1: fbt1 00:00:34 play.py processes left: 0
+fbt1: ROWS out/confirm/confirm-fbt1-b10.jsonl.gz 155613 737840806180330a | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt1: ROWS out/confirm/confirm-fbt1-b7.jsonl.gz 292097 ed64c50d6a623355 | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt1: ROWS out/confirm/confirm-fbt1-b8.jsonl.gz 296425 fd63e9a0e78d56e8 | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt1: ROWS out/s1/s1-fbt1-b1.jsonl.gz 904835 47ec013b9138d450 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1
+fbt1: ROWS out/s1/s1-fbt1-b3.jsonl.gz 567913 eb25c240cfe72a51 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1
+fbt1: ROWS out/s1/s1-fbt1-b4.jsonl.gz 225062 e635e4d387739bf3 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1
+fbt1: ROWS out/s1/s1-fbt1-b5.jsonl.gz 128336 0b7061562d4ddb6d | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1
+fbt1: ROWS out/s2/s2-fbt1-b6.jsonl.gz 364719 b306800f2490fabc | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt1
+fbt1: ROWS out/smoke-a15/smoke-a15-fbt1-b2.jsonl.gz 10284 0c9ec78080b2b3fd | DONE play /root/ghl/fanbudget-tuning-20261203/out/smoke-a15/
+fbt1: EXIT 0
+fbt2: fbt2 00:00:08 play.py processes left: 0
+fbt2: ROWS out/confirm/confirm-fbt2-b6.jsonl.gz 298691 fee9d10794eb096a | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt2: ROWS out/confirm/confirm-fbt2-b7.jsonl.gz 267498 032f972d23385e07 | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt2: ROWS out/confirm/confirm-fbt2-b8.jsonl.gz 201672 a75ca9595117a2a8 | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt2: ROWS out/s1/s1-fbt2-b1.jsonl.gz 906624 09290618ecc6b3ec | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2
+fbt2: ROWS out/s1/s1-fbt2-b2.jsonl.gz 450327 dfd396516eaf9537 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2
+fbt2: ROWS out/s1/s1-fbt2-b3.jsonl.gz 225192 9a7d92ef0a1b6866 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2
+fbt2: ROWS out/s1/s1-fbt2-b4.jsonl.gz 99087 caf66d07a3d36d81 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2
+fbt2: ROWS out/s2/s2-fbt2-b5.jsonl.gz 367501 afbbc23dc1a236df | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt2
+fbt2: EXIT 0
+fbt3: fbt3 00:00:08 play.py processes left: 0
+fbt3: ROWS out/confirm/confirm-fbt3-b6.jsonl.gz 296412 8899f142b076761c | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt3: ROWS out/confirm/confirm-fbt3-b8.jsonl.gz 207517 ba153204ff85665b | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/co
+fbt3: ROWS out/s1/s1-fbt3-b1.jsonl.gz 907916 a7a178b00813fc5a | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3
+fbt3: ROWS out/s1/s1-fbt3-b2.jsonl.gz 311049 45523bf01e40aaf4 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3
+fbt3: ROWS out/s1/s1-fbt3-b3.jsonl.gz 170071 a9028c403ac99798 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3
+fbt3: ROWS out/s1/s1-fbt3-b4.jsonl.gz 106377 6cc437fea1dda767 | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3
+fbt3: ROWS out/s2/s2-fbt3-b5.jsonl.gz 366576 beb3386ffe43b24c | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt3
+fbt3: EXIT 0
+peer_sync4 (confirm) pid 58608 ended
+all stopped 08:00:34
+fbt1-b10: 210 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt1-b10.jsonl.gz writte
+fbt1-b7: 400 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt1-b7.jsonl.gz written
+fbt1-b8: 400 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt1-b8.jsonl.gz written
+fbt1-b9: 0 done, 0 reserved | 
+fbt1-b1: 1280 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1-b1.jsonl.gz written 1280 skip
+fbt1-b3: 800 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1-b3.jsonl.gz written 800 skipp
+fbt1-b4: 320 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1-b4.jsonl.gz written 320 skipp
+fbt1-b5: 180 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt1-b5.jsonl.gz written 180 skipp
+fbt1-b6: 500 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt1-b6.jsonl.gz written 500 skipp
+fbt1-b2: 15 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/smoke-a15/smoke-a15-fbt1-b2.jsonl.gz wri
+fbt2-b6: 400 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt2-b6.jsonl.gz written
+fbt2-b7: 360 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt2-b7.jsonl.gz written
+fbt2-b8: 270 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt2-b8.jsonl.gz written
+fbt2-b1: 1280 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2-b1.jsonl.gz written 1280 skip
+fbt2-b2: 640 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2-b2.jsonl.gz written 640 skipp
+fbt2-b3: 320 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2-b3.jsonl.gz written 320 skipp
+fbt2-b4: 140 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt2-b4.jsonl.gz written 140 skipp
+fbt2-b5: 500 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt2-b5.jsonl.gz written 500 skipp
+fbt3-b6: 400 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt3-b6.jsonl.gz written
+fbt3-b7: 0 done, 0 reserved | 
+fbt3-b8: 280 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/confirm/confirm-fbt3-b8.jsonl.gz written
+fbt3-b1: 1280 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3-b1.jsonl.gz written 1280 skip
+fbt3-b2: 440 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3-b2.jsonl.gz written 440 skipp
+fbt3-b3: 240 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3-b3.jsonl.gz written 240 skipp
+fbt3-b4: 150 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s1/s1-fbt3-b4.jsonl.gz written 150 skipp
+fbt3-b5: 500 done, 0 reserved | DONE play /root/ghl/fanbudget-tuning-20261203/out/s2/s2-fbt3-b5.jsonl.gz written 500 skipp
+out/confirm/colab/confirm-fbt1-b10.jsonl.gz,out/confirm/colab/confirm-fbt1-b7.jsonl.gz,out/confirm/colab/confirm-fbt1-b8.jsonl.gz,out/confirm/colab/confirm-fbt2-b6.jsonl.gz,out/confirm/colab/confirm-fbt2-b7.jsonl.gz,out/confirm/colab/confirm-fbt2-b8.jsonl.gz,out/confirm/colab/confirm-fbt3-b6.jsonl.gz,out/confirm/colab/confirm-fbt3-b8.jsonl.gz,out/confirm/confirm-mac.jsonl.gz,out/confirm/lap/confirm-lap.jsonl.gz,out/confirm/ws/confirm-ws.jsonl.gz
+rows: out/confirm/colab/confirm-fbt1-b10.jsonl.gz,out/confirm/colab/confirm-fbt1-b7.jsonl.gz,out/confirm/colab/confirm-fbt1-b8.jsonl.gz,out/confirm/colab/confirm-fbt2-b6.jsonl.gz,out/confirm/colab/confirm-fbt2-b7.jsonl.gz,out/confirm/colab/confirm-fbt2-b8.jsonl.gz,out/confirm/colab/confirm-fbt3-b6.jsonl.gz,out/confirm/colab/confirm-fbt3-b8.jsonl.gz,out/confirm/confirm-mac.jsonl.gz,out/confirm/lap/confirm-lap.jsonl.gz,out/confirm/ws/confirm-ws.jsonl.gz
+RECONCILE ws out/confirm/ws/confirm-ws.jsonl.gz: OK (at the stop 5688552 aae3854ea5ac8026; collected 5688552 aae3854ea5ac8026)
+RECONCILE lap out/confirm/lap/confirm-lap.jsonl.gz: OK (at the stop 2225704 c9782e547a4c604b; collected 2225704 c9782e547a4c604b)
+RECONCILE mac out/confirm/confirm-mac.jsonl.gz: OK (at the stop 3045554 f4f3a40b78919a68; collected 3045554 f4f3a40b78919a68)
+RECONCILE fbt1 out/confirm/colab/confirm-fbt1-b10.jsonl.gz: OK (at the stop 155613 737840806180330a; collected 155613 737840806180330a)
+RECONCILE fbt1 out/confirm/colab/confirm-fbt1-b7.jsonl.gz: OK (at the stop 292097 ed64c50d6a623355; collected 292097 ed64c50d6a623355)
+RECONCILE fbt1 out/confirm/colab/confirm-fbt1-b8.jsonl.gz: OK (at the stop 296425 fd63e9a0e78d56e8; collected 296425 fd63e9a0e78d56e8)
+RECONCILE fbt2 out/confirm/colab/confirm-fbt2-b6.jsonl.gz: OK (at the stop 298691 fee9d10794eb096a; collected 298691 fee9d10794eb096a)
+RECONCILE fbt2 out/confirm/colab/confirm-fbt2-b7.jsonl.gz: OK (at the stop 267498 032f972d23385e07; collected 267498 032f972d23385e07)
+RECONCILE fbt2 out/confirm/colab/confirm-fbt2-b8.jsonl.gz: OK (at the stop 201672 a75ca9595117a2a8; collected 201672 a75ca9595117a2a8)
+RECONCILE fbt3 out/confirm/colab/confirm-fbt3-b6.jsonl.gz: OK (at the stop 296412 8899f142b076761c; collected 296412 8899f142b076761c)
+RECONCILE fbt3 out/confirm/colab/confirm-fbt3-b8.jsonl.gz: OK (at the stop 207517 ba153204ff85665b; collected 207517 ba153204ff85665b)
+RECONCILE 11 OK, 0 MISMATCH
+stop exits:    6 EXIT 0
+confirm: 15150 of 19329 jobs have rows
+  c1: 12769 of 16449; every job complete below rr 0
+  c2: 2381 of 2880; every job complete below rr 774
+collected 08:02:40

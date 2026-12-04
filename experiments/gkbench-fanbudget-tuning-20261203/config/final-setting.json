@@ -1,0 +1,73 @@
+{
+ "name": "low-seq-z2+ord-32",
+ "params": {
+  "low_gate": 1.25,
+  "low_rule": "seq",
+  "low_block": 8,
+  "low_rest": 16,
+  "low_margin": 0.02,
+  "seq_z": 2.0,
+  "seq_min": 4,
+  "seq_cap": 16,
+  "rich_gate": 2.5,
+  "rich_width": 3,
+  "rich_lo": 48,
+  "rich_hi": 64,
+  "ord_worlds": 32,
+  "income": 64,
+  "prefix": 4,
+  "group": 2,
+  "transitions": 10000,
+  "stabilization": 3,
+  "prior_scale": 1.0,
+  "estimator": "sum"
+ },
+ "chosen_by": "fbtune/final.py",
+ "tuning_deals": "E2 rr < 512",
+ "provenance": {
+  "fbtune_code": {
+   "fbtune/policy.py": "4ac24e0629ae6e989a65ff5c4f168384dae6ce71c52aed306fe06fd24b639172",
+   "fbtune/search.py": "a558b2c4b5a5175083a17b6830335eec32cbcd3ea721ddfbf6c03c9cc53f19e7",
+   "fbtune/settings.py": "519b0ad2721d8d690dc85e2cf3a726dae6550361940368a18d88041d4c03e3d4",
+   "fbtune/common.py": "040174a35d1e2eedcbdabf453145bd5e16a1189c57195172f3a5fcd2395b738a",
+   "fbtune/cache.py": "7b171358f44e003cd1a206d987dcbdb3885ff9777ee413efeed9d800fbd5a9d9",
+   "fbtune/play.py": "3e0b297db279c16473f13bdb375f693957124d07483e862f4815bd99786481e1"
+  },
+  "fusion_freeze_file": {
+   "path": "gkbench-six-20261201/fusion/freeze-fan_budget.json",
+   "sha256": "6e0b23be0b5d35093b70311b0ba625385216b5f5d7025e334f561b2a64224b6a"
+  },
+  "frozen_sources": {
+   "gkbench-six-20261201/fusion/run_fusion.py": "71b19247a0973fa44fe44b3e0a4c5691d38f9c5a40d7596fed58dd15b5cc576e",
+   "gkbench-six-20261201/fusion/fusion_policy.py": "9904bd8c6893093a07fc50e9d545b812d2dff64ea18ddb25d29a238feca7e528",
+   "gkbench-six-20261201/scenarios/scenario_policy.py": "cc4ed0e790c51df7c919aa37f198670c7e48f63d1030aeb01306b8536eb8cbf8",
+   "gkbench-six-20261201/estimators/policies.py": "bee14837f83321c8a9b6ca6f038ded8b28ea55ddca09c8080a7a1ad005843464",
+   "gkbench-six-20261201/estimators/perworld.py": "79d2043c5dbe3bd4b8cb51aa293f80544846dc6b60f2ed5de2d19eeefff96c2e",
+   "gkbench-six-20261201/estimators/weights.json": "116df939915ac3dead821c01a3cec05fb2c15ed4b77f9d0c914acfe3271c1226",
+   "gkbench-selective-20261201/screen_policy.py": "771cb7f534293596b38cf68cd5e98022ffd8ebb7b4a6287e991e6957b2d7333c",
+   "gkbench-selective-20261201/shortlist/shortlist_p3.py": "663df3de4f6bf919876d9332ea8f1917086ca814f066c9affcad5659331e5276",
+   "gkbench-p3-full-20261201/info_search.py": "3d4f37d9850cbd9295c734818b10a883c5a8df7c9d17a7a94fc99d7d24c68d16",
+   "gkbench-p3-20261201/policy.py": "94e6cc9742a1c6e61e3433d00f3aa5610fe04e83440bfdaafca7cb7d194c1ea2",
+   "gkbench-p3-20261201/fast_search.py": "80ba1bbb74c1313ef26b291525221db7d6116818ad25606e42d96e2b6aecfa46",
+   "gkbench-p4-20261201/bench/runner.py": "6b7ef8c47d81879b2575c46e342cbcbc20a969dd05627e4ac4007d5f7ae24f0f",
+   "gkbench-p4-20261201/bench/baseline.py": "ac194758079eec4542c52ab7ec1de6aa00044e9e803ec419bf26ef7f5c7ae184",
+   "gkbench-p3-full-20261201/npc_runtime.py": "7be9e5d3653d1832a7396034ea721717c101f7a977bf4bace3d7607965372b53",
+   "<UINet 2.1 release ONNX>": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824"
+  },
+  "runtime_pins": {
+   "portable": {
+    "core": "a271714badf10e8114797f742da51f3e37e477072463aa66b4bf66cb85ef3a05",
+    "sdk": "7e6c662a5255889c0ed5b7a0a909d09898a780688d9cf957b133feb07c28b106",
+    "uinet": "9a8ad960d8c9f53d607184ba48bb7b2711386aac730e14251330915a37dea96b"
+   },
+   "native": {
+    "mac": "71803f9a6fb916e134de8f32e999c6433ebdb626a08423d33ae428371f3b8037",
+    "ws": "ce2bb7746d79a2063991a5513770251e4b47328056a70094f4a2340f098c77b4"
+   },
+   "recorded": "2026-12-03 23:05 HKT, after Step 0 (1,280/1,280 equal to fan21) and machine parity; the native files predate Step 0"
+  },
+  "uinet21_onnx_sha256": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+  "uinet22_onnx_sha256_prefix": "935c7bae5593f9af",
+  "rules": "GKBench rules 67"
+ }
+}

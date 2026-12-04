@@ -1,0 +1,488 @@
+{
+ "final": "low-seq-z2+ord-32",
+ "arms": [
+  "control",
+  "low-seq-z2+ord-32",
+  "low-seq-z2+ord-32@22"
+ ],
+ "secondary": {
+  "u-yzhouwang-723768": "income-40"
+ },
+ "c1_rr_below": 837,
+ "c2_rr_below": 774,
+ "frozen_rr_below": 13,
+ "secondary_rr_below": {
+  "u-yzhouwang-723768": 0
+ },
+ "c1_deals": 4185,
+ "c2_deals": 774,
+ "coverage": {
+  "c1_deals_a_collection": {
+   "hajime": 837,
+   "hif": 837,
+   "idolroad": 837,
+   "nia": 837,
+   "u-yzhouwang-723768": 837
+  },
+  "c2_deals_a_question": {
+   "AS-23D5RE8A": 7,
+   "AS-33JYSHDF": 7,
+   "AS-357NNR8Y": 7,
+   "AS-3BB4BWTR": 7,
+   "AS-3EW6E6HV": 7,
+   "AS-3G6FFZZT": 7,
+   "AS-3ZT8ZKB6": 7,
+   "AS-499M4D9B": 7,
+   "AS-4CKKFFFG": 7,
+   "AS-4G377XCN": 7,
+   "AS-4JMD6HGX": 7,
+   "AS-4JS37VD8": 7,
+   "AS-4ND5SSJ7": 7,
+   "AS-55GGG5KS": 7,
+   "AS-5KZSXANK": 7,
+   "AS-5TPNAKYP": 7,
+   "AS-5XB2AEHN": 7,
+   "AS-663NKTY4": 7,
+   "AS-6HSQ9JWD": 7,
+   "AS-6SBAY9F5": 7,
+   "AS-6SCJE43J": 7,
+   "AS-6XE5VCW7": 7,
+   "AS-6YHSC2FD": 7,
+   "AS-74K2TCT3": 7,
+   "AS-7SXQZ4QQ": 7,
+   "AS-8CCJHK74": 7,
+   "AS-8QSPBV48": 7,
+   "AS-8T52P83V": 7,
+   "AS-93WKA9BK": 7,
+   "AS-9CXZJCME": 7,
+   "AS-9K97D5FT": 7,
+   "AS-9MGMSGS9": 7,
+   "AS-9VEFA9VH": 7,
+   "AS-A5FQEEBN": 7,
+   "AS-A7TVEQAN": 7,
+   "AS-AASWQAP5": 7,
+   "AS-AKXKPVB2": 7,
+   "AS-AXME8QK2": 7,
+   "AS-B38CARVV": 7,
+   "AS-B8ZWDS3J": 7,
+   "AS-BAC6C9DK": 7,
+   "AS-BD5EAA22": 7,
+   "AS-BNEERWGF": 7,
+   "AS-BYF8GGWR": 7,
+   "AS-BZXB28YJ": 7,
+   "AS-C3Y5EFGV": 7,
+   "AS-C52Q5Q28": 7,
+   "AS-C8D4VT3F": 7,
+   "AS-CC97RV4E": 7,
+   "AS-CFY7E95P": 7,
+   "AS-CG59PVWZ": 7,
+   "AS-CWVGS7VF": 7,
+   "AS-CZD7MWW8": 7,
+   "AS-D34KGR3N": 7,
+   "AS-D7HGXSYH": 6,
+   "AS-D92HSANA": 6,
+   "AS-DE36RWPS": 6,
+   "AS-DEBX8BX7": 6,
+   "AS-DKGA23WQ": 6,
+   "AS-DS9H9NRD": 6,
+   "AS-E8M2YFR2": 6,
+   "AS-EFSSB2R6": 6,
+   "AS-ERXY3JPJ": 6,
+   "AS-EV8XMEV5": 6,
+   "AS-F4FPT86S": 6,
+   "AS-FK3X5G9V": 6,
+   "AS-FS37PVF9": 6,
+   "AS-G9JK36BF": 6,
+   "AS-GBQHME2Q": 6,
+   "AS-GEAQANXF": 6,
+   "AS-GKSKJBWX": 6,
+   "AS-GN79HT4K": 6,
+   "AS-H37BYCDE": 6,
+   "AS-H92D8GD2": 6,
+   "AS-HTNFZWKG": 6,
+   "AS-J6YCVQPZ": 6,
+   "AS-JMYV3PZV": 6,
+   "AS-K2ER4ZRJ": 6,
+   "AS-K46XXQEY": 6,
+   "AS-KFE67GVN": 6,
+   "AS-KZM3B2ZS": 6,
+   "AS-MPE5PSK3": 6,
+   "AS-N47GNCGH": 6,
+   "AS-N7X62HPS": 6,
+   "AS-P8NM4YAA": 6,
+   "AS-P8ZJTXNA": 6,
+   "AS-PAMFF44T": 6,
+   "AS-PPHWPMPP": 6,
+   "AS-QQ6J5S39": 6,
+   "AS-QTGKN7AK": 6,
+   "AS-QV6QCSN9": 6,
+   "AS-R8ES22AB": 6,
+   "AS-TZSCVNKP": 6,
+   "AS-VBZG5R3W": 6,
+   "AS-VCCRY333": 6,
+   "AS-VH8WYE6J": 6,
+   "AS-VMDN884H": 6,
+   "AS-VVN28TRW": 6,
+   "AS-VWAF2GDN": 6,
+   "AS-WA3NCQXP": 6,
+   "AS-WDKWQYW5": 6,
+   "AS-WNK6ARRZ": 6,
+   "AS-WPCEABPZ": 6,
+   "AS-WW7D3AF9": 6,
+   "AS-X9GNYH3W": 6,
+   "AS-XDHSYXS2": 6,
+   "AS-XKTM6X5Y": 6,
+   "AS-XPRY8BRF": 6,
+   "AS-Y4K4R52T": 6,
+   "AS-YGF972ZK": 6,
+   "AS-YJPHF48J": 6,
+   "AS-YSNBNDV4": 6,
+   "AS-YZESXMWW": 6,
+   "AS-Z4VBZFDZ": 6,
+   "AS-Z8SVEZ7F": 6,
+   "AS-ZC6EVE6S": 6,
+   "AS-ZF3BXSVN": 6,
+   "AS-ZHAN6GNN": 6,
+   "AS-ZT8WGCSW": 6,
+   "AS-ZVVKTGQF": 6
+  },
+  "c2_questions": 120,
+  "c2_deals_min": 6,
+  "c2_deals_max": 7
+ },
+ "C1": {
+  "low-seq-z2+ord-32 vs control": {
+   "point": 2.499,
+   "lo": 1.008,
+   "hi": 4.092,
+   "point_x": 2.49850344626501,
+   "lo_x": 1.0084343147032104,
+   "hi_x": 4.092247138560867,
+   "point_log": 0.02467801195953904,
+   "se_log": 0.007679772891407266,
+   "deals": 4185,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 837,
+     "point": 2.587,
+     "lo": 0.224,
+     "hi": 5.51,
+     "se_log": 0.013474441626166742
+    },
+    "hif": {
+     "families": 49,
+     "deals": 837,
+     "point": 1.02,
+     "lo": -2.765,
+     "hi": 4.883,
+     "se_log": 0.01927920335289873
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 837,
+     "point": 5.33,
+     "lo": 1.31,
+     "hi": 10.274,
+     "se_log": 0.021774918589495526
+    },
+    "nia": {
+     "families": 10,
+     "deals": 837,
+     "point": 1.831,
+     "lo": -1.14,
+     "hi": 5.328,
+     "se_log": 0.01609185446735432
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 837,
+     "point": 1.779,
+     "lo": -0.673,
+     "hi": 4.47,
+     "se_log": 0.012778290295895143
+    }
+   },
+   "seed_interval": {
+    "point": 2.499,
+    "lo": 1.517,
+    "hi": 3.488,
+    "point_x": 2.49850344626501,
+    "lo_x": 1.5174581349406413,
+    "hi_x": 3.487732141910449,
+    "se_log": 0.004918536805952866,
+    "questions": 121
+   },
+   "wins": 1891,
+   "ties": 725,
+   "losses": 1569
+  },
+  "low-seq-z2+ord-32@22 vs control": {
+   "point": 3.777,
+   "lo": 2.043,
+   "hi": 5.641,
+   "point_x": 3.7766619985495575,
+   "lo_x": 2.043203031079166,
+   "hi_x": 5.640985856339964,
+   "point_log": 0.037070923226760685,
+   "se_log": 0.008789029490582474,
+   "deals": 4185,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 837,
+     "point": 4.217,
+     "lo": 0.265,
+     "hi": 8.924,
+     "se_log": 0.021677654945928826
+    },
+    "hif": {
+     "families": 49,
+     "deals": 837,
+     "point": 2.455,
+     "lo": -1.525,
+     "hi": 6.634,
+     "se_log": 0.020245941032039562
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 837,
+     "point": 6.801,
+     "lo": 2.401,
+     "hi": 12.355,
+     "se_log": 0.023805744213652464
+    },
+    "nia": {
+     "families": 10,
+     "deals": 837,
+     "point": 2.758,
+     "lo": -0.327,
+     "hi": 6.435,
+     "se_log": 0.016713265622107898
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 837,
+     "point": 2.716,
+     "lo": 0.159,
+     "hi": 5.631,
+     "se_log": 0.01361738674645681
+    }
+   },
+   "seed_interval": {
+    "point": 3.777,
+    "lo": 2.724,
+    "hi": 4.823,
+    "point_x": 3.7766619985495575,
+    "lo_x": 2.723746625942103,
+    "hi_x": 4.8229730872314525,
+    "se_log": 0.005139973837109671,
+    "questions": 121
+   },
+   "wins": 2064,
+   "ties": 557,
+   "losses": 1564
+  },
+  "low-seq-z2+ord-32@22 vs low-seq-z2+ord-32": {
+   "point": 1.247,
+   "lo": 0.195,
+   "hi": 2.357,
+   "point_x": 1.2470021603336212,
+   "lo_x": 0.195223040746062,
+   "hi_x": 2.3566625318074186,
+   "point_log": 0.012392911267221638,
+   "se_log": 0.005437021795497756,
+   "deals": 4185,
+   "collections": {
+    "hajime": {
+     "families": 4,
+     "deals": 837,
+     "point": 1.589,
+     "lo": -0.565,
+     "hi": 4.216,
+     "se_log": 0.012177644307457105
+    },
+    "hif": {
+     "families": 49,
+     "deals": 837,
+     "point": 1.421,
+     "lo": -1.452,
+     "hi": 4.686,
+     "se_log": 0.015334903736140474
+    },
+    "idolroad": {
+     "families": 11,
+     "deals": 837,
+     "point": 1.396,
+     "lo": -0.954,
+     "hi": 3.894,
+     "se_log": 0.012225376845692878
+    },
+    "nia": {
+     "families": 10,
+     "deals": 837,
+     "point": 0.91,
+     "lo": -1.14,
+     "hi": 2.965,
+     "se_log": 0.010338870401190721
+    },
+    "u-yzhouwang-723768": {
+     "families": 7,
+     "deals": 837,
+     "point": 0.921,
+     "lo": -0.937,
+     "hi": 3.13,
+     "se_log": 0.010260967995356968
+    }
+   },
+   "seed_interval": {
+    "point": 1.247,
+    "lo": 0.447,
+    "hi": 2.064,
+    "point_x": 1.2470021603336212,
+    "lo_x": 0.4470855243720928,
+    "hi_x": 2.0635393935278135,
+    "se_log": 0.00404970377855857,
+    "questions": 121
+   },
+   "wins": 1488,
+   "ties": 1512,
+   "losses": 1185
+  }
+ },
+ "C2": {
+  "low-seq-z2+ord-32 vs control": {
+   "family_equal": {
+    "point": 3.349,
+    "lo": -0.086,
+    "hi": 7.066,
+    "se_log": 0.017637593536098412,
+    "deals": 774
+   },
+   "deal_equal": {
+    "point": 3.336,
+    "lo": 0.981,
+    "hi": 5.811,
+    "deals": 774,
+    "se_log": 0.011889083540693105,
+    "point_x": 3.3364225316152796,
+    "lo_x": 0.9808808079119657,
+    "hi_x": 5.811373680492404
+   },
+   "deal_equal_by_question": {
+    "point": 3.336,
+    "lo": 0.306,
+    "hi": 6.451,
+    "point_x": 3.3364225316152796,
+    "lo_x": 0.30628801971310793,
+    "hi_x": 6.4512331214861,
+    "questions": 120,
+    "deals": 774,
+    "se_log": 0.015316013116128383
+   },
+   "wins": 387,
+   "ties": 40,
+   "losses": 347
+  },
+  "low-seq-z2+ord-32@22 vs control": {
+   "family_equal": {
+    "point": 4.784,
+    "lo": 1.012,
+    "hi": 8.676,
+    "se_log": 0.01852328985038885,
+    "deals": 774
+   },
+   "deal_equal": {
+    "point": 4.594,
+    "lo": 2.149,
+    "hi": 7.1,
+    "deals": 774,
+    "se_log": 0.012090903531112121,
+    "point_x": 4.594018164943603,
+    "lo_x": 2.1493458428113232,
+    "hi_x": 7.099986110831291
+   },
+   "deal_equal_by_question": {
+    "point": 4.594,
+    "lo": 1.328,
+    "hi": 7.978,
+    "point_x": 4.594018164943603,
+    "lo_x": 1.3282117773071755,
+    "hi_x": 7.978149663905176,
+    "questions": 120,
+    "deals": 774,
+    "se_log": 0.01633537750842779
+   },
+   "wins": 425,
+   "ties": 24,
+   "losses": 325
+  },
+  "low-seq-z2+ord-32@22 vs low-seq-z2+ord-32": {
+   "family_equal": {
+    "point": 1.388,
+    "lo": -1.878,
+    "hi": 4.756,
+    "se_log": 0.0165578797492819,
+    "deals": 774
+   },
+   "deal_equal": {
+    "point": 1.217,
+    "lo": -0.876,
+    "hi": 3.316,
+    "deals": 774,
+    "se_log": 0.010559273526997596,
+    "point_x": 1.2169916497192235,
+    "lo_x": -0.8763122636477605,
+    "hi_x": 3.3162049975938412
+   },
+   "deal_equal_by_question": {
+    "point": 1.217,
+    "lo": -1.595,
+    "hi": 4.1,
+    "point_x": 1.2169916497192235,
+    "lo_x": -1.5946227517497191,
+    "hi_x": 4.099886938779074,
+    "questions": 120,
+    "deals": 774,
+    "se_log": 0.014297775225690876
+   },
+   "wins": 294,
+   "ties": 205,
+   "losses": 275
+  }
+ },
+ "frozen_check": {
+  "deals": 65,
+  "differ": 0,
+  "keys": []
+ },
+ "worth_shipping": true,
+ "prediction_1": [
+  "inconclusive",
+  {
+   "point": 2.499,
+   "lo": 1.008,
+   "hi": 4.092,
+   "point_rule": "fails"
+  }
+ ],
+ "prediction_4": {
+  "verdict": "inconclusive (unplayed by the hard stop: u-yzhouwang-723768)",
+  "point_only": "not available (no secondary arm played)",
+  "per_collection": {
+   "u-yzhouwang-723768": {
+    "arm": "income-40",
+    "deals": 0,
+    "point": null,
+    "lo99": null,
+    "hi99": null
+   }
+  },
+  "exactly_zero": [
+   "hajime",
+   "hif",
+   "idolroad",
+   "nia"
+  ]
+ }
+}

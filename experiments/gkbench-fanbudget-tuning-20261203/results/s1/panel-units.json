@@ -1,0 +1,337 @@
+{
+ "rule": "The common tail panel of amendment 1 (A5): the deals on which the finalists' slowest steps occur.",
+ "per_setting": {
+  "low-seq-z2": [
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:4",
+    "peak_dvcpu": 10.114
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:19",
+    "peak_dvcpu": 8.348
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:8",
+    "peak_dvcpu": 8.307
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:5",
+    "peak_dvcpu": 7.926
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:20",
+    "peak_dvcpu": 7.89
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:1",
+    "peak_dvcpu": 7.704
+   }
+  ],
+  "ord-32": [
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:10",
+    "peak_dvcpu": 11.307
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:2",
+    "peak_dvcpu": 11.297
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:3",
+    "peak_dvcpu": 10.984
+   },
+   {
+    "unit": "uinet22:e2:AS-6N5J7Z7V:9",
+    "peak_dvcpu": 10.39
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:17",
+    "peak_dvcpu": 10.254
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:21",
+    "peak_dvcpu": 9.975
+   }
+  ],
+  "rich-gate-2.0": [
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:4",
+    "peak_dvcpu": 10.156
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:8",
+    "peak_dvcpu": 8.319
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:19",
+    "peak_dvcpu": 8.31
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:20",
+    "peak_dvcpu": 7.934
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:5",
+    "peak_dvcpu": 7.891
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:1",
+    "peak_dvcpu": 7.712
+   }
+  ],
+  "income-40": [
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:12",
+    "peak_dvcpu": 19.757
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:20",
+    "peak_dvcpu": 15.932
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:15",
+    "peak_dvcpu": 15.661
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:8",
+    "peak_dvcpu": 15.498
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:11",
+    "peak_dvcpu": 13.697
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:23",
+    "peak_dvcpu": 13.493
+   }
+  ],
+  "low-seq-z2+ord-32": [
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:4",
+    "peak_dvcpu": 10.114
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:19",
+    "peak_dvcpu": 8.348
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:8",
+    "peak_dvcpu": 8.307
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:5",
+    "peak_dvcpu": 7.926
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:20",
+    "peak_dvcpu": 7.89
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:1",
+    "peak_dvcpu": 7.704
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:10",
+    "peak_dvcpu": 11.307
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:2",
+    "peak_dvcpu": 11.297
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:3",
+    "peak_dvcpu": 10.984
+   },
+   {
+    "unit": "uinet22:e2:AS-6N5J7Z7V:9",
+    "peak_dvcpu": 10.39
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:17",
+    "peak_dvcpu": 10.254
+   },
+   {
+    "unit": "uinet22:e2:AS-8DWGJAF6:21",
+    "peak_dvcpu": 9.975
+   }
+  ]
+ },
+ "units": [
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:12",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 12,
+   "rr": 128,
+   "seed": 6284611,
+   "idx": 9
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:3",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 3,
+   "rr": 38,
+   "seed": 788786325,
+   "idx": 1409
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:20",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 20,
+   "rr": 208,
+   "seed": 1594290091,
+   "idx": 2853
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:21",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 21,
+   "rr": 218,
+   "seed": 1715629502,
+   "idx": 3093
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:5",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 5,
+   "rr": 58,
+   "seed": 214395989,
+   "idx": 4211
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:19",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 19,
+   "rr": 198,
+   "seed": 218208362,
+   "idx": 4216
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:10",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 10,
+   "rr": 108,
+   "seed": 253581220,
+   "idx": 4275
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:15",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 15,
+   "rr": 158,
+   "seed": 416380306,
+   "idx": 4556
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:4",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 4,
+   "rr": 48,
+   "seed": 427525841,
+   "idx": 4575
+  },
+  {
+   "key": "uinet22:e2:AS-6N5J7Z7V:9",
+   "question": "AS-6N5J7Z7V",
+   "collection": "nia",
+   "family": "AS-6N5J7Z7V",
+   "split": "eval",
+   "deal": 9,
+   "rr": 92,
+   "seed": 601012974,
+   "idx": 4901
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:1",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 1,
+   "rr": 18,
+   "seed": 1170146029,
+   "idx": 5887
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:11",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 11,
+   "rr": 118,
+   "seed": 1412408418,
+   "idx": 6341
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:2",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 2,
+   "rr": 28,
+   "seed": 1691777693,
+   "idx": 6862
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:17",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 17,
+   "rr": 178,
+   "seed": 1823141417,
+   "idx": 7090
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:23",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 23,
+   "rr": 238,
+   "seed": 1946685356,
+   "idx": 7304
+  },
+  {
+   "key": "uinet22:e2:AS-8DWGJAF6:8",
+   "question": "AS-8DWGJAF6",
+   "collection": "nia",
+   "family": "AS-8DWGJAF6",
+   "split": "eval",
+   "deal": 8,
+   "rr": 88,
+   "seed": 2058376262,
+   "idx": 7514
+  }
+ ]
+}

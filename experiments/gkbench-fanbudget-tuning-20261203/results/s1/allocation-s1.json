@@ -1,0 +1,226 @@
+{
+ "control": {
+  "games": 1280,
+  "world_actions_a_game": 850.65,
+  "bank_end_mean": 29.125,
+  "games_with_credit_left": 0.82265625,
+  "cpu_a_game_uncached": 17.469457812499986,
+  "world_actions_vs_control": 1.0
+ },
+ "est-logpair": {
+  "games": 1280,
+  "world_actions_a_game": 850.66875,
+  "bank_end_mean": 29.13125,
+  "games_with_credit_left": 0.81640625,
+  "cpu_a_game_uncached": 17.726539062499985,
+  "world_actions_vs_control": 1.000022041967907
+ },
+ "group-4": {
+  "games": 1280,
+  "world_actions_a_game": 850.59375,
+  "bank_end_mean": 28.50625,
+  "games_with_credit_left": 0.81640625,
+  "cpu_a_game_uncached": 34.31706796875007,
+  "world_actions_vs_control": 0.9999338740962793
+ },
+ "income-40": {
+  "games": 1280,
+  "world_actions_a_game": 1033.56875,
+  "bank_end_mean": 67.2125,
+  "games_with_credit_left": 0.96875,
+  "cpu_a_game_uncached": 20.82353359375,
+  "world_actions_vs_control": 1.2150340915770292
+ },
+ "joint-half": {
+  "games": 1280,
+  "world_actions_a_game": 425.14375,
+  "bank_end_mean": 13.84375,
+  "games_with_credit_left": 0.81171875,
+  "cpu_a_game_uncached": 16.730836718749995,
+  "world_actions_vs_control": 0.4997869276435667
+ },
+ "joint-x2": {
+  "games": 1280,
+  "world_actions_a_game": 1703.5875,
+  "bank_end_mean": 57.4625,
+  "games_with_credit_left": 0.8265625,
+  "cpu_a_game_uncached": 40.09721640625002,
+  "world_actions_vs_control": 2.0026891200846415
+ },
+ "low-gate-1.5": {
+  "games": 1280,
+  "world_actions_a_game": 845.0875,
+  "bank_end_mean": 34.9375,
+  "games_with_credit_left": 0.8625,
+  "cpu_a_game_uncached": 17.397629687500025,
+  "world_actions_vs_control": 0.9934608828542879
+ },
+ "low-gate-2.0": {
+  "games": 1280,
+  "world_actions_a_game": 837.04375,
+  "bank_end_mean": 43.20625,
+  "games_with_credit_left": 0.871875,
+  "cpu_a_game_uncached": 16.95740859375001,
+  "world_actions_vs_control": 0.9840048786222302
+ },
+ "low-margin-0.01": {
+  "games": 1280,
+  "world_actions_a_game": 850.325,
+  "bank_end_mean": 29.325,
+  "games_with_credit_left": 0.821875,
+  "cpu_a_game_uncached": 17.91795781249997,
+  "world_actions_vs_control": 0.9996179392229473
+ },
+ "low-margin-0.05": {
+  "games": 1280,
+  "world_actions_a_game": 851.975,
+  "bank_end_mean": 27.7,
+  "games_with_credit_left": 0.81015625,
+  "cpu_a_game_uncached": 17.90524453125,
+  "world_actions_vs_control": 1.0015576323987538
+ },
+ "low-seq-z2": {
+  "games": 1280,
+  "world_actions_a_game": 850.50625,
+  "bank_end_mean": 29.16875,
+  "games_with_credit_left": 0.828125,
+  "cpu_a_game_uncached": 17.57447968750001,
+  "world_actions_vs_control": 0.9998310115793805
+ },
+ "ord-12": {
+  "games": 1280,
+  "world_actions_a_game": 820.31875,
+  "bank_end_mean": 58.83125,
+  "games_with_credit_left": 0.96796875,
+  "cpu_a_game_uncached": 15.958452343749986,
+  "world_actions_vs_control": 0.96434344324928
+ },
+ "ord-20": {
+  "games": 1280,
+  "world_actions_a_game": 1063.6875,
+  "bank_end_mean": 37.125,
+  "games_with_credit_left": 0.83671875,
+  "cpu_a_game_uncached": 20.906699218750013,
+  "world_actions_vs_control": 1.2504408393581379
+ },
+ "ord-32": {
+  "games": 1280,
+  "world_actions_a_game": 1703.9375,
+  "bank_end_mean": 56.8125,
+  "games_with_credit_left": 0.80390625,
+  "cpu_a_game_uncached": 30.27586875000002,
+  "world_actions_vs_control": 2.0031005701522364
+ },
+ "ord-8": {
+  "games": 1280,
+  "world_actions_a_game": 424.090625,
+  "bank_end_mean": 14.059375,
+  "games_with_credit_left": 0.8296875,
+  "cpu_a_game_uncached": 6.632490624999993,
+  "world_actions_vs_control": 0.49854890377946276
+ },
+ "prefix-0": {
+  "games": 1280,
+  "world_actions_a_game": 850.58125,
+  "bank_end_mean": 29.21875,
+  "games_with_credit_left": 0.82734375,
+  "cpu_a_game_uncached": 32.19055546874999,
+  "world_actions_vs_control": 0.9999191794510081
+ },
+ "prefix-2": {
+  "games": 1280,
+  "world_actions_a_game": 849.14375,
+  "bank_end_mean": 28.03125,
+  "games_with_credit_left": 0.82265625,
+  "cpu_a_game_uncached": 33.82545468750003,
+  "world_actions_vs_control": 0.9982292952448127
+ },
+ "prefix-8": {
+  "games": 1280,
+  "world_actions_a_game": 851.96875,
+  "bank_end_mean": 28.40625,
+  "games_with_credit_left": 0.80859375,
+  "cpu_a_game_uncached": 40.93197109375001,
+  "world_actions_vs_control": 1.0015502850761182
+ },
+ "prior-0.5": {
+  "games": 1280,
+  "world_actions_a_game": 853.8125,
+  "bank_end_mean": 28.1625,
+  "games_with_credit_left": 0.8203125,
+  "cpu_a_game_uncached": 31.276046875000056,
+  "world_actions_vs_control": 1.0037177452536297
+ },
+ "prior-2": {
+  "games": 1280,
+  "world_actions_a_game": 844.65625,
+  "bank_end_mean": 29.71875,
+  "games_with_credit_left": 0.83828125,
+  "cpu_a_game_uncached": 21.422203906249983,
+  "world_actions_vs_control": 0.9929539175924293
+ },
+ "prior-off": {
+  "games": 1280,
+  "world_actions_a_game": 855.65625,
+  "bank_end_mean": 28.26875,
+  "games_with_credit_left": 0.825,
+  "cpu_a_game_uncached": 36.11704062500003,
+  "world_actions_vs_control": 1.005885205431141
+ },
+ "rich-16": {
+  "games": 1280,
+  "world_actions_a_game": 857.475,
+  "bank_end_mean": 22.05,
+  "games_with_credit_left": 0.675,
+  "cpu_a_game_uncached": 17.919362499999988,
+  "world_actions_vs_control": 1.0080232763181098
+ },
+ "rich-gate-2.0": {
+  "games": 1280,
+  "world_actions_a_game": 852.89375,
+  "bank_end_mean": 26.70625,
+  "games_with_credit_left": 0.81953125,
+  "cpu_a_game_uncached": 17.942917187499994,
+  "world_actions_vs_control": 1.0026376888261916
+ },
+ "trans-12000": {
+  "games": 1280,
+  "world_actions_a_game": 852.05625,
+  "bank_end_mean": 28.09375,
+  "games_with_credit_left": 0.815625,
+  "cpu_a_game_uncached": 36.54521640625001,
+  "world_actions_vs_control": 1.001653147593017
+ },
+ "trans-20000": {
+  "games": 1280,
+  "world_actions_a_game": 854.4125,
+  "bank_end_mean": 27.7875,
+  "games_with_credit_left": 0.8171875,
+  "cpu_a_game_uncached": 51.31880000000008,
+  "world_actions_vs_control": 1.0044230882266503
+ },
+ "trans-2500": {
+  "games": 1280,
+  "world_actions_a_game": 849.04375,
+  "bank_end_mean": 28.15625,
+  "games_with_credit_left": 0.80703125,
+  "cpu_a_game_uncached": 9.010529687500009,
+  "world_actions_vs_control": 0.9981117380826428
+ },
+ "trans-40000": {
+  "games": 1280,
+  "world_actions_a_game": 853.66875,
+  "bank_end_mean": 28.48125,
+  "games_with_credit_left": 0.8140625,
+  "cpu_a_game_uncached": 82.61019609374986,
+  "world_actions_vs_control": 1.0035487568330101
+ },
+ "trans-5000": {
+  "games": 1280,
+  "world_actions_a_game": 849.09375,
+  "bank_end_mean": 29.38125,
+  "games_with_credit_left": 0.82890625,
+  "cpu_a_game_uncached": 11.677610937499997,
+  "world_actions_vs_control": 0.9981705166637278
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "2a": {
+  "setting": "trans-40000",
+  "point": -0.871,
+  "lo": -3.072,
+  "hi": 1.344,
+  "verdict": "inconclusive",
+  "point_only": "holds"
+ },
+ "2b": {
+  "setting": "trans-2500",
+  "point": -4.829,
+  "lo": -7.453,
+  "hi": -2.298,
+  "verdict": "inconclusive",
+  "point_only": "fails"
+ },
+ "3": {
+  "setting": "prior-off",
+  "point": -0.611,
+  "lo": -3.047,
+  "hi": 1.822,
+  "verdict": "fails",
+  "point_only": "fails"
+ }
+}

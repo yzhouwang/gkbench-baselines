@@ -1,0 +1,28 @@
+{
+ "at": "2026-12-04 07:11:39",
+ "q": 11500,
+ "rates": {
+  "ws": 44.8,
+  "mac": 23.3,
+  "lap": 15.9
+ },
+ "extra": {},
+ "fronts": {
+  "ws": 10261,
+  "mac": 7617,
+  "lap": 10221
+ },
+ "minutes_to_stop": 48.3,
+ "prefix_at_stop_now": 12836,
+ "prefix_at_stop_after": 14934,
+ "adds": {
+  "ws": 1851,
+  "mac": 1130,
+  "lap": 1105
+ },
+ "drops": {
+  "ws": 1519,
+  "mac": 1493,
+  "lap": 1074
+ }
+}

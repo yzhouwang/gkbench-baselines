@@ -21,6 +21,10 @@
 
 [规模先导](gkbench-uinet22-20261203/PILOT_REPORT.md)：用 FanBudget 自身动作作复制标签（316,375 个决策），从零训练 27.4M 与 5.35M 网络。单独贪心时大网络 +4.42% [−0.13, +10.61]，预设线下为不确定；两者都明显弱于 2.1 单独（E2 −9% 至 −14%）。以 2.1 成员为起点的微调在 E2 上 +5.49%，在 HIF 核心上 −3.4%，作为 FanBudget 的候选网络 −0.91%。不建议从零训练 20M 级网络；权重未发布。
 
+### 2026-12-04 · FanBudget 常数调参
+
+[常数调参](gkbench-fanbudget-tuning-20261203/README.md)：用成对本地对局调整 FanBudget 的手设常数。在 E2 的 2,560 副练习牌序上选出 `low-seq-z2+ord-32`：低预算时用顺序规则，普通与富余世界数和银行收入加倍。在未用过的牌序上确认一次：C1 的 4,185 副较原版 **+2.50%** [+1.01, +4.09]，达到预设的发布线。HIF 核心 774 副上，按牌序等权为 +3.34% [+0.98, +5.81]，题族等权时区间 [−0.09, +7.07] 跨零。换用 UINet 2.2 作候选网络时，较原版 + 2.1 为 +3.78%，较调参后 + 2.1 为 +1.25%。每个决策的 CPU 约为原版的 1.74 倍。未创建网站评测；托管运行需要用户本人确认。S1 的对局行在 `raw-evidence.tar.gz`，其余在 `evidence.tar.gz`。
+
 ## 还原实验记录
 
 较早研究的批量原始记录保存在各自的 `evidence.tar.gz` 中。局面卡价研究使用 `raw-evidence.tar.gz`。包内路径均相对于所属研究。使用包含此索引的本地提交，在仓库根目录运行下面的示例。它会创建全新的临时目录，按原工作区的同级关系放置基线和实验，只还原 Git 内的文件。
@@ -72,5 +76,7 @@ These ten local rules-67 studies use the FanBudget release at `36c111f` as their
 | Workstation 2B pilot | The user stopped the pilot after all three Qwen checkpoints finished one Hajime and one HIF deal each. V6a led the three on those two deals. HIF tested transfer to another format. |
 
 **2026-12-03 · UINet 2.2 and the size pilot.** [Retraining FanBudget's proposer](gkbench-uinet22-20261203/README.md) with fair 16-world labels from FanBudget's own play passed all five preset bars on held-out families (FanBudget(2.2) vs FanBudget(2.1) +1.49% [+0.45, +2.51] on 5,120 paired deals; the network alone +6.09%). A local round of 480 practice deals on the 120 HIF core questions showed no measurable upgrade (−0.74% alone, +0.71% inside FanBudget, both intervals including zero). The release keeps 2.1; the weights are not published. A [size pilot](gkbench-uinet22-20261203/PILOT_REPORT.md) trained 27.4M and 5.35M networks from scratch on 316,375 FanBudget-copy decisions: the larger one was +4.42% [−0.13, +10.61] as a greedy player, inconclusive under the fixed bars, and both played well below 2.1 alone (−9% to −14% on held-out deals). A 2.1 member fine-tuned on the same labels was +5.49% on held-out deals, −3.4% on the HIF core and −0.91% as FanBudget's proposer. There is no case for a 20M network trained from scratch; no weights are published.
+
+**2026-12-04 · FanBudget's constant tuning.** [Paired local games](gkbench-fanbudget-tuning-20261203/README.md) chose `low-seq-z2+ord-32` on 2,560 E2 deals. The setting uses the sequential low-budget rule and doubles the ordinary and rich world counts and the bank income. One confirmation on untouched deals gave **+2.50% [+1.01, +4.09]** over stock FanBudget on 4,185 new seeds of the tuning questions, which meets the preset bar for shipping. On 774 HIF-core deals the gain was +3.34% [+0.98, +5.81] with each deal counted equally; with families counted equally the interval, [−0.09, +7.07], includes zero. With UINet 2.2 as proposer the tuned constants gained +3.78% over the control with 2.1 and +1.25% over the tuned constants with 2.1. The setting costs about 1.74 × the control's CPU a decision. No hosted evaluation was created. The S1 rows are in `raw-evidence.tar.gz` and the rest in `evidence.tar.gz`.
 
 The restoration example above exports a trusted commit into a fresh temporary directory, places the baseline beside the study directories, and expands each evidence archive inside its own study using Python 3.12+. Reading results needs no inference. Re-running a study requires the sibling December 1 experiments it imports, the pinned GKBench SDK, rules-67 engine, master data and native library, plus the appropriate model weights where used. No benchmark is launched by the example.
