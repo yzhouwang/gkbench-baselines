@@ -1,0 +1,23 @@
+games 40; kernel searches 115188; conflict nodes 10007
+repairs at conflict nodes 53613 (0.465 of all searches); for the most-voted move 0.155, for the other 0.311
+  top share  nodes  share  repairs minority wins its margin   saved lost value
+  0.0-0.5      213  0.021    0.034         0.516     +9.06%   0.018    +3.327%
+  0.5-0.6     7417  0.741    0.190         0.509    +11.49%   0.100    +3.945%
+  0.6-0.7      973  0.097    0.064         0.351     +5.43%   0.042    +1.394%
+  0.7-0.8      704  0.070    0.058         0.311     +6.71%   0.044    +1.332%
+  0.8-0.9      487  0.049    0.066         0.273     +4.26%   0.056    +0.782%
+  0.9-1.0      213  0.021    0.054         0.221     +3.29%   0.050    +0.780%
+cumulative: follow the majority without comparing when its share is at least t
+  t 0.50: nodes 0.979; searches saved 0.293; the minority would have won 0.461; value given up +2.162 % of the nodes' scores
+  t 0.60: nodes 0.238; searches saved 0.192; the minority would have won 0.312; value given up +0.566 % of the nodes' scores
+  t 0.70: nodes 0.140; searches saved 0.150; the minority would have won 0.284; value given up +0.362 % of the nodes' scores
+  t 0.75: nodes 0.133; searches saved 0.140; the minority would have won 0.283; value given up +0.319 % of the nodes' scores
+  t 0.80: nodes 0.070; searches saved 0.106; the minority would have won 0.257; value given up +0.198 % of the nodes' scores
+  t 0.90: nodes 0.021; searches saved 0.050; the minority would have won 0.221; value given up +0.086 % of the nodes' scores
+repairs by node size and depth: {'n<16 depth 0': 0.202, 'n<16 depth 1': 0.149, 'n<16 depth 2': 0.085, 'n<16 depth 3': 0.06, 'n>=16 depth 0': 0.362, 'n>=16 depth 1': 0.114, 'n>=16 depth 2': 0.027, 'n>=16 depth 3': 0.002}
+
+two-candidate decisions with a log 1030
+  each leads into the other (all worlds or compared): 0.009 of decisions, 0.007 of their CPU; |z| median 5.06, share with |z| >= 2 0.556; |relative difference| median 7.07 %, mean 10.08 %
+  each leads into the other, all worlds both ways: 0.002 of decisions, 0.001 of their CPU; |z| median 4.21, share with |z| >= 2 0.500; |relative difference| median 8.00 %, mean 8.00 %
+  one way only: 0.294 of decisions, 0.349 of their CPU; |z| median 1.18, share with |z| >= 2 0.356; |relative difference| median 2.43 %, mean 5.85 %
+  neither: 0.697 of decisions, 0.645 of their CPU; |z| median 1.67, share with |z| >= 2 0.443; |relative difference| median 4.80 %, mean 8.52 %

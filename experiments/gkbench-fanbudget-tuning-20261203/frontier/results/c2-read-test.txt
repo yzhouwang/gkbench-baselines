@@ -1,0 +1,24 @@
+c2_read.py test after the pre-game review (addendum 8, 5): the control's C2 rows (rr < 774) relabelled as norecon-race3-16x2 in a scratch copy of the repo, the rows file shuffled; no arm game. An official read there, then a second read of the same arm (refused: 'every named arm already has its C2 verdict'), a read with 2,000 resamples (refused: 'official reads use 20000 resamples'), and this --test read (the same intervals as the official read before the shuffle).
+  norecon-race3-16x2 rows  774; complete below rr 774
+C2 rr < 774: 774 deals, 120 questions; read: test
+  norecon-race3-16x2 vs low-seq-z2+ord-32      -3.23 %  deals resampled [-5.49, -0.93]  questions then deals [-6.07, -0.25]  family-equal -3.24 [-6.56, +0.16]  deals 774  wins 347 losses 387 ties 40
+  norecon-race3-16x2 vs control                +0.00 %  deals resampled [+0.00, +0.00]  questions then deals [+0.00, +0.00]  family-equal +0.00 [+0.00, +0.00]  deals 774  wins 0 losses 0 ties 774
+  low-seq-z2+ord-32 vs control                 +3.34 %  deals resampled [+0.94, +5.80]  questions then deals [+0.25, +6.47]  family-equal +3.35 [-0.16, +7.02]  deals 774  wins 387 losses 347 ties 40
+logical cost a game on these deals (exact, any machine):
+  control            world-actions 981 (0.502 x tuned)  searches 1887 (0.459 x)
+  low-seq-z2+ord-32  world-actions 1952 (1.000 x tuned)  searches 4114 (1.000 x)
+  norecon-race3-16x2 world-actions 981 (0.502 x tuned)  searches 1887 (0.459 x)
+  norecon-race3-16x2 (confirmatory): reversed on C2 against the tuned setting; its point misses P-N3's C1 bar (+1.0 %)
+
+--- before the review:
+c2_read.py test (addendum 8, 3): the control's C2 rows (rr < 774) relabelled as norecon-race3-16x2 in a scratch copy of the repo; no arm game.
+  norecon-race3-16x2 rows  774; complete below rr 774
+C2 rr < 774: 774 deals, 120 questions; read: complete
+  norecon-race3-16x2 vs low-seq-z2+ord-32      -3.23 %  deals resampled [-5.47, -0.99]  questions then deals [-6.07, -0.30]  family-equal -3.24 [-6.60, +0.09]  deals 774  wins 347 losses 387 ties 40
+  norecon-race3-16x2 vs control                +0.00 %  deals resampled [+0.00, +0.00]  questions then deals [+0.00, +0.00]  family-equal +0.00 [+0.00, +0.00]  deals 774  wins 0 losses 0 ties 774
+  low-seq-z2+ord-32 vs control                 +3.34 %  deals resampled [+1.00, +5.79]  questions then deals [+0.30, +6.46]  family-equal +3.35 [-0.09, +7.07]  deals 774  wins 387 losses 347 ties 40
+logical cost a game on these deals (exact, any machine):
+  control            world-actions 981 (0.502 x tuned)  searches 1887 (0.459 x)
+  low-seq-z2+ord-32  world-actions 1952 (1.000 x tuned)  searches 4114 (1.000 x)
+  norecon-race3-16x2 world-actions 981 (0.502 x tuned)  searches 1887 (0.459 x)
+  norecon-race3-16x2: reversed on C2 against the tuned setting; point misses P-N3's C1 bar (+1.0 %)

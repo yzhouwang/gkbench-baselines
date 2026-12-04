@@ -1,0 +1,44 @@
+293 ordinary decisions of 40 deals, 4 seeds; seed 0 reproduces the game's sums in 293 of 293; search fallbacks 114; paths that did not replay to their score 0; the player's transplant call gives the probe's reconciled scores in 293 of 293
+
+replays: 144896; of a line's moves 0.622 were played and 0.378 skipped; moves added at the end 0.53 a replay
+lines found under one candidate that play the other candidate later in the same turn: 0.339 (as their very next move 0.271), by the cards' identity, 73088 lines
+a replayed line beats the world's own line: other's line as is 0.029, with the other's first move in front 0.085, either 0.091; mean gain where it does 6.26 %, over all world-actions 1.01 %
+mean level (own first search = 1): with transplant 1.0101; reconciled 1.0111; reconciled from the better lines 1.0167
+CPU seconds a decision and seed: first searches 0.45, replays 0.16, the two reconcilings 1.23
+
+the difference between the two candidates in one world (sd, % of score)
+                                    luck (over seeds)  over worlds, one seed  luck share  luck correlation
+first searches                                  11.88                  15.65        0.58             0.044
+first searches + transplant                      9.83                  13.63        0.52             0.310
+reconciled (the player today)                   12.00                  15.76        0.58             0.043
+reconciled from the better lines                10.89                  14.66        0.55             0.206
+best of two searches a world                    10.35
+luck variance, transplant / own: first searches 0.684; reconciled 0.824; all variance over worlds: first searches 0.759; reconciled 0.866
+
+first searches: the candidate with the larger sum over the worlds, against the reference from the unused seeds
+  own                      agrees 0.852   lost against the reference 0.290 % of score a decision   (n 1086)
+  transplant               agrees 0.918   lost against the reference 0.139 % of score a decision   (n 1086)
+  best of two searches     agrees 0.859   lost against the reference 0.281 % of score a decision   (n 1628)
+
+reconciled sums (what the player compares)
+  today                  another seed changes the choice 0.144 (n 1650);  median |z| 1.54, |z| < 1 in 0.305
+  from the better lines  another seed changes the choice 0.136 (n 1634);  median |z| 1.67, |z| < 1 in 0.277
+  the two pipelines choose differently at the same seed in 0.086
+
+the decision's own comparison (293 decisions of 40 deals; intervals by resampling deals)
+  luck variance of the decision's mean difference, better lines / today: 0.767 [0.663, 0.877]
+  all variance of the decision's mean difference (luck + worlds), better lines / today: 0.832 [0.755, 0.911]
+  luck's share of that variance, today: 0.580 [0.490, 0.662]
+  luck's share of that variance, from the better lines: 0.535 [0.442, 0.625]
+  lost a decision, today's pipeline, judged by today's sums at the other seeds (% of score): 0.181 [0.127, 0.242]
+  lost a decision, better lines, judged the same way: 0.284 [0.178, 0.424]
+  lost a decision, today's pipeline, judged by the better lines' sums at the other seeds: 0.205 [0.147, 0.269]
+  lost a decision, better lines, judged the same way: 0.142 [0.102, 0.189]
+  difference (better lines - today), judged by today's sums: 0.102 [-0.004, 0.242]
+  difference (better lines - today), judged by the better lines' sums: -0.063 [-0.116, -0.020]
+
+luck variance of the reconciled difference by the kinds of the two candidates (r1 / r0)
+  drink/drink  decisions    8   0.587
+  drink/play   decisions   39   0.808
+  end/play     decisions    7   0.991
+  play/play    decisions  239   0.829

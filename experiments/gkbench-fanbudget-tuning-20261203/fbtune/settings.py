@@ -49,6 +49,65 @@ SCREEN = {
 
 FACTORIAL: dict = {}     # filled after the screen (PLAN.md §5), in its own commit, by compose()
 
+# Frontier pilot (PILOT.md, 2026-12-04; after the study's verdicts, exploratory): the tuned setting with its ordinary
+# and rich paths replaced by a race over the proposer's first three moves (policy.race_look).
+_TUNED = dict(low_rule="seq", seq_z=2.0, seq_min=4, seq_cap=16, ord_worlds=32, income=64, low_block=8, low_rest=16,
+              rich_lo=48, rich_hi=64)                       # = changes("low-seq-z2+ord-32"), asserted below
+PILOT = {
+    "race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2, race_z=1.0)),
+    "race3-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3, race_z=1.0)),
+    # addendum 1: the turn's later decisions from the search already made (fbtune/plan.py)
+    "reuse-shadow": ("pilot", dict(_TUNED, reuse="shadow")),
+    "reuse-shadowx": ("pilot", dict(_TUNED, reuse="shadow", reuse_probe=32)),
+    "reuse-shadowx8": ("pilot", dict(_TUNED, reuse="shadow", reuse_probe=32, reuse_min=8)),
+    "reuse-shadowv": ("pilot", dict(_TUNED, reuse="shadow", reuse_log=1)),      # with the vote log
+    # addendum 2: reuse only where the recorded move is the proposer's first or outside the searched moves
+    "reusesel-tuned": ("pilot", dict(_TUNED, reuse="plan", reuse_when="sel")),
+    "reusesel-race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2,
+                                          race_z=1.0, reuse="plan", reuse_when="sel")),
+    # the reconciliation follows a clear majority of the worlds' own lines without trying the second move
+    "maj75": ("pilot", dict(_TUNED, recon_majority=0.75)),
+    "maj60": ("pilot", dict(_TUNED, recon_majority=0.6)),
+    "reuse-maj75": ("pilot", dict(_TUNED, reuse="plan", recon_majority=0.75)),
+    # FRONTIER.md 4.7: the candidates of a call share the lines their first searches found
+    "tp-tuned": ("pilot", dict(_TUNED, transplant=1)),
+    "tp-race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2, race_z=1.0,
+                                    transplant=1)),
+    # review pass 1, P1-1: the stricter matching, for arms after the pilot's five (no game played with it yet)
+    "reusesel2-tuned": ("pilot", dict(_TUNED, reuse="plan", reuse_when="sel", reuse_strict=1)),
+    "reusesel2-race3-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3,
+                                          race_z=1.0, reuse="plan", reuse_when="sel", reuse_strict=1)),
+    "reusesel2-race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2,
+                                           race_z=1.0, reuse="plan", reuse_when="sel", reuse_strict=1)),
+    # addendum 4 (stage 2): arm B's race with reuse; the same race keeping two moves after the first look and
+    # stopping at half a deviation ("q"); both with either reuse rule
+    "reuse-race3-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3, race_z=1.0,
+                                      reuse="plan")),
+    "reusesel-race3-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3,
+                                         race_z=1.0, reuse="plan", reuse_when="sel")),
+    "reuse-race3q-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3, race_z=0.5,
+                                       race_keep=2, reuse="plan")),
+    "reusesel-race3q-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3,
+                                          race_z=0.5, race_keep=2, reuse="plan", reuse_when="sel")),
+    "race3q-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3, race_z=0.5,
+                                 race_keep=2)),
+    # addendum 5 (stage 2): the tuned setting without the reconciling step, or with it inside the turn only; and
+    # the race of arm B on first searches alone
+    "norecon-tuned": ("pilot", dict(_TUNED, recon="none")),
+    "turnrecon-tuned": ("pilot", dict(_TUNED, recon="turn")),
+    "norecon-race3-8x3": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=8, race_blocks=3,
+                                        race_z=1.0, recon="none")),
+    "norecon-race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2,
+                                         race_z=1.0, recon="none")),
+    # addendum 7: arm A's race on twice the worlds, without the reconciling step (the CPU the step freed, spent on
+    # worlds); played only if N3's interim read meets the addendum's rule
+    "norecon-race3-32x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=32, race_blocks=2,
+                                         race_z=1.0, recon="none")),
+    "reuse-tuned": ("pilot", dict(_TUNED, reuse="plan")),
+    "reuse-race3-16x2": ("pilot", dict(_TUNED, ord_rule="race", race_width=3, race_block=16, race_blocks=2,
+                                       race_z=1.0, reuse="plan")),
+}
+
 
 class Invalid(ValueError):
     """A factorial cell that cannot be played as the union of its levels (PLAN.md amendment 1, review P0-2)."""
@@ -81,6 +140,7 @@ def compose(levels):
 def all_settings():
     out = dict(SCREEN)
     out.update(FACTORIAL)
+    out.update(PILOT)
     for name, (_g, p) in out.items():
         check_params(p)
     return out
@@ -112,3 +172,6 @@ def changes(name):
 
 def params(name):
     return dict(DEFAULTS, **changes(name))
+
+
+assert compose(["low-seq-z2", "ord-32"])[1] == _TUNED

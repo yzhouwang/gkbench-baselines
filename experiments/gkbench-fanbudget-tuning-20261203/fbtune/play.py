@@ -13,7 +13,8 @@ in OUT.started, env/peer_sync.sh). One gzip JSON line a game:
   thread, referee included), wall, alloc counts (screen/ordinary/expanded/forced/early_stop), world_actions,
   native_searches (logical, cached calls included), cache_hits (calls), vcpu (cpu plus the stored CPU of cached
   calls), and per non-forced decision: dcpu, dwall, dvcpu, dkind (S screen stopped early, s screen, o ordinary,
-  e expanded), dwa (world-actions), dneff (the proposer's effective number of moves), dhits (cached calls).
+  e expanded), dwa (world-actions), dneff (the proposer's effective number of moves), dhits (cached calls),
+  dpick (rank of the chosen move in the proposer's order; from 2026-12-04) and dblk (search calls).
 
 Progress lines carry no scores. OUT.manifest.json pins units, rr range, settings (full parameters), models and code.
 """
@@ -122,12 +123,16 @@ def run_job(job):
     u = job["unit"]
     f = policy_for(job["setting"])
     f.bank = 0
+    if hasattr(f, "plan"):          # a worker keeps its policy between games: no record outlives its game (review
+        f.plan, f.plan_why = None, ""           # pass 1, P1-1; before 12-04 13:30 only the bank was reset)
     from <engine package>.scenario import policy_search as PS
     feature_keys = len(PS._FEATURE_CACHE)
     r = C.referee(u["question"], u["seed"])
-    alloc = dict(screen=0, ordinary=0, expanded=0, forced=0, early_stop=0)
+    alloc = dict(screen=0, ordinary=0, expanded=0, forced=0, early_stop=0, reused=0)
     tot = dict(world_actions=0, native_searches=0, cache_hits=0, cache_cpu=0.0)
-    per = dict(dcpu=[], dwall=[], dvcpu=[], dkind=[], dwa=[], dneff=[], dhits=[])
+    tp = dict(transplants=0, transplant_kept=0, transplant_cpu=0.0)      # fbtune/transplant.py (only with transplant=1)
+    per = dict(dcpu=[], dwall=[], dvcpu=[], dkind=[], dwa=[], dneff=[], dhits=[], dpick=[], dblk=[], dplan=[],
+               dpin=[], dpx=[], dpn=[], dwhy=[], dpk=[], dvotes=[], dxl=[])
 
     def record(_r, _a, meta, cpu, wall):
         if meta is None:
@@ -141,13 +146,30 @@ def run_job(job):
         tot["native_searches"] += int(meta["native_searches"])
         tot["cache_hits"] += int(meta.get("cache_hits", 0))
         tot["cache_cpu"] += float(meta.get("cache_cpu", 0.0))
+        for k in tp:
+            tp[k] += meta.get(k, 0)
         per["dcpu"].append(round(cpu, 4))
         per["dwall"].append(round(wall, 4))
         per["dvcpu"].append(round(cpu + float(meta.get("cache_cpu", 0.0)), 4))
-        per["dkind"].append({"screen": "S" if stop else "s", "ordinary": "o", "expanded": "e"}[kind])
+        per["dkind"].append({"screen": "S" if stop else "s", "ordinary": "o", "expanded": "e", "reused": "r"}[kind])
         per["dwa"].append(int(meta["world_actions"]))
         per["dneff"].append(round(float(meta["neff"]), 4))
         per["dhits"].append(int(meta.get("cache_hits", 0)))
+        per["dpick"].append(int(meta.get("pick_rank", -1)))     # the chosen move's rank in the proposer's order
+        per["dblk"].append(int(meta.get("blocks", 0)))          # search calls of the decision
+        # reuse (fbtune/plan.py): -9 off; -1 no recorded move for this decision; 1 a recorded move (played, or in
+        # the shadow mode equal to the search's pick); 0 shadow: the search picked another move
+        per["dplan"].append(int(meta.get("plan", -9)))
+        per["dpin"].append(int(meta.get("plan_in_menu", -9)))   # shadow: the recorded move was one of the searched
+        per["dpn"].append(int(meta.get("plan_n", 0)))           # worlds behind the recorded move
+        per["dwhy"].append(str(meta.get("plan_why", "")))       # why no recorded move could be played
+        per["dpk"].append(str(meta.get("plan_kind", ""))[:1])   # how the recorded move was settled (c, u, a)
+        if "votelog" in meta:                                   # reuse_log: every vote the reconciliation compared
+            per["dvotes"].append([list(map(int, v)) for v in meta["votelog"]])
+        if "xlog" in meta:                                      # reuse_log: [decision index] + policy's xlog
+            per["dxl"].append([len(per["dkind"]) - 1] + list(meta["xlog"]))
+        # shadow probe: (recorded move's sum - the pick's sum) / the pick's sum on new worlds; None without a probe
+        per["dpx"].append(None if "probe" not in meta else round(float(meta["probe"]), 6))
 
     t0, w0 = time.process_time(), time.time()
     moves = C.play_fan(r, u["question"], u["seed"], f, record=record)
@@ -167,6 +189,7 @@ def run_job(job):
                 moves=moves, cpu=cpu, wall=wall, vcpu=round(cpu + tot["cache_cpu"], 3), alloc=alloc, bank_end=bank_end,
                 feature_keys_at_start=feature_keys,
                 host=socket.gethostname(), **{k: (round(v, 3) if isinstance(v, float) else v) for k, v in tot.items()},
+                **({k: (round(v, 3) if isinstance(v, float) else v) for k, v in tp.items()} if tp["transplants"] else {}),
                 **per)
 
 

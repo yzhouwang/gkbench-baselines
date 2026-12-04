@@ -111,14 +111,14 @@
     "member_index_sha256": "20339c7b489604dd75b7b2469595f35be8a8610f3737474a37142bd27e70d18d"
   },
   "gkbench-fanbudget-tuning-20261203": {
-    "source_files": 108,
-    "source_bytes": 21138094,
-    "source_index_sha256": "cf98c0df10c9b317240603cfe9c521581892f9db49e48d27f7dfe829d5ee8b13",
-    "archived_files": 30,
+    "source_files": 281,
+    "source_bytes": 51194341,
+    "source_index_sha256": "7b92c0308e52dec21536ed715a07afa2fa67ed6229c4e177de41daa18b1275f7",
+    "archived_files": 33,
     "excluded_by_kind": {
       "withheld (private or redactor)": 1
     },
-    "archive_sha256": "93cab111de1c4207a0b30fc01df3dde5449977a105d1d8b5b7ce5e386212f50f",
-    "member_index_sha256": "10d6abcf033f5aea810079fb96fa3ae397f4b215b1c11a03e96eda48b598eba7"
+    "archive_sha256": "270385ca81e655c3384d2db5c9b4b248ef1c3b22eefa54810ed42b7f8a16ed75",
+    "member_index_sha256": "e40f3586fa4587636c3d63d63ea1af8f4ce297a507e27b2754e21fd26494d6be"
   }
 }

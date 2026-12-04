@@ -25,9 +25,19 @@
 
 [常数调参](gkbench-fanbudget-tuning-20261203/README.md)：用成对本地对局调整 FanBudget 的手设常数。在 E2 的 2,560 副练习牌序上选出 `low-seq-z2+ord-32`：低预算时用顺序规则，普通与富余世界数和银行收入加倍。在未用过的牌序上确认一次：C1 的 4,185 副较原版 **+2.50%** [+1.01, +4.09]，达到预设的发布线。HIF 核心 774 副上，按牌序等权为 +3.34% [+0.98, +5.81]，题族等权时区间 [−0.09, +7.07] 跨零。换用 UINet 2.2 作候选网络时，较原版 + 2.1 为 +3.78%，较调参后 + 2.1 为 +1.25%。每个决策的 CPU 约为原版的 1.74 倍。未创建网站评测；托管运行需要用户本人确认。S1 的对局行在 `raw-evidence.tar.gz`，其余在 `evidence.tar.gz`。
 
+### 2026-12-04 · 调参之后的前沿
+
+[前沿续篇](gkbench-fanbudget-tuning-20261203/README.md)：在 `low-seq-z2+ord-32` 之上改算法本身。
+
+- **竞速：** 以候选网络为先验，赛跑第三个候选走法。在 C1 的 4,185 副上，较调参后 +4.88% [+3.25, +6.57]，CPU 为调参后的 1.05 倍（A）；或 +3.59%，CPU 0.67 倍（B）。在 HIF 核心留出题族的 774 副（C2）上，这一收益没有出现：A +0.47%，B −0.44%。
+- **对齐步骤：** 去掉它，CPU 减半，在竞速中损失 1.2–2.6%。唯一的确认臂 N3 在 C1 上 +3.63%（0.47 倍 CPU），在 C2 上 −2.18% [−5.49, +1.23]，未达预设线。
+- **C2 的结论：** 全部不确定。
+- **两组都留下的候选：** S2（B 的竞速加复用与早停）以 0.46 倍 CPU 在 C1 上 +2.16% [+0.49, +3.96]，在 C2 上 +0.45% [−2.95, +4.09]，需在新种子上确认。
+- **其他：** 未创建网站评测。各臂的对局行在 `frontier-evidence.tar.gz`。
+
 ## 还原实验记录
 
-较早研究的批量原始记录保存在各自的 `evidence.tar.gz` 中。局面卡价研究使用 `raw-evidence.tar.gz`。包内路径均相对于所属研究。使用包含此索引的本地提交，在仓库根目录运行下面的示例。它会创建全新的临时目录，按原工作区的同级关系放置基线和实验，只还原 Git 内的文件。
+较早研究的批量原始记录保存在各自的 `evidence.tar.gz` 中。局面卡价研究与常数调参的 S1 使用 `raw-evidence.tar.gz`，前沿续篇使用 `frontier-evidence.tar.gz`。包内路径均相对于所属研究。使用包含此索引的本地提交，在仓库根目录运行下面的示例。它会创建全新的临时目录，按原工作区的同级关系放置基线和实验，只还原 Git 内的文件。
 
 ```sh
 set -eu
@@ -49,6 +59,7 @@ from pathlib import Path
 workspace = Path(sys.argv[1])
 bundles = list(workspace.glob("gkbench-*/evidence.tar.gz"))
 bundles.extend(workspace.glob("gkbench-*/raw-evidence.tar.gz"))
+bundles.extend(workspace.glob("gkbench-*/frontier-evidence.tar.gz"))
 for bundle in sorted(bundles):
     with tarfile.open(bundle, "r:gz") as archive:
         archive.extractall(bundle.parent, filter="data")
@@ -78,5 +89,12 @@ These ten local rules-67 studies use the FanBudget release at `36c111f` as their
 **2026-12-03 · UINet 2.2 and the size pilot.** [Retraining FanBudget's proposer](gkbench-uinet22-20261203/README.md) with fair 16-world labels from FanBudget's own play passed all five preset bars on held-out families (FanBudget(2.2) vs FanBudget(2.1) +1.49% [+0.45, +2.51] on 5,120 paired deals; the network alone +6.09%). A local round of 480 practice deals on the 120 HIF core questions showed no measurable upgrade (−0.74% alone, +0.71% inside FanBudget, both intervals including zero). The release keeps 2.1; the weights are not published. A [size pilot](gkbench-uinet22-20261203/PILOT_REPORT.md) trained 27.4M and 5.35M networks from scratch on 316,375 FanBudget-copy decisions: the larger one was +4.42% [−0.13, +10.61] as a greedy player, inconclusive under the fixed bars, and both played well below 2.1 alone (−9% to −14% on held-out deals). A 2.1 member fine-tuned on the same labels was +5.49% on held-out deals, −3.4% on the HIF core and −0.91% as FanBudget's proposer. There is no case for a 20M network trained from scratch; no weights are published.
 
 **2026-12-04 · FanBudget's constant tuning.** [Paired local games](gkbench-fanbudget-tuning-20261203/README.md) chose `low-seq-z2+ord-32` on 2,560 E2 deals. The setting uses the sequential low-budget rule and doubles the ordinary and rich world counts and the bank income. One confirmation on untouched deals gave **+2.50% [+1.01, +4.09]** over stock FanBudget on 4,185 new seeds of the tuning questions, which meets the preset bar for shipping. On 774 HIF-core deals the gain was +3.34% [+0.98, +5.81] with each deal counted equally; with families counted equally the interval, [−0.09, +7.07], includes zero. With UINet 2.2 as proposer the tuned constants gained +3.78% over the control with 2.1 and +1.25% over the tuned constants with 2.1. The setting costs about 1.74 × the control's CPU a decision. No hosted evaluation was created. The S1 rows are in `raw-evidence.tar.gz` and the rest in `evidence.tar.gz`.
+
+**2026-12-04 · The frontier after the tuning.** [Changes to the algorithm itself](gkbench-fanbudget-tuning-20261203/README.md) on top of `low-seq-z2+ord-32`:
+- **The race.** A third candidate move, raced under a prior from the proposer, gained +4.88% [+3.25, +6.57] over the tuned setting on C1's 4,185 deals at 1.05 × its CPU (A), or +3.59% at 0.67 × (B). The gain did not appear on the HIF core's held-out families (C2, 774 deals): A +0.47%, B −0.44%.
+- **The reconciling step.** Dropping it halves the CPU and costs 1.2 to 2.6% in the races. N3, the one confirmatory arm, scored +3.63% on C1 at 0.47 × and −2.18% [−5.49, +1.23] on C2, below its bar.
+- **C2's verdicts.** Every one is inconclusive.
+- **The candidate left by both sets.** S2, B's race with reuse and an early stop, scored +2.16% [+0.49, +3.96] on C1 at 0.46 × and +0.45% [−2.95, +4.09] on C2. It needs a confirmation on new seeds.
+- **Not done, and where the rows are.** No hosted evaluation was created. The arms' rows are in `frontier-evidence.tar.gz`.
 
 The restoration example above exports a trusted commit into a fresh temporary directory, places the baseline beside the study directories, and expands each evidence archive inside its own study using Python 3.12+. Reading results needs no inference. Re-running a study requires the sibling December 1 experiments it imports, the pinned GKBench SDK, rules-67 engine, master data and native library, plus the appropriate model weights where used. No benchmark is launched by the example.

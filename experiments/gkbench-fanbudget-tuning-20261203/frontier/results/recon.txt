@@ -1,0 +1,149 @@
+117 ordinary two-candidate decisions of 15 deals, 4 seeds; seed 0 under the frozen step gives the game's sums in 117 of 117; search fallbacks 144
+joined with the transplant probe: 117 decisions in both; first searches equal in 117, the frozen step's reconciled scores equal in 117
+
+first searches: 63.5 kernel searches and 0.50 CPU-s a decision and seed; the frozen reconciling: 58.1 searches and 0.74 CPU-s (0.595 of the call)
+
+none
+  searches x                0.000  [0.000, 0.000]
+  recon CPU x               0.000  [0.000, 0.000]
+  call CPU x                0.405  [0.360, 0.482]
+  same pick                 0.861  [0.816, 0.904]
+  lost (frozen ref) %       0.180  [0.096, 0.282]
+    - frozen's              0.048  [-0.032, 0.161]
+  lost (own ref) %          0.124  [0.076, 0.180]
+    - frozen's             -0.110  [-0.220, -0.008]
+  luck var x                1.251  [0.939, 1.709]
+  level                     0.991  [0.984, 0.997]
+  refs differ               0.111  [0.050, 0.177]
+  gap there %               0.039  [0.009, 0.073]
+
+full
+  searches x                1.000  [1.000, 1.000]
+  recon CPU x               1.000  [1.000, 1.000]
+  call CPU x                1.000  [1.000, 1.000]
+  same pick                 1.000  [1.000, 1.000]
+  lost (frozen ref) %       0.132  [0.082, 0.185]
+    - frozen's              0.000  [0.000, 0.000]
+  lost (own ref) %          0.132  [0.082, 0.185]
+    - frozen's              0.000  [0.000, 0.000]
+  luck var x                1.000  [1.000, 1.000]
+  level                     1.000  [1.000, 1.000]
+  refs differ               0.000  [0.000, 0.000]
+  gap there %               0.000  [0.000, 0.000]
+  conflict nodes 11.89, decided without the comparison 0.000
+
+lo5000
+  searches x                0.998  [0.985, 1.008]
+  recon CPU x               0.689  [0.655, 0.754]
+  call CPU x                0.815  [0.780, 0.869]
+  same pick                 0.915  [0.883, 0.945]
+  lost (frozen ref) %       0.140  [0.055, 0.227]
+    - frozen's              0.007  [-0.046, 0.063]
+  lost (own ref) %          0.097  [0.043, 0.155]
+    - frozen's             -0.110  [-0.206, -0.044]
+  luck var x                0.996  [0.874, 1.148]
+  level                     0.990  [0.987, 0.993]
+  refs differ               0.094  [0.033, 0.156]
+  gap there %               0.096  [0.015, 0.185]
+  conflict nodes 11.90, decided without the comparison 0.000
+
+lo2500
+  searches x                0.990  [0.970, 1.005]
+  recon CPU x               0.519  [0.479, 0.596]
+  call CPU x                0.714  [0.669, 0.784]
+  same pick                 0.878  [0.844, 0.917]
+  lost (frozen ref) %       0.211  [0.095, 0.339]
+    - frozen's              0.078  [-0.032, 0.208]
+  lost (own ref) %          0.117  [0.067, 0.165]
+    - frozen's             -0.211  [-0.469, -0.027]
+  luck var x                1.141  [1.018, 1.320]
+  level                     0.980  [0.974, 0.986]
+  refs differ               0.103  [0.047, 0.153]
+  gap there %               0.132  [0.015, 0.277]
+  conflict nodes 11.83, decided without the comparison 0.000
+
+lo1000
+  searches x                0.992  [0.969, 1.008]
+  recon CPU x               0.407  [0.360, 0.491]
+  call CPU x                0.647  [0.593, 0.728]
+  same pick                 0.846  [0.806, 0.889]
+  lost (frozen ref) %       0.316  [0.116, 0.638]
+    - frozen's              0.184  [-0.013, 0.516]
+  lost (own ref) %          0.114  [0.063, 0.172]
+    - frozen's             -0.498  [-0.936, -0.166]
+  luck var x                1.259  [0.925, 1.650]
+  level                     0.964  [0.955, 0.975]
+  refs differ               0.128  [0.079, 0.179]
+  gap there %               0.266  [0.049, 0.593]
+  conflict nodes 11.82, decided without the comparison 0.000
+
+replay
+  searches x                0.000  [0.000, 0.000]
+  recon CPU x               0.623  [0.553, 0.772]
+  call CPU x                0.776  [0.719, 0.873]
+  same pick                 0.754  [0.712, 0.795]
+  lost (frozen ref) %       0.582  [0.286, 1.013]
+    - frozen's              0.450  [0.147, 0.890]
+  lost (own ref) %          0.296  [0.209, 0.379]
+    - frozen's             -1.132  [-1.821, -0.512]
+  luck var x                3.705  [2.708, 5.408]
+  level                     0.917  [0.898, 0.937]
+  refs differ               0.214  [0.133, 0.284]
+  gap there %               0.531  [0.182, 1.028]
+  replays a decision and seed 151.9; conflict nodes 12.38, decided without the comparison 0.000
+
+filt2
+  searches x                0.510  [0.445, 0.560]
+  recon CPU x               0.959  [0.895, 1.086]
+  call CPU x                0.975  [0.938, 1.049]
+  same pick                 0.889  [0.853, 0.928]
+  lost (frozen ref) %       0.371  [0.167, 0.696]
+    - frozen's              0.238  [0.039, 0.565]
+  lost (own ref) %          0.177  [0.118, 0.240]
+    - frozen's             -0.055  [-0.161, 0.025]
+  luck var x                1.339  [1.017, 1.834]
+  level                     0.992  [0.989, 0.995]
+  refs differ               0.094  [0.049, 0.143]
+  gap there %               0.224  [0.038, 0.546]
+  replays a decision and seed 149.7; conflict nodes 12.05, decided without the comparison 0.773
+
+filt5
+  searches x                0.569  [0.505, 0.619]
+  recon CPU x               1.004  [0.939, 1.120]
+  call CPU x                1.002  [0.965, 1.068]
+  same pick                 0.904  [0.876, 0.934]
+  lost (frozen ref) %       0.350  [0.159, 0.660]
+    - frozen's              0.218  [0.037, 0.533]
+  lost (own ref) %          0.170  [0.114, 0.226]
+    - frozen's             -0.046  [-0.133, 0.031]
+  luck var x                1.251  [0.982, 1.619]
+  level                     0.993  [0.991, 0.996]
+  refs differ               0.094  [0.049, 0.135]
+  gap there %               0.248  [0.053, 0.554]
+  replays a decision and seed 149.6; conflict nodes 12.02, decided without the comparison 0.654
+
+maj75
+  searches x                0.737  [0.703, 0.766]
+  recon CPU x               0.825  [0.794, 0.864]
+  call CPU x                0.896  [0.877, 0.925]
+  same pick                 0.970  [0.951, 0.989]
+  lost (frozen ref) %       0.171  [0.099, 0.257]
+    - frozen's              0.038  [-0.001, 0.115]
+  lost (own ref) %          0.172  [0.097, 0.262]
+    - frozen's              0.037  [-0.003, 0.113]
+  luck var x                1.317  [1.017, 2.064]
+  level                     0.998  [0.997, 0.999]
+  refs differ               0.043  [0.009, 0.080]
+  gap there %               0.007  [0.001, 0.014]
+  conflict nodes 11.87, decided without the comparison 0.134
+
+summary (point values): variant, call CPU x, same pick, lost by the frozen reference minus the frozen step's [interval], by its own reference minus the frozen step's [interval]
+  none     0.405  0.861  +0.048 [-0.032, +0.161]  -0.110 [-0.220, -0.008]
+  full     1.000  1.000  +0.000 [+0.000, +0.000]  +0.000 [+0.000, +0.000]
+  lo5000   0.815  0.915  +0.007 [-0.046, +0.063]  -0.110 [-0.206, -0.044]
+  lo2500   0.714  0.878  +0.078 [-0.032, +0.208]  -0.211 [-0.469, -0.027]
+  lo1000   0.647  0.846  +0.184 [-0.013, +0.516]  -0.498 [-0.936, -0.166]
+  replay   0.776  0.754  +0.450 [+0.147, +0.890]  -1.132 [-1.821, -0.512]
+  filt2    0.975  0.889  +0.238 [+0.039, +0.565]  -0.055 [-0.161, +0.025]
+  filt5    1.002  0.904  +0.218 [+0.037, +0.533]  -0.046 [-0.133, +0.031]
+  maj75    0.896  0.970  +0.038 [-0.001, +0.115]  +0.037 [-0.003, +0.113]

@@ -1,0 +1,16 @@
+games 100; decisions with a choice 2705; the tuned setting's decision CPU 2614 s (timing sample 1)
+world-actions of a decision equal to the timing row's in 2705 of 2705; the 0 that differ all carry a probe: True
+kernel searches and world-actions of the game equal to the timing row's in 100 of 100 games (the probes' searches are counted apart)
+recorded on at least 16 worlds: 1038 (0.384 of decisions, 0.354 of the tuned setting's CPU); settled by: compared 749 (0.72), unanimous 221 (0.21), agreed 68 (0.07)
+  settled as compared                  749 (0.722 of recorded), 0.315 of the tuned setting's CPU (0.891 of what reuse would save), equal to the search's pick 0.669
+  settled as unanimous                 221 (0.213 of recorded), 0.037 of the tuned setting's CPU (0.104 of what reuse would save), equal to the search's pick 0.928
+  settled as agreed (identical lines)   68 (0.066 of recorded), 0.002 of the tuned setting's CPU (0.005 of what reuse would save), equal to the search's pick 0.971
+the recorded move is                   n  of dec    CPU  search picks another probes  recorded - pick se (deals) deals  win/tie/loss
+the proposer's first                 676   0.250  0.201                 0.111     75           -0.37%      0.48%    40   38/2/35
+the proposer's second                253   0.094  0.095                 0.324     82           -1.41%      0.54%    51   34/1/47
+outside the searched moves           109   0.040  0.057                 1.000    109           +1.12%      0.55%    62   52/18/39
+all                                 1038   0.384  0.354                 0.256    266           -0.08%      0.26%    85  124/21/121
+the selective rule (reuse unless the recorded move is the proposer's second) reuses 785 decisions, 0.259 of the tuned setting's CPU; plain reuse 0.354
+rich-path decisions where the rank rule reuses a move the search would have compared: 0 (0.0000 of CPU)
+sum of probe differences a game, plain reuse: mean -0.21 % (se 0.69, 100 deals)
+sum of probe differences a game, selective: mean +0.94 % (se 0.68, 100 deals)

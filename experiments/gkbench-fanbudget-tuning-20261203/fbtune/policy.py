@@ -47,6 +47,37 @@ DEFAULTS = dict(
     prior_scale=1.0,        # 0: no prior table (the core's own built-in bias); else every prior weight times this
     # comparison of candidates on the ordinary and screen paths
     estimator="sum",        # "sum": sum of world scores; "logpair": sum over pairs of log(pair mean)
+    # frontier pilot (2026-12-04, PILOT.md): what replaces the ordinary and rich paths above the low gate
+    ord_rule="plain",       # "plain": the frozen paths; "race": a race over the first race_width moves, in blocks
+    race_width=3,           # moves that enter the race (the proposer's first)
+    race_block=16,          # worlds a block
+    race_blocks=2,          # most blocks a move gets
+    race_z=1.0,             # a move leaves when the leader is ahead of it by this many posterior deviations
+    race_gamma=0.024,       # prior mean of a move's advantage over the first: gamma x difference of log probability
+    race_drink=-0.019,      # added to the prior mean of a drink compared with a card (subtracted the other way)
+    race_w=0.79,            # two-scale prior around that mean: weight of the narrow part
+    race_tau1=0.044,        # its deviation (advantages are fractions of the moves' mean score)
+    race_tau2=0.226,        # the wide part's deviation
+    race_keep=0,            # PILOT.md addendum 4: at most this many moves stay after a look (0: no bound)
+    # frontier pilot, addendum 1: the next decisions of a turn, taken from the search already made (fbtune/plan.py)
+    reuse="off",            # "plan": play the recorded move instead of searching; "shadow": search, and record
+                            # whether the recorded move is the one the search picks (the game is unchanged)
+    reuse_min=16,           # fewest worlds behind a recorded move for it to be played
+    reuse_when="all",       # "sel": play the recorded move only when it is the proposer's first move or lies outside
+                            # the moves a search would evaluate here; when it is another of those, search again
+    reuse_log=0,            # 1: keep every vote the reconciliation compared (plan.py's votelog) in the decision's meta
+    reuse_strict=0,         # 1 (review pass 1, P1-1; off in the pilot's five arms): a recorded move is played only if
+                            # the game's screen equals the screen recorded at the search's own node, and a run of
+                            # "agreed" steps ends at a draw or a turn boundary
+    recon_majority=0.0,     # reconciliation: follow the most-voted move without trying the second when its share of
+                            # the node's worlds is at least this (0: always compare the two, the frozen rule)
+    reuse_probe=0,          # shadow only: when the recorded move is not the search's pick, compare the two on this
+                            # many new worlds (a third sample; the game is unchanged) and record the difference
+    # frontier follow-up (FRONTIER.md 4.7): the candidates of a call share the lines their first searches found
+    transplant=0,           # 1: fbtune/transplant.py between the first searches and the reconciling step
+    # PILOT.md addendum 5 (stage 2): the reconciling step itself (fbtune/norecon.py)
+    recon="full",           # "none": a world's own first search is its score; "turn": reconcile only while every
+                            # world of the call shows one screen
 )
 
 EARLY_STOP_DOMAIN_2 = 0x369DEA0F31A53F85      # fusion_policy.py
@@ -86,6 +117,31 @@ def check_params(p):
         raise ValueError("income below the cost of an ordinary or screen decision: the bank would go negative")
     if q["rich_width"] < 2 or q["rich_lo"] > q["rich_hi"]:
         raise ValueError("bad rich path")
+    if q["ord_rule"] not in ("plain", "race") or q["reuse"] not in ("off", "plan", "shadow"):
+        raise ValueError("bad mode")
+    if q["reuse_when"] not in ("all", "sel"):
+        raise ValueError("bad reuse_when")
+    if q["reuse_strict"] not in (0, 1):
+        raise ValueError("reuse_strict is 0 or 1")
+    if not (q["recon_majority"] == 0 or 0.5 < q["recon_majority"] <= 1):
+        raise ValueError("recon_majority is 0 or a share above one half")
+    if q["reuse_probe"] and (q["reuse"] != "shadow" or q["reuse_probe"] % g):
+        raise ValueError("the probe belongs to the shadow mode")
+    if q["transplant"] not in (0, 1) or (q["transplant"] and (q["reuse"] != "off" or q["recon_majority"] > 0)):
+        raise ValueError("transplant is 0 or 1, and is not built together with reuse or the majority rule")
+    if q["recon"] not in ("full", "none", "turn") or (q["recon"] != "full" and (
+            q["reuse"] != "off" or q["recon_majority"] > 0 or q["transplant"] or q["estimator"] != "sum")):
+        raise ValueError("recon is full, none or turn; none and turn are not built with reuse, the majority rule, "
+                         "the line exchange or another estimator")
+    if q["ord_rule"] == "race":
+        if q["group"] != 2 or q["estimator"] != "sum":
+            raise ValueError("the race is defined for pairs and the sum estimator")
+        if q["race_block"] <= 0 or q["race_block"] % g or not 1 <= q["race_blocks"] <= len(SEQ_DOMAINS):
+            raise ValueError("bad race blocks")
+        if q["race_width"] < 2 or q["race_z"] <= 0 or not 0 <= q["race_w"] <= 1 or min(q["race_tau1"], q["race_tau2"]) <= 0:
+            raise ValueError("bad race")
+        if q["race_keep"] != 0 and not (isinstance(q["race_keep"], int) and q["race_keep"] >= 2):
+            raise ValueError("race_keep is 0 or an integer of at least 2")
     return q
 
 
@@ -96,12 +152,65 @@ def pair_log_score(vals, group):
     return sum(math.log(max(sum(vals[i:i + group]) / group, 1.0)) for i in range(0, len(vals), group))
 
 
+def mix_post(dhat, se2, mu0, w, t1, t2):
+    """Posterior mean and variance of an advantage measured as DHAT (variance SE2) under the two-scale normal prior
+    w N(MU0, t1^2) + (1 - w) N(MU0, t2^2). frontier/sim.py::mix_post."""
+    ms, vs, ws = [], [], []
+    for wc, t in ((w, t1), (1 - w, t2)):
+        v = t * t + se2
+        ws.append(wc * math.exp(-0.5 * (dhat - mu0) ** 2 / v) / math.sqrt(v))
+        k = t * t / v
+        ms.append(mu0 + k * (dhat - mu0))
+        vs.append(k * se2)
+    tot = ws[0] + ws[1]
+    if tot <= 0:
+        return ms[1], vs[1]
+    p1 = ws[0] / tot
+    m = p1 * ms[0] + (1 - p1) * ms[1]
+    return m, p1 * (vs[0] + (ms[0] - m) ** 2) + (1 - p1) * (vs[1] + (ms[1] - m) ** 2)
+
+
+def race_look(alive, totals, logits, q):
+    """One look of the race (frontier/sim.py::mrace). ALIVE: moves in the proposer's order; TOTALS: their world
+    scores so far (equal lengths, pairs adjacent). A move's advantage over the first alive move is the mean over
+    pairs of the pair-mean score difference, as a fraction of the alive moves' mean score; its prior mean is
+    race_gamma x the difference of log probability (plus race_drink for a drink against a card, minus it the other
+    way). Returns (leader, moves kept in the proposer's order, {move: posterior mean}, {move: posterior variance});
+    the leader is the highest posterior mean (the earlier move on a tie); a move is kept unless the leader is ahead
+    of it by race_z deviations of the difference; with race_keep at most that many moves are kept."""
+    ref = alive[0]
+    n = len(totals[ref])
+    scale = max(statistics.fmean(sum(totals[a]) / n for a in alive), 1.0)
+    post, var = {ref: 0.0}, {ref: 0.0}
+    for a in alive[1:]:
+        dd = [(totals[a][i] + totals[a][i + 1] - totals[ref][i] - totals[ref][i + 1]) / 2 / scale
+              for i in range(0, n, 2)]
+        se2 = statistics.variance(dd) / len(dd) if len(dd) > 1 else 1e9
+        mu0 = q["race_gamma"] * (logits[a] - logits[ref])
+        if ref[0] == "play" and a[0] == "drink":
+            mu0 += q["race_drink"]
+        elif ref[0] == "drink" and a[0] == "play":
+            mu0 -= q["race_drink"]
+        post[a], var[a] = mix_post(statistics.fmean(dd), se2, mu0, q["race_w"], q["race_tau1"], q["race_tau2"])
+    lead = max(alive, key=lambda a: (post[a], -alive.index(a)))
+    keep = []
+    for a in alive:
+        s2 = math.sqrt(var[a] + var[lead])
+        if a == lead or s2 <= 0 or (post[lead] - post[a]) / s2 < q["race_z"]:
+            keep.append(a)
+    if q["race_keep"] and len(keep) > q["race_keep"]:
+        # the leader and the next by posterior mean (the earlier move on a tie), in the proposer's order
+        rest = sorted((a for a in keep if a != lead), key=lambda a: (-post[a], alive.index(a)))[:q["race_keep"] - 1]
+        keep = [a for a in alive if a == lead or a in rest]
+    return lead, keep, post, var
+
+
 def make_policy(params=None, threads=1, net=None, cache=None):
     """A FanBudget-like player with PARAMS (missing keys take DEFAULTS); NET replaces the proposer (ProposerNet)."""
     from policies import rule_scores
     from fbtune.search import fan_root_vectors_p
     from screen_policy import PublicPolicy
-    from shortlist_p3 import P3, Decision, decision_seed
+    from shortlist_p3 import P3, Decision, decision_seed      # noqa: F401
 
     q = check_params(dict(params or {}))
 
@@ -114,15 +223,23 @@ def make_policy(params=None, threads=1, net=None, cache=None):
             from fusion_policy import load_weights
             self.weights = load_weights("log_mean")
             self.bank = 0
+            self.plan = None            # reuse: (predicted screen, pile size, steps) for the next decision
+            self.plan_why = ""          # why there is none ("first", "cutoff", "split", "blocks")
             self.q = q
-            self.cache = cache
+            # a cached call has no plan to record, and the cache's key does not know recon_majority
+            self.use_plan = q["reuse"] != "off" or q["recon_majority"] > 0
+            self.use_tp = bool(q["transplant"])     # its calls are not cached either (the key does not know it)
+            self.use_nr = q["recon"] != "full"      # nor are these (fbtune/norecon.py)
+            self.cache = None if self.use_plan or self.use_tp or self.use_nr else cache
 
         def begin(self, ctx):
             self.bank = 0
+            self.plan = None
+            self.plan_why = ""
 
         def propose(self, obs, legal):
             p = self.net.probabilities(obs)
-            width = max(3, q["rich_width"])
+            width = max(3, q["rich_width"], q["race_width"] if q["ord_rule"] == "race" else 0)
             chosen = sorted(range(len(p)), key=lambda i: (-p[i], legal[i]))[:width]
             return [legal[i] for i in chosen], dict(zip(legal, map(float, p)))
 
@@ -150,6 +267,46 @@ def make_policy(params=None, threads=1, net=None, cache=None):
             block_count = 0
             totals: dict[tuple, tuple[int, ...]] = {}
             world = ctx.worlds(1)[0]
+            call_plans: list[dict] = []
+            base_now = None
+            planned = None
+            if self.use_plan:
+                from fbtune import plan as PL
+            if q["reuse"] != "off":
+                from info_search import public_screen
+                from shortlist_p3 import canonical_world
+                base_now = canonical_world(world.clone(), decision_seed(ctx.obs))
+                why = self.plan_why or "first"      # why no recorded move can be played here ("" when one can)
+                if self.plan is not None:
+                    screen, pile, steps = self.plan
+                    if not steps:
+                        why = "ended"               # the plan ran out, or a forced move it did not name
+                    elif pile != len(base_now.deck.deck):
+                        why = "pile"                # cards were drawn or returned: the worlds no longer agree
+                    elif screen != public_screen(base_now):
+                        why = "screen"
+                    elif q["reuse_strict"] and steps[0].get("screen") not in (None, screen):
+                        why = "node"                # the search's own node showed another screen
+                    elif steps[0]["move"] not in legal:
+                        why = "illegal"
+                    elif steps[0]["n"] < q["reuse_min"]:
+                        why = "min"
+                    else:
+                        why, planned = "", steps
+                if planned is not None and q["reuse"] == "plan" and q["reuse_when"] == "sel":
+                    menu = full_menu[:q["race_width"]] if q["ord_rule"] == "race" else full_menu[:2]
+                    if planned[0]["move"] != full_menu[0] and planned[0]["move"] in menu:
+                        why, planned = "second", None       # the last search and the proposer disagree: search
+                self.plan, self.plan_why = None, ""
+                meta.update(plan=-1 if planned is None else 1, plan_n=0 if planned is None else planned[0]["n"],
+                            plan_kind="" if planned is None else planned[0]["kind"], plan_why=why)
+            if planned is not None and q["reuse"] == "plan":
+                choice = planned[0]["move"]
+                self.plan = PL.predict(base_now, choice, planned[1:], strict=bool(q["reuse_strict"]))
+                meta.update(allocation="reused", width=0, sampled_worlds=0, final_credit=self.bank, blocks=0,
+                            selected_roots=0, completed_roots=0, root_values=[],
+                            pick_rank=full_menu.index(choice) if choice in full_menu else -1)
+                return Decision(choice, meta)
             wrapped = SimpleNamespace(obs=ctx.obs, worlds=lambda n: [world.clone()] if n == 1 else [],
                                       blob_key=getattr(ctx, "blob_key", None))
             group = q["group"]
@@ -180,9 +337,27 @@ def make_policy(params=None, threads=1, net=None, cache=None):
                     if record:
                         record(choice)
 
-                values, stats = fan_root_vectors_p(wrapped, roots, self.threads, deadline, q, worlds=w,
-                                                   seed=subseed, on_complete=incumbent, cache=self.cache)
+                if self.use_plan:
+                    values, stats, plans = PL.fan_root_vectors_plan(wrapped, roots, self.threads, deadline, q,
+                                                                    worlds=w, seed=subseed, on_complete=incumbent)
+                    call_plans.append(plans)
+                elif self.use_tp:
+                    from fbtune import transplant as TP
+                    values, stats = TP.fan_root_vectors_tp(wrapped, roots, self.threads, deadline, q, worlds=w,
+                                                           seed=subseed, on_complete=incumbent)
+                    meta["transplants"] = meta.get("transplants", 0) + stats.get("transplants", 0)
+                    meta["transplant_kept"] = meta.get("transplant_kept", 0) + stats.get("transplant_kept", 0)
+                    meta["transplant_cpu"] = meta.get("transplant_cpu", 0.0) + stats.get("transplant_cpu", 0.0)
+                elif self.use_nr:
+                    from fbtune import norecon as NR
+                    values, stats = NR.fan_root_vectors_nr(wrapped, roots, self.threads, deadline, q, worlds=w,
+                                                           seed=subseed, on_complete=incumbent)
+                else:
+                    values, stats = fan_root_vectors_p(wrapped, roots, self.threads, deadline, q, worlds=w,
+                                                       seed=subseed, on_complete=incumbent, cache=self.cache)
                 block_count += 1
+                if "votelog" in stats:
+                    meta.setdefault("votelog", []).extend(stats["votelog"])
                 meta["native_searches"] += stats["native_searches"]
                 meta["cutoff"] |= int(bool(stats.get("cutoff")))
                 meta["world_actions"] += len(roots) * w
@@ -238,6 +413,27 @@ def make_policy(params=None, threads=1, net=None, cache=None):
                     evidence = [z]
                 sampled = len(totals[roots[0]]) if roots[0] in totals else 0
                 meta.update(allocation="screen", width=len(roots), sampled_worlds=sampled, pilot_margins=evidence)
+            elif q["ord_rule"] == "race":
+                # frontier pilot (PILOT.md): blocks of race_block worlds for every move still in the race; the
+                # world source and search are the screen path's (one call a block, its own seed domain). The bank
+                # plays no part (nothing here is gated by it).
+                alive = list(full_menu[:q["race_width"]])
+                trace = []
+                for b in range(q["race_blocks"]):
+                    evaluate(alive, q["race_block"], seed ^ SEQ_DOMAINS[b])
+                    done = (b + 1) * q["race_block"]
+                    if meta["cutoff"] or any(len(totals.get(a, ())) != done for a in alive):
+                        break
+                    choice, alive, _post, _var = race_look(alive, totals, logits, q)
+                    trace.append(len(alive))
+                    if record:
+                        record(choice)
+                    if len(alive) == 1:
+                        break
+                meta["early_stop"] = int(bool(trace) and len(trace) < q["race_blocks"])
+                meta.update(allocation="expanded" if min(len(full_menu), q["race_width"]) >= 3 else "ordinary",
+                            width=min(len(full_menu), q["race_width"]),
+                            sampled_worlds=len(totals.get(choice, ())), race_alive=trace)
             else:
                 rich = neff > q["rich_gate"] and available >= q["rich_lo"] * len(rich_menu)
                 roots = rich_menu if rich else full_menu[:2]
@@ -247,7 +443,43 @@ def make_policy(params=None, threads=1, net=None, cache=None):
                 meta.update(allocation="expanded" if rich else "ordinary", width=len(roots), sampled_worlds=worlds)
 
             self.bank = available - meta["world_actions"]
+            if q["ord_rule"] == "race":
+                self.bank = max(self.bank, 0)
             assert self.bank >= 0
+            meta["pick_rank"] = full_menu.index(choice) if choice in full_menu else -1
+            if q["reuse"] != "off":
+                if planned is not None:                 # shadow: the search was made anyway
+                    meta["plan"] = int(planned[0]["move"] == choice)
+                    meta["plan_in_menu"] = int(planned[0]["move"] in totals)
+                if q["reuse_log"] and len(totals) == 2 and call_plans:
+                    # do the two candidates lead into each other (a then b, b then a)? Then their order is all
+                    # that the search compares. [a's next is b, b's next is a (1 all worlds, 2 compared, 0 no),
+                    # z of the paired difference, relative difference of the sums, worlds]
+                    ra, rb = sorted(totals)
+
+                    def nxt(root, other):
+                        st = PL.merge([cp[root] for cp in call_plans if root in cp])
+                        return 0 if not st or st[0]["move"] != other else 2 if st[0]["kind"] == "compared" else 1
+                    dd = [totals[ra][i] + totals[ra][i + 1] - totals[rb][i] - totals[rb][i + 1]
+                          for i in range(0, len(totals[ra]) - 1, 2)]
+                    sd = statistics.stdev(dd) if len(dd) > 1 else 0.0
+                    meta["xlog"] = [nxt(ra, rb), nxt(rb, ra),
+                                    round(statistics.fmean(dd) / (sd / math.sqrt(len(dd))), 3) if sd > 0 else 0.0,
+                                    round(sum(totals[ra]) / max(sum(totals[rb]), 1) - 1, 5), len(totals[ra]),
+                                    int(choice == ra)]
+                own = [cp[choice] for cp in call_plans if choice in cp]
+                steps = PL.merge(own) if not meta["cutoff"] else []
+                self.plan = PL.predict(base_now, choice, steps, strict=bool(q["reuse_strict"])) if steps else None
+                self.plan_why = ("" if steps else "cutoff" if meta["cutoff"]
+                                 else "blocks" if own and all(own) else "split")
+                if planned is not None and q["reuse_probe"] and planned[0]["move"] != choice and not meta["cutoff"]:
+                    other = planned[0]["move"]
+                    pv, pstats, _plans = PL.fan_root_vectors_plan(wrapped, [other, choice], self.threads, deadline, q,
+                                                                  worlds=q["reuse_probe"], seed=seed ^ SEQ_DOMAINS[7])
+                    if len(pv) == 2:
+                        a, b = sum(pv[other]), sum(pv[choice])
+                        meta.update(probe=(a - b) / max(b, 1), probe_wa=2 * q["reuse_probe"],
+                                    probe_searches=int(pstats["native_searches"]))
             meta.update(final_credit=self.bank, blocks=block_count, selected_roots=meta["width"],
                         completed_roots=len(totals), root_values=[(a, sum(v)) for a, v in totals.items()])
             return Decision(choice, meta)

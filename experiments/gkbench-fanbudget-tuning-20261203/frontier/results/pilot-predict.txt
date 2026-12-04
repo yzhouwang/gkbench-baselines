@@ -1,0 +1,17 @@
+4546 states, 36 questions, 16 repetitions; judged gain over the tuned setting, % a decision
+rule: world-actions x tuned, CPU x tuned | collection-equal [95 %] | pooled [95 %] | hajime | hif | idolroad | nia | u-yzhouwang-723768
+  control            0.51 0.50 | -0.101 [-0.123, -0.079] | -0.117 [-0.148, -0.094] | -0.062 | -0.128 | -0.098 | -0.125 | -0.093
+  tuned              1.00 1.00 | +0.000 [+0.000, +0.000] | +0.000 [+0.000, +0.000] | +0.000 | +0.000 | +0.000 | +0.000 | +0.000
+  A race3-16x2       1.06 1.09 | +0.189 [+0.116, +0.278] | +0.227 [+0.131, +0.345] | +0.053 | +0.129 | +0.546 | +0.094 | +0.125
+  B race3-8x3        0.69 0.71 | +0.141 [+0.067, +0.228] | +0.162 [+0.068, +0.272] | +0.023 | +0.046 | +0.509 | +0.043 | +0.085
+  A cross-fitted     1.06 1.09 | +0.189 [+0.112, +0.275] | +0.227 [+0.124, +0.346] | +0.051 | +0.129 | +0.546 | +0.095 | +0.123
+  B cross-fitted     0.69 0.71 | +0.141 [+0.068, +0.230] | +0.163 [+0.070, +0.269] | +0.022 | +0.046 | +0.509 | +0.045 | +0.085
+
+questions a collection: {'hajime': 1, 'hif': 19, 'idolroad': 8, 'nia': 5, 'u-yzhouwang-723768': 3}
+picks by rank (share of the path's decisions): 1st / 2nd / 3rd
+  tuned  screen share of decisions 0.102: 0.971 / 0.029 / 0.000
+  tuned  race   share of decisions 0.898: 0.699 / 0.299 / 0.002
+  A      screen share of decisions 0.102: 0.971 / 0.029 / 0.000
+  A      race   share of decisions 0.898: 0.673 / 0.238 / 0.089
+  B      screen share of decisions 0.102: 0.971 / 0.029 / 0.000
+  B      race   share of decisions 0.898: 0.669 / 0.241 / 0.090

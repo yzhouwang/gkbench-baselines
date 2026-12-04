@@ -1,0 +1,18 @@
+audited decisions 136; seeds a decision 5; fallbacks 62; the game's own seed reproduces the decision's sums in 136 of 136
+all                    n  136 | sd of one move over seeds  7.95 % (over worlds 13.27 %) | difference: luck sd 11.08 %, all noise sd 14.53 %, luck's share of its variance  0.58 | luck correlation between the two moves +0.066 | another seed flips the choice 0.123
+pile 0-1               n   20 | sd of one move over seeds  6.83 % (over worlds 10.94 %) | difference: luck sd  9.27 %, all noise sd 10.87 %, luck's share of its variance  0.73 | luck correlation between the two moves +0.167 | another seed flips the choice 0.075
+pile 2-5               n   50 | sd of one move over seeds  5.83 % (over worlds 11.03 %) | difference: luck sd  8.04 %, all noise sd 11.72 %, luck's share of its variance  0.47 | luck correlation between the two moves +0.046 | another seed flips the choice 0.090
+pile 6-99              n   66 | sd of one move over seeds  9.51 % (over worlds 15.31 %) | difference: luck sd 13.34 %, all noise sd 17.19 %, luck's share of its variance  0.60 | luck correlation between the two moves +0.058 | another seed flips the choice 0.163
+hajime                 n   30 | sd of one move over seeds  6.20 % (over worlds  9.38 %) | difference: luck sd  8.78 %, all noise sd 11.38 %, luck's share of its variance  0.59 | luck correlation between the two moves +0.019 | another seed flips the choice 0.158
+hif                    n   22 | sd of one move over seeds 10.83 % (over worlds 19.64 %) | difference: luck sd 15.44 %, all noise sd 22.14 %, luck's share of its variance  0.49 | luck correlation between the two moves +0.016 | another seed flips the choice 0.227
+idolroad               n   32 | sd of one move over seeds 10.03 % (over worlds 14.32 %) | difference: luck sd 13.69 %, all noise sd 15.90 %, luck's share of its variance  0.74 | luck correlation between the two moves +0.070 | another seed flips the choice 0.062
+nia                    n   29 | sd of one move over seeds  6.13 % (over worlds  9.99 %) | difference: luck sd  8.63 %, all noise sd 11.15 %, luck's share of its variance  0.60 | luck correlation between the two moves +0.082 | another seed flips the choice 0.147
+u-yzhouwang-723768     n   23 | sd of one move over seeds  4.94 % (over worlds 12.08 %) | difference: luck sd  6.50 %, all noise sd 10.12 %, luck's share of its variance  0.41 | luck correlation between the two moves +0.143 | another seed flips the choice 0.033
+close calls (|z| < 1)  n   46 | sd of one move over seeds  8.22 % (over worlds 14.45 %) | difference: luck sd 11.44 %, all noise sd 15.75 %, luck's share of its variance  0.53 | luck correlation between the two moves +0.118 | another seed flips the choice 0.245
+clear calls (|z| >= 2) n   60 | sd of one move over seeds  7.61 % (over worlds 12.09 %) | difference: luck sd 10.62 %, all noise sd 13.06 %, luck's share of its variance  0.66 | luck correlation between the two moves +0.036 | another seed flips the choice 0.029
+
+136 decisions of 20 deals; intervals from resampling deals. Offset-seed first searches about 34816; 62 of the searches under an offset seed failed and were repeated with the game's own seed
+luck's share of the variance of one world's difference: 0.58 [0.46, 0.68]
+luck of the mean difference over 32 worlds, times the worlds, over the luck of one world's difference: 0.99 [0.73, 1.22]  (1 if the worlds' luck were independent; above 1, the reconciliation couples it)
+luck's share of the variance of the decision's mean difference: 0.58 [0.40, 0.70]
+sd of the decision's mean difference: luck alone 1.95 % [1.41, 2.39], luck and worlds 2.56 % [2.02, 3.05] of the mean score

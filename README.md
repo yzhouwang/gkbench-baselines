@@ -148,4 +148,4 @@ MIT 授权范围为本包作者编写的代码。GKBench SDK 使用其 MIT 许�
 
 ## 本地实验 / Local experiments
 
-[2026-12-02/04 算法迭代、配对成绩、工作站 2B 记录、UINet 2.2 重训与规模先导、FanBudget 常数调参 / Algorithm experiments, paired scores, the workstation 2B pilot, the UINet 2.2 retrain and its size pilot, and FanBudget's constant tuning](experiments/README.md)
+[2026-12-02/04 算法迭代、配对成绩、工作站 2B 记录、UINet 2.2 重训与规模先导、FanBudget 常数调参及其前沿续篇 / Algorithm experiments, paired scores, the workstation 2B pilot, the UINet 2.2 retrain and its size pilot, and FanBudget's constant tuning with its frontier follow-up](experiments/README.md)
