@@ -13,6 +13,7 @@
 | 终局得分搜索 / Final Score Rollout | B4 | 每个候选动作都由分流启发式推演到结束，比较平均得分。 / Play each candidate to the end using the subtype heuristic and choose by mean final score. | `ghl_search.py:FinalScoreRollout` |
 | 名次与饮料保留搜索 / Rank and Drink Rollout | B4v2 | 中间审查权衡名次和留存饮料的价值，最终审查用终局得分。 / Midterms value rank and saved drinks. Finals optimize score. | `ghl_search.py:RankAndDrinkRollout` |
 | Sense 增益估值 / Sense Buff Value | Sense B1v2 | 比较直接得分与好调、绝好调、集中在剩余回合的收益。 / Weigh current score against the value of Good Condition, Perfect Condition and Concentration on later turns. | `ghl_sense.py:SenseHeuristic` |
+| [S2 计划复用搜索 / S2 Plan-Reuse Search](docs/s2/README.md) | S2（UINet 2.2） | 同一批模拟牌序比较候选，复用与当前公开画面相符的后续计划。 / Compare moves on shared simulated deals and reuse a continuation when it matches the public screen. | `ghl_s2.py:S2` |
 | 随机合法动作 / Uniform Random | B0，对照组 | 在所有合法动作中均匀抽样，直接复用 SDK 的 `random`。 / Delegate to the SDK’s uniform random policy. | 内置 `random` 或 `ghl_random.py:UniformRandom` |
 
 B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集合的 704 局中，逐局路线和分数完全相同，因此共用一个目录条目。原 B3 入口仍记录其历史标识。 / B3 delegates standalone exams to B1. All 768 matched historical routes and scores agree. The legacy B3 entry retains its telemetry.
@@ -20,6 +21,10 @@ B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集�
 好印象固定策略在好印象型上与分流策略使用同一分支。在共同覆盖的 768 个干劲型题目与牌序组合上，两者的出牌路线全部不同。两种长程搜索在最终审查共用得分目标，中间审查的目标与后续饮料规则不同。 / Good Impression Only shares the subtype heuristic’s Good Impression branch. Their routes differed on all 768 matched Motivation deals. The two rollout variants share a final-exam objective and use different midterm objectives and drink rules.
 
 旧版 HIF 的 `ghl-b1v2-adapted-v1` 也调用 B1v2。它使用较早的画面适配器，验证过的 HIF 开局都是好印象型。它的烟雾测试和完整运行属于同一历史版本。 / The legacy HIF adapter also used B1v2. Its verified HIF decks used Good Impression and an earlier observation adapter. Its smoke test and longer run are two records of that version. [历史运行 / Historical run](https://hiro.matto.top/gkbench/runs/template-hif-ghl-b1v2-adapted-v1-yzhouwang-24f77fb2c7e7)
+
+## S2（UINet 2.2）
+
+[安装、单局试跑和配对耗时 / Install, play a local exam and see paired timings](docs/s2/README.md)。规则 67 的 SDK 入口为 `algorithms/ghl_s2.py:S2`。仓库附带该版本的 ONNX 权重和原生内核构建工具。 / The repository includes the rules-67 S2 entry point, its ONNX weights and the native build tool.
 
 ## 选题与运行条件 / Compatibility
 
@@ -112,4 +117,4 @@ python -m gkbench eval --hosted --set hajime --only AS-X8NXKZXW,AS-DDCRRSTM \
 
 Logic 策略从 GHL commit `f88dbef894ee65bdec03de818c0bcfa7fc88e4a2` 提取考试阶段代码，配套的是 2026-11-15 评测结束时的 GKBench 适配器。Sense 考试策略提取自 GHL commit `777aa954d8d1f780455c0dceb166747c3d628979`。以前发布的 Logic 成绩采用固定的 32 个牌序。B4 在共同题上的官方均分为 8,243.34，自有集均分为 70,857.76。[官方 B4 记录](https://hiro.matto.top/gkbench/runs/template-hajime-ghl-b4-gkms-n3-v1-yzhouwang-2270d5dbbc06) · [自有集 B4 记录](https://hiro.matto.top/gkbench/runs/template-u-yzhouwang-723768-ghl-b4-gkms-n3-v1-yzhouwang-d262d3cc1d11)
 
-MIT 授权范围为本包作者编写的代码。GKBench SDK 使用其 MIT 许可证，gakumas-tools 的代码使用其 BSD-3-Clause 许可证。游戏内容、上游主数据与 GKMS 原生引擎的权利归各自权利人，安装者从相应来源取得。[本包 LICENSE](LICENSE) · [gakumas-tools](https://github.com/gakumas-tools/gakumas-tools) · [gakumasu-diff](https://github.com/vertesan/gakumasu-diff)
+MIT 授权范围为本包作者编写的代码。各版本 GKBench SDK 遵循相应上游许可证，gakumas-tools 的代码使用其 BSD-3-Clause 许可证。游戏内容、上游主数据与 GKMS 原生引擎的权利归各自权利人，安装者从相应来源取得。[本包 LICENSE](LICENSE) · [gakumas-tools](https://github.com/gakumas-tools/gakumas-tools) · [gakumasu-diff](https://github.com/vertesan/gakumasu-diff)

@@ -1,0 +1,46 @@
+{
+  "model": {
+    "name": "UINet 2.2",
+    "file": "uinet22.onnx",
+    "size": 32566047,
+    "sha256": "935c7bae5593f9af5dea1cf9c54daaecdadae9930015ff3e3d45889d5bc47651"
+  },
+  "inference": {
+    "repository": "https://github.com/yuzeis/GKMSUINet",
+    "commit": "1fc50378753bd35fb239bebb77cb315c019915ff",
+    "tag": "Ver2.1-Kummertranen",
+    "base_model_sha256": "5895807a112ca6eec82bbe2dd252a27b140add528e1f33db841eef7c92057824",
+    "files": {
+      "__init__.py": "3900d8a9943fb31af0d6c67936132bd5cef296d8956ccb3fcbb6878eb52801c4",
+      "customize.py": "88d4cc3d5e53dab5b4e880b1e665656951f7358d512bb76f10135d11e0e009cd",
+      "data/arch.json": "fd4be0b0f60b4c873d889094864e00e7e2043fbfee5b47b7a4c4cd089d0197e2",
+      "data/enums.json": "2e4d9916d558cacc649e56fd5113f54a3bbcb3a0b3c80e11d975c6460014c44e",
+      "data/uiobs.v1.schema.json": "28cf089ab3e37c99b0c4ca6418442b784668e54eefb0fc477042b8d234af3ca0",
+      "data/uiobs.v2.schema.json": "09a70ba7941b969386da5ba053561c1eee1dc7df6e3f7acc8f701aa98e3c7290",
+      "data/vocab.v1.json": "e37bc53494d1afad843ce3480a48210e50da315271819172d50a6bd64369e0b6",
+      "data/vocab.v2.json": "23d590a07b8f36b0bc8f0b54733415fcce16406a80109bd0e1f351166b0784e6",
+      "encode.py": "55d03133d7c4d5fa85518381ca429274d1d9428ce57ac0d9af491684aadfd595",
+      "encode2.py": "6957f104feeaf050e45031aabcc8f6125d67aee11ce9dbc0939ae69b92140d03",
+      "feat.py": "1bbd4dea95b8fce05826eec04e6d716d537cfa5282b1ba3e1236290b3de34b9d",
+      "feat2.py": "13568ba852b212d7da0cbac91c72405b96e5fd436e4b459addcf4e3d8e7659ae",
+      "master.py": "4620292257b5232536502e0e9d6db146b2744da457fbd5c3ca17fa17a4f894fe",
+      "obs.py": "0189bde812b8159bc2bc9ed036c28e5b10e43cf1fe0ae6911f67b3a4680ccf7c",
+      "policy.py": "63c56922e3262a0f9fede1a2af4603543d1689d1b473f0b47371ad77a1c9ce63"
+    }
+  },
+  "tables": {
+    "engine_revision": "a9ba6865266b7bb525775c5f0d3866536c27b91a",
+    "directory": "GakumasCLI/ro/master/tables",
+    "files": {
+      "ProduceCard.jsonl": "54274719a96b7350b6048f1980104aae9110f5740303732c087f9a6473b67394",
+      "ProduceCardCustomize.jsonl": "a7daf1a561dd2b8990a546d1de1f5d778b4d94eb5eb948135e4540a7f1d8e677",
+      "ProduceCardGrowEffect.jsonl": "3e2b982c0e9f788d0f6509d9f0d993632e46fb22bedec166b81cd00b879ecd2f",
+      "ProduceCardSearch.jsonl": "57ca8ab311db552817295c89d203c1e5f70fef651beb0563b9e3c294426efb34",
+      "ProduceExamEffect.jsonl": "84935ae8ee4db701ebabb6f84c2d3ba7cff27956283a2cd304871a53afe25156",
+      "ProduceExamTrigger.jsonl": "55d07da8afdcdf298c034a9d241b300889b097352ead50d55ac9f7a96aed96dc",
+      "ProduceExamStatusEnchant.jsonl": "cca1f6ca2580c36c60bd9b4def1de4db915347ff189698f7a67a8ccf810e502e",
+      "ProduceDrink.jsonl": "b608b7d469eec6f97bb833c3acbf0ddd0618da3292f84a099c7276b26ede8e59",
+      "ProduceDrinkEffect.jsonl": "2e0f7cdca1416fdd5a3d7cc7f4fcc57db02f0eef5a6806353f0f6f25e4774e43"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+gkbench[gkms] @ git+https://github.com/matto49/gakumas-bench.git@e58d7440336dda388e3c658ee4fe15891d6bb107
+-r runtime/s2_model/requirements.txt
