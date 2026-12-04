@@ -153,8 +153,11 @@ class S2(Algorithm):
                     if abs(z) >= 2.0:
                         meta["early_stop"] = 1
                         break
+            # A constant nonzero paired advantage has an infinite z-score. Keep
+            # its sign for diagnostics while producing valid hosted-request JSON.
+            margin = z if math.isfinite(z) else ("+inf" if z > 0 else "-inf")
             meta.update(allocation="screen", width=len(roots), sampled_worlds=len(totals.get(roots[0], ())),
-                        pilot_margins=[z])
+                        pilot_margins=[margin])
         else:
             alive = menu
             trace = []
