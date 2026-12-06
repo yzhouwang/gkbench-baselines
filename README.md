@@ -14,6 +14,7 @@
 | 名次与饮料保留搜索 / Rank and Drink Rollout | B4v2 | 中间审查权衡名次和留存饮料的价值，最终审查用终局得分。 / Midterms value rank and saved drinks. Finals optimize score. | `ghl_search.py:RankAndDrinkRollout` |
 | Sense 增益估值 / Sense Buff Value | Sense B1v2 | 比较直接得分与好调、绝好调、集中在剩余回合的收益。 / Weigh current score against the value of Good Condition, Perfect Condition and Concentration on later turns. | `ghl_sense.py:SenseHeuristic` |
 | [S2 计划复用搜索 / S2 Plan-Reuse Search](docs/s2/README.md) | S2（UINet 2.2） | 同一批模拟牌序比较候选，复用与当前公开画面相符的后续计划。 / Compare moves on shared simulated deals and reuse a continuation when it matches the public screen. | `ghl_s2.py:S2` |
+| [FanBudget Pro（UINet 2.2）](docs/s2/fanbudget-pro.md) | `ghl-fan-budget-pro` | 从公开画面提名动作，在共同采样的牌序上配对比较，并复用有足够支持的续行。官网配置每次续行搜索 10,000 次状态转移，整步限时 10 秒。 / Propose from the public screen, compare moves on paired sampled deals, and reuse supported continuations. The hosted configuration uses 10,000 transitions per continuation search and a 10-second decision deadline. | `ghl_fan_budget_pro.py:FanBudgetPro` |
 | 随机合法动作 / Uniform Random | B0，对照组 | 在所有合法动作中均匀抽样，直接复用 SDK 的 `random`。 / Delegate to the SDK’s uniform random policy. | 内置 `random` 或 `ghl_random.py:UniformRandom` |
 
 B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集合的 704 局中，逐局路线和分数完全相同，因此共用一个目录条目。原 B3 入口仍记录其历史标识。 / B3 delegates standalone exams to B1. All 768 matched historical routes and scores agree. The legacy B3 entry retains its telemetry.
@@ -22,9 +23,9 @@ B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集�
 
 旧版 HIF 的 `ghl-b1v2-adapted-v1` 也调用 B1v2。它使用较早的画面适配器，验证过的 HIF 开局都是好印象型。它的烟雾测试和完整运行属于同一历史版本。 / The legacy HIF adapter also used B1v2. Its verified HIF decks used Good Impression and an earlier observation adapter. Its smoke test and longer run are two records of that version. [历史运行 / Historical run](https://hiro.matto.top/gkbench/runs/template-hif-ghl-b1v2-adapted-v1-yzhouwang-24f77fb2c7e7)
 
-## S2（UINet 2.2）
+## S2 与 FanBudget Pro / S2 and FanBudget Pro
 
-HIF 榜单的 `ghl-fan-budget-pro` 入口为 `algorithms/ghl_fan_budget_pro.py:FanBudgetPro`。工作站复测的 960 局逐局出牌和终分均与上一轮相同，每局平均思考时间从 17.46 秒降至 12.03 秒。 / The hosted FanBudget Pro entry matched every move and final score across 960 HIF games. Mean thinking time fell from 17.46 to 12.03 seconds. [求解器、构建与官网成绩 / Solver, build and hosted results](docs/s2/fanbudget-pro.md)
+HIF 榜单复测覆盖同一批 120 题 × 8 个保密牌序。960 局逐局出牌和终分一致，平均 oracle ratio 为 54.11%，每局平均思考时间从 17.46 秒降至 12.03 秒（−31.09%）。 / The hosted HIF comparison used the same 120 questions and eight private deals per question. All 960 routes and final scores matched, the oracle ratio was 54.11%, and mean thinking time fell from 17.46 to 12.03 seconds (−31.09%). [求解器、构建与官网成绩 / Solver, build and hosted results](docs/s2/fanbudget-pro.md)
 
 [安装、单局试跑和配对耗时 / Install, play a local exam and see paired timings](docs/s2/README.md)。规则 67 的 SDK 入口为 `algorithms/ghl_s2.py:S2`。仓库附带该版本的 ONNX 权重和原生内核构建工具。 / The repository includes the rules-67 S2 entry point, its ONNX weights and the native build tool.
 
