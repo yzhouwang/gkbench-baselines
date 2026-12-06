@@ -24,6 +24,8 @@ B3 在独立考试里调用 B1。两者在官方「初」的 64 局和自有集�
 
 ## S2（UINet 2.2）
 
+HIF 榜单的 `ghl-fan-budget-pro` 入口为 `algorithms/ghl_fan_budget_pro.py:FanBudgetPro`。工作站复测的 960 局逐局出牌和终分均与上一轮相同，每局平均思考时间从 17.46 秒降至 12.03 秒。 / The hosted FanBudget Pro entry matched every move and final score across 960 HIF games. Mean thinking time fell from 17.46 to 12.03 seconds. [求解器、构建与官网成绩 / Solver, build and hosted results](docs/s2/fanbudget-pro.md)
+
 [安装、单局试跑和配对耗时 / Install, play a local exam and see paired timings](docs/s2/README.md)。规则 67 的 SDK 入口为 `algorithms/ghl_s2.py:S2`。仓库附带该版本的 ONNX 权重和原生内核构建工具。 / The repository includes the rules-67 S2 entry point, its ONNX weights and the native build tool.
 
 ## 选题与运行条件 / Compatibility

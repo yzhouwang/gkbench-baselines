@@ -19,6 +19,7 @@ class S2(Algorithm):
     name = "ghl-s2-uinet22"
     title = "S2 成对竞选与续行复用 / S2 Paired Racing and Plan Reuse"
     needs_gkms = True
+    timed_search = None
     about = {
         "family": name, "family_name": title, "sees": "screen",
         "summary": "UINet 2.2 提名最多三个动作，用共同牌序逐批比较，并复用模拟世界一致支持的后续动作。 / "
@@ -130,7 +131,8 @@ class S2(Algorithm):
                     record(choice)
 
             values, stats, plans = root_vectors(world, ordered_legal, roots, self.threads,
-                                                deadline, seed ^ SEED_DOMAINS[block], incumbent)
+                                                deadline, seed ^ SEED_DOMAINS[block], incumbent,
+                                                timed_search=self.timed_search)
             call_plans.append(plans)
             meta["native_searches"] += stats["native_searches"]
             meta["cutoff"] |= int(bool(stats.get("cutoff")))

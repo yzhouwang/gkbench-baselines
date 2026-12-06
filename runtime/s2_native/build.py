@@ -4,6 +4,9 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import platform
+import runpy
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -117,13 +120,44 @@ def patch_trigger_expiry(source):
                       '        if (i < S->n_tes && S->tes[i].enchant_id == en) act = 1; else ' + scan.lstrip())
 
 
-def build(engine, output, cxx, generate=False, profile=None, rng_witness=False):
+def compile_gcc_profile(work, target, cxx, flags, profile_dir, training):
+    import fcntl
+
+    # GCC derives counter names from the compilation directory and the object
+    # basename. Keep both fixed across the two builds even if --output changes.
+    profile_dir = profile_dir.resolve()
+    counts = profile_dir/'counts'
+    stable = profile_dir/'work'
+    stable.mkdir(parents=True, exist_ok=True)
+    counts.mkdir(exist_ok=True)
+    with (profile_dir/'build.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        populated = any(counts.glob('*.gcda'))
+        if training and populated:
+            raise ValueError('Use a new GCC profile directory for a new training run')
+        if not training and not populated:
+            raise ValueError('No GCC counters; exercise the instrumented library first')
+        for path in work.iterdir():
+            shutil.copyfile(path, stable/path.name)
+        if training:
+            extra = [f'-fprofile-generate={counts}', '-fprofile-update=atomic']
+        else:
+            extra = [f'-fprofile-use={counts}', '-Werror=missing-profile', '-Werror=coverage-mismatch']
+        subprocess.run([cxx, *extra, *flags, 'api.cpp', '-o', 'kernel.so'], cwd=stable, check=True)
+        shutil.copy2(stable/'kernel.so', target)
+
+
+def build(engine, output, cxx, generate=False, profile=None, rng_witness=False, *,
+          combined=False, gcc_generate=None, gcc_use=None):
     src = engine/'GakumasCLI/native'
     manifest = json.loads((HERE/'sources.json').read_text())
     output = output.resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
     flags = ['-O3', '-ffp-contract=off', '-std=c++17', '-Wno-unused-function',
              '-Wno-misleading-indentation', '-shared', '-fPIC', '-pthread']
+    if combined:
+        arch_flag = '-mcpu=native' if platform.machine().lower() in ('aarch64', 'arm64') else '-march=native'
+        flags.insert(0, arch_flag)
     if generate:
         flags += ['-fprofile-instr-generate']
     if profile:
@@ -153,8 +187,13 @@ GK_API void gk_copy_search_rng(uint32_t *mt, int32_t *mti) {
             source = substitute(source, '    policy_search_native(s);',
                                 '    policy_search_native(s);\n    witness_rng = s->rng;', 2)
             path.write_text(source)
+        if combined:
+            runpy.run_path(str(HERE/'combined.py'))['apply'](work)
         target = Path(staging)/output.name
-        subprocess.run([cxx, *flags, 'api.cpp', '-o', str(target)], cwd=work, check=True)
+        if gcc_generate or gcc_use:
+            compile_gcc_profile(work, target, cxx, flags, gcc_generate or gcc_use, gcc_generate is not None)
+        else:
+            subprocess.run([cxx, *flags, 'api.cpp', '-o', str(target)], cwd=work, check=True)
         os.replace(target, output)
     print(hashlib.sha256(output.read_bytes()).hexdigest(), output)
 
@@ -164,12 +203,18 @@ def main():
     p.add_argument('--engine', type=Path, required=True, help='GKMSProject source at ' + ENGINE_REVISION)
     p.add_argument('--output', type=Path, required=True, help='destination shared library')
     p.add_argument('--cxx', default=os.environ.get('CXX','clang++'))
+    p.add_argument('--combined', action='store_true', help='apply the FanBudget Pro fast paths and target this CPU')
     p.add_argument('--rng-witness', action='store_true', help='enable the optional test-only MT state accessor')
     profiles = p.add_mutually_exclusive_group()
     profiles.add_argument('--profile-generate', action='store_true')
     profiles.add_argument('--profile-use', type=Path, metavar='FILE')
+    profiles.add_argument('--gcc-profile-generate', type=Path, metavar='DIR',
+                          help='instrument with GCC for a fresh profile directory')
+    profiles.add_argument('--gcc-profile-use', type=Path, metavar='DIR',
+                          help='optimize with GCC using the corresponding training directory')
     args = p.parse_args()
-    build(args.engine.resolve(), args.output, args.cxx, args.profile_generate, args.profile_use, args.rng_witness)
+    build(args.engine.resolve(), args.output, args.cxx, args.profile_generate, args.profile_use, args.rng_witness,
+          combined=args.combined, gcc_generate=args.gcc_profile_generate, gcc_use=args.gcc_profile_use)
 
 
 if __name__ == '__main__':

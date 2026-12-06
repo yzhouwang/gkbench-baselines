@@ -2,7 +2,7 @@
 
 ## 本机构建和验证
 
-该目录提供 S2 的原生加速代码。构建需要 Python 3、支持 C++17 的 Clang，以及单独取得的 GKMSProject 源码版本 `a9ba6865266b7bb525775c5f0d3866536c27b91a`（rules 67）。构建器校验 18 个引擎源文件，在临时目录应用改动，然后原子替换指定的输出文件。运行本地练习和验证还需要项目根目录的 S2 环境，包含固定版本的 GKBench 和对应的引擎数据。
+该目录提供 S2 的原生加速代码。构建需要 Python 3、支持 C++17 的 Clang 或 GCC，以及单独取得的 GKMSProject 源码版本 `a9ba6865266b7bb525775c5f0d3866536c27b91a`（rules 67）。构建器校验 18 个引擎源文件，在临时目录应用改动，然后原子替换指定的输出文件。运行本地练习和验证还需要项目根目录的 S2 环境，包含固定版本的 GKBench 和对应的引擎数据。
 
 在仓库根目录运行以下命令。将 `GKMS_ROOT` 设为引擎检出的绝对路径。macOS 使用 `.dylib`，Linux 使用 `.so`。
 
@@ -31,7 +31,44 @@ The commands above build the shared library from a separately supplied rules-67 
 
 On macOS arm64 with Apple Clang 17, the single fixture in the example produced 20 completed searches, zero refusals and digest `6f421c8a94dd74a7db7dd7acd0e243c361dffaf2b93fa790f3606d1285f9ae4c`. The ordinary build, LLVM-instrumented build and locally profile-optimized build agreed.
 
-The accelerator memoizes fixed-world action prefixes, stores packed checkpoints in a bounded arena, and can certify exhausted or very small endgames. It also reuses immutable trace features, copies live policy coordinates and updates the engine's trigger lookup incrementally. The standard compiler settings are `-O3` and `-ffp-contract=off`. The release was exercised on macOS arm64. A Linux-specific timing result has yet to be recorded.
+The accelerator memoizes fixed-world action prefixes, stores packed checkpoints in a bounded arena, and can certify exhausted or very small endgames. It also reuses immutable trace features, copies live policy coordinates and updates the engine's trigger lookup incrementally. The standard compiler settings are `-O3` and `-ffp-contract=off`. The original release was exercised on macOS arm64. The combined build was also validated on x86-64 Linux with GCC 13.3.
+
+### FanBudget Pro 合并版与 Linux GCC PGO / Combined build and Linux GCC PGO
+
+`--combined` 构建本次托管运行使用的原生代码，并按本机 CPU 生成指令。在可验证的固定牌序搜索中保留 GNRPA 的动作、预算与伪随机数序列，同时加入区域跟踪、双倍检查点池、线程工作区复用、热效果专用路径、批量抽牌及采样和合法动作快路。普通构建和所有 PGO 构建均从同一份经 SHA-256 校验的引擎源码开始。
+
+The combined build uses native CPU tuning. Build it on the deployment machine. For a plain combined library, add `--combined` to the initial build command. For GCC PGO, keep the same profile directory, compiler and host across both compilations. Each training run uses its own counter directory. The build rejects missing or mismatched counters.
+
+```sh
+# Linux + GCC, from the repository root with the S2 environment active
+native=runtime/s2_native
+mkdir -p "$libdir"
+profile_dir=$(mktemp -d)
+base="$libdir/libgkmscore-s2-base.so"
+training="$libdir/libgkmscore-pro-train.so"
+optimized="$libdir/libgkmscore-pro-pgo.so"
+python3 "$native/build.py" --engine "$GKMS_ROOT" --cxx g++ --output "$base"
+python3 "$native/build.py" --engine "$GKMS_ROOT" --cxx g++ --combined \
+  --gcc-profile-generate "$profile_dir" --output "$training"
+
+# Use a local practice loadout to collect a profile.
+python3 "$native/verify.py" --library "$training" --reference "$base" "$fixture"
+python3 "$native/build.py" --engine "$GKMS_ROOT" --cxx g++ --combined \
+  --gcc-profile-use "$profile_dir" --output "$optimized"
+python3 "$native/verify.py" --library "$optimized" --reference "$base" "$fixture"
+export GKMSCLIGPU_LIB="$optimized" UINET_NATIVE_LIB="$optimized"
+```
+
+正式工作站的 GCC 13.3 训练使用四个公开开发开局。要重放这批查询，在全新的训练目录中，将上面单开局的训练命令替换为下列命令。第三个参数为玩家配牌存档 `AS-XEMW7R9D` 的导出文件，其余三个来自固定引擎的测试数据。验证器接受原始配牌 JSON 和带 `loadout` 字段的 GKBench 存档，按内容校验顺序及摘要。[公开配牌](https://gakumas.wiki/api/saves/AS-XEMW7R9D?answers=0) · [四个训练开局的摘要](profile-loadouts.json)
+
+```sh
+data="$GKMS_ROOT/GakumasCLI/tests/data"
+python3 "$native/verify.py" --workstation-panel --library "$training" --reference "$base" \
+  "$data/hif59_ano_final_loadout.json" "$data/rev172_x_ttmr_mid2_loadout.json" \
+  /path/to/ghl-live-r07-final-reconstruction.json "$data/rev77_miracle_loadout.json"
+```
+
+The frozen training panel generated 127 requests at 10,000 transitions, including three matching solver refusals. The full search-result digest was `eec0e755a5f68a2e065a21e22431527549049591347a89c087548452e1ab5f77`. Each library imports the same portable state into its own native allocation. The official Linux production library had SHA-256 `18fdb5a9775ac785a4ede1a56fff9903c699e8bc4902e082348915dbc96be1f1`. Compiler, target CPU and training workload affect the resulting binary.
 
 ### 可选 LLVM PGO / Optional LLVM PGO
 

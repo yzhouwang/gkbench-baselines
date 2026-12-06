@@ -1,0 +1,23 @@
+[
+  {
+    "file": "hif59_ano_final_loadout.json",
+    "sha256": "38f5ada78f6e2c9ea25185c352b811764247c404ae6964e2b03b380fefe7af74",
+    "loadout_sha256": "d34b4e4ba76ad3b4c9a8902b592b1bbe4d6c3421b57c4d893fa4d07ae71811e2"
+  },
+  {
+    "file": "rev172_x_ttmr_mid2_loadout.json",
+    "sha256": "de70bcbf8bd7bd4f50027742d6f2285b596207a5e99a035dcef7ccc8cae33f85",
+    "loadout_sha256": "5a7e6be225491e12054c4ca27d321d9cc6a31cc23e32b34d32e85d2ab21cdb2a"
+  },
+  {
+    "file": "ghl-live-r07-final-reconstruction.json",
+    "sha256": "6696d23e3903f690d553ac62ace0a86b5a08aacf74dce71df2b6d40f4417507b",
+    "loadout_sha256": "5103e09864a397889d2822f479d321b8121944ca7d7b354a3fdbd22900f97b62",
+    "archive_id": "AS-XEMW7R9D"
+  },
+  {
+    "file": "rev77_miracle_loadout.json",
+    "sha256": "3702a7b73adad08cb1e6c1ddda9ce9dd8331ba68198765f5a39c51f5d82ce70d",
+    "loadout_sha256": "049b9625f230bd36709b4a59d9942ea56ded8d4d961f356f757d99571daf47cc"
+  }
+]

@@ -8,26 +8,49 @@ from pathlib import Path
 import random
 
 
-def bind(path, params_type, prior_type, result_type, rng):
+def bind(path, params_type, prior_type, result_type, rng, *, profile_panel=False):
+    from GakumasCLI.native.layout import GkmsState
+    from GakumasCLI.native.mcompile import MasterDesc, RoundDesc
+
     lib = C.CDLL(str(path))
-    for name, typ in [('params', params_type), ('result', result_type)]:
+    # GCC records function first-use order in its profile. Preserve the two ABI
+    # probes and their order from the published workstation training harness.
+    if lib.gk_state_size() != C.sizeof(GkmsState):
+        raise ValueError(f'Game state layout mismatch in {path}')
+    sizes = [('result', result_type)] if profile_panel else [('params', params_type), ('result', result_type)]
+    for name, typ in sizes:
         if getattr(lib, f'gk_search_{name}_size')() != C.sizeof(typ):
             raise ValueError(f'Search {name} layout mismatch in {path}')
-    if lib.gk_prior_table_size() != C.sizeof(prior_type):
+    if not profile_panel and lib.gk_prior_table_size() != C.sizeof(prior_type):
         raise ValueError(f'Prior table layout mismatch in {path}')
+    lib.gk_new.argtypes = []
+    lib.gk_new.restype = C.c_void_p
+    lib.gk_import.argtypes = [C.c_void_p, C.POINTER(GkmsState), C.POINTER(MasterDesc), C.POINTER(RoundDesc)]
+    lib.gk_import.restype = None
+    lib.gk_free.argtypes = [C.c_void_p]
+    lib.gk_free.restype = None
     search = lib.gk_policy_search
     search.argtypes = [C.c_void_p, C.POINTER(params_type), C.POINTER(prior_type), C.POINTER(result_type)]
     witness = lib.gk_copy_search_rng if rng else None
     if witness is not None:
         witness.argtypes = [C.POINTER(C.c_uint32), C.POINTER(C.c_int32)]
         witness.restype = None
-    return search, witness
+    return lib, search, witness
 
 
-def fingerprint(bound, state, params, prior, result_type, route_only):
-    run, witness = bound
+def fingerprint(bound, state, descriptor, params, prior, result_type, route_only):
+    lib, run, witness = bound
     result = result_type()
-    status = run(state, C.byref(params), C.byref(prior), C.byref(result))
+    # Each build owns its Core layout. Only the portable game state and immutable
+    # descriptors may cross from the fixture generator into the target library.
+    root = lib.gk_new()
+    if not root:
+        raise MemoryError('Cannot allocate a native verification root')
+    try:
+        lib.gk_import(root, C.byref(state), C.byref(descriptor.md), C.byref(descriptor.rd))
+        status = run(root, C.byref(params), C.byref(prior), C.byref(result))
+    finally:
+        lib.gk_free(root)
     if status < 0 or status != result.status:
         raise RuntimeError(f'Native search failed with status {status}')
     if route_only:
@@ -53,16 +76,29 @@ def main():
     p.add_argument('--route-only', action='store_true', help='compare score and best route, ignoring internal search counts')
     p.add_argument('--seed', type=int, default=31751)
     p.add_argument('--transitions', type=int, default=10000)
+    p.add_argument('--workstation-panel', action='store_true',
+                   help='replay the four-fixture, 127-query GCC training workload with --reference as fixture generator')
     args = p.parse_args()
     if args.rng_witness and args.route_only:
         p.error('--rng-witness requires complete internal-result comparison')
     if args.transitions < 1:
         p.error('--transitions must be positive')
     files = [p.resolve() for p in args.loadout]
+    documents = [json.loads(f.read_text(encoding='utf-8-sig')) for f in files]
+    loadouts = [doc.get('loadout', doc) for doc in documents]
+    if args.workstation_panel:
+        if not args.reference or args.seed != 31751 or args.transitions != 10000:
+            p.error('--workstation-panel requires --reference and the standard seed and 10k budget')
+        manifest = json.loads(Path(__file__).with_name('profile-loadouts.json').read_bytes())
+        digests = [hashlib.sha256(json.dumps(doc, sort_keys=True, ensure_ascii=False,
+                   separators=(',', ':')).encode()).hexdigest() for doc in loadouts]
+        if digests != [x['loadout_sha256'] for x in manifest]:
+            p.error('Supply the four frozen fixture files in profile-loadouts.json order')
     libs = [args.library.resolve()]
     if args.reference:
         libs.append(args.reference.resolve())
-    os.environ['GKMSCLIGPU_LIB'] = os.environ['UINET_NATIVE_LIB'] = str(libs[0])
+    driver = args.reference.resolve() if args.workstation_panel else libs[0]
+    os.environ['GKMSCLIGPU_LIB'] = os.environ['UINET_NATIVE_LIB'] = str(driver)
     from gkbench import engine
     engine.setup()
     from gkbench.referee import Referee
@@ -70,15 +106,15 @@ def main():
     from GakumasCLI.scenario.exam_session import greedy_policy
     from uinet.teacher import search
 
-    solvers = [bind(lib, SearchParams, PriorTable, SearchResult, args.rng_witness) for lib in libs]
+    solvers = [bind(lib, SearchParams, PriorTable, SearchResult, args.rng_witness,
+                    profile_panel=args.workstation_panel) for lib in libs]
     signature = hashlib.sha256()
     okay = refused = 0
     prior = engine.prior()
     teacher = search()
-    for index, file in enumerate(files):
-        doc = json.loads(file.read_text(encoding='utf-8-sig'))
-        ref = Referee(doc.get('loadout', doc), args.seed + index)
-        rng = random.Random(args.seed + index)
+    for index, (file, loadout) in enumerate(zip(files, loadouts)):
+        ref = Referee(loadout, args.seed + index)
+        rng = random.Random((6037 if args.workstation_panel else args.seed) + index)
         states = []
         while not ref.finished:
             actions = ref.legal()
@@ -89,7 +125,10 @@ def main():
             ref.step(choice if choice in actions else ('end',))
         if not states:
             raise ValueError(f'No non-forced choices in {file.name}')
-        for i in sorted({0, len(states)//2, len(states)-1}):
+        locations = {0, len(states)//2, len(states)-1}
+        if args.workstation_panel:
+            locations = {0, len(states)//3, 2*len(states)//3, len(states)-2, len(states)-1}
+        for i in sorted(locations):
             world = states[i]
             for action in sorted(world.legal_actions()):
                 child = world.clone()
@@ -99,10 +138,12 @@ def main():
                 nat = child.search_tables()
                 try:
                     table, owner = teacher.prior_table(child, prior, nat)
-                    params = SearchParams(seed=182+i, variant=2, levels=2, iterations=8,
+                    search_seed = 182 + (i % 8 if args.workstation_panel else i)
+                    params = SearchParams(seed=search_seed, variant=2, levels=2, iterations=8,
                                           stabilization=3, persist_policy=True,
                                           transitions=args.transitions, deadline=-1.0)
-                    records = [fingerprint(solver, nat.core, params, table, SearchResult, args.route_only)
+                    state = child._export()
+                    records = [fingerprint(solver, state, child._round, params, table, SearchResult, args.route_only)
                                for solver in solvers]
                     if len(records) == 2 and records[0] != records[1]:
                         raise ValueError(f'Reference mismatch in {file.name} at state {i}, move {action}')
@@ -116,6 +157,8 @@ def main():
                     nat.free()
     if not okay:
         raise ValueError('No completed native searches for these loadouts')
+    if args.workstation_panel and (okay, refused) != (124, 3):
+        raise ValueError(f'Workstation panel expected 124 completed and 3 refused; got {okay} and {refused}')
     print(json.dumps(dict(completed=okay, refused=refused, compared=len(libs)==2,
                           rng_checked=args.rng_witness, digest=signature.hexdigest())))
 

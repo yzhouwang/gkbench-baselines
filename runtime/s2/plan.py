@@ -65,7 +65,7 @@ class PlanSearch(TimedSearch):
             self.collect(children, results, log_inner, depth + 1, plan if whole else None)
 
 
-def root_vectors(world, legal, actions, threads, deadline, seed, on_complete):
+def root_vectors(world, legal, actions, threads, deadline, seed, on_complete, *, timed_search=None):
     """Return one score per world and the shared continuation recorded for each completed root."""
     worlds = 8
     chosen = sorted(set(map(tuple, actions)))
@@ -82,7 +82,7 @@ def root_vectors(world, legal, actions, threads, deadline, seed, on_complete):
         if sorted(map(tuple, base.legal_actions())) != legal:
             raise ValueError("Masked actions differ")
         samples = make_worlds(base, seed, worlds)
-        cls = search_class(PlanSearch) if deadline is None else PlanSearch
+        cls = search_class(PlanSearch) if deadline is None else (timed_search or PlanSearch)
         search = cls(threads, worlds, deadline)
         for action in chosen:
             _check(deadline)
