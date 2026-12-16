@@ -1,0 +1,40 @@
+{
+  "run": "template-hajime-Starmine-X-Prism-yzhouwang-270e60c8a00d",
+  "mode": "hosted",
+  "params": {
+    "grouped": true,
+    "guarded_fp32": true,
+    "late": "wl2",
+    "routing": "new3",
+    "threads": 1,
+    "unknown_plan_fallback": false,
+    "worlds": 8
+  },
+  "privileged": false,
+  "step_seconds": 10,
+  "n": 96,
+  "problems": 48,
+  "seeds_per_problem": 2,
+  "mean": 104131.4375,
+  "errors": 0,
+  "unfinished": 0,
+  "over": 0,
+  "p50_ms": 38.59,
+  "p95_ms": 1668.68,
+  "max_ms": 8013.11,
+  "ep_think_s": 4.629687499999998,
+  "vs_oracle": {
+    "n": 95,
+    "geo": 0.8861774885372085,
+    "se": 0.022276847518241272,
+    "win": 0.3385416666666667
+  },
+  "engine": {
+    "engine": "gkms-native",
+    "gkms_commit": null,
+    "master_version": null,
+    "rules_version": 67
+  },
+  "family": "starmine-x-prism",
+  "family_name": "Starmine-X Prism"
+}

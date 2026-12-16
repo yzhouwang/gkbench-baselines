@@ -1,0 +1,103 @@
+{
+  "policy": {
+    "name": "Starmine-X Iris",
+    "params": {
+      "gate": "lin_greedy",
+      "routing": "mix50",
+      "early": "Cross",
+      "race_first": 8,
+      "gpu": "RTX5090",
+      "late": "wl2",
+      "late_turns": 3,
+      "threads": 1
+    },
+    "about": {
+      "family": "starmine-x-iris",
+      "family_name": "Starmine-X Iris",
+      "sees": "screen",
+      "summary": "按偶像类型混合专家网络，用线性模型判断是否接受模拟对局提出的改选，最后三回合进行终局搜索。 / Type-specific expert blends with a learned linear gate for Racing and a three-turn endgame search.",
+      "detail": [
+        "只用公开信息。Sense 混合 aug 与 SSP，Logic 混合 aug 与 LSP，Anomaly 混合两版 ASP。各组按 1:1 混合网络权重。",
+        "前期用 Cross 比较候选。剩 4 至 6 回合时，三类偶像都用 GPU Racing，从 8 个模拟牌序起步。47 项特征的线性模型预测改选收益，预测为正才接受改选。末 3 回合使用 wl2。工作站使用 RTX 5090，每步限时 10 秒。",
+        "偶像之路的类型字段为 0，按开局公开的偶像卡 ID 查询 v67 主数据，确定混合专家和 Racing 预算。",
+        "Public observations only. Sense blends aug and SSP, Logic blends aug and LSP, and Anomaly blends two ASP checkpoints. Each blend averages the two sets of weights equally.",
+        "Cross compares early moves. With four to six turns left, GPU Racing starts with eight simulated deals. A 47-feature linear model accepts an override only for positive predicted gain. wl2 takes over for the last three turns. RTX 5090, ten seconds per decision.",
+        "On Idol Road, the displayed plan code is zero. The public idol-card ID and v67 game data determine the expert blend and Racing budget."
+      ]
+    }
+  },
+  "results": [
+    {
+      "collection": "hajime",
+      "plan": 3,
+      "q": "AS-DDCRRSTM",
+      "actions": 19,
+      "score": 6054,
+      "races": 7,
+      "max_ms": 791.22
+    },
+    {
+      "collection": "hajime",
+      "plan": 4,
+      "q": "AS-2AYFMJMR",
+      "actions": 10,
+      "score": 250,
+      "races": 5,
+      "max_ms": 342.94
+    },
+    {
+      "collection": "idolroad",
+      "plan": 2,
+      "q": "AS-29ZXQ8ET",
+      "actions": 29,
+      "score": 544708,
+      "races": 5,
+      "max_ms": 432.51
+    },
+    {
+      "collection": "idolroad",
+      "plan": 3,
+      "q": "AS-3QYQ9RPC",
+      "actions": 39,
+      "score": 519531,
+      "races": 6,
+      "max_ms": 152.9
+    },
+    {
+      "collection": "idolroad",
+      "plan": 4,
+      "q": "AS-25XDKMS6",
+      "actions": 52,
+      "score": 381275,
+      "races": 9,
+      "max_ms": 4880.19
+    },
+    {
+      "collection": "nia",
+      "plan": 2,
+      "q": "AS-K752VB84",
+      "actions": 28,
+      "score": 147344,
+      "races": 5,
+      "max_ms": 1833.47
+    },
+    {
+      "collection": "nia",
+      "plan": 3,
+      "q": "AS-34BS4G4A",
+      "actions": 14,
+      "score": 20893,
+      "races": 3,
+      "max_ms": 525.49
+    },
+    {
+      "collection": "nia",
+      "plan": 4,
+      "q": "AS-298N2RCH",
+      "actions": 41,
+      "score": 245514,
+      "races": 8,
+      "max_ms": 2821.87
+    }
+  ]
+}

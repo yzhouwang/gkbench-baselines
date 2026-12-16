@@ -1,0 +1,7682 @@
+[
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 691165820,
+  "slot": 0
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 498368578,
+  "slot": 0
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 1643919645,
+  "slot": 0
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 119787292,
+  "slot": 0
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 2044915468,
+  "slot": 0
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 1821111010,
+  "slot": 0
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1769606476,
+  "slot": 0
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 229321649,
+  "slot": 0
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 622772645,
+  "slot": 0
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 232840994,
+  "slot": 0
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1873487664,
+  "slot": 0
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 441694599,
+  "slot": 0
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 453378422,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 312190800,
+  "slot": 0
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 663247354,
+  "slot": 0
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 1572191012,
+  "slot": 0
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 119890664,
+  "slot": 0
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 2087581236,
+  "slot": 0
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 2047450636,
+  "slot": 0
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 610169833,
+  "slot": 0
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 44702314,
+  "slot": 0
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 806770945,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 477309454,
+  "slot": 0
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 669618115,
+  "slot": 0
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1808827676,
+  "slot": 0
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 813878184,
+  "slot": 0
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 1625360747,
+  "slot": 0
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 1642414,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1822589003,
+  "slot": 0
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 1587551361,
+  "slot": 0
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 258326539,
+  "slot": 0
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 136877488,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 24904389,
+  "slot": 0
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 554112701,
+  "slot": 0
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 1166720878,
+  "slot": 0
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 982852264,
+  "slot": 0
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 981823600,
+  "slot": 0
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 550080660,
+  "slot": 0
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 1776672111,
+  "slot": 0
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 1784886049,
+  "slot": 0
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 407663192,
+  "slot": 0
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 2131367395,
+  "slot": 0
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 155891316,
+  "slot": 0
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 486712037,
+  "slot": 0
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1987980740,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 1963158417,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 1421375630,
+  "slot": 0
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 1076493844,
+  "slot": 0
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 814885933,
+  "slot": 0
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 2127140799,
+  "slot": 0
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 178672313,
+  "slot": 0
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 596576638,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 164001875,
+  "slot": 0
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 758870420,
+  "slot": 0
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1440444886,
+  "slot": 0
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 474633604,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 413312662,
+  "slot": 0
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 553207406,
+  "slot": 0
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 52501457,
+  "slot": 0
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 2011716574,
+  "slot": 0
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 679976755,
+  "slot": 0
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 2092655439,
+  "slot": 0
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 723987518,
+  "slot": 0
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 1022622793,
+  "slot": 0
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 1032800481,
+  "slot": 0
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 1300896754,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1528872600,
+  "slot": 0
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 1281836803,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 787907879,
+  "slot": 0
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 2143251085,
+  "slot": 0
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 1765847160,
+  "slot": 0
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1290746267,
+  "slot": 0
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 1905518463,
+  "slot": 0
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 1873868866,
+  "slot": 0
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 785626021,
+  "slot": 0
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 1373405344,
+  "slot": 0
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 1257246752,
+  "slot": 0
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 2011623137,
+  "slot": 0
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1833133508,
+  "slot": 0
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 1186922403,
+  "slot": 0
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 246726635,
+  "slot": 0
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 932182054,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 447870568,
+  "slot": 0
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 1728550099,
+  "slot": 0
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 499939181,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 370902312,
+  "slot": 0
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1178917943,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 173324724,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 20650816,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 2053545443,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 1220559989,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 1890509955,
+  "slot": 0
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 1286987746,
+  "slot": 0
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1549634652,
+  "slot": 0
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 521619946,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1809452091,
+  "slot": 0
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 1785840909,
+  "slot": 0
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 381500162,
+  "slot": 0
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 219298093,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 406972644,
+  "slot": 0
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 669428497,
+  "slot": 0
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 1905505418,
+  "slot": 0
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 1548920692,
+  "slot": 0
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 1999048521,
+  "slot": 0
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 2106329403,
+  "slot": 0
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 345595058,
+  "slot": 0
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 1383479964,
+  "slot": 0
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 791831878,
+  "slot": 0
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 337168288,
+  "slot": 0
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1609663926,
+  "slot": 0
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 359043733,
+  "slot": 0
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 987717252,
+  "slot": 0
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 877729644,
+  "slot": 0
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 1585806751,
+  "slot": 0
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1279468994,
+  "slot": 0
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 504348496,
+  "slot": 0
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 358546426,
+  "slot": 0
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 1892812545,
+  "slot": 0
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 1659767975,
+  "slot": 0
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 196114077,
+  "slot": 0
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 721562081,
+  "slot": 1
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 326088278,
+  "slot": 1
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 954705240,
+  "slot": 1
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 155121852,
+  "slot": 1
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1281553575,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 1588162323,
+  "slot": 1
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 246090545,
+  "slot": 1
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 709405625,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 70510234,
+  "slot": 1
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 712528271,
+  "slot": 1
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 821806275,
+  "slot": 1
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 1708971906,
+  "slot": 1
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 1265621969,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 415598625,
+  "slot": 1
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 2096568420,
+  "slot": 1
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 669909784,
+  "slot": 1
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 1835922504,
+  "slot": 1
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 442234826,
+  "slot": 1
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 586385720,
+  "slot": 1
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 333830617,
+  "slot": 1
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 1867857669,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 538855553,
+  "slot": 1
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 891458669,
+  "slot": 1
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 430299832,
+  "slot": 1
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1674619494,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 409771301,
+  "slot": 1
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 1855653982,
+  "slot": 1
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 1862628512,
+  "slot": 1
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 1112554286,
+  "slot": 1
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 1228334286,
+  "slot": 1
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 1075485636,
+  "slot": 1
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 1288852431,
+  "slot": 1
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 1007195777,
+  "slot": 1
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 1787784228,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1959639584,
+  "slot": 1
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 2102598759,
+  "slot": 1
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 1137665016,
+  "slot": 1
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 1715615559,
+  "slot": 1
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 1500454449,
+  "slot": 1
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 1052824013,
+  "slot": 1
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 41755382,
+  "slot": 1
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 515835666,
+  "slot": 1
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 1652468022,
+  "slot": 1
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 833740596,
+  "slot": 1
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 1460357899,
+  "slot": 1
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 1915838339,
+  "slot": 1
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1848579206,
+  "slot": 1
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 2125562799,
+  "slot": 1
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 599642013,
+  "slot": 1
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 1074384168,
+  "slot": 1
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 1827498831,
+  "slot": 1
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 1058109081,
+  "slot": 1
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 974132200,
+  "slot": 1
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 1386778504,
+  "slot": 1
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1116162582,
+  "slot": 1
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 66186351,
+  "slot": 1
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1375468824,
+  "slot": 1
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 2112284117,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 1971587698,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 727538722,
+  "slot": 1
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1992828936,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 451476778,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 1744121209,
+  "slot": 1
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 1335616303,
+  "slot": 1
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1415286635,
+  "slot": 1
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 18816909,
+  "slot": 1
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 965515118,
+  "slot": 1
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 31167189,
+  "slot": 1
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 1062471154,
+  "slot": 1
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 57617992,
+  "slot": 1
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 953034635,
+  "slot": 1
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1617529565,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 1108293273,
+  "slot": 1
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 1577962174,
+  "slot": 1
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 285618567,
+  "slot": 1
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 1654006457,
+  "slot": 1
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 703856112,
+  "slot": 1
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 380228292,
+  "slot": 1
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 968420392,
+  "slot": 1
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 286592782,
+  "slot": 1
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 662108850,
+  "slot": 1
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 1801806565,
+  "slot": 1
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1842442917,
+  "slot": 1
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 1556653641,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 665720407,
+  "slot": 1
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1073978503,
+  "slot": 1
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 50686985,
+  "slot": 1
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 129906313,
+  "slot": 1
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 1245500714,
+  "slot": 1
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 2129630671,
+  "slot": 1
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 1485249808,
+  "slot": 1
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1970163320,
+  "slot": 1
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 22900454,
+  "slot": 1
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 372325993,
+  "slot": 1
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 1380112610,
+  "slot": 1
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 1368981512,
+  "slot": 1
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 182139011,
+  "slot": 1
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 2007113454,
+  "slot": 1
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 2139383066,
+  "slot": 1
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 1788519718,
+  "slot": 1
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 390860833,
+  "slot": 1
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1343491427,
+  "slot": 1
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 1818445110,
+  "slot": 1
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 273536020,
+  "slot": 1
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1457115332,
+  "slot": 1
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 482221084,
+  "slot": 1
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 1923911032,
+  "slot": 1
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 739505745,
+  "slot": 1
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 601227613,
+  "slot": 1
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1651190887,
+  "slot": 1
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 1543460382,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1336673247,
+  "slot": 1
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 64281698,
+  "slot": 1
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 882447696,
+  "slot": 1
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 1012078285,
+  "slot": 1
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 1533864173,
+  "slot": 1
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 146333383,
+  "slot": 1
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 460267603,
+  "slot": 1
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 1355413500,
+  "slot": 1
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 1425073772,
+  "slot": 1
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 156257071,
+  "slot": 2
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 1398942183,
+  "slot": 2
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 425407404,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 344755105,
+  "slot": 2
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 420071177,
+  "slot": 2
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 1854071265,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 1266113162,
+  "slot": 2
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 1613474761,
+  "slot": 2
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 1505054351,
+  "slot": 2
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1939940882,
+  "slot": 2
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1118922936,
+  "slot": 2
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 931681706,
+  "slot": 2
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 1957089788,
+  "slot": 2
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 889528799,
+  "slot": 2
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 1402446793,
+  "slot": 2
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 581432997,
+  "slot": 2
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 281926704,
+  "slot": 2
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 2134059053,
+  "slot": 2
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 1269310927,
+  "slot": 2
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 1928547331,
+  "slot": 2
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1386660668,
+  "slot": 2
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 613815607,
+  "slot": 2
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 844816581,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 1873775657,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1235737051,
+  "slot": 2
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 734952990,
+  "slot": 2
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 347153315,
+  "slot": 2
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1092770686,
+  "slot": 2
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 604931740,
+  "slot": 2
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 37992376,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 1039974476,
+  "slot": 2
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 411820112,
+  "slot": 2
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 686289496,
+  "slot": 2
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 613106507,
+  "slot": 2
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 1340378411,
+  "slot": 2
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 948184700,
+  "slot": 2
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1502505659,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 1470749220,
+  "slot": 2
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 2092353316,
+  "slot": 2
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 1493073249,
+  "slot": 2
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1364218672,
+  "slot": 2
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 527872840,
+  "slot": 2
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 1613377529,
+  "slot": 2
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 914051891,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 639880795,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 1653904290,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1164902690,
+  "slot": 2
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1812120083,
+  "slot": 2
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 1371439671,
+  "slot": 2
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 320296351,
+  "slot": 2
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 816297922,
+  "slot": 2
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 1998414913,
+  "slot": 2
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 1903526478,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 154911780,
+  "slot": 2
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 2059020659,
+  "slot": 2
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 31438133,
+  "slot": 2
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 1189772032,
+  "slot": 2
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 1330422997,
+  "slot": 2
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 1155817648,
+  "slot": 2
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 890997626,
+  "slot": 2
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 809212711,
+  "slot": 2
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 732262161,
+  "slot": 2
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 635410800,
+  "slot": 2
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 157777978,
+  "slot": 2
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 1963870961,
+  "slot": 2
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 978739281,
+  "slot": 2
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 1377623666,
+  "slot": 2
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 1253567927,
+  "slot": 2
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 269278563,
+  "slot": 2
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 2101397870,
+  "slot": 2
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 23514200,
+  "slot": 2
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1695382108,
+  "slot": 2
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 1769930622,
+  "slot": 2
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 1939553773,
+  "slot": 2
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 1894511998,
+  "slot": 2
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 470816045,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 528844466,
+  "slot": 2
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 722494894,
+  "slot": 2
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 1465413720,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 248413695,
+  "slot": 2
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 1727859040,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 514427084,
+  "slot": 2
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 554164305,
+  "slot": 2
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 724124510,
+  "slot": 2
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 248427906,
+  "slot": 2
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 1184717527,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 303529170,
+  "slot": 2
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 412625243,
+  "slot": 2
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 2060920462,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 604040021,
+  "slot": 2
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 551558687,
+  "slot": 2
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 786268072,
+  "slot": 2
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 790019845,
+  "slot": 2
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 1763604677,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 745879005,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1286469874,
+  "slot": 2
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 1214786716,
+  "slot": 2
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 105743751,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 443085810,
+  "slot": 2
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 2043026646,
+  "slot": 2
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 956460677,
+  "slot": 2
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1476397053,
+  "slot": 2
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 1445208186,
+  "slot": 2
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 798110136,
+  "slot": 2
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 30749114,
+  "slot": 2
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 846798585,
+  "slot": 2
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1626665007,
+  "slot": 2
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 1413083447,
+  "slot": 2
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 1708825753,
+  "slot": 2
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1385816604,
+  "slot": 2
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 846516181,
+  "slot": 2
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 527878937,
+  "slot": 2
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 1304458872,
+  "slot": 2
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 1398387834,
+  "slot": 2
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 14682508,
+  "slot": 2
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 954163805,
+  "slot": 2
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1430111307,
+  "slot": 2
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 822611023,
+  "slot": 2
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 1574905301,
+  "slot": 2
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1693791963,
+  "slot": 2
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 599189872,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 64120567,
+  "slot": 3
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 1737126456,
+  "slot": 3
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 736635707,
+  "slot": 3
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 954990873,
+  "slot": 3
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 1184583820,
+  "slot": 3
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 1168753114,
+  "slot": 3
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 463334542,
+  "slot": 3
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 1538169764,
+  "slot": 3
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 1837328101,
+  "slot": 3
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1506490977,
+  "slot": 3
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 189592126,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 2088800960,
+  "slot": 3
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 973446855,
+  "slot": 3
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 2080249358,
+  "slot": 3
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 917125923,
+  "slot": 3
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1272984735,
+  "slot": 3
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1002373291,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 736380408,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 738630310,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 89622816,
+  "slot": 3
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 998242310,
+  "slot": 3
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 900180049,
+  "slot": 3
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 1066896533,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 1854969064,
+  "slot": 3
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 457359459,
+  "slot": 3
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 995842223,
+  "slot": 3
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 1890927706,
+  "slot": 3
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 261768251,
+  "slot": 3
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 2141950100,
+  "slot": 3
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 2135861707,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 681600138,
+  "slot": 3
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 79925428,
+  "slot": 3
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 214256192,
+  "slot": 3
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 1943194141,
+  "slot": 3
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 1118804974,
+  "slot": 3
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1798978863,
+  "slot": 3
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 722028835,
+  "slot": 3
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 454177956,
+  "slot": 3
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 1362486634,
+  "slot": 3
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 233034805,
+  "slot": 3
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 1316307584,
+  "slot": 3
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 1725257756,
+  "slot": 3
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 1007478853,
+  "slot": 3
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 1065734950,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 935788516,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 972680127,
+  "slot": 3
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 962477347,
+  "slot": 3
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 969071092,
+  "slot": 3
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 2023345788,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 1574837202,
+  "slot": 3
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1087582774,
+  "slot": 3
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 621132008,
+  "slot": 3
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 98519460,
+  "slot": 3
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 1918518498,
+  "slot": 3
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1677465510,
+  "slot": 3
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 95138239,
+  "slot": 3
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 482904558,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 626552917,
+  "slot": 3
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 2135014048,
+  "slot": 3
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 1849185861,
+  "slot": 3
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1402384704,
+  "slot": 3
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 746540655,
+  "slot": 3
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 660043204,
+  "slot": 3
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 1408184068,
+  "slot": 3
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 1801637667,
+  "slot": 3
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 440122447,
+  "slot": 3
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 644713395,
+  "slot": 3
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 846171345,
+  "slot": 3
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 892809586,
+  "slot": 3
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 1245379873,
+  "slot": 3
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 1959399270,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 565731367,
+  "slot": 3
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 947221972,
+  "slot": 3
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 1986266725,
+  "slot": 3
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 1708854267,
+  "slot": 3
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 402284538,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 276746908,
+  "slot": 3
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 1496235704,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 847472619,
+  "slot": 3
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 1260391915,
+  "slot": 3
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 766458536,
+  "slot": 3
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 89831191,
+  "slot": 3
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 872263776,
+  "slot": 3
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 167857855,
+  "slot": 3
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 436266338,
+  "slot": 3
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 2046570797,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1486860393,
+  "slot": 3
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 1928507522,
+  "slot": 3
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 1205650341,
+  "slot": 3
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 265891617,
+  "slot": 3
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 1130080156,
+  "slot": 3
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1606774636,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 810319848,
+  "slot": 3
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1361584594,
+  "slot": 3
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 200068590,
+  "slot": 3
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 200640917,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 1746909692,
+  "slot": 3
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1924827994,
+  "slot": 3
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 1063420479,
+  "slot": 3
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 777538880,
+  "slot": 3
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 1272602424,
+  "slot": 3
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 533518135,
+  "slot": 3
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 1248334006,
+  "slot": 3
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 1197163560,
+  "slot": 3
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 2100632223,
+  "slot": 3
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 1996358000,
+  "slot": 3
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1381351143,
+  "slot": 3
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 1330429053,
+  "slot": 3
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 128900775,
+  "slot": 3
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 1568351389,
+  "slot": 3
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 1596848272,
+  "slot": 3
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 1308028883,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 1176389979,
+  "slot": 3
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 937423388,
+  "slot": 3
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 1069399748,
+  "slot": 3
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 1006612526,
+  "slot": 3
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1812996651,
+  "slot": 3
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 1887737335,
+  "slot": 3
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 621166221,
+  "slot": 3
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1503225944,
+  "slot": 4
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 978354310,
+  "slot": 4
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 128710755,
+  "slot": 4
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1813426250,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 449053794,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 2035266223,
+  "slot": 4
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 306863516,
+  "slot": 4
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 1255617766,
+  "slot": 4
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 2143146363,
+  "slot": 4
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 2064403618,
+  "slot": 4
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 2141251115,
+  "slot": 4
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 604278811,
+  "slot": 4
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 58016504,
+  "slot": 4
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 531706510,
+  "slot": 4
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 608157883,
+  "slot": 4
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 2000549708,
+  "slot": 4
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 1103403297,
+  "slot": 4
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 1014963951,
+  "slot": 4
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 279168638,
+  "slot": 4
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1487879739,
+  "slot": 4
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 934315578,
+  "slot": 4
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 859056194,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 248118703,
+  "slot": 4
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 173052186,
+  "slot": 4
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1712048930,
+  "slot": 4
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1190670023,
+  "slot": 4
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 2112474859,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 1849958321,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 424768101,
+  "slot": 4
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 1178689728,
+  "slot": 4
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 1222081185,
+  "slot": 4
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 1902908662,
+  "slot": 4
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 937068219,
+  "slot": 4
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 1263846451,
+  "slot": 4
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 1299564437,
+  "slot": 4
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 2009875417,
+  "slot": 4
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 1972150476,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 663869122,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 924256419,
+  "slot": 4
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 871218016,
+  "slot": 4
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 1650074961,
+  "slot": 4
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 1949743797,
+  "slot": 4
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 396568083,
+  "slot": 4
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 630962068,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 1777853289,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 510451970,
+  "slot": 4
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 2143864057,
+  "slot": 4
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 996360838,
+  "slot": 4
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 1869924980,
+  "slot": 4
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 571215128,
+  "slot": 4
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 1251299634,
+  "slot": 4
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 2064578570,
+  "slot": 4
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 1811709859,
+  "slot": 4
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 1511771169,
+  "slot": 4
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 1929025516,
+  "slot": 4
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 1085637360,
+  "slot": 4
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 2084583408,
+  "slot": 4
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 767683128,
+  "slot": 4
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 1236341981,
+  "slot": 4
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 346565947,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1250079562,
+  "slot": 4
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 469215452,
+  "slot": 4
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 998358752,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 435208351,
+  "slot": 4
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 1235704114,
+  "slot": 4
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 807708626,
+  "slot": 4
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 1817588691,
+  "slot": 4
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 2144045364,
+  "slot": 4
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 574423467,
+  "slot": 4
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 1930769106,
+  "slot": 4
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 1730777133,
+  "slot": 4
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 17645177,
+  "slot": 4
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 1806790524,
+  "slot": 4
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 2026666933,
+  "slot": 4
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 943664576,
+  "slot": 4
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 1251650457,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 767063091,
+  "slot": 4
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 664159711,
+  "slot": 4
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1630340167,
+  "slot": 4
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 1956857999,
+  "slot": 4
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 902763075,
+  "slot": 4
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 223196941,
+  "slot": 4
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 35440374,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 1637811520,
+  "slot": 4
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 681940698,
+  "slot": 4
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 1580764449,
+  "slot": 4
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 661928471,
+  "slot": 4
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 2041527899,
+  "slot": 4
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1648406328,
+  "slot": 4
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1499574847,
+  "slot": 4
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 215179051,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 1607271788,
+  "slot": 4
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 1435112291,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 1346124227,
+  "slot": 4
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 2002756504,
+  "slot": 4
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1001309397,
+  "slot": 4
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 548716846,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 998510883,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 283954817,
+  "slot": 4
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 171286757,
+  "slot": 4
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 2084494304,
+  "slot": 4
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 1238292499,
+  "slot": 4
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 421483986,
+  "slot": 4
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 1945179589,
+  "slot": 4
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 2125296041,
+  "slot": 4
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 187499103,
+  "slot": 4
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 1416702304,
+  "slot": 4
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 1935828081,
+  "slot": 4
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 1863349699,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 277331773,
+  "slot": 4
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 808335658,
+  "slot": 4
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 1652186843,
+  "slot": 4
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 1531551235,
+  "slot": 4
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 815470804,
+  "slot": 4
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 676137085,
+  "slot": 4
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 979929258,
+  "slot": 4
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 1666591775,
+  "slot": 4
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 200588523,
+  "slot": 4
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1839168919,
+  "slot": 4
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 446681400,
+  "slot": 4
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 1862758119,
+  "slot": 5
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 452824972,
+  "slot": 5
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 681730458,
+  "slot": 5
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 181577116,
+  "slot": 5
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 387525134,
+  "slot": 5
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 99350609,
+  "slot": 5
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 312228943,
+  "slot": 5
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1181137981,
+  "slot": 5
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 2109918650,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 2085662860,
+  "slot": 5
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 1311936603,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 1733020908,
+  "slot": 5
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 632552267,
+  "slot": 5
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 795033130,
+  "slot": 5
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 1678814203,
+  "slot": 5
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 1650652366,
+  "slot": 5
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 486518041,
+  "slot": 5
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 1150495180,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 1371485901,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 705019268,
+  "slot": 5
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 1056098685,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 1704566888,
+  "slot": 5
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 35319941,
+  "slot": 5
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1558967565,
+  "slot": 5
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 1719268055,
+  "slot": 5
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 837369,
+  "slot": 5
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 628497882,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 1541542882,
+  "slot": 5
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 1873724214,
+  "slot": 5
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 396756861,
+  "slot": 5
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 846865715,
+  "slot": 5
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 484412078,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 1107046515,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1765707181,
+  "slot": 5
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 155159355,
+  "slot": 5
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 107312137,
+  "slot": 5
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 63847747,
+  "slot": 5
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1887273739,
+  "slot": 5
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 456691725,
+  "slot": 5
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 1857229654,
+  "slot": 5
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 13661031,
+  "slot": 5
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 681057820,
+  "slot": 5
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 215557507,
+  "slot": 5
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 1043806416,
+  "slot": 5
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 302170380,
+  "slot": 5
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 45833108,
+  "slot": 5
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1246271517,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1360539275,
+  "slot": 5
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 1088606701,
+  "slot": 5
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 1003902291,
+  "slot": 5
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 484785195,
+  "slot": 5
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1782031985,
+  "slot": 5
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 44795817,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1990836305,
+  "slot": 5
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 202462657,
+  "slot": 5
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 112766995,
+  "slot": 5
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 1407055672,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 1389877221,
+  "slot": 5
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 1015854569,
+  "slot": 5
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 1488218355,
+  "slot": 5
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 867635206,
+  "slot": 5
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 1826946394,
+  "slot": 5
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 466980670,
+  "slot": 5
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 121016793,
+  "slot": 5
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 950885605,
+  "slot": 5
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 483721136,
+  "slot": 5
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 1232473079,
+  "slot": 5
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 819037611,
+  "slot": 5
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 1098554463,
+  "slot": 5
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 503604417,
+  "slot": 5
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1041350921,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1502053099,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 165870030,
+  "slot": 5
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 741196839,
+  "slot": 5
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1082958909,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 1229606202,
+  "slot": 5
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 1156467226,
+  "slot": 5
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 1339370309,
+  "slot": 5
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 363972841,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 2044491082,
+  "slot": 5
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 309921179,
+  "slot": 5
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 6248792,
+  "slot": 5
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 1594343981,
+  "slot": 5
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 645055675,
+  "slot": 5
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1322428316,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 203340219,
+  "slot": 5
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 424251986,
+  "slot": 5
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 991980764,
+  "slot": 5
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 249024327,
+  "slot": 5
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 232608623,
+  "slot": 5
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 1130528464,
+  "slot": 5
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 1363220366,
+  "slot": 5
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1927796219,
+  "slot": 5
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 584002216,
+  "slot": 5
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 1274630766,
+  "slot": 5
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 1103337640,
+  "slot": 5
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 301725300,
+  "slot": 5
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1092147420,
+  "slot": 5
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 691782276,
+  "slot": 5
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1979718780,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 1086446317,
+  "slot": 5
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 1365142236,
+  "slot": 5
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 186801998,
+  "slot": 5
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 1343292867,
+  "slot": 5
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 784727402,
+  "slot": 5
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 1227266903,
+  "slot": 5
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 541088787,
+  "slot": 5
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 1695977620,
+  "slot": 5
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 303352247,
+  "slot": 5
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 1660069610,
+  "slot": 5
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 993993951,
+  "slot": 5
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 1662501839,
+  "slot": 5
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 69664158,
+  "slot": 5
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 2073294303,
+  "slot": 5
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 1786677383,
+  "slot": 5
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 92499006,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 302466300,
+  "slot": 5
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 1905111311,
+  "slot": 5
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 643390753,
+  "slot": 5
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 840678053,
+  "slot": 5
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 1761956480,
+  "slot": 6
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 1414114847,
+  "slot": 6
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 582631163,
+  "slot": 6
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 209070211,
+  "slot": 6
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 1226707456,
+  "slot": 6
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 714086958,
+  "slot": 6
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 1707626829,
+  "slot": 6
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 555209210,
+  "slot": 6
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 905693253,
+  "slot": 6
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 682336947,
+  "slot": 6
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1394620461,
+  "slot": 6
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 888924881,
+  "slot": 6
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 116555044,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 1770191384,
+  "slot": 6
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 2136433719,
+  "slot": 6
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 459779974,
+  "slot": 6
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 823340068,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 1680738803,
+  "slot": 6
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 1466214128,
+  "slot": 6
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 1974064278,
+  "slot": 6
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 633431141,
+  "slot": 6
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 1680894710,
+  "slot": 6
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 1156992516,
+  "slot": 6
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 735093339,
+  "slot": 6
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1885263968,
+  "slot": 6
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 861908807,
+  "slot": 6
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 233133673,
+  "slot": 6
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 1291648577,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 1103299051,
+  "slot": 6
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 1248833894,
+  "slot": 6
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1729250334,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1028455735,
+  "slot": 6
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1846646318,
+  "slot": 6
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1701404660,
+  "slot": 6
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 586107230,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 964513759,
+  "slot": 6
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 1194075600,
+  "slot": 6
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 2026589876,
+  "slot": 6
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1242062342,
+  "slot": 6
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 1850107711,
+  "slot": 6
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 1173522176,
+  "slot": 6
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 1617864493,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1812976531,
+  "slot": 6
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 1980991908,
+  "slot": 6
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 801892405,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 1145667559,
+  "slot": 6
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1553789571,
+  "slot": 6
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 1433375672,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 62045326,
+  "slot": 6
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 1861831162,
+  "slot": 6
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 328483186,
+  "slot": 6
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 415150635,
+  "slot": 6
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 1347114856,
+  "slot": 6
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 303212020,
+  "slot": 6
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 284888152,
+  "slot": 6
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 272873971,
+  "slot": 6
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 430451209,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 1451086080,
+  "slot": 6
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 592500301,
+  "slot": 6
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 264779321,
+  "slot": 6
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 707826426,
+  "slot": 6
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 1949814194,
+  "slot": 6
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 962857810,
+  "slot": 6
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 1600510348,
+  "slot": 6
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 242486834,
+  "slot": 6
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 1872738265,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 1825816819,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 990717297,
+  "slot": 6
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 10139220,
+  "slot": 6
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 277638975,
+  "slot": 6
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 776167058,
+  "slot": 6
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 691731926,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 2137650157,
+  "slot": 6
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 58980876,
+  "slot": 6
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 1325965673,
+  "slot": 6
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 2075120762,
+  "slot": 6
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 812995394,
+  "slot": 6
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 739457028,
+  "slot": 6
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 1621807642,
+  "slot": 6
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 782362879,
+  "slot": 6
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 2059888034,
+  "slot": 6
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 724346483,
+  "slot": 6
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 407546848,
+  "slot": 6
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 882011095,
+  "slot": 6
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 747245988,
+  "slot": 6
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 108881814,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 1759622861,
+  "slot": 6
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 617052483,
+  "slot": 6
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 1707174821,
+  "slot": 6
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 245433281,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 45760477,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1300324390,
+  "slot": 6
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 120087431,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 855740798,
+  "slot": 6
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 70113856,
+  "slot": 6
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 356751730,
+  "slot": 6
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 1757999284,
+  "slot": 6
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 1709366504,
+  "slot": 6
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 645551971,
+  "slot": 6
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 1307695375,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 860928363,
+  "slot": 6
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 1703717197,
+  "slot": 6
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 1233597204,
+  "slot": 6
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 1345044767,
+  "slot": 6
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 1982638811,
+  "slot": 6
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 702871854,
+  "slot": 6
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1197124662,
+  "slot": 6
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 527228748,
+  "slot": 6
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 724616906,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 2076385227,
+  "slot": 6
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 194876397,
+  "slot": 6
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 481080772,
+  "slot": 6
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 641786822,
+  "slot": 6
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1607094325,
+  "slot": 6
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 1333313741,
+  "slot": 6
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 1778388579,
+  "slot": 6
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 1037885161,
+  "slot": 6
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 594187424,
+  "slot": 6
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 728912967,
+  "slot": 6
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 774663051,
+  "slot": 6
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 998787657,
+  "slot": 7
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZHAN6GNN",
+  "seed": 105579558,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-74K2TCT3",
+  "seed": 1206244684,
+  "slot": 7
+ },
+ {
+  "family": "AS-CC97RV4E",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-CC97RV4E",
+  "seed": 754733492,
+  "slot": 7
+ },
+ {
+  "family": "AS-357NNR8Y",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-357NNR8Y",
+  "seed": 271870567,
+  "slot": 7
+ },
+ {
+  "family": "AS-9N5AKHAG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-VWAF2GDN",
+  "seed": 208104927,
+  "slot": 7
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D34KGR3N",
+  "seed": 2128667754,
+  "slot": 7
+ },
+ {
+  "family": "AS-9CXZJCME",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9CXZJCME",
+  "seed": 468406076,
+  "slot": 7
+ },
+ {
+  "family": "AS-XFFDN56Q",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XKTM6X5Y",
+  "seed": 245228893,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8QSPBV48",
+  "seed": 963054416,
+  "slot": 7
+ },
+ {
+  "family": "AS-78JG3FYG",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DS9H9NRD",
+  "seed": 845990036,
+  "slot": 7
+ },
+ {
+  "family": "AS-E8M2YFR2",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-E8M2YFR2",
+  "seed": 33569309,
+  "slot": 7
+ },
+ {
+  "family": "AS-6YPMHDBN",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-K2ER4ZRJ",
+  "seed": 1862754709,
+  "slot": 7
+ },
+ {
+  "family": "AS-2REWJHRC",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-H37BYCDE",
+  "seed": 1894016935,
+  "slot": 7
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 198076547,
+  "slot": 7
+ },
+ {
+  "family": "AS-B8ZWDS3J",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-B8ZWDS3J",
+  "seed": 483249248,
+  "slot": 7
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-GBQHME2Q",
+  "seed": 2080251828,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZF3BXSVN",
+  "seed": 15751421,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4CKKFFFG",
+  "seed": 1345871241,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-8CCJHK74",
+  "seed": 1404373564,
+  "slot": 7
+ },
+ {
+  "family": "AS-8T52P83V",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-8T52P83V",
+  "seed": 1088996833,
+  "slot": 7
+ },
+ {
+  "family": "AS-QB72M7FX",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-TZSCVNKP",
+  "seed": 1582271421,
+  "slot": 7
+ },
+ {
+  "family": "AS-FK3X5G9V",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FK3X5G9V",
+  "seed": 776750625,
+  "slot": 7
+ },
+ {
+  "family": "AS-ZT8WGCSW",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-ZT8WGCSW",
+  "seed": 513712477,
+  "slot": 7
+ },
+ {
+  "family": "AS-GXHGN3Z6",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-YZESXMWW",
+  "seed": 1352756500,
+  "slot": 7
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1341023603,
+  "slot": 7
+ },
+ {
+  "family": "AS-A5FQEEBN",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-A5FQEEBN",
+  "seed": 957358888,
+  "slot": 7
+ },
+ {
+  "family": "AS-6YHSC2FD",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6YHSC2FD",
+  "seed": 1985342458,
+  "slot": 7
+ },
+ {
+  "family": "AS-7SXQZ4QQ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-7SXQZ4QQ",
+  "seed": 901548046,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EFSSB2R6",
+  "seed": 1519939186,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-PAMFF44T",
+  "seed": 2045301386,
+  "slot": 7
+ },
+ {
+  "family": "AS-499M4D9B",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-499M4D9B",
+  "seed": 705307875,
+  "slot": 7
+ },
+ {
+  "family": "AS-9K97D5FT",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-9K97D5FT",
+  "seed": 120163066,
+  "slot": 7
+ },
+ {
+  "family": "AS-DEBX8BX7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-DEBX8BX7",
+  "seed": 1676667624,
+  "slot": 7
+ },
+ {
+  "family": "AS-33KDB8M8",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-WDKWQYW5",
+  "seed": 256969800,
+  "slot": 7
+ },
+ {
+  "family": "AS-HTNFZWKG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-HTNFZWKG",
+  "seed": 862391310,
+  "slot": 7
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-EV8XMEV5",
+  "seed": 384522645,
+  "slot": 7
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1143943748,
+  "slot": 7
+ },
+ {
+  "family": "AS-FS37PVF9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-FS37PVF9",
+  "seed": 809613697,
+  "slot": 7
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-BZXB28YJ",
+  "seed": 1830895713,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BNEERWGF",
+  "seed": 1954233928,
+  "slot": 7
+ },
+ {
+  "family": "AS-55GGG5KS",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-55GGG5KS",
+  "seed": 1317710457,
+  "slot": 7
+ },
+ {
+  "family": "AS-YJPHF48J",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-YJPHF48J",
+  "seed": 1710701504,
+  "slot": 7
+ },
+ {
+  "family": "AS-K46XXQEY",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-K46XXQEY",
+  "seed": 1505035421,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-ZC6EVE6S",
+  "seed": 1384097182,
+  "slot": 7
+ },
+ {
+  "family": "AS-8NWETXZY",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-9VEFA9VH",
+  "seed": 520895545,
+  "slot": 7
+ },
+ {
+  "family": "AS-DQW4JMCV",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-P8ZJTXNA",
+  "seed": 148431905,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-R8ES22AB",
+  "seed": 1193972377,
+  "slot": 7
+ },
+ {
+  "family": "AS-C8D4VT3F",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-C8D4VT3F",
+  "seed": 1910078538,
+  "slot": 7
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 760383877,
+  "slot": 7
+ },
+ {
+  "family": "AS-D55ZT3NA",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-X9GNYH3W",
+  "seed": 1205615069,
+  "slot": 7
+ },
+ {
+  "family": "AS-3HS4PT9J",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-XDHSYXS2",
+  "seed": 1466480047,
+  "slot": 7
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 537498918,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GEAQANXF",
+  "seed": 1079740868,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-33JYSHDF",
+  "seed": 630287194,
+  "slot": 7
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-A7TVEQAN",
+  "seed": 883405082,
+  "slot": 7
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1359060854,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6XE5VCW7",
+  "seed": 368012131,
+  "slot": 7
+ },
+ {
+  "family": "AS-WNK6ARRZ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-WNK6ARRZ",
+  "seed": 279850011,
+  "slot": 7
+ },
+ {
+  "family": "AS-23D5RE8A",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-23D5RE8A",
+  "seed": 355673555,
+  "slot": 7
+ },
+ {
+  "family": "AS-PPHWPMPP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-PPHWPMPP",
+  "seed": 14481322,
+  "slot": 7
+ },
+ {
+  "family": "AS-A7TVEQAN",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-J6YCVQPZ",
+  "seed": 1664396221,
+  "slot": 7
+ },
+ {
+  "family": "AS-DE36RWPS",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-DE36RWPS",
+  "seed": 979881654,
+  "slot": 7
+ },
+ {
+  "family": "AS-Z4VBZFDZ",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-Z4VBZFDZ",
+  "seed": 405555639,
+  "slot": 7
+ },
+ {
+  "family": "AS-GKSKJBWX",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GKSKJBWX",
+  "seed": 1751186889,
+  "slot": 7
+ },
+ {
+  "family": "AS-AKXKPVB2",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-AKXKPVB2",
+  "seed": 1608519452,
+  "slot": 7
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-D92HSANA",
+  "seed": 2137867379,
+  "slot": 7
+ },
+ {
+  "family": "AS-BZXB28YJ",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-F4FPT86S",
+  "seed": 364788872,
+  "slot": 7
+ },
+ {
+  "family": "AS-AEJ2XZ6E",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WPCEABPZ",
+  "seed": 592612467,
+  "slot": 7
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VH8WYE6J",
+  "seed": 473652540,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-KZM3B2ZS",
+  "seed": 258066731,
+  "slot": 7
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-6SCJE43J",
+  "seed": 1855228981,
+  "slot": 7
+ },
+ {
+  "family": "AS-VBZG5R3W",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-VBZG5R3W",
+  "seed": 1172084827,
+  "slot": 7
+ },
+ {
+  "family": "AS-3G6FFZZT",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-3G6FFZZT",
+  "seed": 324294861,
+  "slot": 7
+ },
+ {
+  "family": "AS-Z8SVEZ7F",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-Z8SVEZ7F",
+  "seed": 1985513768,
+  "slot": 7
+ },
+ {
+  "family": "AS-4ND5SSJ7",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-4ND5SSJ7",
+  "seed": 758326250,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-4JMD6HGX",
+  "seed": 1141314849,
+  "slot": 7
+ },
+ {
+  "family": "AS-9MGMSGS9",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-9MGMSGS9",
+  "seed": 404534506,
+  "slot": 7
+ },
+ {
+  "family": "AS-5ZWB3X25",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-CZD7MWW8",
+  "seed": 1486679528,
+  "slot": 7
+ },
+ {
+  "family": "AS-6SBAY9F5",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-6SBAY9F5",
+  "seed": 421123907,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-BD5EAA22",
+  "seed": 2067515822,
+  "slot": 7
+ },
+ {
+  "family": "AS-D7HGXSYH",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-D7HGXSYH",
+  "seed": 1144338829,
+  "slot": 7
+ },
+ {
+  "family": "AS-CWVGS7VF",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-CWVGS7VF",
+  "seed": 1949246890,
+  "slot": 7
+ },
+ {
+  "family": "AS-ZVVKTGQF",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-ZVVKTGQF",
+  "seed": 1441570166,
+  "slot": 7
+ },
+ {
+  "family": "AS-QTGKN7AK",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-QTGKN7AK",
+  "seed": 1619980003,
+  "slot": 7
+ },
+ {
+  "family": "AS-323ADZVK",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YGF972ZK",
+  "seed": 88990195,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-N7X62HPS",
+  "seed": 1903811100,
+  "slot": 7
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 911153969,
+  "slot": 7
+ },
+ {
+  "family": "AS-49TPAMY5",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-B38CARVV",
+  "seed": 1563826152,
+  "slot": 7
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 288128219,
+  "slot": 7
+ },
+ {
+  "family": "AS-VMDN884H",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-VMDN884H",
+  "seed": 1771164634,
+  "slot": 7
+ },
+ {
+  "family": "AS-2W4G8JWA",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-5KZSXANK",
+  "seed": 1760571659,
+  "slot": 7
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-663NKTY4",
+  "seed": 919820161,
+  "slot": 7
+ },
+ {
+  "family": "AS-C52Q5Q28",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C52Q5Q28",
+  "seed": 821056520,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-GN79HT4K",
+  "seed": 1468195535,
+  "slot": 7
+ },
+ {
+  "family": "AS-2B2A6EC2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VVN28TRW",
+  "seed": 1474148444,
+  "slot": 7
+ },
+ {
+  "family": "AS-6Z49P454",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-G9JK36BF",
+  "seed": 1718594539,
+  "slot": 7
+ },
+ {
+  "family": "AS-5XB2AEHN",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-5XB2AEHN",
+  "seed": 2051539909,
+  "slot": 7
+ },
+ {
+  "family": "AS-4CKKFFFG",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-AASWQAP5",
+  "seed": 1546581096,
+  "slot": 7
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 270499570,
+  "slot": 7
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-YSNBNDV4",
+  "seed": 2095998943,
+  "slot": 7
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3EW6E6HV",
+  "seed": 336489230,
+  "slot": 7
+ },
+ {
+  "family": "AS-3EW6E6HV",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-AXME8QK2",
+  "seed": 2064207052,
+  "slot": 7
+ },
+ {
+  "family": "AS-WW7D3AF9",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-WW7D3AF9",
+  "seed": 64127732,
+  "slot": 7
+ },
+ {
+  "family": "AS-5TPNAKYP",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-5TPNAKYP",
+  "seed": 1425871259,
+  "slot": 7
+ },
+ {
+  "family": "AS-3ZT8ZKB6",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-3ZT8ZKB6",
+  "seed": 1430142397,
+  "slot": 7
+ },
+ {
+  "family": "AS-CG59PVWZ",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-CG59PVWZ",
+  "seed": 408530653,
+  "slot": 7
+ },
+ {
+  "family": "AS-AZD2NJ7Q",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-QQ6J5S39",
+  "seed": 959463712,
+  "slot": 7
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 314286379,
+  "slot": 7
+ },
+ {
+  "family": "AS-ERXY3JPJ",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-ERXY3JPJ",
+  "seed": 1347991066,
+  "slot": 7
+ },
+ {
+  "family": "AS-7XKBCJMD",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-93WKA9BK",
+  "seed": 122040572,
+  "slot": 7
+ },
+ {
+  "family": "AS-6HSQ9JWD",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-6HSQ9JWD",
+  "seed": 1091666839,
+  "slot": 7
+ },
+ {
+  "family": "AS-BAC6C9DK",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-BAC6C9DK",
+  "seed": 1159163230,
+  "slot": 7
+ },
+ {
+  "family": "AS-5YPYG9TX",
+  "mechanic": "stance",
+  "plan": "Anomaly",
+  "question": "AS-QV6QCSN9",
+  "seed": 758741711,
+  "slot": 7
+ },
+ {
+  "family": "AS-TB53BY53",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-VCCRY333",
+  "seed": 21004549,
+  "slot": 7
+ },
+ {
+  "family": "AS-3PP9B78E",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-C3Y5EFGV",
+  "seed": 1253255885,
+  "slot": 7
+ },
+ {
+  "family": "AS-H92D8GD2",
+  "mechanic": "aggressive",
+  "plan": "Logic",
+  "question": "AS-H92D8GD2",
+  "seed": 595557744,
+  "slot": 7
+ },
+ {
+  "family": "AS-4G377XCN",
+  "mechanic": "parameter_buff",
+  "plan": "Sense",
+  "question": "AS-4G377XCN",
+  "seed": 195518886,
+  "slot": 7
+ },
+ {
+  "family": "AS-BW5BGVVG",
+  "mechanic": "lesson_buff",
+  "plan": "Sense",
+  "question": "AS-KFE67GVN",
+  "seed": 1899354183,
+  "slot": 7
+ },
+ {
+  "family": "AS-N47GNCGH",
+  "mechanic": "review",
+  "plan": "Logic",
+  "question": "AS-N47GNCGH",
+  "seed": 1146659735,
+  "slot": 7
+ }
+]

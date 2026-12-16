@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-16",
+  "leaderboard": "https://gakumas.wiki/sets/hif",
+  "sets": [
+    {
+      "key": "hif",
+      "accepted": 960,
+      "planned": 960,
+      "positive": 960,
+      "change": 2.1092733426981685,
+      "iris": 60.36957683999056,
+      "prism": 59.12252125953228,
+      "iris_url": "https://gakumas.wiki/runs/template-hif-Starmine-X-Iris-yzhouwang-5f46be590ad4",
+      "prism_url": "https://gakumas.wiki/runs/template-hif-Starmine-X-Prism-yzhouwang-2d18c2808905"
+    },
+    {
+      "key": "nia",
+      "accepted": 156,
+      "planned": 156,
+      "positive": 156,
+      "change": 0.9499824961298342,
+      "iris": 70.30285706800716,
+      "prism": 69.64127712523613,
+      "iris_url": "https://gakumas.wiki/runs/template-nia-Starmine-X-Iris-yzhouwang-ed43c9920f09",
+      "prism_url": "https://gakumas.wiki/runs/template-nia-Starmine-X-Prism-yzhouwang-9e88e01fa9b2"
+    },
+    {
+      "key": "hajime",
+      "accepted": 96,
+      "planned": 96,
+      "positive": 95,
+      "change": -1.16822956745313,
+      "iris": 86.38571234438457,
+      "prism": 88.61774885372084,
+      "iris_url": "https://gakumas.wiki/runs/template-hajime-Starmine-X-Iris-yzhouwang-d079d3aacd9b",
+      "prism_url": "https://gakumas.wiki/runs/template-hajime-Starmine-X-Prism-yzhouwang-270e60c8a00d"
+    },
+    {
+      "key": "idolroad",
+      "accepted": 160,
+      "planned": 161,
+      "positive": 160,
+      "change": 2.443435673122386,
+      "iris": 71.48766555059818,
+      "prism": 69.78257326189429,
+      "iris_url": "https://gakumas.wiki/runs/template-idolroad-Starmine-X-Iris-yzhouwang-2a0bceb06b4a",
+      "prism_url": "https://gakumas.wiki/runs/template-idolroad-Starmine-X-Prism-yzhouwang-d0053b3bbcea"
+    }
+  ],
+  "hif_rank": 1,
+  "hif_se": 0.6892995102326968,
+  "hif_steps": 30876,
+  "hif_timeout_steps": 1,
+  "hif_errors": 0,
+  "hif_avg_seconds": 14.081885416666639,
+  "hif_mean": 873771,
+  "hif_by_type": {
+    "Sense": 0.6124280791938078,
+    "Logic": 1.9232660881492942,
+    "Anomaly": 3.7343830838024115
+  },
+  "accepted": 1372,
+  "planned": 1373,
+  "positive": 1371,
+  "pooled_change": 1.785226567813378
+}

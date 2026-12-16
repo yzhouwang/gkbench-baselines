@@ -2,6 +2,12 @@
 
 在 GKBench 上运行 GHL 的考试策略。下表按决策规则排列，旧 B 编号可继续用于复现历史评测。 / Run the GHL exam policies on GKBench. The catalog groups entries by decision rule and preserves the historical B entry points.
 
+## Starmine-X Iris · 研究归档 / Research archive
+
+[算法与 A0 技术海报](experiments/iris/README.md) · [HIF 核心](experiments/iris/gkbench-starmine-x-iris-20261216/official/RESULTS.md) · [N.I.A、初与偶像之路](experiments/iris/gkbench-starmine-x-iris-sets-20261216/RESULTS.md)
+
+Iris 按类型混合专家权重，用 47 项特征判断是否采纳 Racing 的改选，最后三回合切换到 wl2。离线验证只需 Python 和 NumPy。 / Iris blends specialist weights by type, learns when to accept a Racing proposal and uses wl2 for the final three turns. The offline checks require Python and NumPy.
+
 ## 算法目录 / Policy catalog
 
 | 展示名 / Name | 旧名 | 如何选动作 / Decision rule | Python 入口（位于 `algorithms/`） |

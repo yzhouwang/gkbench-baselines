@@ -1,0 +1,17 @@
+**/official/*.jsonl
+**/official/*.lock
+**/official/*.creation-started
+**/official/creation-started
+**/official/*.public.json
+**/official/hif.json
+**/official/hajime.json
+**/official/nia.json
+**/official/idolroad.json
+**/practice/
+**/infographic/tmp/
+*.pt
+*.onnx
+*.so
+*.log
+*.aux
+*.dvi

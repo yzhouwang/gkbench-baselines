@@ -1,0 +1,8 @@
+{
+ "alpha": 0.5,
+ "beta": 0,
+ "cap": 1000000,
+ "m_fixed": 8,
+ "mode": "roll",
+ "one_per_turn": true
+}

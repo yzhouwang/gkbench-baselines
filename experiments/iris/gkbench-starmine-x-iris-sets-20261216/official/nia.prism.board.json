@@ -1,0 +1,40 @@
+{
+  "run": "template-nia-Starmine-X-Prism-yzhouwang-9e88e01fa9b2",
+  "mode": "hosted",
+  "params": {
+    "grouped": true,
+    "guarded_fp32": true,
+    "late": "wl2",
+    "routing": "new3",
+    "threads": 1,
+    "unknown_plan_fallback": false,
+    "worlds": 8
+  },
+  "privileged": false,
+  "step_seconds": 10,
+  "n": 156,
+  "problems": 39,
+  "seeds_per_problem": 4,
+  "mean": 388333.0576923077,
+  "errors": 0,
+  "unfinished": 0,
+  "over": 0,
+  "p50_ms": 39.47,
+  "p95_ms": 2208.14,
+  "max_ms": 10895.06,
+  "ep_think_s": 10.630769230769232,
+  "vs_oracle": {
+    "n": 156,
+    "geo": 0.6964127712523613,
+    "se": 0.017465576025974077,
+    "win": 0.05128205128205128
+  },
+  "engine": {
+    "engine": "gkms-native",
+    "gkms_commit": null,
+    "master_version": null,
+    "rules_version": 67
+  },
+  "family": "starmine-x-prism",
+  "family_name": "Starmine-X Prism"
+}

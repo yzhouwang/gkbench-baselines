@@ -1,0 +1,53 @@
+{
+  "policy": {
+    "name": "Starmine-X Iris",
+    "params": {
+      "gate": "lin_greedy",
+      "routing": "mix50",
+      "early": "Cross",
+      "race_first": 8,
+      "gpu": "RTX5090",
+      "late": "wl2",
+      "late_turns": 3,
+      "threads": 1
+    },
+    "about": {
+      "family": "starmine-x-iris",
+      "family_name": "Starmine-X Iris",
+      "sees": "screen",
+      "summary": "按偶像类型混合专家网络，用线性模型判断是否接受模拟对局提出的改选，最后三回合进行终局搜索。 / Type-specific expert blends with a learned linear gate for Racing and a three-turn endgame search.",
+      "detail": [
+        "只用公开信息。Sense 混合 aug 与 SSP，Logic 混合 aug 与 LSP，Anomaly 混合两版 ASP。各组按 1:1 混合网络权重。",
+        "前期用 Cross 比较候选。剩 4 至 6 回合时，三类偶像都用 GPU Racing，从 8 个模拟牌序起步。47 项特征的线性模型预测改选收益，预测为正才接受改选。末 3 回合使用 wl2。工作站使用 RTX 5090，每步限时 10 秒。",
+        "Public observations only. Sense blends aug and SSP, Logic blends aug and LSP, and Anomaly blends two ASP checkpoints. Each blend averages the two sets of weights equally.",
+        "Cross compares early moves. With four to six turns left, GPU Racing starts with eight simulated deals. A 47-feature linear model accepts an override only for positive predicted gain. wl2 takes over for the last three turns. RTX 5090, ten seconds per decision."
+      ]
+    }
+  },
+  "results": [
+    {
+      "plan": "Sense",
+      "q": "AS-ERXY3JPJ",
+      "actions": 22,
+      "score": 30987,
+      "proposals": 3,
+      "max_ms": 1000.35
+    },
+    {
+      "plan": "Logic",
+      "q": "AS-Z4VBZFDZ",
+      "actions": 18,
+      "score": 10797,
+      "proposals": 2,
+      "max_ms": 713.83
+    },
+    {
+      "plan": "Anomaly",
+      "q": "AS-6SCJE43J",
+      "actions": 36,
+      "score": 728861,
+      "proposals": 1,
+      "max_ms": 1650.53
+    }
+  ]
+}

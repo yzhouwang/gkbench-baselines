@@ -1,0 +1,4 @@
+{"index":2,"i":0,"tl":12,"mac_p0":0.8400849437905648,"mac_p1":0.15990575805593352,"evals":481,"action":["play",1],"held":false,"cut":"clock"}
+{"index":2,"i":1,"tl":12,"mac_p0":0.9996168773533337,"mac_p1":0.00037760787808486574,"evals":1,"action":["play",0],"held":false,"cut":null}
+{"index":52,"i":1,"tl":9,"mac_p0":0.8181093705125153,"mac_p1":0.17923847742112847,"evals":433,"action":["play",1],"held":false,"cut":null}
+{"index":52,"i":2,"tl":9,"mac_p0":0.48219005456899616,"mac_p1":0.38296441347936244,"evals":1,"action":["drink",0],"held":true,"cut":null}

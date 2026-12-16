@@ -1,0 +1,16 @@
+{
+ "nets": {
+  "aug": {
+   "ckpt": "ema-184026k.pt",
+   "ckpt_sha256": "b0f949c76c9623b9c523329bea2b8a70634da1e96eb9e26b59033ae14ce9b560",
+   "onnx": "aug-ema-184026k.ta.onnx",
+   "onnx_sha256": "918acb402b8e3e49393e080db5ae4d6d6efac48881166bfaf1d74fb4eb0fc36e"
+  },
+  "asp": {
+   "ckpt": "asp-ema-212141k-final.pt",
+   "onnx": "asp-ema-212141k-final.ta.onnx",
+   "ckpt_sha256": "176701be8f7fbbd3541dab7584b328c10d418d66587bd44f79d4a1af87c2671f",
+   "onnx_sha256": "25c05e9c22852ee2b8adb7564d5bfbbbfcaba56da816790279f97a6496032208"
+  }
+ }
+}

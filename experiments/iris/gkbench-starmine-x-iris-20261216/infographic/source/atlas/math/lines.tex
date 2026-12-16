@@ -1,0 +1,63 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\newcommand{\eqn}[1]{\noindent$\displaystyle #1$\newpage}
+\begin{document}
+\eqn{\theta_{c}=\tfrac12\!\left(\theta^{(1)}_c+\theta^{(2)}_c\right)}
+\eqn{\ell(r)=\ln\max(100,r)}
+\eqn{d_{ji}=\ell(R_{ji})-\ell(R_{0i})}
+\eqn{D_{ji}=\ell(R_{Li})-\ell(R_{ji}),\qquad \overline{D}_j>\frac{s(D_j)}{\sqrt{W}}}
+\eqn{y=\operatorname{clip}_{[-0.25,\,0.25]}\!\left(\frac{1}{16}\sum_{i=1}^{16} d'_{ji}\right)}
+\eqn{\min_{b,w}\ \frac{1}{N}\sum_{n=1}^N(y_n-b-w^\top z_n)^2+0.15\lVert w\rVert_2^2}
+\eqn{z_k=\operatorname{clip}_{[-4,\,4]}\!\left(\frac{x_k-\mu_k}{\max(\sigma_k,\,0.05)}\right)}
+\eqn{g=b+w^\top z,\qquad a^\star=\begin{cases}a_j&g>0\\a_0&g\le 0\end{cases}}
+\eqn{K=\min\!\left(|\mathcal{A}|,6,\left\lfloor\frac{700}{8\,\rho_c\,t}\right\rfloor\right)}
+\eqn{\pi_{\theta_c}(\cdot\mid o)}
+\eqn{a_0}
+\eqn{a_j}
+\eqn{a_3}
+\eqn{\overline{D}_0=0.07155>0.06393=\mathrm{SE}(D_0)}
+\eqn{g=-0.00511}
+\eqn{a^\star=a_0}
+\eqn{R_{ji}}
+\eqn{g(x)= b + w^{\top} z}
+\eqn{\overline{D}_j>s(D_j)/\sqrt{W}}
+\eqn{B^{h}_{ij}=\sum_{r=1}^{6}\left(R_{ijr}\,u^h_r+R_{jir}\,v^h_r\right)}
+\eqn{A^h=\operatorname{softmax}\!\left(\frac{Q^h K^{h\top}}{\sqrt{32}}+B^h\right)V^h}
+\eqn{p_j=\pi_{\theta_c}(a_j\mid o)=\operatorname{softmax}_{j\in\mathcal A(o)}\!\left[f(h_j)\right]}
+\eqn{r_T=\ln\max(1,S_T)-13}
+\eqn{\mathcal L_{\pi}=-J_{\rm clip}-0.005\,\mathcal H(\pi)+\beta\,D_{\rm KL}(\pi_{\rm init}\Vert\pi)+0.25\,\mathcal L_{\rm quantile}}
+\eqn{J_{\rm clip}=\mathbb E\left[\min\!\left(r\,\hat A,\ \operatorname{clip}_{[0.8,1.2]}(r)\,\hat A\right)\right]}
+\eqn{\omega_i\sim q(\omega\mid o),\qquad S_{ji}=S_T(a_j\to\pi_{\rm greedy},\omega_i)}
+\eqn{\overline d_{1}=\frac1{8}\sum_{i=1}^{8}\Big[\ell(S_{1i})-\ell(S_{0i})\Big]}
+\eqn{\overline{D}_j>\frac{s(D_j)}{\sqrt W}}
+\eqn{D_{ji}=\ell(S_{Li})-\ell(S_{ji})}
+\eqn{d_{ji}=\ell(S_{ji})-\ell(S_{0i})}
+\eqn{N_{\rm eff}=\exp\!\left(-\sum_a p_a\log p_a\right)}
+\eqn{P_\eta(a\mid s)\ \propto\ \exp\!\big(\eta_{k(s,a)}+b(s,a)\big)}
+\eqn{\eta'_k=\eta_k+\sum_t\sum_{a:\,k(s_t,a)=k}\Big[\mathbf1\{a=a_t^\star\}-P_\eta(a\mid s_t)\Big]}
+\eqn{u^\star=\operatorname*{arg\,max}_{u\in C(G)} \sum_{\omega\in G} S_\omega^{\rm repair}(u)}
+\eqn{d_r(a)=\frac{U_r(a)-U_r(b)}{\max(1,\overline U)},\qquad s^2=\operatorname{Var}_{\rm sample}(d_r)/n}
+\eqn{\mu_0=0.024\,\ln(p_a/p_b)+\delta}
+\eqn{\theta_a\sim 0.79\,\mathcal N(\mu_0,0.044^2)+0.21\,\mathcal N(\mu_0,0.226^2)}
+\eqn{\lambda_k=\frac{\tau_k^2}{\tau_k^2+s^2},\qquad m_k=\mu_0+\lambda_k(\bar d-\mu_0),\qquad v_k=\lambda_k s^2}
+\eqn{\alpha_k\propto w_k\,\mathcal N(\bar d\mid\mu_0,\tau_k^2+s^2)}
+\eqn{m=\sum_k\alpha_k m_k,\qquad v=\sum_k\alpha_k\big[v_k+(m_k-m)^2\big]}
+\eqn{\Delta_a=m_L-m_a,\quad \sigma_a=\sqrt{v_L+v_a},\quad z_a=\Delta_a/\sigma_a}
+\eqn{\mathcal E=\sum_{a\ne L}\Big[\sigma_a\phi(z_a)-\Delta_a\Phi(-z_a)\Big]}
+\eqn{\max_j\frac1W\sum_i \ell(S_{ji})}
+\eqn{\mathbb E_{\omega'}[\ell(S_{j})-\ell(S_{0})\mid x,\ \text{proposal}]}
+\eqn{\pi_\theta(a\mid o)}
+\eqn{\pi_{\theta_c}(\cdot\mid o)}
+\eqn{\ell(S)=\ln\max(100,S)}
+\eqn{h_i=\operatorname{MLP}([v_i;\ \Sigma_s e_{is};\ \max_s e_{is}])+W_{\rm ext}x_i+e_{\rm kind}+e_{\rm type}}
+\eqn{\hat y=g(x)=b+w^\top z}
+\eqn{\hat y > 0}
+\eqn{a_j\ne a_0}
+\eqn{g(x)>0\ \Rightarrow\ a_j}
+\eqn{\bar d\mid\theta_a\sim\mathcal N(\theta_a,s^2)}
+\eqn{z=\frac{\overline D}{s(D)/\sqrt{4}}}
+\eqn{a^\star=\underset{a\in\mathcal C_{\rm alive}}{\arg\min}\ \operatorname{rank}_\pi(a)}
+\eqn{\bar D_0=0.07155\quad >\quad 0.06393=s(D_0)/\sqrt{8}}
+\eqn{\Delta_a<1.5\,\sigma_a}
+\end{document}

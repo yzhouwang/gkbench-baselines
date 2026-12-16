@@ -1,0 +1,24 @@
+{
+  "url": "https://gakumas.wiki/sets/hif",
+  "observed_date_HKT": "2026-12-16",
+  "rows": [
+    {
+      "rank": 1,
+      "run": "template-hif-Starmine-X-Iris-yzhouwang-5f46be590ad4",
+      "relative_percent": 60.4,
+      "mean": 873771
+    },
+    {
+      "rank": 2,
+      "run": "template-hif-Starmine-X-Prism-yzhouwang-2d18c2808905",
+      "relative_percent": 59.1,
+      "mean": 847708
+    },
+    {
+      "rank": 3,
+      "run": "template-hif-Starmine-X-yzhouwang-2a701e54e25a",
+      "relative_percent": 59.0,
+      "mean": 856618
+    }
+  ]
+}

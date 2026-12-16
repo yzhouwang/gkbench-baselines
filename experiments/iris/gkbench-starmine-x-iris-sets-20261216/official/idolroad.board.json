@@ -1,0 +1,41 @@
+{
+  "run": "template-idolroad-Starmine-X-Iris-yzhouwang-2a0bceb06b4a",
+  "mode": "hosted",
+  "params": {
+    "early": "Cross",
+    "gate": "lin_greedy",
+    "gpu": "RTX5090",
+    "late": "wl2",
+    "late_turns": 3,
+    "race_first": 8,
+    "routing": "mix50",
+    "threads": 1
+  },
+  "privileged": false,
+  "step_seconds": 10,
+  "n": 160,
+  "problems": 160,
+  "seeds_per_problem": 1,
+  "mean": 965300.11875,
+  "errors": 0,
+  "unfinished": 0,
+  "over": 0,
+  "p50_ms": 30.51,
+  "p95_ms": 1799.4,
+  "max_ms": 8475.52,
+  "ep_think_s": 12.2425625,
+  "vs_oracle": {
+    "n": 160,
+    "geo": 0.7148766555059818,
+    "se": 0.019219344780744725,
+    "win": 0.075
+  },
+  "engine": {
+    "engine": "gkms-native",
+    "gkms_commit": null,
+    "master_version": null,
+    "rules_version": 67
+  },
+  "family": "starmine-x-iris",
+  "family_name": "Starmine-X Iris"
+}

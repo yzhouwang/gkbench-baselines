@@ -1,0 +1,196 @@
+{
+  "nia": {
+    "paired": 156,
+    "positive": 156,
+    "geo_gain": 0.009499824961298342,
+    "mean_I": 387936.57692307694,
+    "mean_P": 388333.0576923077,
+    "wins": 71,
+    "ties": 15,
+    "losses": 70,
+    "seconds_I": 14.834743589743589,
+    "seconds_P": 10.630769230769232,
+    "interval": [
+      -0.02246370667153478,
+      0.0437712501038574
+    ],
+    "iris_missing": [],
+    "prism_missing": [],
+    "iris_relative": 0.7030285706800716,
+    "prism_relative": 0.6964127712523613,
+    "pp": 0.6615799427710289,
+    "by_plan": {
+      "Sense": {
+        "paired": 12,
+        "positive": 12,
+        "geo_gain": 0.02540758028634747,
+        "mean_I": 165405.5,
+        "mean_P": 175714.5,
+        "wins": 7,
+        "ties": 1,
+        "losses": 4,
+        "seconds_I": 9.096666666666666,
+        "seconds_P": 7.565
+      },
+      "Logic": {
+        "paired": 72,
+        "positive": 72,
+        "geo_gain": 0.04169735947669788,
+        "mean_I": 507096.7083333333,
+        "mean_P": 504113.15277777775,
+        "wins": 32,
+        "ties": 9,
+        "losses": 31,
+        "seconds_I": 10.786111111111111,
+        "seconds_P": 8.379583333333334
+      },
+      "Anomaly": {
+        "paired": 72,
+        "positive": 72,
+        "geo_gain": -0.024248516940271702,
+        "mean_I": 305864.9583333333,
+        "mean_P": 307989.3888888889,
+        "wins": 32,
+        "ties": 5,
+        "losses": 35,
+        "seconds_I": 19.83972222222222,
+        "seconds_P": 13.392916666666666
+      }
+    }
+  },
+  "hajime": {
+    "paired": 96,
+    "positive": 95,
+    "geo_gain": -0.011682295674531301,
+    "mean_I": 83403.1875,
+    "mean_P": 104131.4375,
+    "wins": 16,
+    "ties": 66,
+    "losses": 14,
+    "seconds_I": 5.054583333333333,
+    "seconds_P": 4.6296875,
+    "interval": [
+      -0.04196856121865452,
+      0.01626411564459079
+    ],
+    "iris_missing": [],
+    "prism_missing": [],
+    "iris_relative": 0.8638571234438457,
+    "prism_relative": 0.8861774885372085,
+    "pp": -2.232036509336277,
+    "by_plan": {
+      "Sense": {},
+      "Logic": {
+        "paired": 4,
+        "positive": 4,
+        "geo_gain": -0.06883481668093282,
+        "mean_I": 8936.25,
+        "mean_P": 10234.5,
+        "wins": 1,
+        "ties": 2,
+        "losses": 1,
+        "seconds_I": 4.8,
+        "seconds_P": 3.955
+      },
+      "Anomaly": {
+        "paired": 92,
+        "positive": 91,
+        "geo_gain": -0.009091140634104263,
+        "mean_I": 86640.88043478261,
+        "mean_P": 108213.91304347826,
+        "wins": 15,
+        "ties": 64,
+        "losses": 13,
+        "seconds_I": 5.065652173913044,
+        "seconds_P": 4.659021739130435
+      }
+    }
+  },
+  "idolroad": {
+    "paired": 160,
+    "positive": 160,
+    "geo_gain": 0.02443435673122386,
+    "mean_I": 965300.11875,
+    "mean_P": 963138.25,
+    "wins": 78,
+    "ties": 9,
+    "losses": 73,
+    "seconds_I": 12.2425625,
+    "seconds_P": 11.4338125,
+    "interval": [
+      -0.008854084879189957,
+      0.05895852238047609
+    ],
+    "iris_missing": [
+      [
+        "idolroad",
+        "AS-DKZPWSS9",
+        0
+      ]
+    ],
+    "prism_missing": [
+      [
+        "idolroad",
+        "AS-DKZPWSS9",
+        0
+      ]
+    ],
+    "iris_relative": 0.7148766555059818,
+    "prism_relative": 0.6978257326189429,
+    "pp": 1.705092288703891,
+    "by_plan": {
+      "Sense": {
+        "paired": 49,
+        "positive": 49,
+        "geo_gain": 0.053045717606421655,
+        "mean_I": 684496.9795918367,
+        "mean_P": 677474.7142857143,
+        "wins": 25,
+        "ties": 6,
+        "losses": 18,
+        "seconds_I": 8.087551020408164,
+        "seconds_P": 6.817142857142858
+      },
+      "Logic": {
+        "paired": 55,
+        "positive": 55,
+        "geo_gain": 0.033372077909494174,
+        "mean_I": 1359491.290909091,
+        "mean_P": 1363933.6363636365,
+        "wins": 27,
+        "ties": 3,
+        "losses": 25,
+        "seconds_I": 8.265636363636364,
+        "seconds_P": 8.41690909090909
+      },
+      "Anomaly": {
+        "paired": 56,
+        "positive": 56,
+        "geo_gain": -0.008457781931965749,
+        "mean_I": 823850.8214285715,
+        "mean_P": 819455.5178571428,
+        "wins": 26,
+        "ties": 0,
+        "losses": 30,
+        "seconds_I": 19.784107142857145,
+        "seconds_P": 18.43642857142857
+      }
+    }
+  },
+  "combined": {
+    "paired": 412,
+    "positive": 411,
+    "geo_gain": 0.010323296485276065,
+    "mean_I": 541196.1917475729,
+    "mean_P": 545336.6383495146,
+    "wins": 165,
+    "ties": 90,
+    "losses": 157,
+    "seconds_I": 11.549199029126214,
+    "seconds_P": 9.544320388349515,
+    "interval": [
+      -0.00881005994925117,
+      0.030081248645163386
+    ]
+  }
+}

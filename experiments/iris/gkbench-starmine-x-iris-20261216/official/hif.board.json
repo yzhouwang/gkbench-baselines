@@ -1,0 +1,41 @@
+{
+  "run": "template-hif-Starmine-X-Iris-yzhouwang-5f46be590ad4",
+  "mode": "hosted",
+  "params": {
+    "early": "Cross",
+    "gate": "lin_greedy",
+    "gpu": "RTX5090",
+    "late": "wl2",
+    "late_turns": 3,
+    "race_first": 8,
+    "routing": "mix50",
+    "threads": 1
+  },
+  "privileged": false,
+  "step_seconds": 10,
+  "n": 960,
+  "problems": 120,
+  "seeds_per_problem": 8,
+  "mean": 873771.4104166667,
+  "errors": 0,
+  "unfinished": 0,
+  "over": 1,
+  "p50_ms": 119.33,
+  "p95_ms": 1851.97,
+  "max_ms": 12804.44,
+  "ep_think_s": 14.081885416666639,
+  "vs_oracle": {
+    "n": 960,
+    "geo": 0.6036957683999056,
+    "se": 0.006892995102326967,
+    "win": 0.021875
+  },
+  "engine": {
+    "engine": "gkms-native",
+    "gkms_commit": null,
+    "master_version": null,
+    "rules_version": 67
+  },
+  "family": "starmine-x-iris",
+  "family_name": "Starmine-X Iris"
+}
