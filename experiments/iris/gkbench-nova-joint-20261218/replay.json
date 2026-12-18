@@ -1,0 +1,23 @@
+{
+  "replayed": 704,
+  "policy_events": 1438,
+  "post_changes": 47,
+  "visible_additions": 29,
+  "same_turn_additions": 26,
+  "later_post": 18,
+  "changed_turn": 3,
+  "new_card_type_played": 15,
+  "question_sha256": {
+    "AS-MPE5PSK3": "198b1af48f88856ae022caf6159adbe0429bb30402fc238f87df7863edee1076",
+    "AS-BYF8GGWR": "c946273007382756bb6c755b0036a75283b1196d9826f0f9cd36657c85477acc",
+    "AS-JMYV3PZV": "1c978b3990ce74c03a0b716c81a35a661999d2e606e9f6e893fb0e419d5f8ef4",
+    "AS-DKGA23WQ": "e247b817c5677920e234d01f07f85ad270fc6f4c7c6495571f58df1b1e7d38d2",
+    "AS-Y4K4R52T": "339b9a0ce6f29bf2088fc68fafc925fb951fceebfa0eb1871d7b0c3af5f77df7",
+    "AS-3BB4BWTR": "711e88c6d1111e28b707f255a434a075b4249c7360dda02269cc6c4bcb2ccd3d",
+    "AS-WA3NCQXP": "ade268e40c869b7a2ed9937f5f1bbf2702b5dfc4c7ebdb6aa1a64ea711fde31a",
+    "AS-P8NM4YAA": "43a397f568d5cc46e8dc78adb77875a2e9289d08a8d3ec0d29972713745191f8",
+    "AS-4JS37VD8": "003dd11ce6d04c55eea09961303b74368a13d9b8b7f275b27297ca8b4d9856e5",
+    "AS-XPRY8BRF": "6247a0bafd48764a7c6bf435fccdd33a1c155fa95d473f74c3e592407e125c4a",
+    "AS-CFY7E95P": "22f34b779df2677e6fd5b19cec65c57f195f83b914f91f0d71a820a86440cb01"
+  }
+}

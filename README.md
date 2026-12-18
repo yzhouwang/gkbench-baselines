@@ -8,6 +8,8 @@
 
 Iris 按类型混合专家权重，用 47 项特征判断是否采纳 Racing 的改选，最后三回合切换到 wl2。离线验证只需 Python 和 NumPy。 / Iris blends specialist weights by type, learns when to accept a Racing proposal and uses wl2 for the final three turns. The offline checks require Python and NumPy.
 
+[Nova Joint · 首步与条件续行联合搜索](experiments/iris/gkbench-nova-joint-20261218/README.md) 在 HIF 核心全力的 352 对练习局中，几何分变化 +0.20%，CPU 增加 13.48%。保留 Iris。 / On 352 paired Full Power practice deals, the 95% interval for the geometric score change spanned −0.61% to +1.03%. Iris remains the reference.
+
 ## 算法目录 / Policy catalog
 
 | 展示名 / Name | 旧名 | 如何选动作 / Decision rule | Python 入口（位于 `algorithms/`） |

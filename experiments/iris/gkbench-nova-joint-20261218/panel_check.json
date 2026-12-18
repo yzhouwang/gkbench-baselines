@@ -1,0 +1,27 @@
+{
+ "disjoint": true,
+ "domain": "nova-joint-fp-hif-20261218-v1",
+ "excluded_sha": "6937ed68e0dc5d12a1a2df9a30ef0a5ed91fe10985fbf6fab011a6a767e1f64f",
+ "exclusions": 500135,
+ "first_per_question": {
+  "iris": 16,
+  "joint": 16
+ },
+ "first_total": {
+  "iris": 176,
+  "joint": 176
+ },
+ "panel": "b2a64ea4dbc65668c0def76257d2984f3c354f1001f8e689aab971cdc5c883d8",
+ "per_question": 32,
+ "practice_sources": 195976,
+ "previous_nova": "8bc3b9adc64e21118c4da245c9e57721d9f1c6a5ed8320279e4d84eae1fdebdc",
+ "question_counts": {
+  "full_power": 11
+ },
+ "reserved": 352,
+ "retries": 0,
+ "roster": "5d0daeced52bedafb6168bc24ad136b918537cfe2d30d78ee1a326908a82226e",
+ "rounds": 32,
+ "schedule": "960f6082e7bea4416b7af90013463879925b675b43cfb6e9e1467fb34b4bee3e",
+ "slot_start": 40500
+}

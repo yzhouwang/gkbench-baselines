@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iris 与联合搜索 · 全力 352 对实测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#182a38;font:15px/1.55 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}header{background:#122938;color:white;border-top:6px solid #44c8af}main,.wrap{max-width:1250px;margin:auto;padding:24px}h1{font-size:clamp(24px,3vw,36px);letter-spacing:-.7px;line-height:1.28;margin:14px 0 8px}h2{margin:0;font-size:20px}.eyebrow{color:#8fdfd4;font-size:13px;font-weight:650;letter-spacing:1.7px}.muted,small{color:#546873}header p{color:#c0d4df;margin:0 0 14px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#374b58}.metrics div{background:#122938;padding:8px 18px}.metrics div:first-child{padding-left:0}.metrics b{font-size:26px;display:block}.metrics small{color:#b5d2df}section{background:white;padding:20px;margin-bottom:20px;border:1px solid #dfe5e7;border-radius:10px}p{margin:6px 0 15px}.scroll{overflow:auto;max-height:560px}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}td,th{padding:9px 10px;border-bottom:1px solid #e6ecee}th{position:sticky;top:0;background:#f1f5f6;color:#495f6a;font-weight:600;z-index:1}td:first-child,th:first-child{text-align:left}tbody tr{cursor:pointer}tbody tr:hover,tr.sel{background:#edf8f7}button,select,input{border:1px solid #ccd7db;border-radius:5px;padding:8px 10px;background:white;font:inherit;color:inherit}button{cursor:pointer}button:hover{background:#e2f8f5}button.link{border:0;background:none;color:#115e70;padding:0;font-weight:600}button.link:hover{text-decoration:underline}.up{color:#007466}.down{color:#ab442e}.plot{display:inline-block;width:145px;background:linear-gradient(to right,transparent 49.55%,#9aaab1 49.55%,#9aaab1 50.45%,transparent 50.45%);height:14px;vertical-align:middle;margin-right:10px;position:relative}.plot i{display:block;height:9px;position:absolute;top:3px;border-radius:1px}.num{display:inline-block;min-width:62px;text-align:right}#filters{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0}label{font-size:14px}.summary{font-weight:600;color:#205066;background:#eff7fa;padding:10px;margin:4px 0 12px}.desc{max-width:88ch}dialog{border:1px solid #cad9de;border-radius:12px;color:inherit;padding:25px;width:min(920px,95vw);max-height:90vh}dialog::backdrop{background:#13293a88}.close{float:right}.turn{border-left:3px solid #95aeba;padding:6px 15px;margin-bottom:12px;background:#f6f9fa}.turn b{margin-right:10px}.turn.change{border-left-color:#ce7856;background:#fdf4ef}.num,.delta{font-weight:650}.note{font-size:13px;color:#546873;margin-top:14px}#timeline{margin-top:16px}.soft{font-weight:600;color:#a94b20}@media(max-width:760px){main,.wrap{padding:13px}section{padding:14px}.metrics{grid-template-columns:1fr 1fr}.metrics div{padding:9px!important}.metrics b{font-size:22px}.metrics small{font-size:12px}.plot{width:94px}#filters{gap:6px}dialog{padding:15px}}
+</style>
+<header><div class="wrap"><div class="eyebrow">HIF CORE　/　ANOMALY · 全力　/　v67</div>
+<h1>首步与多步条件续行，能超过 Iris 吗？</h1>
+<p>RTX 5090 工作站　·　每步 10 秒　·　11 题 × 32 个新自然牌序　·　704 局离线实打</p>
+<div id="metrics" class="metrics"></div></div></header>
+<main>
+<section><h2>每题的表现</h2>
+<p class="muted">每题各有 32 对。条形以原版 Iris 为零点，向左表示联合搜索得分下降。点击题号可查看逐局记录。</p>
+<div class="scroll"><table><thead><tr><th>题号</th><th>几何变化</th><th>Iris 几何分</th><th>联合几何分</th><th>Iris 平均分</th><th>联合平均分</th><th>CPU 秒/局 · 原 → 新</th><th>胜 / 平 / 负</th></tr></thead><tbody id="questions"></tbody></table></div></section>
+<section id="pairs"><h2>逐局对照</h2>
+<div id="filters">
+<label>题目 <select id="q"><option value="">全 11 题</option></select></label>
+<label>筛选 <select id="which"><option value="all">全部对局</option><option value="search">首次分歧在联合搜索当步</option><option value="carry">首次分歧在后续执行</option><option value="post">揭牌后沿用计划改选</option><option value="other">其他首次分歧</option><option value="same">行动完全一致</option><option value="soft">含软截停</option><option value="win">联合搜索赢分</option><option value="loss">联合搜索掉分</option></select></label>
+<label>排序 <select id="sort"><option value="asc">降分最多在前</option><option value="desc">提分最多在前</option><option value="cpu">额外 CPU 最多在前</option><option value="id">牌序编号</option></select></label>
+<button id="clear">重置</button></div>
+<div id="summary" class="summary"></div>
+<div class="scroll" id="scroll"><table><thead><tr><th>对局编号</th><th>题号</th><th>Iris 终分</th><th>联合终分</th><th>变化</th><th>首次分歧</th><th>揭牌后改选</th><th>CPU 秒/局 · 原 → 新</th></tr></thead><tbody id="deals"></tbody></table></div>
+<div class="note">点击一局查看公开手牌和实际选择。带 * 的对局出现过内部软截停。揭牌后改选只计未开启新搜索、旧计划直接改变原版选择的步数。分组由实打结果确定，不能据此推断某次改选的因果收益。</div></section>
+<section><h2>如何读这组结果</h2>
+<p class="desc">两版在同一 CPU 核按同一自然牌序依次实打，每题各 16 次先跑。几何分取原始终分的几何平均。区间在每题内以配对为单位重抽 20,000 次，仅描述这 11 题换牌序的波动。</p>
+<p class="desc">剩 6、5、4 回合时，联合搜索在本回合第一个可自由选择的局面，比较首步和不同续行计划。首批 8 个世界筛选，另 8 个复核。游戏中按可见手牌和姿态重新选择，最后 3 回合交还原版 wl2。模拟时用网络快速续打，真实对局始终由完整玩家执行。</p>
+<div id="clock" class="note"></div></section>
+</main>
+<dialog id="pop"><button class="close" id="close">关闭</button><div id="focus"></div><div id="timeline"></div></dialog>
+<script>
+const D=/*RESULTS*/;
+const $=id=>document.getElementById(id),num=x=>Math.round(x).toLocaleString('en-US'),pc=x=>(x>0?'+':'')+Number(x).toFixed(2)+'%',c=x=>x<0?'down':x>0?'up':'',sec=x=>Number(x).toFixed(2);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const group={same:'全程一致',search:'搜索当步',carry:'沿用计划',other:'其他分歧'};
+const cn={chain:'延续行动',charge:'全力蓄势',refill:'过牌',finish:'得分',reserve:'资源保留',tempo:'节奏'};
+const state={baseline:'保留原版',carry:'执行已有计划',accept:'复核通过',reject:'复核否决',deadline:'用时保护',invalid:'模拟无效',missing:'首批未完成'};
+const t=D.t, qq=Object.entries(D.q).sort((a,b)=>b[1].gain-a[1].gain),limit=Math.max(.01,...qq.map(x=>Math.abs(x[1].gain)));
+$('metrics').innerHTML=[['几何分变化',pc(t.gain),'95% 区间 '+D.ci.gain.map(pc).join(' 至 ')],['几何分 · 原 → 新',num(t.iris.geo)+' → '+num(t.joint.geo),'原始终分的几何平均'],['每局 CPU 变化',pc(t.cpu_gain),sec(t.iris.cpu)+' → '+sec(t.joint.cpu)+' 秒'],['联合版胜 / 平 / 负',[t.wins,t.ties,t.losses].join(' / '),'其中 '+t.same+' 局全程出牌相同']].map(([k,v,s])=>'<div>'+k+'<b>'+v+'</b><small>'+s+'</small></div>').join('');
+$('clock').textContent='两版实际超过 10 秒共 '+(t.iris.over+t.joint.over)+' 步。进程 CPU 和实耗包括引擎与本地裁判，不含预热和独立复播。未提交官网。';
+$('q').innerHTML+=Object.keys(D.q).sort().map(k=>'<option>'+k+'</option>').join('');
+function bar(g){let w=49*Math.abs(g)/limit;return '<span class="plot"><i style="background:'+(g<0?'#cc7559':'#159784')+';width:'+w+'%;left:'+(g<0?50-w:50)+'%"></i></span><span class="num '+c(g)+'">'+pc(g)+'</span>'}
+function table(){ $('questions').innerHTML=qq.map(([q,g])=>'<tr data-q="'+q+'" class="'+($('q').value===q?'sel':'')+'"><td><button class="link">'+q+'</button></td><td>'+bar(g.gain)+'</td><td>'+num(g.iris.geo)+'</td><td>'+num(g.joint.geo)+'</td><td>'+num(g.iris.avg)+'</td><td>'+num(g.joint.avg)+'</td><td>'+sec(g.iris.cpu)+' → '+sec(g.joint.cpu)+'</td><td>'+[g.wins,g.ties,g.losses].join(' / ')+'</td></tr>').join('') }
+function soft(r){return +r.iris_early_cut + +r.joint_early_cut + +r.joint_late_cut + +r.iris_late_cut + +r.deadline>0}
+function redraw(){
+table();
+const q=$('q').value,sel=$('which').value,order=$('sort').value;
+let rows=D.rows.filter(r=>(!q||r.question===q)&&(sel==='all'||sel===r.divergence||sel==='post'&&+r.post_change>0||sel==='soft'&&soft(r)||sel==='loss'&&r.log_gain<0||sel==='win'&&r.log_gain>0));
+let n=rows.length, sum=f=>rows.reduce((s,r)=>s+f(r),0);
+$('summary').textContent=n?n+' 对　几何变化 '+pc(100*Math.expm1(sum(r=>+r.log_gain)/n))+'　平均分 '+num(sum(r=>+r.iris_score)/n)+' → '+num(sum(r=>+r.joint_score)/n)+'　每局 CPU '+sec(sum(r=>+r.iris_cpu)/n)+' → '+sec(sum(r=>+r.joint_cpu)/n)+' 秒':'没有符合条件的对局';
+rows.sort((a,b)=>order==='id'?a.index-b.index:order==='cpu'?(b.joint_cpu-b.iris_cpu)-(a.joint_cpu-a.iris_cpu):(a.gain_pct-b.gain_pct)*(order==='asc'?1:-1));
+$('deals').innerHTML=rows.map(r=>'<tr data-i="'+r.index+'"><td><button class="link">#'+r.index+(soft(r)?' *':'')+'</button></td><td>'+r.question+'</td><td>'+num(r.iris_score)+'</td><td>'+num(r.joint_score)+'</td><td class="delta '+c(+r.gain_pct)+'">'+pc(+r.gain_pct)+'</td><td>'+group[r.divergence]+(r.div_step?' · 第 '+r.div_step+' 步':'')+'</td><td>'+r.post_change+'</td><td>'+sec(r.iris_cpu)+' → '+sec(r.joint_cpu)+'</td></tr>').join('');
+$('scroll').scrollTop=0;
+}
+function show(i){
+let r=D.rows[i];
+$('focus').innerHTML='<h2>'+r.question+'　#'+i+'</h2><p>牌序种子 '+r.seed+'　终分 '+num(r.iris_score)+' → '+num(r.joint_score)+'　<b class="'+c(+r.gain_pct)+'">'+pc(+r.gain_pct)+'</b></p><div>首次分歧 · '+group[r.divergence]+(r.div_step?'，第 '+r.div_step+' 步':'')+'</div><div class="note">以下仅展示联合版本轨迹上的决策。每一步的参照是该画面上 Iris 内层给出的选择。两条轨迹分开后，参照动作可能与原版实际出牌不同。</div>';
+$('timeline').innerHTML=r.detail.map(e=>'<div class="turn '+(e.change?'change':'')+'"><b>第 '+e.step+' 步 · 剩 '+e.tl+' 回合</b>'+state[e.status]+(e.old?'　旧计划「'+cn[e.old]+'」':'')+(e.plan?'　后续「'+cn[e.plan]+'」':'')+'<div>手牌　'+esc(e.hand||'空')+'</div>'+(e.added||e.newturn?'<div class="muted">'+(e.newturn?'进入下一回合　':'')+(e.added?'新增　'+esc(e.added):'')+'</div>':'')+'<div><b>'+(e.change?'改选　'+esc(e.stock)+' → '+esc(e.choice):'沿用　'+esc(e.choice))+'</b></div></div>').join('');
+$('pop').showModal();$('pop').scrollTop=0;
+}
+$('close').onclick=()=>$('pop').close();
+$('questions').onclick=e=>{let a=e.target.closest('tr');if(a){$('q').value=a.dataset.q;$('which').value='all';redraw();$('pairs').scrollIntoView({behavior:'smooth'})}};
+$('deals').onclick=e=>{let a=e.target.closest('tr');if(a)show(+a.dataset.i)};
+['q','which','sort'].forEach(k=>$(k).onchange=redraw);
+$('clear').onclick=()=>{$('q').value='';$('which').value='all';$('sort').value='asc';redraw()};
+redraw();
+</script></html>

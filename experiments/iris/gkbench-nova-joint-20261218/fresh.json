@@ -1,0 +1,2818 @@
+[
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 740286857,
+  "slot": 40500
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1837216616,
+  "slot": 40500
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1070580215,
+  "slot": 40500
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1429337097,
+  "slot": 40500
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1112796346,
+  "slot": 40500
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1655148485,
+  "slot": 40500
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1530377090,
+  "slot": 40500
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 312007881,
+  "slot": 40500
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 951257988,
+  "slot": 40500
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 762903320,
+  "slot": 40500
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1009115564,
+  "slot": 40500
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1751901278,
+  "slot": 40501
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1208527032,
+  "slot": 40501
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1862316438,
+  "slot": 40501
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 107049816,
+  "slot": 40501
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 846643395,
+  "slot": 40501
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1703120216,
+  "slot": 40501
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1707402773,
+  "slot": 40501
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 852651205,
+  "slot": 40501
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1953857937,
+  "slot": 40501
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1726258720,
+  "slot": 40501
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1347210734,
+  "slot": 40501
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 951153194,
+  "slot": 40502
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 843875079,
+  "slot": 40502
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1964865025,
+  "slot": 40502
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 843937815,
+  "slot": 40502
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 67741165,
+  "slot": 40502
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 218094416,
+  "slot": 40502
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 749739754,
+  "slot": 40502
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 352868114,
+  "slot": 40502
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 440070777,
+  "slot": 40502
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 468905512,
+  "slot": 40502
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1729841001,
+  "slot": 40502
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 200868281,
+  "slot": 40503
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1992434967,
+  "slot": 40503
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1671271571,
+  "slot": 40503
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1391963897,
+  "slot": 40503
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1541078261,
+  "slot": 40503
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1371540699,
+  "slot": 40503
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 828358764,
+  "slot": 40503
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1645313227,
+  "slot": 40503
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 550646927,
+  "slot": 40503
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1181881338,
+  "slot": 40503
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1313879474,
+  "slot": 40503
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 102408256,
+  "slot": 40504
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1834552469,
+  "slot": 40504
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 2096457810,
+  "slot": 40504
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 76429204,
+  "slot": 40504
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1839628660,
+  "slot": 40504
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1730537864,
+  "slot": 40504
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 197429468,
+  "slot": 40504
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 923179342,
+  "slot": 40504
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 626300284,
+  "slot": 40504
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 868060141,
+  "slot": 40504
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1036089236,
+  "slot": 40504
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1955393726,
+  "slot": 40505
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 467791534,
+  "slot": 40505
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1858292462,
+  "slot": 40505
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1076454906,
+  "slot": 40505
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1839046057,
+  "slot": 40505
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 655224033,
+  "slot": 40505
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1882323778,
+  "slot": 40505
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 667044589,
+  "slot": 40505
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1764061349,
+  "slot": 40505
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 846160604,
+  "slot": 40505
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1230905297,
+  "slot": 40505
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1027949456,
+  "slot": 40506
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 846846527,
+  "slot": 40506
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 868340793,
+  "slot": 40506
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1430401733,
+  "slot": 40506
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 2130849311,
+  "slot": 40506
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1064288556,
+  "slot": 40506
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1320841453,
+  "slot": 40506
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 140155020,
+  "slot": 40506
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 432553414,
+  "slot": 40506
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1466199580,
+  "slot": 40506
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1004429491,
+  "slot": 40506
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1121085881,
+  "slot": 40507
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1958371749,
+  "slot": 40507
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 180217283,
+  "slot": 40507
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1453668812,
+  "slot": 40507
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 231314033,
+  "slot": 40507
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 468836552,
+  "slot": 40507
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1826925430,
+  "slot": 40507
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1797933189,
+  "slot": 40507
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1858041833,
+  "slot": 40507
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 623312944,
+  "slot": 40507
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1273685981,
+  "slot": 40507
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1949473665,
+  "slot": 40508
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 915256007,
+  "slot": 40508
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1081596047,
+  "slot": 40508
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 28766349,
+  "slot": 40508
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 791397552,
+  "slot": 40508
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 2045473012,
+  "slot": 40508
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1849215773,
+  "slot": 40508
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 521236538,
+  "slot": 40508
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 17018118,
+  "slot": 40508
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 607177889,
+  "slot": 40508
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1535280267,
+  "slot": 40508
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 176013239,
+  "slot": 40509
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 276450246,
+  "slot": 40509
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 2027605103,
+  "slot": 40509
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 41270752,
+  "slot": 40509
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1154584594,
+  "slot": 40509
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1531468677,
+  "slot": 40509
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1926940646,
+  "slot": 40509
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1280536773,
+  "slot": 40509
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1863010561,
+  "slot": 40509
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1269592666,
+  "slot": 40509
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1841212393,
+  "slot": 40509
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 856500338,
+  "slot": 40510
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1807007199,
+  "slot": 40510
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1583297677,
+  "slot": 40510
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 362434692,
+  "slot": 40510
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1496599467,
+  "slot": 40510
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 245524406,
+  "slot": 40510
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 680232642,
+  "slot": 40510
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 14335252,
+  "slot": 40510
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 2032933886,
+  "slot": 40510
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 358205469,
+  "slot": 40510
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 839785261,
+  "slot": 40510
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 893385845,
+  "slot": 40511
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 933948188,
+  "slot": 40511
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 585078746,
+  "slot": 40511
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 126860430,
+  "slot": 40511
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 211554676,
+  "slot": 40511
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 226631793,
+  "slot": 40511
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 902188736,
+  "slot": 40511
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 2099634859,
+  "slot": 40511
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 342433177,
+  "slot": 40511
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1305054743,
+  "slot": 40511
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 852252946,
+  "slot": 40511
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 850889368,
+  "slot": 40512
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1887981826,
+  "slot": 40512
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 306998026,
+  "slot": 40512
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1791444677,
+  "slot": 40512
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1180373366,
+  "slot": 40512
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1322040839,
+  "slot": 40512
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 140938854,
+  "slot": 40512
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1371923229,
+  "slot": 40512
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 31724874,
+  "slot": 40512
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 199440316,
+  "slot": 40512
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1031293871,
+  "slot": 40512
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 120135082,
+  "slot": 40513
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 2073216441,
+  "slot": 40513
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1691191034,
+  "slot": 40513
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1171179959,
+  "slot": 40513
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 974538072,
+  "slot": 40513
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1886924699,
+  "slot": 40513
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 2066663797,
+  "slot": 40513
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 274892626,
+  "slot": 40513
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 806621929,
+  "slot": 40513
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 999339245,
+  "slot": 40513
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 826848588,
+  "slot": 40513
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1225249611,
+  "slot": 40514
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 657836394,
+  "slot": 40514
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1069628334,
+  "slot": 40514
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1118226016,
+  "slot": 40514
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 490480758,
+  "slot": 40514
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 932786749,
+  "slot": 40514
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1903692270,
+  "slot": 40514
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 125656870,
+  "slot": 40514
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1625902824,
+  "slot": 40514
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 244373489,
+  "slot": 40514
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1188209646,
+  "slot": 40514
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1517594261,
+  "slot": 40515
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 765114309,
+  "slot": 40515
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 78619357,
+  "slot": 40515
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1960880967,
+  "slot": 40515
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 577669807,
+  "slot": 40515
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1711290909,
+  "slot": 40515
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1977695771,
+  "slot": 40515
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 528579697,
+  "slot": 40515
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1458562648,
+  "slot": 40515
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 464069791,
+  "slot": 40515
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1619660927,
+  "slot": 40515
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 560842310,
+  "slot": 40516
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 112169048,
+  "slot": 40516
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 269018201,
+  "slot": 40516
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 2019534122,
+  "slot": 40516
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1884204806,
+  "slot": 40516
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 425255333,
+  "slot": 40516
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 979817451,
+  "slot": 40516
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 901493186,
+  "slot": 40516
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 800676712,
+  "slot": 40516
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 537573843,
+  "slot": 40516
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 881725384,
+  "slot": 40516
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 227412908,
+  "slot": 40517
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1955090957,
+  "slot": 40517
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1223401629,
+  "slot": 40517
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1463180926,
+  "slot": 40517
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1196267062,
+  "slot": 40517
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 29171230,
+  "slot": 40517
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 574426109,
+  "slot": 40517
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 235721337,
+  "slot": 40517
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1173003445,
+  "slot": 40517
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 519942273,
+  "slot": 40517
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1991191275,
+  "slot": 40517
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1855409673,
+  "slot": 40518
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1723683213,
+  "slot": 40518
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 973115670,
+  "slot": 40518
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1634311526,
+  "slot": 40518
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1732542355,
+  "slot": 40518
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 382203770,
+  "slot": 40518
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1341998191,
+  "slot": 40518
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1150114463,
+  "slot": 40518
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 214161856,
+  "slot": 40518
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 517146574,
+  "slot": 40518
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1588237990,
+  "slot": 40518
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1952461052,
+  "slot": 40519
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 886180947,
+  "slot": 40519
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 790066108,
+  "slot": 40519
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1754754476,
+  "slot": 40519
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 124517917,
+  "slot": 40519
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1953521072,
+  "slot": 40519
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 2105636535,
+  "slot": 40519
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1582647733,
+  "slot": 40519
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1718354726,
+  "slot": 40519
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 666649517,
+  "slot": 40519
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1822244958,
+  "slot": 40519
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 215839121,
+  "slot": 40520
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1081300936,
+  "slot": 40520
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 471712974,
+  "slot": 40520
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1151733929,
+  "slot": 40520
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 2119541233,
+  "slot": 40520
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 2140383584,
+  "slot": 40520
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 2036500648,
+  "slot": 40520
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1930349491,
+  "slot": 40520
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1559764533,
+  "slot": 40520
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 972819605,
+  "slot": 40520
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1720192327,
+  "slot": 40520
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 2103378837,
+  "slot": 40521
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 725262844,
+  "slot": 40521
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 895073933,
+  "slot": 40521
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1642673707,
+  "slot": 40521
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 70186258,
+  "slot": 40521
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1889757196,
+  "slot": 40521
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1372269081,
+  "slot": 40521
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1482402801,
+  "slot": 40521
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1961831692,
+  "slot": 40521
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1130872615,
+  "slot": 40521
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1747528766,
+  "slot": 40521
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 615513989,
+  "slot": 40522
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 800156838,
+  "slot": 40522
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1038162355,
+  "slot": 40522
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1008470218,
+  "slot": 40522
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 104596592,
+  "slot": 40522
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 919272042,
+  "slot": 40522
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1606736486,
+  "slot": 40522
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 945226942,
+  "slot": 40522
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1195091200,
+  "slot": 40522
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 459037443,
+  "slot": 40522
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1429448115,
+  "slot": 40522
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 250509601,
+  "slot": 40523
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 368802130,
+  "slot": 40523
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 250934825,
+  "slot": 40523
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1694347080,
+  "slot": 40523
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1216887739,
+  "slot": 40523
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 149186537,
+  "slot": 40523
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1330547378,
+  "slot": 40523
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 476814259,
+  "slot": 40523
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 595936294,
+  "slot": 40523
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 273974144,
+  "slot": 40523
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1942999451,
+  "slot": 40523
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1493491160,
+  "slot": 40524
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1771744805,
+  "slot": 40524
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 914389918,
+  "slot": 40524
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1097153149,
+  "slot": 40524
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1712701311,
+  "slot": 40524
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 468529366,
+  "slot": 40524
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 847628681,
+  "slot": 40524
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 504034030,
+  "slot": 40524
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 191768061,
+  "slot": 40524
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 877358759,
+  "slot": 40524
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1141996649,
+  "slot": 40524
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 299503620,
+  "slot": 40525
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1979620426,
+  "slot": 40525
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1310836904,
+  "slot": 40525
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 429205668,
+  "slot": 40525
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 223222830,
+  "slot": 40525
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1596830054,
+  "slot": 40525
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 187272577,
+  "slot": 40525
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 208859103,
+  "slot": 40525
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 443950165,
+  "slot": 40525
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 388366085,
+  "slot": 40525
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1167543493,
+  "slot": 40525
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1385144893,
+  "slot": 40526
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 495254405,
+  "slot": 40526
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 2079691520,
+  "slot": 40526
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1804711592,
+  "slot": 40526
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1548027829,
+  "slot": 40526
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1987306412,
+  "slot": 40526
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 854869835,
+  "slot": 40526
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 395437482,
+  "slot": 40526
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1345465187,
+  "slot": 40526
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 829861613,
+  "slot": 40526
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1836384795,
+  "slot": 40526
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1056466453,
+  "slot": 40527
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1333917461,
+  "slot": 40527
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 2115601359,
+  "slot": 40527
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 168310248,
+  "slot": 40527
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1668707591,
+  "slot": 40527
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1724980042,
+  "slot": 40527
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1205738549,
+  "slot": 40527
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 2041350309,
+  "slot": 40527
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 615861961,
+  "slot": 40527
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1971873751,
+  "slot": 40527
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1510844704,
+  "slot": 40527
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 666741321,
+  "slot": 40528
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1877055454,
+  "slot": 40528
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1388189064,
+  "slot": 40528
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 964415496,
+  "slot": 40528
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 48172595,
+  "slot": 40528
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 882653719,
+  "slot": 40528
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 56027450,
+  "slot": 40528
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1832128138,
+  "slot": 40528
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1830929323,
+  "slot": 40528
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 259532333,
+  "slot": 40528
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1331219739,
+  "slot": 40528
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 626439491,
+  "slot": 40529
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 388365767,
+  "slot": 40529
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 1529359284,
+  "slot": 40529
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 170732801,
+  "slot": 40529
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 9924601,
+  "slot": 40529
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 669730345,
+  "slot": 40529
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 9628616,
+  "slot": 40529
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 575074134,
+  "slot": 40529
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 943148040,
+  "slot": 40529
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 487332085,
+  "slot": 40529
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 705194218,
+  "slot": 40529
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 1073559450,
+  "slot": 40530
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 672687018,
+  "slot": 40530
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 537419411,
+  "slot": 40530
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 116815432,
+  "slot": 40530
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 1997215844,
+  "slot": 40530
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1739661907,
+  "slot": 40530
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 672861581,
+  "slot": 40530
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 1987742458,
+  "slot": 40530
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 1647077314,
+  "slot": 40530
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 229310862,
+  "slot": 40530
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 968984196,
+  "slot": 40530
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-BYF8GGWR",
+  "seed": 2066203271,
+  "slot": 40531
+ },
+ {
+  "family": "AS-3Q7R8S4V",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-P8NM4YAA",
+  "seed": 1796336008,
+  "slot": 40531
+ },
+ {
+  "family": "AS-CFY7E95P",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-CFY7E95P",
+  "seed": 104038720,
+  "slot": 40531
+ },
+ {
+  "family": "AS-4JS37VD8",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-4JS37VD8",
+  "seed": 112872506,
+  "slot": 40531
+ },
+ {
+  "family": "AS-3BB4BWTR",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-3BB4BWTR",
+  "seed": 448633349,
+  "slot": 40531
+ },
+ {
+  "family": "AS-X3R8F2VD",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-Y4K4R52T",
+  "seed": 1360890901,
+  "slot": 40531
+ },
+ {
+  "family": "AS-DKGA23WQ",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-DKGA23WQ",
+  "seed": 571166597,
+  "slot": 40531
+ },
+ {
+  "family": "AS-JMYV3PZV",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-JMYV3PZV",
+  "seed": 1482597407,
+  "slot": 40531
+ },
+ {
+  "family": "AS-MPE5PSK3",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-MPE5PSK3",
+  "seed": 1991309485,
+  "slot": 40531
+ },
+ {
+  "family": "AS-X7K9B4EX",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-XPRY8BRF",
+  "seed": 1899928439,
+  "slot": 40531
+ },
+ {
+  "family": "AS-WA3NCQXP",
+  "mechanic": "full_power",
+  "plan": "Anomaly",
+  "question": "AS-WA3NCQXP",
+  "seed": 1341857429,
+  "slot": 40531
+ }
+]

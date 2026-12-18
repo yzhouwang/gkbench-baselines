@@ -15,6 +15,8 @@
 
 Iris averages expert parameters by idol type. Cross compares early moves. GPU Racing proposes a switch with four to six turns left. A ridge model accepts the proposal only when its predicted gain is positive. The final three turns use a separate prior and search policy. The gate targets greedy continuations on new simulated deals. A positive prediction does not guarantee an improvement in a particular game.
 
+[Nova Joint · 首步与条件续行联合搜索](gkbench-nova-joint-20261218/README.md) 在 HIF 核心全力的 352 对练习局中，几何分变化 +0.20%，CPU 增加 13.48%。保留 Iris。 / On 352 paired Full Power practice deals, the 95% interval for the geometric score change spanned −0.61% to +1.03%. Iris remains the reference.
+
 ## GKBench v67 · 2026-12-16
 
 | 集合 / Set | 计分 / Planned | Iris 相对上限 | 对 Prism 的配对几何变化 |

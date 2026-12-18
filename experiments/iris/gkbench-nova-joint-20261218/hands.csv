@@ -1,0 +1,1439 @@
+﻿index,question,step,turn,hand,new,turn_change,stance,old,status,response,stock,joint,plan,change,took_new
+0,AS-MPE5PSK3,9,5,レスポンスの基本 | セッティング | アドリブの基本 | 踏切の先に+,,0,FullPower,,accept,free,レスポンスの基本,レスポンスの基本,tempo,0,0
+0,AS-MPE5PSK3,10,5,セッティング | アドリブの基本,,0,FullPower,tempo,carry,pre/score,pdrink_00-2-010,アドリブの基本,tempo,1,0
+0,AS-MPE5PSK3,11,5,セッティング,,0,FullPower,tempo,carry,pre/default,セッティング,セッティング,tempo,0,0
+0,AS-MPE5PSK3,12,6,自己管理の基本 | スピーチの基本 | 忍耐力+ | 踏切の先に++,自己管理の基本 | スピーチの基本 | 忍耐力+ | 踏切の先に++,1,FullPower,tempo,baseline,post/default,pdrink_00-2-010,pdrink_00-2-010,,0,0
+0,AS-MPE5PSK3,15,7,レスポンスの基本 | トレーニングの成果++ | 踏切の先に+ | 忍耐力+ | 自己管理の基本,,0,None,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+1,AS-BYF8GGWR,15,7,心・技・体 | 翔び立て！+ | リスキーチャンス+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+1,AS-BYF8GGWR,16,8,アイドルになります+ | 本領発揮 | 理想のテンポ,,0,Preservation,,reject,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+1,AS-BYF8GGWR,20,10,眠気 | 嬉しい誤算+ | 覚悟+,,0,Preservation,,accept,free,眠気,眠気,chain,0,0
+1,AS-BYF8GGWR,21,10,嬉しい誤算+ | 覚悟+,,0,Preservation,chain,carry,pre/default,pdrink_00-2-008,pdrink_00-2-008,chain,0,0
+1,AS-BYF8GGWR,22,10,嬉しい誤算+ | 覚悟+,,0,Preservation,chain,carry,pre/default,嬉しい誤算+,嬉しい誤算+,chain,0,0
+1,AS-BYF8GGWR,23,10,覚悟+ | 覚悟+,覚悟+,0,Preservation,chain,carry,post/default,覚悟+,覚悟+,chain,0,1
+2,AS-JMYV3PZV,16,4,オープニングアクト+ | クライマックス | アイドルになります+ | 寒空リサイタル++ | わたしは、風！+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+2,AS-JMYV3PZV,19,5,わたしは、風！+ | オープニングアクト+ | 輝け！+ | 国民的アイドル+,,0,FullPower,,baseline,free,オープニングアクト+,オープニングアクト+,,0,0
+2,AS-JMYV3PZV,21,6,羽ばたけ！+ | ひと呼吸+ | 覚悟+ | わたしは、風！+,,0,FullPower,,baseline,free,わたしは、風！+,わたしは、風！+,,0,0
+3,AS-DKGA23WQ,10,5,ティーパーティ+ | 眠気 | リスキーチャンス+,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+3,AS-DKGA23WQ,13,6,翔び立て！+ | スピーチの基本 | タフネス+ | 自己管理の基本+ | 本領発揮+,,0,FullPower,,accept,free,本領発揮+,本領発揮+,chain,0,0
+3,AS-DKGA23WQ,14,6,翔び立て！+ | スピーチの基本 | タフネス+ | 自己管理の基本+,,0,FullPower,chain,carry,pre/score,翔び立て！+,翔び立て！+,chain,0,0
+3,AS-DKGA23WQ,15,6,スピーチの基本 | タフネス+ | 自己管理の基本+,,0,FullPower,chain,carry,pre/default,スピーチの基本,スピーチの基本,chain,0,0
+3,AS-DKGA23WQ,16,7,アッチェレランド | 眠気 | 切磋琢磨+ | 巻き返し+ | 自己管理の基本+,アッチェレランド | 眠気 | 切磋琢磨+ | 巻き返し+,1,FullPower,chain,accept,post/score,アッチェレランド,切磋琢磨+,chain,1,1
+3,AS-DKGA23WQ,17,7,アッチェレランド | 眠気 | 巻き返し+ | 自己管理の基本+,,0,FullPower,chain,carry,pre/score,アッチェレランド,アッチェレランド,chain,0,0
+3,AS-DKGA23WQ,18,7,眠気 | 巻き返し+ | 自己管理の基本+,,0,FullPower,chain,carry,pre/default,巻き返し+,巻き返し+,chain,0,0
+4,AS-Y4K4R52T,17,4,モチベ | トレーニングの成果+ | 切磋琢磨+ | トレンドリーダー+ | インフルエンサー+,,0,FullPower,,baseline,free,モチベ,モチベ,,0,0
+4,AS-Y4K4R52T,22,5,眠気 | 頂点へ | 全身全霊+,,0,None,,baseline,free,全身全霊+,全身全霊+,,0,0
+4,AS-Y4K4R52T,25,6,踏切の先に+ | 眠気 | 切磋琢磨+ | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,accept,free,踏切の先に+,切磋琢磨+,chain,1,0
+4,AS-Y4K4R52T,26,6,踏切の先に+ | 眠気 | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,chain,carry,pre/score,トレーニングの成果+,トレーニングの成果+,chain,0,0
+4,AS-Y4K4R52T,27,6,踏切の先に+ | 眠気 | トレンドリーダー+,,0,FullPower,chain,carry,pre/extra,トレンドリーダー+,トレンドリーダー+,chain,0,0
+5,AS-3BB4BWTR,22,8,存在感+ | スポットライト+ | 積み重ね+ | トレーニングの成果+ | 嬉しい誤算,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+5,AS-3BB4BWTR,24,9,演出計画+ | 嬉しい誤算 | 存在感+ | トレーニングの成果+ | 積み重ね+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+5,AS-3BB4BWTR,28,10,スポットライト+ | 嬉しい誤算 | 存在感+ | トレーニングの成果+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+6,AS-WA3NCQXP,25,7,トレンドリーダー | オーバードライブ++ | 切磋琢磨 | 羽ばたけ！+ | 輝け！+,,0,FullPower,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+6,AS-WA3NCQXP,29,8,眠気 | 切磋琢磨 | トレンドリーダー | 羽ばたけ！+ | 輝け！+,,0,FullPower,,reject,free,トレンドリーダー,トレンドリーダー,,0,0
+6,AS-WA3NCQXP,31,9,オーバードライブ+ | 切磋琢磨 | 眠気 | トレンドリーダー | 羽ばたけ！+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+7,AS-P8NM4YAA,11,4,オーバードライブ+ | タフネス+ | 盛り上げ上手+,,0,Preservation,,accept,free,タフネス+,タフネス+,charge,0,0
+7,AS-P8NM4YAA,12,4,オーバードライブ+ | 盛り上げ上手+,,0,Preservation,charge,carry,pre/charge,オーバードライブ+,オーバードライブ+,charge,0,0
+7,AS-P8NM4YAA,13,4,盛り上げ上手+,,0,Concentration,charge,carry,pre/setup,盛り上げ上手+,盛り上げ上手+,charge,0,0
+7,AS-P8NM4YAA,14,4,,,0,Concentration,charge,carry,wait,结束回合,结束回合,charge,0,0
+7,AS-P8NM4YAA,15,5,仕切り直し+ | 心・技・体 | なにかを続ける尊さ+ | 理想のテンポ | 覚悟+,仕切り直し+ | 心・技・体 | なにかを続ける尊さ+ | 理想のテンポ | 覚悟+,1,Preservation,charge,accept,post/charge,仕切り直し+,心・技・体,finish,1,1
+7,AS-P8NM4YAA,16,5,仕切り直し+ | なにかを続ける尊さ+ | 理想のテンポ | 覚悟+,,0,Concentration,finish,carry,pre/extra,なにかを続ける尊さ+,仕切り直し+,finish,1,0
+7,AS-P8NM4YAA,17,5,リスキーチャンス+ | 翔び立て！+ | オーバードライブ+ | 輝け！+ | トレンドリーダー+,リスキーチャンス+ | 翔び立て！+ | オーバードライブ+ | 輝け！+ | トレンドリーダー+,0,Concentration,finish,carry,post/extra,リスキーチャンス+,リスキーチャンス+,finish,0,1
+7,AS-P8NM4YAA,18,5,翔び立て！+ | オーバードライブ+ | 輝け！+ | トレンドリーダー+ | 本領発揮,本領発揮,0,Concentration,finish,carry,post/score,オーバードライブ+,トレンドリーダー+,,1,0
+7,AS-P8NM4YAA,21,6,眠気 | アイドルになります+ | 眠気 | トレンドリーダー+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+8,AS-4JS37VD8,21,7,国民的アイドル+ | 輝け！+ | スポットライト+ | アイドルになります+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+8,AS-4JS37VD8,23,8,クライマックス | スポットライト+ | アイドルになります+ | 国民的アイドル+ | わたしは、風！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+8,AS-4JS37VD8,29,9,わたしは、風！+ | スポットライト+ | 輝け！+ | クライマックス,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+9,AS-XPRY8BRF,20,7,存在感+ | アイドルになります+ | 演出計画+ | 本領発揮++ | リスキーチャンス,,0,FullPower,,accept,free,本領発揮++,本領発揮++,chain,0,0
+9,AS-XPRY8BRF,21,7,存在感+ | アイドルになります+ | 演出計画+ | リスキーチャンス,,0,FullPower,chain,carry,pre/extra,存在感+,存在感+,chain,0,0
+9,AS-XPRY8BRF,22,7,アイドルになります+ | 演出計画+ | リスキーチャンス,,0,FullPower,chain,carry,pre/extra,结束回合,リスキーチャンス,chain,1,0
+9,AS-XPRY8BRF,23,7,アイドルになります+ | 演出計画+ | 存在感+ | 輝け！++,存在感+ | 輝け！++,0,FullPower,chain,carry,post/score,存在感+,輝け！++,chain,1,1
+9,AS-XPRY8BRF,24,7,アイドルになります+ | 演出計画+ | 存在感+,,0,FullPower,chain,carry,post/extra,存在感+,存在感+,,0,0
+9,AS-XPRY8BRF,26,8,眠気 | 演出計画+ | 輝け！+ | スポットライト+ | トレンドリーダー+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+9,AS-XPRY8BRF,30,9,アイドルになります+ | 存在感+ | 演出計画+ | トレンドリーダー+ | 輝け！+,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+10,AS-CFY7E95P,22,7,オーバードライブ+ | 本領発揮+ | 嬉しい誤算,,0,Preservation,,baseline,free,本領発揮+,本領発揮+,,0,0
+10,AS-CFY7E95P,23,8,オーバードライブ+ | 嬉しい誤算,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+10,AS-CFY7E95P,26,9,眠気 | オーバードライブ++ | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+11,AS-P8NM4YAA,11,4,本領発揮 | インフルエンサー | 心・技・体,,0,Preservation,,reject,free,インフルエンサー,インフルエンサー,,0,0
+11,AS-P8NM4YAA,13,5,覚悟+ | オーバードライブ+ | 翔び立て！+,,0,Preservation,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+11,AS-P8NM4YAA,18,6,心・技・体 | 全身全霊++ | モチベ | リスキーチャンス+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+12,AS-DKGA23WQ,11,5,リスキーチャンス | フルスロットル | アドリブの基本 | 翔び立て！+,,0,FullPower,,baseline,free,リスキーチャンス,リスキーチャンス,,0,0
+12,AS-DKGA23WQ,16,6,スピーチの基本 | アッチェレランド | 自己管理の基本+,,0,None,,accept,free,アッチェレランド,アッチェレランド,chain,0,0
+12,AS-DKGA23WQ,17,7,眠気 | 切磋琢磨+ | 巻き返し+ | 屋上からの景色+,眠気 | 切磋琢磨+ | 巻き返し+ | 屋上からの景色+,1,FullPower,chain,baseline,post/charge,屋上からの景色+,屋上からの景色+,,0,1
+13,AS-WA3NCQXP,20,7,オーバードライブ+ | 翔び立て！++ | アイドルになります+ | 輝け！+,,0,FullPower,,accept,free,翔び立て！++,pdrink_00-2-010,chain,1,0
+13,AS-WA3NCQXP,21,7,オーバードライブ+ | 翔び立て！++ | アイドルになります+ | 輝け！+ | 切磋琢磨,切磋琢磨,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,chain,0,0
+13,AS-WA3NCQXP,22,7,オーバードライブ+ | 翔び立て！++ | アイドルになります+ | 切磋琢磨,,0,FullPower,chain,carry,post/score,翔び立て！++,翔び立て！++,,0,0
+13,AS-WA3NCQXP,23,8,トレンドリーダー | 切磋琢磨 | オーバードライブ+ | アイドルになります+ | 輝け！+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+13,AS-WA3NCQXP,27,9,眠気 | オーバードライブ+ | 輝け！+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+14,AS-Y4K4R52T,11,4,リスキーチャンス+ | 翔び立て！+ | アイドルになります+ | 踏切の先に+,,0,FullPower,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+14,AS-Y4K4R52T,15,5,頂点へ | 眠気 | 第一印象,,0,FullPower,,accept,free,頂点へ,頂点へ,reserve,0,0
+14,AS-Y4K4R52T,16,5,眠気 | 第一印象,,0,FullPower,reserve,carry,pre/default,pdrink_00-3-001,pdrink_00-3-001,reserve,0,0
+14,AS-Y4K4R52T,17,5,眠気 | 第一印象,,0,FullPower,reserve,carry,pre/default,pdrink_00-3-005,pdrink_00-3-005,reserve,0,0
+14,AS-Y4K4R52T,18,5,眠気 | 第一印象 | 羽ばたけ！++,羽ばたけ！++,0,FullPower,reserve,carry,post/score,羽ばたけ！++,羽ばたけ！++,reserve,0,1
+14,AS-Y4K4R52T,19,5,眠気 | 第一印象,,0,FullPower,reserve,carry,post/default,第一印象,第一印象,,0,0
+14,AS-Y4K4R52T,20,6,覚悟 | トレーニングの成果+ | オーバードライブ+ | 羽ばたけ！+,,0,FullPower,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+15,AS-BYF8GGWR,18,7,全身全霊+ | わずかずつの歩み+ | 覚悟+,,0,Preservation,,baseline,free,结束回合,结束回合,,0,0
+15,AS-BYF8GGWR,19,8,オーバードライブ+ | アイドルになります+ | 心・技・体+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+15,AS-BYF8GGWR,21,9,眠気 | わずかずつの歩み+ | 嬉しい誤算+,,0,Preservation,,accept,free,眠気,pdrink_03-3-011,chain,1,0
+15,AS-BYF8GGWR,22,9,眠気 | わずかずつの歩み+ | 嬉しい誤算+,,0,Preservation,chain,carry,pre/default,眠気,眠気,chain,0,0
+15,AS-BYF8GGWR,23,9,わずかずつの歩み+ | 嬉しい誤算+,,0,Preservation,chain,carry,pre/default,结束回合,结束回合,chain,0,0
+15,AS-BYF8GGWR,24,10,覚悟+ | 本領発揮 | リスキーチャンス+,覚悟+ | 本領発揮 | リスキーチャンス+,1,Preservation,chain,carry,post/extra,リスキーチャンス+,リスキーチャンス+,chain,0,1
+15,AS-BYF8GGWR,25,10,覚悟+ | 本領発揮 | 翔び立て！+ | 理想のテンポ,翔び立て！+ | 理想のテンポ,0,Preservation,chain,carry,post/default,覚悟+,覚悟+,,0,0
+16,AS-XPRY8BRF,21,7,嬉しい誤算 | 演出計画+ | アイドルになります+ | 本領発揮+ | 輝け！+,,0,Concentration,,reject,free,アイドルになります+,アイドルになります+,,0,0
+16,AS-XPRY8BRF,25,8,スポットライト+ | 輝け！+ | 演出計画+ | 存在感++,,0,Leisurely,,baseline,free,存在感++,存在感++,,0,0
+16,AS-XPRY8BRF,36,10,眠気 | スポットライト+ | トレンドリーダー+ | 存在感+ | 輝け！+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+17,AS-JMYV3PZV,10,4,眠気 | インフルエンサー | 羽ばたけ！+ | わたしは、風！++,,0,FullPower,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+17,AS-JMYV3PZV,13,5,セッティング++ | 頂点へ+ | アイドルになります+,,0,FullPower,,reject,free,頂点へ+,頂点へ+,,0,0
+17,AS-JMYV3PZV,15,6,クライマックス | 羽ばたけ！+ | アイドルになります++,,0,FullPower,,reject,free,クライマックス,クライマックス,,0,0
+18,AS-CFY7E95P,14,7,レスポンスの基本 | オーバードライブ+ | トレンドリーダー+,,0,Preservation,,accept,free,トレンドリーダー+,トレンドリーダー+,refill,0,0
+18,AS-CFY7E95P,15,7,レスポンスの基本 | オーバードライブ+,,0,Preservation,refill,carry,pre/default,レスポンスの基本,レスポンスの基本,refill,0,0
+18,AS-CFY7E95P,16,8,全身全霊 | 盛り上げ上手+ | セッティング,全身全霊 | 盛り上げ上手+ | セッティング,1,Preservation,refill,baseline,post/extra,全身全霊,全身全霊,,0,1
+18,AS-CFY7E95P,20,9,トレーニングの成果+ | トレーニングの成果+ | アイドルになります++ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+19,AS-MPE5PSK3,10,5,エンターテイナー+ | カウントダウン | レスポンスの基本,,0,Preservation,,accept,free,エンターテイナー+,エンターテイナー+,reserve,0,0
+19,AS-MPE5PSK3,11,5,カウントダウン | レスポンスの基本,,0,Concentration,reserve,carry,pre/setup,カウントダウン,カウントダウン,reserve,0,0
+19,AS-MPE5PSK3,12,6,レスポンスの基本 | トレーニングの成果+ | スピーチの基本,トレーニングの成果+ | スピーチの基本,1,Preservation,reserve,baseline,post/score,スピーチの基本,スピーチの基本,,0,1
+19,AS-MPE5PSK3,15,7,レスポンスの基本 | アドリブの基本 | 自己管理の基本 | トレーニングの成果+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+20,AS-4JS37VD8,18,7,翔び立て！+ | オープニングアクト+ | 本領発揮+ | 国民的アイドル+ | スポットライト+,,0,FullPower,,accept,free,本領発揮+,本領発揮+,chain,0,0
+20,AS-4JS37VD8,19,7,翔び立て！+ | オープニングアクト+ | 国民的アイドル+ | スポットライト+,,0,FullPower,chain,carry,pre/score,オープニングアクト+,オープニングアクト+,chain,0,0
+20,AS-4JS37VD8,20,8,眠気 | 全身全霊+ | 輝け！+ | わたしは、風！+ | アイドルになります+,眠気 | 全身全霊+ | 輝け！+ | わたしは、風！+ | アイドルになります+,1,FullPower,chain,baseline,post/score,輝け！+,輝け！+,,0,1
+20,AS-4JS37VD8,24,9,翔び立て！+ | 国民的アイドル+ | 輝け！+ | スポットライト+ | わたしは、風！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+21,AS-3BB4BWTR,19,7,アイドルになります+ | スポットライト+ | 積み重ね++ | トレーニングの成果 | 存在感+,,0,Concentration,,baseline,free,存在感+,存在感+,,0,0
+21,AS-3BB4BWTR,22,8,演出計画++ | トレーニングの成果 | 存在感+ | スポットライト++,,0,Leisurely,,accept,free,存在感+,存在感+,tempo,0,0
+21,AS-3BB4BWTR,23,8,演出計画++ | トレーニングの成果 | スポットライト++,,0,Leisurely,tempo,carry,pre/drink,pdrink_00-2-010,pdrink_03-3-011,tempo,1,0
+21,AS-3BB4BWTR,24,8,演出計画++ | トレーニングの成果 | スポットライト++,,0,Leisurely,tempo,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,tempo,0,0
+21,AS-3BB4BWTR,25,8,演出計画++ | トレーニングの成果 | スポットライト++ | 存在感+,存在感+,0,Leisurely,tempo,carry,post/extra,存在感+,存在感+,tempo,0,1
+21,AS-3BB4BWTR,26,8,演出計画++ | トレーニングの成果 | スポットライト++,,0,Leisurely,tempo,carry,post/default,スポットライト++,スポットライト++,,0,0
+21,AS-3BB4BWTR,29,10,存在感+ | 演出計画+ | スポットライト+ | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+22,AS-JMYV3PZV,10,4,本領発揮++ | リスキーチャンス+ | インフルエンサー | 羽ばたけ！+,,0,FullPower,,baseline,free,本領発揮++,本領発揮++,,0,0
+22,AS-JMYV3PZV,14,5,眠気 | アイドルになります+ | 輝け！+ | わたしは、風！+ | 心・技・体++,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+22,AS-JMYV3PZV,17,6,ひと呼吸+ | ティーパーティ+ | 羽ばたけ！++,,0,FullPower,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+23,AS-XPRY8BRF,20,7,輝け！+ | アドリブ++ | 本領発揮+ | スポットライト++,,0,Leisurely,,baseline,free,スポットライト++,スポットライト++,,0,0
+23,AS-XPRY8BRF,21,8,トレーニングの成果 | 存在感+ | 嬉しい誤算 | トレンドリーダー+ | アドリブ+++,,0,Leisurely,,accept,free,存在感+,存在感+,chain,0,0
+23,AS-XPRY8BRF,22,8,トレーニングの成果 | 嬉しい誤算 | トレンドリーダー+ | アドリブ+++,,0,Leisurely,chain,carry,pre/extra,嬉しい誤算,トレンドリーダー+,chain,1,0
+23,AS-XPRY8BRF,23,8,トレーニングの成果 | 嬉しい誤算 | アドリブ+++,,0,Leisurely,chain,carry,pre/score,嬉しい誤算,トレーニングの成果,chain,1,0
+23,AS-XPRY8BRF,24,9,本領発揮+ | リスキーチャンス+ | スポットライト++ | トレンドリーダー+ | 演出計画+,本領発揮+ | リスキーチャンス+ | スポットライト++ | トレンドリーダー+ | 演出計画+,1,FullPower,chain,baseline,post/default,演出計画+,演出計画+,,0,1
+24,AS-3BB4BWTR,15,7,国民的アイドル+ | 存在感+ | アイドルになります+ | トレーニングの成果 | 嬉しい誤算+,,0,Leisurely,,accept,free,存在感+,国民的アイドル+,,1,0
+24,AS-3BB4BWTR,19,9,嬉しい誤算+ | アイドルになります+ | トレーニングの成果+ | スポットライト+ | 積み重ね+,,0,Leisurely,,baseline,free,スポットライト+,スポットライト+,,0,0
+24,AS-3BB4BWTR,20,10,演出計画+ | 存在感+ | アイドルになります+ | 嬉しい誤算+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+25,AS-P8NM4YAA,13,4,インフルエンサー | 眠気 | 理想のテンポ,,0,Preservation,,reject,free,インフルエンサー,インフルエンサー,,0,0
+25,AS-P8NM4YAA,15,5,盛り上げ上手+ | わずかずつの歩み+ | 本領発揮,,0,Preservation,,reject,free,盛り上げ上手+,盛り上げ上手+,,0,0
+25,AS-P8NM4YAA,16,6,オーバードライブ+ | 覚悟+ | 心・技・体 | トレンドリーダー+ | アイドルになります+,,0,Preservation,,reject,free,心・技・体,心・技・体,,0,0
+26,AS-WA3NCQXP,25,7,眠気 | オーバードライブ+ | 輝け！+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+26,AS-WA3NCQXP,27,8,オーバードライブ+ | 切磋琢磨 | 輝け！+ | トレンドリーダー,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+26,AS-WA3NCQXP,32,9,眠気 | 切磋琢磨+ | オーバードライブ++ | トレンドリーダー | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+27,AS-DKGA23WQ,11,5,スピーチの基本 | 眠気 | ハッスル+ | 総合芸術+ | 自己管理の基本+,,0,FullPower,,accept,free,ハッスル+,ハッスル+,reserve,0,0
+27,AS-DKGA23WQ,12,5,スピーチの基本 | 眠気 | 総合芸術+ | 自己管理の基本+ | 屋上からの景色+,屋上からの景色+,0,FullPower,reserve,carry,post/score,屋上からの景色+,スピーチの基本,reserve,1,0
+27,AS-DKGA23WQ,13,5,眠気 | 総合芸術+ | 自己管理の基本+ | 屋上からの景色+,,0,FullPower,reserve,carry,post/score,総合芸術+,総合芸術+,,0,0
+27,AS-DKGA23WQ,15,6,翔び立て！+ | 眠気 | アドリブの基本,,0,FullPower,,reject,free,アドリブの基本,アドリブの基本,,0,0
+27,AS-DKGA23WQ,17,7,アッチェレランド | 切磋琢磨+ | タフネス+,,0,FullPower,,baseline,free,切磋琢磨+,切磋琢磨+,,0,0
+28,AS-MPE5PSK3,7,5,スピーチの基本+ | カウントダウン | スピーチの基本,,0,None,,baseline,free,カウントダウン,カウントダウン,,0,0
+28,AS-MPE5PSK3,8,6,自己管理の基本 | レスポンスの基本 | アドリブの基本 | トレーニングの成果+ | 踏切の先に+,,0,FullPower,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+28,AS-MPE5PSK3,12,7,セッティング+ | 眠気 | 覚悟+ | 踏切の先に++ | 忍耐力+,,0,FullPower,,accept,free,pdrink_00-2-008,覚悟+,finish,1,0
+28,AS-MPE5PSK3,13,7,セッティング+ | 眠気 | 踏切の先に++ | 忍耐力+,,0,FullPower,finish,carry,pre/charge,セッティング+,セッティング+,finish,0,0
+29,AS-CFY7E95P,18,7,アドリブの基本 | トレーニングの成果+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,accept,free,pdrink_00-2-008,pdrink_00-2-008,reserve,0,0
+29,AS-CFY7E95P,19,7,アドリブの基本 | トレーニングの成果+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,reserve,carry,pre/score,トレーニングの成果+,トレーニングの成果+,reserve,0,0
+29,AS-CFY7E95P,20,7,アドリブの基本 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,reserve,carry,pre/score,トレーニングの成果+,トレンドリーダー+,reserve,1,0
+29,AS-CFY7E95P,21,7,アドリブの基本 | トレーニングの成果+,,0,FullPower,reserve,carry,wait,トレーニングの成果+,トレーニングの成果+,reserve,0,0
+29,AS-CFY7E95P,22,8,アイドルになります+ | オーバードライブ+++ | 全身全霊,アイドルになります+ | オーバードライブ+++ | 全身全霊,1,Preservation,reserve,accept,post/score,アイドルになります+,アイドルになります+,charge,0,1
+29,AS-CFY7E95P,23,8,オーバードライブ+++ | 全身全霊,,0,Preservation,charge,carry,pre/charge,オーバードライブ+++,オーバードライブ+++,charge,0,0
+29,AS-CFY7E95P,24,8,全身全霊,,0,Concentration,charge,carry,pre/extra,全身全霊,全身全霊,charge,0,0
+29,AS-CFY7E95P,25,8,眠気 | アドリブの基本 | オーバードライブ+,眠気 | アドリブの基本 | オーバードライブ+,0,Concentration,charge,carry,post/charge,オーバードライブ+,オーバードライブ+,charge,0,1
+29,AS-CFY7E95P,26,8,眠気 | アドリブの基本,,0,Concentration,charge,carry,post/charge,アドリブの基本,アドリブの基本,,0,0
+29,AS-CFY7E95P,28,9,眠気 | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+30,AS-Y4K4R52T,11,4,全身全霊+ | トレーニングの成果+ | トレーニングの成果++ | 踏切の先に+ | 覚悟,,0,FullPower,,baseline,free,覚悟,覚悟,,0,0
+30,AS-Y4K4R52T,19,5,翔び立て！+ | アイドルになります++ | セッティング | オーバードライブ+ | トレンドリーダー++,,0,FullPower,,baseline,free,アイドルになります++,アイドルになります++,,0,0
+30,AS-Y4K4R52T,23,6,叶えたい夢+ | ノンストップ | 第一印象 | トレンドリーダー+,,0,FullPower,,baseline,free,ノンストップ,ノンストップ,,0,0
+31,AS-4JS37VD8,20,7,わたしは、風！+ | スポットライト+ | 輝け！+ | アイドルになります+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+31,AS-4JS37VD8,22,8,国民的アイドル+ | 輝け！+ | スポットライト+ | わたしは、風！+ | アイドルになります+,,0,FullPower,,reject,free,国民的アイドル+,国民的アイドル+,,0,0
+31,AS-4JS37VD8,27,9,わたしは、風！+ | スポットライト+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+32,AS-BYF8GGWR,21,8,仕切り直し+ | リスキーチャンス+ | オーバードライブ+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+32,AS-BYF8GGWR,38,9,眠気 | わずかずつの歩み+ | 翔び立て！+ | トレンドリーダー+ | 理想のテンポ,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+32,AS-BYF8GGWR,47,10,わずかずつの歩み+ | 眠気 | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+33,AS-P8NM4YAA,16,4,心・技・体 | 眠気 | 本領発揮,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+33,AS-P8NM4YAA,17,5,翔び立て！+ | リスキーチャンス+ | なにかを続ける尊さ+,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+33,AS-P8NM4YAA,20,6,眠気 | オーバードライブ+ | 覚悟+++ | トレンドリーダー+,,0,FullPower,,baseline,free,覚悟+++,覚悟+++,,0,0
+34,AS-BYF8GGWR,14,7,タフネス | 本領発揮 | アイドルになります+,,0,Preservation,,baseline,free,结束回合,结束回合,,0,0
+34,AS-BYF8GGWR,15,8,嬉しい誤算+ | オーバードライブ++ | 心・技・体,,0,Preservation,,accept,free,オーバードライブ++,オーバードライブ++,charge,0,0
+34,AS-BYF8GGWR,16,8,嬉しい誤算+ | 心・技・体,,0,Concentration,charge,carry,pre/charge,结束回合,心・技・体,charge,1,0
+34,AS-BYF8GGWR,17,8,嬉しい誤算+,,0,Concentration,charge,carry,pre/default,pdrink_03-3-011,pdrink_03-3-011,charge,0,0
+34,AS-BYF8GGWR,18,8,嬉しい誤算+,,0,Concentration,charge,carry,wait,结束回合,结束回合,charge,0,0
+34,AS-BYF8GGWR,19,9,カウントダウン+ | わずかずつの歩み+ | 翔び立て！+,カウントダウン+ | わずかずつの歩み+ | 翔び立て！+,1,Preservation,charge,carry,post/setup,わずかずつの歩み+,カウントダウン+,charge,1,1
+34,AS-BYF8GGWR,20,9,わずかずつの歩み+ | 翔び立て！+ | 理想のテンポ,理想のテンポ,0,Preservation,charge,carry,post/default,结束回合,结束回合,,0,0
+34,AS-BYF8GGWR,21,10,眠気 | 全身全霊+ | リスキーチャンス+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+35,AS-4JS37VD8,19,7,スポットライト+ | 輝け！+ | セッティング+ | クライマックス+ | わたしは、風！+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+35,AS-4JS37VD8,21,8,アイドルになります+ | 仕切り直し | 国民的アイドル+ | スポットライト++ | クライマックス+,,0,FullPower,,accept,free,仕切り直し,仕切り直し,chain,0,0
+35,AS-4JS37VD8,22,8,輝け！++ | わたしは、風！+ | 国民的アイドル+ | クライマックス+ | スポットライト+,輝け！++ | わたしは、風！+ | スポットライト+,0,FullPower,chain,carry,post/score,輝け！++,輝け！++,chain,0,1
+35,AS-4JS37VD8,23,8,わたしは、風！+ | 国民的アイドル+ | クライマックス+ | スポットライト+,,0,FullPower,chain,carry,post/extra,国民的アイドル+,国民的アイドル+,,0,0
+35,AS-4JS37VD8,28,9,スポットライト+ | クライマックス+ | わたしは、風！++ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+36,AS-DKGA23WQ,16,5,巻き返し+ | 眠気 | ティーパーティ+,,0,None,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+36,AS-DKGA23WQ,18,6,眠気 | 自己管理の基本 | 巻き返し+ | 自己管理の基本+,,0,FullPower,,baseline,free,自己管理の基本+,自己管理の基本+,,0,0
+36,AS-DKGA23WQ,20,7,アッチェレランド+ | 切磋琢磨 | スピーチの基本,,0,FullPower,,accept,free,アッチェレランド+,切磋琢磨,chain,1,0
+36,AS-DKGA23WQ,21,7,アッチェレランド+ | スピーチの基本,,0,FullPower,chain,carry,pre/score,アッチェレランド+,アッチェレランド+,chain,0,0
+37,AS-JMYV3PZV,8,4,輝け！+ | 本領発揮+ | わたしは、風！+,,0,FullPower,,accept,free,pdrink_00-2-010,輝け！+,refill,1,0
+37,AS-JMYV3PZV,9,4,本領発揮+ | わたしは、風！+,,0,FullPower,refill,carry,pre/drink,本領発揮+,pdrink_00-2-010,refill,1,0
+37,AS-JMYV3PZV,10,4,本領発揮+ | わたしは、風！+ | 頂点へ+ | アイドルになります+,頂点へ+ | アイドルになります+,0,FullPower,refill,carry,post/default,頂点へ+,頂点へ+,refill,0,1
+37,AS-JMYV3PZV,11,5,モチベ+ | リスキーチャンス+ | 国民的アイドル+ | トレーニングの成果+,モチベ+ | リスキーチャンス+ | 国民的アイドル+ | トレーニングの成果+,1,Preservation,refill,baseline,post/default,リスキーチャンス+,リスキーチャンス+,,0,1
+37,AS-JMYV3PZV,16,6,覚悟+ | 眠気 | 羽ばたけ！+ | わたしは、風！+ | アイドルになります++,,0,FullPower,,baseline,free,覚悟+,覚悟+,,0,0
+38,AS-XPRY8BRF,25,7,演出計画+ | 輝け！+ | 存在感+ | トレンドリーダー+ | スポットライト+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+38,AS-XPRY8BRF,29,8,アイドルになります+ | リスキーチャンス++ | 始まりの笑顔+ | 本領発揮+ | 演出計画+,,0,Leisurely,,reject,free,リスキーチャンス++,リスキーチャンス++,,0,0
+38,AS-XPRY8BRF,32,9,スポットライト+ | 眠気 | 存在感+ | トレンドリーダー+ | 演出計画+,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+39,AS-WA3NCQXP,24,7,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー+ | 眠気,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+39,AS-WA3NCQXP,26,8,眠気 | オーバードライブ+ | 輝け！++ | トレンドリーダー+ | 眠気,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+39,AS-WA3NCQXP,29,9,切磋琢磨 | 眠気 | 眠気 | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,切磋琢磨,切磋琢磨,,0,0
+40,AS-3BB4BWTR,13,7,アイドルになります+ | トレーニングの成果+ | スポットライト+,,0,Preservation,,accept,free,スポットライト+,スポットライト+,chain,0,0
+40,AS-3BB4BWTR,14,8,積み重ね+ | 全身全霊++ | 屋上からの景色+ | アドリブの基本 | 嬉しい誤算+,積み重ね+ | 全身全霊++ | 屋上からの景色+ | アドリブの基本 | 嬉しい誤算+,1,Preservation,chain,baseline,post/extra,全身全霊++,全身全霊++,,0,1
+40,AS-3BB4BWTR,18,9,スポットライト++ | アイドルになります+ | トレーニングの成果++ | 存在感+,,0,Concentration,,reject,free,存在感+,存在感+,,0,0
+41,AS-Y4K4R52T,15,4,全身全霊+ | モチベ | 眠気 | 切磋琢磨+ | 覚悟,,0,FullPower,,baseline,free,モチベ,モチベ,,0,0
+41,AS-Y4K4R52T,23,5,トレンドリーダー+ | トレーニングの成果+ | ノンストップ,,0,None,,baseline,free,トレンドリーダー+,トレンドリーダー+,,0,0
+41,AS-Y4K4R52T,25,6,トレーニングの成果++ | トレーニングの成果++ | オーバードライブ+ | アイドルになります+ | トレンドリーダー+++,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+42,AS-CFY7E95P,13,7,全身全霊 | レスポンスの基本 | 忍耐力+++ | アイドルになります+ | オーバードライブ+,,0,Preservation,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+42,AS-CFY7E95P,17,8,本領発揮+ | トレーニングの成果+ | アドリブの基本+ | トレンドリーダー+ | アイドルになります+,,0,FullPower,,accept,free,アドリブの基本+,アドリブの基本+,tempo,0,0
+42,AS-CFY7E95P,18,8,本領発揮+ | トレーニングの成果+ | トレンドリーダー+ | アイドルになります+,,0,FullPower,tempo,carry,pre/charge,トレンドリーダー+,本領発揮+,tempo,1,0
+42,AS-CFY7E95P,19,8,トレーニングの成果+ | トレンドリーダー+ | アイドルになります+,,0,FullPower,tempo,carry,pre/extra,トレンドリーダー+,トレンドリーダー+,tempo,0,0
+42,AS-CFY7E95P,20,9,全身全霊 | トレーニングの成果+ | トレーニングの成果+,全身全霊 | トレーニングの成果+,1,None,tempo,baseline,post/extra,pdrink_00-2-008,pdrink_00-2-008,,0,0
+43,AS-MPE5PSK3,11,5,スピーチの基本 | カウントダウン | エンターテイナー+++,,0,Preservation,,accept,free,スピーチの基本,スピーチの基本,tempo,0,0
+43,AS-MPE5PSK3,12,5,カウントダウン | エンターテイナー+++,,0,Concentration,tempo,carry,pre/score,pdrink_03-1-010,エンターテイナー+++,tempo,1,0
+43,AS-MPE5PSK3,13,6,トレーニングの成果+ | 盛り上げ上手+ | スピーチの基本,トレーニングの成果+ | 盛り上げ上手+ | スピーチの基本,1,Concentration,tempo,baseline,post/default,盛り上げ上手+,盛り上げ上手+,,0,1
+43,AS-MPE5PSK3,14,7,スピーチの基本 | トレーニングの成果+ | カウントダウン | エンターテイナー+,,0,Concentration,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+44,AS-Y4K4R52T,9,4,アイドルになります+ | ノンストップ | 夏夜に咲く思い出+ | トレンドリーダー++ | 踏切の先に++,,0,FullPower,,reject,free,踏切の先に++,踏切の先に++,,0,0
+44,AS-Y4K4R52T,13,5,全身全霊+ | トレーニングの成果+ | 忍耐力++,,0,Preservation,,accept,free,全身全霊+,全身全霊+,refill,0,0
+44,AS-Y4K4R52T,14,5,トレーニングの成果+ | 忍耐力++ | リスキーチャンス+ | トレーニングの成果++ | 覚悟,リスキーチャンス+ | トレーニングの成果++ | 覚悟,0,Concentration,refill,carry,post/charge,トレーニングの成果++,覚悟,refill,1,1
+44,AS-Y4K4R52T,15,5,トレーニングの成果+ | 忍耐力++ | リスキーチャンス+ | トレーニングの成果++,,0,Concentration,refill,carry,post/extra,pdrink_00-3-005,リスキーチャンス+,,1,0
+44,AS-Y4K4R52T,23,6,翔び立て！+ | 眠気 | 切磋琢磨+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+45,AS-CFY7E95P,18,7,アイドルになります+ | アドリブの基本 | セッティング | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,accept,free,アイドルになります+,アドリブの基本,tempo,1,0
+45,AS-CFY7E95P,19,7,アイドルになります+ | セッティング | トレンドリーダー+ | オーバードライブ+,,0,FullPower,tempo,carry,pre/charge,pdrink_00-2-009,セッティング,tempo,1,0
+45,AS-CFY7E95P,20,7,アイドルになります+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,tempo,carry,pre/extra,pdrink_00-2-009,アイドルになります+,tempo,1,0
+45,AS-CFY7E95P,21,7,トレンドリーダー+ | オーバードライブ+,,0,FullPower,tempo,carry,wait,pdrink_00-2-009,pdrink_00-2-009,tempo,0,0
+45,AS-CFY7E95P,22,7,トレンドリーダー+ | オーバードライブ+,,0,FullPower,tempo,carry,wait,オーバードライブ+,オーバードライブ+,tempo,0,0
+45,AS-CFY7E95P,23,7,トレンドリーダー+,,0,FullPower,tempo,carry,wait,トレンドリーダー+,トレンドリーダー+,tempo,0,0
+45,AS-CFY7E95P,24,8,眠気 | トレーニングの成果+ | トレーニングの成果+ | トレンドリーダー+,眠気 | トレーニングの成果+ | トレーニングの成果+ | トレンドリーダー+,1,FullPower,tempo,baseline,post/score,トレンドリーダー+,トレンドリーダー+,,0,1
+45,AS-CFY7E95P,26,9,オーバードライブ+ | トレーニングの成果+ | トレーニングの成果+,,0,None,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+46,AS-MPE5PSK3,7,5,レスポンスの基本+ | 自己管理の基本 | セッティング+,,0,Preservation,,reject,free,自己管理の基本,自己管理の基本,,0,0
+46,AS-MPE5PSK3,8,6,スピーチの基本 | スピーチの基本 | アドリブの基本,,0,Preservation,,accept,free,アドリブの基本,pdrink_00-2-010,chain,1,0
+46,AS-MPE5PSK3,9,6,スピーチの基本 | スピーチの基本 | アドリブの基本 | 仕切り直し+ | 忍耐力++,仕切り直し+ | 忍耐力++,0,Preservation,chain,carry,post/extra,仕切り直し+,仕切り直し+,chain,0,1
+46,AS-MPE5PSK3,10,6,眠気 | トレーニングの成果+ | 忍耐力+ | スピーチの基本 | セッティング,眠気 | トレーニングの成果+ | 忍耐力+ | セッティング,0,Preservation,chain,carry,post/default,セッティング,セッティング,,0,1
+46,AS-MPE5PSK3,11,7,スピーチの基本 | レスポンスの基本 | アドリブの基本 | 踏切の先に++ | 忍耐力+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+47,AS-3BB4BWTR,26,8,存在感+ | 演出計画+ | スポットライト+ | 嬉しい誤算 | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+47,AS-3BB4BWTR,28,9,存在感+ | スポットライト+ | 嬉しい誤算 | トレーニングの成果 | 演出計画+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+47,AS-3BB4BWTR,30,10,演出計画+ | 嬉しい誤算 | スポットライト+ | トレーニングの成果 | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+48,AS-P8NM4YAA,10,4,全身全霊+ | インフルエンサー | オーバードライブ+,,0,Preservation,,accept,free,インフルエンサー,オーバードライブ+,,1,0
+48,AS-P8NM4YAA,12,5,モチベ | 眠気 | 覚悟+,,0,Preservation,,baseline,free,モチベ,モチベ,,0,0
+48,AS-P8NM4YAA,14,6,本領発揮 | 翔び立て！++ | わずかずつの歩み++,,0,FullPower,,baseline,free,翔び立て！++,翔び立て！++,,0,0
+49,AS-4JS37VD8,21,7,国民的アイドル+ | アイドルになります+ | スポットライト++,,0,FullPower,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+49,AS-4JS37VD8,27,8,スポットライト+ | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+49,AS-4JS37VD8,29,9,スポットライト+ | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+50,AS-BYF8GGWR,12,7,本領発揮 | インフルエンサー+ | リスキーチャンス+,,0,Preservation,,accept,free,インフルエンサー+,リスキーチャンス+,charge,1,0
+50,AS-BYF8GGWR,13,7,本領発揮 | インフルエンサー+ | 仕切り直し+ | タフネス+,仕切り直し+ | タフネス+,0,Preservation,charge,carry,post/extra,タフネス+,タフネス+,charge,0,1
+50,AS-BYF8GGWR,14,7,本領発揮 | インフルエンサー+ | 仕切り直し+,,0,Preservation,charge,carry,post/extra,本領発揮,インフルエンサー+,,1,0
+50,AS-BYF8GGWR,21,8,トレンドリーダー++ | わずかずつの歩み+ | 嬉しい誤算+ | 羽ばたけ！+,,0,FullPower,,reject,free,嬉しい誤算+,嬉しい誤算+,,0,0
+50,AS-BYF8GGWR,30,9,わずかずつの歩み+ | 眠気 | 心・技・体 | 羽ばたけ！+ | トレンドリーダー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+51,AS-WA3NCQXP,21,7,眠気 | 切磋琢磨 | 翔び立て！+ | トレンドリーダー | 輝け！+,,0,FullPower,,accept,free,眠気,眠気,chain,0,0
+51,AS-WA3NCQXP,22,7,切磋琢磨 | 翔び立て！+ | トレンドリーダー | 輝け！+,,0,FullPower,chain,carry,pre/extra,トレンドリーダー,トレンドリーダー,chain,0,0
+51,AS-WA3NCQXP,23,8,オーバードライブ+ | 切磋琢磨 | 翔び立て！++ | トレンドリーダー | 輝け！+,オーバードライブ+ | 翔び立て！++ | トレンドリーダー,1,FullPower,chain,accept,post/score,オーバードライブ+,オーバードライブ+,chain,0,1
+51,AS-WA3NCQXP,24,8,切磋琢磨 | 翔び立て！++ | トレンドリーダー | 輝け！+,,0,FullPower,chain,carry,post/score,トレンドリーダー,輝け！+,,1,0
+51,AS-WA3NCQXP,27,9,オーバードライブ+ | 切磋琢磨 | 輝け！+ | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+52,AS-JMYV3PZV,10,4,眠気 | オープニングアクト+ | 本領発揮+ | 羽ばたけ！+,,0,FullPower,,baseline,free,本領発揮+,本領発揮+,,0,0
+52,AS-JMYV3PZV,13,5,ティーパーティ+ | 輝け！+ | 頂点へ+ | セッティング++ | わたしは、風！++,,0,FullPower,,reject,free,ティーパーティ+,ティーパーティ+,,0,0
+52,AS-JMYV3PZV,17,6,羽ばたけ！+ | 輝け！+ | 眠気,,0,FullPower,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+53,AS-XPRY8BRF,20,7,嬉しい誤算+ | 国民的アイドル+ | タフネス+ | トレーニングの成果+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+53,AS-XPRY8BRF,24,8,輝け！+ | 本領発揮+ | アッチェレランド+ | トレンドリーダー+ | リスキーチャンス+,,0,FullPower,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+53,AS-XPRY8BRF,28,9,眠気 | 演出計画+ | 国民的アイドル+ | トレンドリーダー+ | アッチェレランド+,,0,FullPower,,baseline,free,アッチェレランド+,アッチェレランド+,,0,0
+54,AS-DKGA23WQ,14,5,アッチェレランド+ | 屋上からの景色++ | 自己管理の基本+,,0,FullPower,,baseline,free,アッチェレランド+,アッチェレランド+,,0,0
+54,AS-DKGA23WQ,16,6,タフネス+ | レスポンスの基本+ | 総合芸術+,,0,FullPower,,baseline,free,レスポンスの基本+,レスポンスの基本+,,0,0
+54,AS-DKGA23WQ,18,7,巻き返し+ | 切磋琢磨 | 眠気 | 総合芸術+,,0,FullPower,,accept,free,切磋琢磨,巻き返し+,chain,1,0
+54,AS-DKGA23WQ,19,7,切磋琢磨 | 眠気 | 総合芸術+,,0,FullPower,chain,carry,pre/extra,切磋琢磨,切磋琢磨,chain,0,0
+54,AS-DKGA23WQ,20,7,眠気 | 総合芸術+,,0,FullPower,chain,carry,pre/score,结束回合,総合芸術+,chain,1,0
+55,AS-JMYV3PZV,9,4,ティーパーティ+ | 輝け！++ | クライマックス | わたしは、風！++,,0,FullPower,,reject,free,ティーパーティ+,ティーパーティ+,,0,0
+55,AS-JMYV3PZV,12,5,国民的アイドル+ | セッティング+ | 寒空リサイタル+,,0,FullPower,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+55,AS-JMYV3PZV,18,6,眠気 | 輝け！++ | ひと呼吸+ | 羽ばたけ！+ | 本領発揮+,,0,FullPower,,baseline,free,本領発揮+,本領発揮+,,0,0
+56,AS-MPE5PSK3,7,5,スピーチの基本+ | レスポンスの基本 | レスポンスの基本,,0,Preservation,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+56,AS-MPE5PSK3,8,6,アドリブの基本 | セッティング | スピーチの基本,,0,Preservation,,baseline,free,セッティング,セッティング,,0,0
+56,AS-MPE5PSK3,9,7,トレーニングの成果+ | 盛り上げ上手+ | 心・技・体+ | スピーチの基本 | 踏切の先に+,,0,FullPower,,baseline,free,盛り上げ上手+,盛り上げ上手+,,0,0
+57,AS-BYF8GGWR,20,7,眠気 | 嬉しい誤算+ | わずかずつの歩み+ | 羽ばたけ！+,,0,FullPower,,accept,free,羽ばたけ！+,眠気,,1,0
+57,AS-BYF8GGWR,33,8,わずかずつの歩み+ | オーバードライブ+ | 本領発揮 | 羽ばたけ！+ | トレンドリーダー+,,0,FullPower,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+57,AS-BYF8GGWR,39,9,眠気 | わずかずつの歩み++ | オーバードライブ+ | 羽ばたけ！+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+58,AS-4JS37VD8,18,7,国民的アイドル+ | 眠気 | 夏夜に咲く思い出+ | アイドルになります+ | クライマックス,,0,FullPower,,accept,free,夏夜に咲く思い出+,夏夜に咲く思い出+,chain,0,0
+58,AS-4JS37VD8,19,7,国民的アイドル+ | 眠気 | アイドルになります+ | クライマックス,,0,FullPower,chain,carry,pre/default,眠気,眠気,chain,0,0
+58,AS-4JS37VD8,20,7,国民的アイドル+ | アイドルになります+ | クライマックス,,0,FullPower,chain,carry,pre/score,pdrink_00-2-010,クライマックス,chain,1,0
+58,AS-4JS37VD8,21,8,わたしは、風！++ | 輝け！+ | スポットライト++ | アイドルになります+,わたしは、風！++ | 輝け！+ | スポットライト++,1,FullPower,chain,baseline,post/default,輝け！+,輝け！+,,0,1
+58,AS-4JS37VD8,27,9,スポットライト+ | 輝け！+ | わたしは、風！++,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+59,AS-CFY7E95P,16,7,オーバードライブ+ | セッティング | トレーニングの成果+,,0,FullPower,,accept,free,pdrink_00-3-005,トレーニングの成果+,,1,0
+59,AS-CFY7E95P,21,8,トレンドリーダー+ | 嬉しい誤算 | トレーニングの成果++ | オーバードライブ+,,0,FullPower,,accept,free,pdrink_00-2-008,オーバードライブ+,reserve,1,0
+59,AS-CFY7E95P,22,8,トレンドリーダー+ | 嬉しい誤算 | トレーニングの成果++,,0,FullPower,reserve,carry,pre/score,トレーニングの成果++,トレーニングの成果++,reserve,0,0
+59,AS-CFY7E95P,23,8,トレンドリーダー+ | 嬉しい誤算,,0,FullPower,reserve,carry,pre/score,トレンドリーダー+,トレンドリーダー+,reserve,0,0
+59,AS-CFY7E95P,24,9,アイドルになります+ | 眠気 | 眠気 | トレンドリーダー+,アイドルになります+ | 眠気 | 眠気 | トレンドリーダー+,1,FullPower,reserve,baseline,post/extra,pdrink_00-2-008,pdrink_00-2-008,,0,0
+60,AS-3BB4BWTR,19,7,存在感+ | 演出計画+ | 嬉しい誤算+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+60,AS-3BB4BWTR,21,8,トレーニングの成果+ | スポットライト+ | 嬉しい誤算+ | 存在感+ | 演出計画++,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+60,AS-3BB4BWTR,26,10,トレーニングの成果+ | 演出計画+ | 存在感+ | スポットライト+ | 嬉しい誤算,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+61,AS-Y4K4R52T,11,4,切磋琢磨++ | トレーニングの成果+ | 第一印象 | 翔び立て！+ | 全身全霊+,,0,FullPower,,baseline,free,第一印象,第一印象,,0,0
+61,AS-Y4K4R52T,16,5,オーバードライブ+ | プライド+ | 切磋琢磨+,,0,None,,baseline,free,プライド+,プライド+,,0,0
+61,AS-Y4K4R52T,17,6,眠気 | トレンドリーダー+ | トレーニングの成果+ | トレーニングの成果+,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+62,AS-XPRY8BRF,25,7,リスキーチャンス | 輝け！++ | 本領発揮+ | スポットライト+ | 存在感++,,0,Leisurely,,reject,free,存在感++,存在感++,,0,0
+62,AS-XPRY8BRF,27,8,演出計画+ | 輝け！+ | 存在感+ | リスキーチャンス | 本領発揮+,,0,Leisurely,,accept,free,存在感+,リスキーチャンス,chain,1,0
+62,AS-XPRY8BRF,28,8,演出計画+ | 輝け！+ | 存在感+ | 本領発揮+ | スポットライト+,スポットライト+,0,Leisurely,chain,carry,post/default,pdrink_00-3-001,pdrink_00-3-001,chain,0,0
+62,AS-XPRY8BRF,29,8,演出計画+ | 輝け！+ | 存在感+ | 本領発揮+ | スポットライト+,,0,Leisurely,chain,carry,post/score,輝け！+,輝け！+,,0,0
+62,AS-XPRY8BRF,34,9,存在感++ | トレンドリーダー+ | 演出計画+ | 眠気 | 輝け！++,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+63,AS-WA3NCQXP,18,7,リスキーチャンス++ | 星を散らせ+ | モチベ+ | オーバードライブ+,,0,FullPower,,baseline,free,リスキーチャンス++,リスキーチャンス++,,0,0
+63,AS-WA3NCQXP,23,8,眠気 | 眠気 | 眠気 | 輝け！+ | トレンドリーダー,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+63,AS-WA3NCQXP,27,9,眠気 | 輝け！++ | 切磋琢磨 | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+64,AS-P8NM4YAA,6,4,なにかを続ける尊さ+ | 全身全霊+ | 夏夜に咲く思い出+,,0,Preservation,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+64,AS-P8NM4YAA,17,5,心・技・体 | タフネス | トレンドリーダー+ | わずかずつの歩み+ | なにかを続ける尊さ+,,0,Preservation,,baseline,free,タフネス,タフネス,,0,0
+64,AS-P8NM4YAA,24,6,翔び立て！+ | 眠気 | 覚悟++ | 本領発揮,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+65,AS-DKGA23WQ,11,5,ハッスル++ | 自己管理の基本 | 屋上からの景色+,,0,Preservation,,reject,free,ハッスル++,ハッスル++,,0,0
+65,AS-DKGA23WQ,14,6,翔び立て！ | アッチェレランド | 眠気,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+65,AS-DKGA23WQ,15,7,レスポンスの基本+ | アドリブの基本 | タフネス+ | 自己管理の基本+ | 巻き返し+,,0,FullPower,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+66,AS-JMYV3PZV,10,4,トレーニングの成果 | 羽ばたけ！+ | 眠気,,0,Preservation,,baseline,free,pdrink_03-1-009,pdrink_03-1-009,,0,0
+66,AS-JMYV3PZV,14,5,覚悟+ | 本領発揮+ | 心・技・体+,,0,FullPower,,accept,free,本領発揮+,本領発揮+,reserve,0,0
+66,AS-JMYV3PZV,15,5,覚悟+ | 心・技・体+,,0,FullPower,reserve,carry,pre/score,覚悟+,心・技・体+,reserve,1,0
+66,AS-JMYV3PZV,16,5,覚悟+,,0,FullPower,reserve,carry,pre/charge,覚悟+,覚悟+,reserve,0,0
+66,AS-JMYV3PZV,17,6,輝け！+ | 国民的アイドル+ | ひと呼吸+ | わたしは、風！+ | アイドルになります+,輝け！+ | 国民的アイドル+ | ひと呼吸+ | わたしは、風！+ | アイドルになります+,1,FullPower,reserve,accept,post/default,ひと呼吸+,ひと呼吸+,reserve,0,1
+66,AS-JMYV3PZV,18,6,輝け！+ | 国民的アイドル+ | わたしは、風！+ | アイドルになります+,,0,FullPower,reserve,carry,pre/extra,国民的アイドル+,国民的アイドル+,reserve,0,0
+66,AS-JMYV3PZV,19,6,輝け！+ | わたしは、風！+ | アイドルになります+,,0,FullPower,reserve,carry,pre/extra,アイドルになります+,アイドルになります+,reserve,0,0
+66,AS-JMYV3PZV,20,6,輝け！+ | わたしは、風！+,,0,FullPower,reserve,carry,wait,輝け！+,輝け！+,reserve,0,0
+66,AS-JMYV3PZV,21,6,わたしは、風！+,,0,FullPower,reserve,carry,wait,わたしは、風！+,わたしは、風！+,reserve,0,0
+67,AS-4JS37VD8,19,7,夏夜に咲く思い出+ | アイドルになります++ | わたしは、風！+ | 輝け！+ | 眠気,,0,FullPower,,reject,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+67,AS-4JS37VD8,22,8,国民的アイドル+ | スポットライト+ | トレーニングの成果 | 翔び立て！+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+67,AS-4JS37VD8,24,9,スポットライト+ | 輝け！+ | アイドルになります+ | 国民的アイドル+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+68,AS-MPE5PSK3,8,5,盛り上げ上手 | トレーニングの成果+ | セッティング | アドリブの基本 | 踏切の先に+,,0,FullPower,,reject,free,盛り上げ上手,盛り上げ上手,,0,0
+68,AS-MPE5PSK3,12,6,カウントダウン | 羽ばたけ！+ | 自己管理の基本 | セッティング | スピーチの基本,,0,Preservation,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+68,AS-MPE5PSK3,13,7,スピーチの基本+ | トレーニングの成果+ | スピーチの基本 | 自己管理の基本,,0,Preservation,,baseline,free,スピーチの基本+,スピーチの基本+,,0,0
+69,AS-XPRY8BRF,26,8,演出計画+ | 本領発揮++ | リスキーチャンス | アイドルになります+ | スポットライト+,,0,Leisurely,,baseline,free,スポットライト+,スポットライト+,,0,0
+69,AS-XPRY8BRF,27,9,タフネス+ | 存在感+ | 輝け！+ | リスキーチャンス | 演出計画+,,0,Leisurely,,baseline,free,タフネス+,タフネス+,,0,0
+69,AS-XPRY8BRF,32,10,眠気 | 本領発揮+ | スポットライト+ | 輝け！+ | 演出計画+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+70,AS-CFY7E95P,17,7,オーバードライブ+ | トレーニングの成果+ | レスポンスの基本+,,0,Preservation,,reject,free,レスポンスの基本+,レスポンスの基本+,,0,0
+70,AS-CFY7E95P,18,8,レスポンスの基本 | アドリブの基本 | 全身全霊,,0,Preservation,,reject,free,全身全霊,全身全霊,,0,0
+70,AS-CFY7E95P,23,9,アイドルになります+ | 総合芸術+ | オーバードライブ+ | トレンドリーダー++ | トレーニングの成果+,,0,FullPower,,baseline,free,総合芸術+,総合芸術+,,0,0
+71,AS-BYF8GGWR,16,7,トレンドリーダー+ | リスキーチャンス+ | 心・技・体,,0,Preservation,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+71,AS-BYF8GGWR,18,8,本領発揮 | 嬉しい誤算+ | 眠気,,0,Preservation,,accept,free,眠気,眠気,tempo,0,0
+71,AS-BYF8GGWR,19,9,翔び立て！+ | わずかずつの歩み+ | 嬉しい誤算+,翔び立て！+ | わずかずつの歩み+,1,Preservation,tempo,baseline,post/drink,翔び立て！+,翔び立て！+,,0,1
+72,AS-WA3NCQXP,22,7,眠気 | 輝け！+ | オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+72,AS-WA3NCQXP,25,8,眠気 | 輝け！+ | トレンドリーダー | 切磋琢磨 | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+72,AS-WA3NCQXP,28,9,眠気 | 輝け！+ | オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+73,AS-3BB4BWTR,16,7,アイドルになります+ | 積み重ね+ | 演出計画+ | スポットライト+ | 存在感+,,0,Concentration,,baseline,free,存在感+,存在感+,,0,0
+73,AS-3BB4BWTR,19,8,嬉しい誤算+ | 国民的アイドル+ | トレーニングの成果 | スポットライト++ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+73,AS-3BB4BWTR,26,10,嬉しい誤算+ | スポットライト+ | 国民的アイドル+ | トレーニングの成果,,0,Leisurely,,baseline,free,スポットライト+,スポットライト+,,0,0
+74,AS-P8NM4YAA,12,4,わずかずつの歩み+ | アイドルになります+ | オーバードライブ+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+74,AS-P8NM4YAA,14,5,タフネス | 眠気 | 仕切り直し+,,0,Preservation,,accept,free,眠気,pdrink_00-2-010,chain,1,0
+74,AS-P8NM4YAA,15,5,タフネス | 眠気 | 仕切り直し+ | 翔び立て！+ | 本領発揮,翔び立て！+ | 本領発揮,0,Preservation,chain,carry,post/extra,眠気,タフネス,chain,1,0
+74,AS-P8NM4YAA,16,5,眠気 | 仕切り直し+ | 翔び立て！+ | 本領発揮,,0,Preservation,chain,carry,post/extra,眠気,仕切り直し+,,1,0
+74,AS-P8NM4YAA,25,6,覚悟+ | 翔び立て！++ | 理想のテンポ | 眠気,,0,FullPower,,reject,free,覚悟+,覚悟+,,0,0
+75,AS-Y4K4R52T,14,4,盛り上げ上手+ | 第一印象 | 切磋琢磨+ | トレンドリーダー++,,0,FullPower,,baseline,free,第一印象,第一印象,,0,0
+75,AS-Y4K4R52T,17,5,ノンストップ | 翔び立て！+ | モチベ | 夏夜に咲く思い出+ | アイドルになります+,,0,None,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+75,AS-Y4K4R52T,21,6,セッティング | トレーニングの成果+ | トレンドリーダー+ | トレーニングの成果++,,0,FullPower,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+76,AS-DKGA23WQ,14,5,スピーチの基本 | 自己管理の基本+ | 眠気 | アドリブの基本+ | 巻き返し+++,,0,FullPower,,baseline,free,アドリブの基本+,アドリブの基本+,,0,0
+76,AS-DKGA23WQ,17,6,レスポンスの基本 | 切磋琢磨 | 翔び立て！,,0,FullPower,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+76,AS-DKGA23WQ,19,7,眠気 | 巻き返し+ | アッチェレランド+ | 切磋琢磨+,,0,FullPower,,baseline,free,アッチェレランド+,アッチェレランド+,,0,0
+77,AS-MPE5PSK3,7,5,レスポンスの基本 | スピーチの基本 | レスポンスの基本+ | 踏切の先に+ | アドリブの基本,,0,FullPower,,baseline,free,レスポンスの基本+,レスポンスの基本+,,0,0
+77,AS-MPE5PSK3,10,6,忍耐力+ | 眠気 | スピーチの基本,,0,None,,baseline,free,スピーチの基本,スピーチの基本,,0,0
+77,AS-MPE5PSK3,11,7,アイドルになります++ | セッティング | トレーニングの成果+,,0,Concentration,,baseline,free,セッティング,セッティング,,0,0
+78,AS-Y4K4R52T,11,4,アイドルになります+ | インフルエンサー+ | 全身全霊+ | 踏切の先に+,,0,FullPower,,accept,free,インフルエンサー+,踏切の先に+,,1,0
+78,AS-Y4K4R52T,17,5,セッティング | 眠気 | トレンドリーダー+ | 忍耐力+ | アイドルになります+,,0,FullPower,,baseline,free,セッティング,セッティング,,0,0
+78,AS-Y4K4R52T,21,6,トレーニングの成果+ | オーバードライブ+ | 切磋琢磨+ | トレンドリーダー+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+79,AS-WA3NCQXP,21,7,眠気 | 心・技・体 | オーバードライブ+ | トレンドリーダー | インフルエンサー,,0,FullPower,,baseline,free,心・技・体,心・技・体,,0,0
+79,AS-WA3NCQXP,24,8,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+79,AS-WA3NCQXP,26,9,オーバードライブ+ | インフルエンサー | 輝け！+ | 切磋琢磨,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+80,AS-P8NM4YAA,11,4,わずかずつの歩み+ | 眠気 | 全身全霊+,,0,Preservation,,reject,free,眠気,眠気,,0,0
+80,AS-P8NM4YAA,12,5,夏夜に咲く思い出+ | 心・技・体 | リスキーチャンス+,,0,Preservation,,reject,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+80,AS-P8NM4YAA,19,6,本領発揮 | オーバードライブ+ | アイドルになります+++ | トレンドリーダー++ | 翔び立て！+,,0,FullPower,,baseline,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+81,AS-XPRY8BRF,24,7,演出計画+ | スポットライト+ | 存在感++,,0,Leisurely,,accept,free,スポットライト+,pdrink_03-3-011,chain,1,0
+81,AS-XPRY8BRF,26,8,リスキーチャンス | 輝け！+ | 存在感+ | 本領発揮+ | 存在感++,リスキーチャンス | 輝け！+ | 存在感+ | 本領発揮+,1,Leisurely,chain,carry,post/extra,存在感++,存在感++,chain,0,0
+81,AS-XPRY8BRF,27,8,リスキーチャンス | 輝け！+ | 存在感+ | 本領発揮+,,0,Leisurely,chain,carry,post/extra,リスキーチャンス,リスキーチャンス,,0,0
+81,AS-XPRY8BRF,36,9,眠気 | スポットライト+ | トレンドリーダー++ | 存在感+ | 輝け！+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+81,AS-XPRY8BRF,40,10,存在感+ | 存在感+ | スポットライト+ | 輝け！+ | トレンドリーダー+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+82,AS-JMYV3PZV,12,4,輝け！+++ | インフルエンサー | ひと呼吸+,,0,FullPower,,reject,free,インフルエンサー,インフルエンサー,,0,0
+82,AS-JMYV3PZV,16,5,アイドルになります+ | わたしは、風！+ | 国民的アイドル+ | 羽ばたけ！+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+82,AS-JMYV3PZV,19,6,トレーニングの成果 | 輝け！+ | クライマックス | 羽ばたけ！+ | 国民的アイドル+,,0,FullPower,,accept,free,トレーニングの成果,クライマックス,chain,1,0
+82,AS-JMYV3PZV,20,6,トレーニングの成果 | 輝け！+ | 羽ばたけ！+ | 国民的アイドル+,,0,FullPower,chain,carry,pre/default,pdrink_00-3-001,pdrink_00-3-001,chain,0,0
+82,AS-JMYV3PZV,21,6,トレーニングの成果 | 輝け！+ | 羽ばたけ！+ | 国民的アイドル+,,0,FullPower,chain,carry,pre/score,トレーニングの成果,トレーニングの成果,chain,0,0
+82,AS-JMYV3PZV,22,6,輝け！+ | 羽ばたけ！+ | 国民的アイドル+,,0,FullPower,chain,carry,wait,輝け！+,輝け！+,chain,0,0
+83,AS-CFY7E95P,18,7,レスポンスの基本 | トレーニングの成果+ | 嬉しい誤算+,,0,Preservation,,accept,free,レスポンスの基本,嬉しい誤算+,charge,1,0
+83,AS-CFY7E95P,19,8,オーバードライブ+ | 踏切の先に+ | 心・技・体+,オーバードライブ+ | 踏切の先に+ | 心・技・体+,1,Preservation,charge,baseline,post/default,オーバードライブ+,オーバードライブ+,,0,1
+83,AS-CFY7E95P,24,9,眠気 | レスポンスの基本 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,accept,free,pdrink_00-2-008,レスポンスの基本,chain,1,0
+83,AS-CFY7E95P,25,9,眠気 | トレンドリーダー+,,0,FullPower,chain,carry,pre/default,pdrink_00-2-008,pdrink_00-2-008,chain,0,0
+83,AS-CFY7E95P,26,9,眠気 | トレンドリーダー+,,0,FullPower,chain,carry,pre/extra,トレンドリーダー+,トレンドリーダー+,chain,0,0
+84,AS-BYF8GGWR,17,7,本領発揮 | わずかずつの歩み+ | 心・技・体,,0,Preservation,,accept,free,结束回合,pdrink_03-3-011,,1,0
+84,AS-BYF8GGWR,20,9,オーバードライブ++ | 全身全霊+ | アイドルになります+,,0,Preservation,,reject,free,全身全霊+,全身全霊+,,0,0
+84,AS-BYF8GGWR,24,10,リスキーチャンス+ | 心・技・体 | 本領発揮,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+85,AS-DKGA23WQ,7,5,切磋琢磨 | 自己管理の基本+ | ハッスル+,,0,Preservation,,accept,free,ハッスル+,切磋琢磨,charge,1,0
+85,AS-DKGA23WQ,8,5,自己管理の基本+ | ハッスル+,,0,Preservation,charge,carry,pre/charge,ハッスル+,ハッスル+,charge,0,0
+85,AS-DKGA23WQ,9,5,自己管理の基本+ | リスキーチャンス,リスキーチャンス,0,Preservation,charge,carry,post/charge,リスキーチャンス,リスキーチャンス,charge,0,1
+85,AS-DKGA23WQ,10,5,自己管理の基本+ | フルスロットル | モチベ,フルスロットル | モチベ,0,Preservation,charge,carry,post/charge,モチベ,モチベ,,0,1
+85,AS-DKGA23WQ,11,6,眠気 | 屋上からの景色++ | アッチェレランド+,,0,Preservation,,baseline,free,屋上からの景色++,屋上からの景色++,,0,0
+85,AS-DKGA23WQ,12,7,翔び立て！+ | 切磋琢磨 | タフネス+ | アドリブの基本+ | 輝け！++,,0,FullPower,,baseline,free,アドリブの基本+,アドリブの基本+,,0,0
+86,AS-3BB4BWTR,18,7,嬉しい誤算+ | スポットライト+ | アイドルになります+ | 存在感+ | 演出計画+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+86,AS-3BB4BWTR,20,8,トレーニングの成果+ | 存在感+ | 演出計画+ | スポットライト+++ | 嬉しい誤算+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+86,AS-3BB4BWTR,27,10,嬉しい誤算+ | スポットライト+ | 存在感+ | アイドルになります+ | トレーニングの成果+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+87,AS-4JS37VD8,21,7,翔び立て！+ | わたしは、風！+ | 輝け！+ | アイドルになります+ | スポットライト++,,0,FullPower,,accept,free,輝け！+,翔び立て！+,chain,1,0
+87,AS-4JS37VD8,22,7,わたしは、風！+ | 輝け！+ | アイドルになります+ | スポットライト++,,0,FullPower,chain,carry,pre/draw,スポットライト++,スポットライト++,chain,0,0
+87,AS-4JS37VD8,23,8,国民的アイドル+ | アイドルになります++ | わたしは、風！+ | スポットライト+ | 輝け！+,国民的アイドル+ | アイドルになります++ | スポットライト+,1,FullPower,chain,baseline,post/extra,国民的アイドル+,国民的アイドル+,,0,1
+87,AS-4JS37VD8,29,9,わたしは、風！+ | スポットライト+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+88,AS-DKGA23WQ,13,5,フルスロットル+ | 自己管理の基本++ | 巻き返し+ | 羽ばたけ！+ | 眠気,,0,FullPower,,reject,free,自己管理の基本++,自己管理の基本++,,0,0
+88,AS-DKGA23WQ,17,6,切磋琢磨 | 眠気 | アドリブの基本 | 羽ばたけ！+,,0,FullPower,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+88,AS-DKGA23WQ,19,7,翔び立て！ | 眠気 | スピーチの基本 | 羽ばたけ！+,,0,FullPower,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+89,AS-MPE5PSK3,10,5,トレーニングの成果+ | スピーチの基本 | セッティング+,,0,None,,accept,free,セッティング+,セッティング+,tempo,0,0
+89,AS-MPE5PSK3,11,6,自己管理の基本 | スピーチの基本 | トレーニングの成果+ | 総合芸術+,自己管理の基本 | 総合芸術+,1,FullPower,tempo,baseline,post/score,総合芸術+,総合芸術+,,0,1
+89,AS-MPE5PSK3,14,7,総合芸術+ | スピーチの基本 | 自己管理の基本 | アドリブの基本,,0,Preservation,,accept,free,pdrink_00-2-008,pdrink_00-2-008,chain,0,0
+89,AS-MPE5PSK3,15,7,総合芸術+ | スピーチの基本 | 自己管理の基本 | アドリブの基本,,0,Preservation,chain,carry,pre/score,スピーチの基本,総合芸術+,chain,1,0
+89,AS-MPE5PSK3,16,7,スピーチの基本 | 自己管理の基本 | アドリブの基本,,0,Concentration,chain,carry,pre/score,アドリブの基本,アドリブの基本,chain,0,0
+90,AS-JMYV3PZV,7,4,国民的アイドル+ | リスキーチャンス+ | 心・技・体+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+90,AS-JMYV3PZV,13,5,覚悟+ | ひと呼吸+ | インフルエンサー | セッティング+ | わたしは、風！+,,0,FullPower,,reject,free,覚悟+,覚悟+,,0,0
+90,AS-JMYV3PZV,18,6,わたしは、風！+ | 羽ばたけ！+ | ひと呼吸++ | ティーパーティ+,,0,FullPower,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+91,AS-4JS37VD8,18,7,スポットライト+ | 翔び立て！+ | 輝け！+ | セッティング+ | わたしは、風！+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+91,AS-4JS37VD8,20,8,アイドルになります+ | 眠気 | 夏夜に咲く思い出+ | 国民的アイドル+ | 翔び立て！+,,0,FullPower,,accept,free,夏夜に咲く思い出+,夏夜に咲く思い出+,chain,0,0
+91,AS-4JS37VD8,21,8,アイドルになります+ | 眠気 | 国民的アイドル+ | 翔び立て！+,,0,FullPower,chain,carry,pre/score,国民的アイドル+,翔び立て！+,chain,1,0
+91,AS-4JS37VD8,22,8,アイドルになります+ | 眠気 | 国民的アイドル+,,0,FullPower,chain,carry,pre/default,眠気,眠気,chain,0,0
+91,AS-4JS37VD8,23,9,輝け！+ | スポットライト+ | わたしは、風！+ | アイドルになります+,輝け！+ | スポットライト+ | わたしは、風！+,1,FullPower,chain,baseline,post/score,輝け！+,輝け！+,,0,1
+92,AS-XPRY8BRF,23,7,頂点へ | 本領発揮+ | タフネス+ | 国民的アイドル+ | 輝け！+,,0,Leisurely,,reject,free,タフネス+,タフネス+,,0,0
+92,AS-XPRY8BRF,25,8,本領発揮+ | 演出計画+ | 存在感+ | 輝け！+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+92,AS-XPRY8BRF,27,9,国民的アイドル+ | リスキーチャンス | スポットライト+ | トレンドリーダー+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+93,AS-P8NM4YAA,10,4,リスキーチャンス++ | 本領発揮 | 頂点へ,,0,Preservation,,baseline,free,頂点へ,頂点へ,,0,0
+93,AS-P8NM4YAA,11,5,心・技・体 | 仕切り直し+ | オーバードライブ+,,0,Preservation,,reject,free,pdrink_00-3-005,pdrink_00-3-005,,0,0
+93,AS-P8NM4YAA,18,6,翔び立て！+ | わずかずつの歩み+ | アイドルになります+ | 叶えたい夢+,,0,FullPower,,reject,free,叶えたい夢+,叶えたい夢+,,0,0
+94,AS-BYF8GGWR,18,7,本領発揮 | タフネス | 眠気,,0,Preservation,,baseline,free,タフネス,タフネス,,0,0
+94,AS-BYF8GGWR,21,8,アイドルになります+ | 覚悟+ | 心・技・体,,0,Preservation,,baseline,free,覚悟+,覚悟+,,0,0
+94,AS-BYF8GGWR,22,9,トレンドリーダー+ | 嬉しい誤算+ | リスキーチャンス+++ | 羽ばたけ！+ | 翔び立て！+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+95,AS-WA3NCQXP,20,7,切磋琢磨 | オーバードライブ+ | トレンドリーダー | 輝け！+ | アイドルになります+,,0,FullPower,,accept,free,アイドルになります+,アイドルになります+,chain,0,0
+95,AS-WA3NCQXP,21,7,切磋琢磨 | オーバードライブ+ | トレンドリーダー | 輝け！+,,0,FullPower,chain,carry,pre/score,pdrink_00-3-005,輝け！+,chain,1,0
+95,AS-WA3NCQXP,22,7,切磋琢磨 | オーバードライブ+ | トレンドリーダー,,0,FullPower,chain,carry,pre/extra,pdrink_00-2-010,トレンドリーダー,chain,1,0
+95,AS-WA3NCQXP,23,8,輝け！+ | オーバードライブ+ | 切磋琢磨+ | トレンドリーダー,輝け！+ | 切磋琢磨+ | トレンドリーダー,1,FullPower,chain,baseline,post/score,オーバードライブ+,オーバードライブ+,,0,0
+95,AS-WA3NCQXP,29,9,眠気 | 輝け！+ | 切磋琢磨+ | トレンドリーダー | 羽ばたけ！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+96,AS-CFY7E95P,19,7,セッティング | トレーニングの成果+ | 翔び立て！+,,0,Preservation,,baseline,free,セッティング,セッティング,,0,0
+96,AS-CFY7E95P,20,8,トレーニングの成果+ | トレンドリーダー++ | トレーニングの成果++ | 眠気 | オーバードライブ+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+96,AS-CFY7E95P,25,9,眠気 | 翔び立て！+ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+97,AS-3BB4BWTR,19,7,トレーニングの成果 | 演出計画++ | 積み重ね+ | スポットライト+ | 嬉しい誤算,,0,Leisurely,,baseline,free,スポットライト+,スポットライト+,,0,0
+97,AS-3BB4BWTR,20,8,存在感+ | アイドルになります+ | スポットライト++ | 演出計画+ | 積み重ね++,,0,Leisurely,,accept,free,存在感+,pdrink_03-3-011,refill,1,0
+97,AS-3BB4BWTR,21,8,存在感+ | アイドルになります+ | スポットライト++ | 演出計画+ | 積み重ね++,,0,Leisurely,refill,carry,pre/extra,スポットライト++,存在感+,refill,1,0
+97,AS-3BB4BWTR,22,8,アイドルになります+ | スポットライト++ | 演出計画+ | 積み重ね++,,0,Leisurely,refill,carry,pre/draw,スポットライト++,スポットライト++,refill,0,0
+97,AS-3BB4BWTR,23,9,嬉しい誤算 | トレーニングの成果 | アイドルになります+ | 積み重ね+ | 演出計画+,嬉しい誤算 | トレーニングの成果 | 積み重ね+,1,Leisurely,refill,carry,post/extra,演出計画+,アイドルになります+,refill,1,0
+97,AS-3BB4BWTR,24,9,嬉しい誤算 | トレーニングの成果 | 積み重ね+ | 演出計画+,,0,Leisurely,refill,carry,post/charge,演出計画+,積み重ね+,,1,0
+97,AS-3BB4BWTR,25,10,スポットライト+ | 存在感+ | 演出計画+ | 嬉しい誤算,,0,Leisurely,,accept,free,存在感+,存在感+,chain,0,0
+97,AS-3BB4BWTR,26,10,スポットライト+ | 演出計画+ | 嬉しい誤算,,0,Leisurely,chain,carry,pre/draw,スポットライト+,スポットライト+,chain,0,0
+98,AS-Y4K4R52T,7,4,第一印象+ | 盛り上げ上手+ | インフルエンサー+ | 踏切の先に+,,0,FullPower,,reject,free,盛り上げ上手+,盛り上げ上手+,,0,0
+98,AS-Y4K4R52T,11,5,モチベ | セッティング | オーバードライブ+ | ノンストップ | トレーニングの成果+,,0,Preservation,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+98,AS-Y4K4R52T,19,6,リスキーチャンス+ | 全身全霊+ | トレーニングの成果+ | 忍耐力+ | トレーニングの成果+,,0,FullPower,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+99,AS-P8NM4YAA,7,4,オーバードライブ+ | 夏夜に咲く思い出+ | アイドルになります+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+99,AS-P8NM4YAA,10,5,カウントダウン+ | インフルエンサー | わずかずつの歩み+,,0,Preservation,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+99,AS-P8NM4YAA,18,6,理想のテンポ | アイドルになります+ | わずかずつの歩み+ | トレンドリーダー+ | なにかを続ける尊さ+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+100,AS-4JS37VD8,21,7,トレーニングの成果 | わたしは、風！+ | スポットライト+ | 国民的アイドル+ | 輝け！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+100,AS-4JS37VD8,27,8,スポットライト++ | 輝け！+ | トレーニングの成果 | わたしは、風！+,,0,FullPower,,reject,free,輝け！+,輝け！+,,0,0
+100,AS-4JS37VD8,32,10,輝け！+ | わたしは、風！+ | スポットライト+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+101,AS-BYF8GGWR,16,7,オーバードライブ+ | 翔び立て！+ | アイドルになります+,,0,Preservation,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+101,AS-BYF8GGWR,22,9,仕切り直し+ | 心・技・体++ | わずかずつの歩み+,,0,Preservation,,baseline,free,结束回合,结束回合,,0,0
+101,AS-BYF8GGWR,23,10,理想のテンポ | 全身全霊+ | リスキーチャンス+,,0,Preservation,,accept,free,リスキーチャンス+,pdrink_00-2-008,charge,1,0
+101,AS-BYF8GGWR,24,10,理想のテンポ | 全身全霊+ | リスキーチャンス+,,0,Preservation,charge,carry,pre/charge,全身全霊+,リスキーチャンス+,charge,1,0
+101,AS-BYF8GGWR,25,10,理想のテンポ | 全身全霊+ | 覚悟+ | 嬉しい誤算+,覚悟+ | 嬉しい誤算+,0,Preservation,charge,carry,post/extra,全身全霊+,全身全霊+,charge,0,0
+101,AS-BYF8GGWR,26,10,理想のテンポ | 覚悟+ | 嬉しい誤算+ | オーバードライブ+ | 眠気,オーバードライブ+ | 眠気,0,Concentration,charge,carry,post/charge,覚悟+,覚悟+,,0,0
+102,AS-XPRY8BRF,23,7,演出計画++ | 存在感+ | トレーニングの成果 | 輝け！+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+102,AS-XPRY8BRF,25,8,リスキーチャンス | 本領発揮++ | 演出計画+ | 存在感+ | スポットライト++,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+102,AS-XPRY8BRF,34,9,スポットライト+ | トレンドリーダー++ | 存在感+ | 眠気 | 輝け！+,,0,FullPower,,reject,free,存在感+,存在感+,,0,0
+103,AS-DKGA23WQ,15,5,翔び立て！+ | 切磋琢磨 | スピーチの基本++,,0,FullPower,,baseline,free,スピーチの基本++,スピーチの基本++,,0,0
+103,AS-DKGA23WQ,18,6,巻き返し+ | アドリブの基本+ | タフネス+ | 屋上からの景色+,,0,FullPower,,baseline,free,屋上からの景色+,屋上からの景色+,,0,0
+103,AS-DKGA23WQ,20,7,切磋琢磨 | 眠気 | アッチェレランド,,0,FullPower,,baseline,free,切磋琢磨,切磋琢磨,,0,0
+104,AS-JMYV3PZV,10,4,眠気 | 本領発揮+ | セッティング+,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+104,AS-JMYV3PZV,17,5,モチベ+ | 国民的アイドル+ | 輝け！+ | アイドルになります+ | わたしは、風！++,,0,FullPower,,baseline,free,モチベ+,モチベ+,,0,0
+104,AS-JMYV3PZV,21,6,眠気 | ひと呼吸+ | 覚悟+ | 羽ばたけ！+,,0,FullPower,,baseline,free,覚悟+,覚悟+,,0,0
+105,AS-CFY7E95P,14,7,アイドルになります+ | レスポンスの基本 | セッティング+,,0,Preservation,,accept,free,セッティング+,pdrink_00-2-009,,1,0
+105,AS-CFY7E95P,16,8,エンターテイナー+ | 全身全霊 | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,エンターテイナー+,エンターテイナー+,,0,0
+105,AS-CFY7E95P,23,9,レスポンスの基本 | トレーニングの成果+ | 眠気,,0,Preservation,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+106,AS-Y4K4R52T,9,4,リスキーチャンス+ | 盛り上げ上手+ | インフルエンサー+++ | オーバードライブ+ | 踏切の先に+,,0,FullPower,,baseline,free,インフルエンサー+++,インフルエンサー+++,,0,0
+106,AS-Y4K4R52T,14,5,忍耐力++ | 切磋琢磨++ | 眠気 | アイドルになります+ | 全身全霊+,,0,Preservation,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+106,AS-Y4K4R52T,25,6,オーバードライブ+ | トレーニングの成果+ | 覚悟+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,覚悟+,覚悟+,,0,0
+107,AS-MPE5PSK3,7,5,セッティング | 踏切の先に+ | エンターテイナー+,,0,Preservation,,accept,free,pdrink_00-2-010,エンターテイナー+,finish,1,0
+107,AS-MPE5PSK3,8,5,セッティング | 踏切の先に+,,0,Concentration,finish,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,finish,0,0
+107,AS-MPE5PSK3,9,5,セッティング | 踏切の先に+ | 忍耐力+ | トレーニングの成果+,忍耐力+ | トレーニングの成果+,0,Concentration,finish,carry,post/charge,忍耐力+,忍耐力+,finish,0,1
+107,AS-MPE5PSK3,10,5,セッティング | 踏切の先に+ | トレーニングの成果+ | スピーチの基本,スピーチの基本,0,Preservation,finish,carry,post/charge,セッティング,セッティング,,0,0
+107,AS-MPE5PSK3,11,6,自己管理の基本 | レスポンスの基本 | スピーチの基本 | 踏切の先に+ | アドリブの基本,,0,FullPower,,baseline,free,スピーチの基本,スピーチの基本,,0,0
+107,AS-MPE5PSK3,14,7,レスポンスの基本 | トレーニングの成果+ | エンターテイナー+ | 踏切の先に+ | スピーチの基本,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+108,AS-WA3NCQXP,22,7,総合芸術+ | オーバードライブ+ | 輝け！+ | トレンドリーダー,,0,FullPower,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+108,AS-WA3NCQXP,25,8,アイドルになります+ | 切磋琢磨 | 総合芸術+++ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,accept,free,総合芸術+++,アイドルになります+,chain,1,0
+108,AS-WA3NCQXP,26,8,切磋琢磨 | 総合芸術+++ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,chain,carry,pre/score,オーバードライブ+,オーバードライブ+,chain,0,0
+108,AS-WA3NCQXP,27,8,切磋琢磨 | 総合芸術+++ | トレンドリーダー+,,0,FullPower,chain,carry,pre/score,総合芸術+++,総合芸術+++,chain,0,0
+108,AS-WA3NCQXP,28,8,切磋琢磨 | トレンドリーダー+,,0,FullPower,chain,carry,wait,トレンドリーダー+,トレンドリーダー+,chain,0,0
+108,AS-WA3NCQXP,29,9,眠気 | 輝け！+ | 総合芸術++ | トレンドリーダー | 切磋琢磨,眠気 | 輝け！+ | 総合芸術++ | トレンドリーダー,1,FullPower,chain,baseline,post/score,眠気,眠気,,0,1
+109,AS-3BB4BWTR,21,8,存在感+ | 嬉しい誤算 | トレーニングの成果 | 演出計画+ | スポットライト+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+109,AS-3BB4BWTR,23,9,自己管理の基本 | 存在感+ | トレーニングの成果 | 嬉しい誤算 | スポットライト+,,0,Leisurely,,accept,free,存在感+,存在感+,tempo,0,0
+109,AS-3BB4BWTR,24,9,自己管理の基本 | トレーニングの成果 | 嬉しい誤算 | スポットライト+,,0,Leisurely,tempo,carry,pre/default,スポットライト+,スポットライト+,tempo,0,0
+109,AS-3BB4BWTR,25,10,演出計画+ | トレーニングの成果 | スポットライト+ | 存在感+ | 自己管理の基本,演出計画+ | スポットライト+ | 存在感+,1,Leisurely,tempo,baseline,post/extra,存在感+,存在感+,,0,1
+110,AS-4JS37VD8,19,7,国民的アイドル+ | アイドルになります+ | クライマックス | トレーニングの成果 | わたしは、風！+,,0,FullPower,,reject,free,クライマックス,クライマックス,,0,0
+110,AS-4JS37VD8,26,8,輝け！+ | わたしは、風！+ | スポットライト+ | 翔び立て！+,,0,Preservation,,baseline,free,輝け！+,輝け！+,,0,0
+110,AS-4JS37VD8,27,9,わたしは、風！+ | 翔び立て！+ | スポットライト+ | 輝け！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+111,AS-P8NM4YAA,13,4,翔び立て！+ | 心・技・体 | アイドルになります+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+111,AS-P8NM4YAA,14,5,モチベ | 覚悟++ | アイドルになります+,,0,Preservation,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+111,AS-P8NM4YAA,18,6,オーバードライブ+ | リスキーチャンス+ | トレンドリーダー+ | 本領発揮 | 仕切り直し+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+112,AS-DKGA23WQ,16,5,タフネス+ | アッチェレランド | 眠気 | 巻き返し+,,0,FullPower,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+112,AS-DKGA23WQ,20,6,スピーチの基本 | 眠気 | 翔び立て！+,,0,FullPower,,accept,free,スピーチの基本,スピーチの基本,chain,0,0
+112,AS-DKGA23WQ,21,6,眠気 | 翔び立て！+,,0,FullPower,chain,carry,pre/score,翔び立て！+,翔び立て！+,chain,0,0
+112,AS-DKGA23WQ,22,7,切磋琢磨++ | アッチェレランド | 巻き返し+,切磋琢磨++ | アッチェレランド | 巻き返し+,1,FullPower,chain,baseline,post/extra,巻き返し+,巻き返し+,,0,1
+113,AS-XPRY8BRF,25,8,輝け！+ | アイドルになります++ | リスキーチャンス | 存在感++ | スポットライト+,,0,Leisurely,,baseline,free,存在感++,存在感++,,0,0
+113,AS-XPRY8BRF,28,9,演出計画+ | 本領発揮+ | スポットライト+ | リスキーチャンス | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+113,AS-XPRY8BRF,38,10,存在感+ | トレンドリーダー+ | スポットライト+ | 眠気 | 輝け！+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+114,AS-MPE5PSK3,14,5,レスポンスの基本+ | アドリブの基本 | トレーニングの成果+,,0,Preservation,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+114,AS-MPE5PSK3,16,6,セッティング+ | レスポンスの基本 | アドリブの基本 | トレーニングの成果+,,0,Preservation,,baseline,free,セッティング+,セッティング+,,0,0
+114,AS-MPE5PSK3,17,7,総合芸術+ | レスポンスの基本 | アドリブの基本 | スピーチの基本 | トレーニングの成果+,,0,FullPower,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+115,AS-WA3NCQXP,27,7,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー | 輝け！+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+115,AS-WA3NCQXP,30,8,眠気 | 眠気 | 輝け！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+115,AS-WA3NCQXP,32,9,切磋琢磨++ | 眠気 | 輝け！++ | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+116,AS-3BB4BWTR,14,7,存在感+ | 国民的アイドル+ | ティーパーティ+,,0,Concentration,,baseline,free,存在感+,存在感+,,0,0
+116,AS-3BB4BWTR,17,8,アイドルになります+ | スポットライト+ | 存在感++ | 嬉しい誤算 | トレーニングの成果+,,0,Concentration,,baseline,free,存在感++,存在感++,,0,0
+116,AS-3BB4BWTR,19,9,演出計画+ | 国民的アイドル+ | 積み重ね+ | 存在感++ | トレーニングの成果,,0,Concentration,,accept,free,存在感++,存在感++,reserve,0,0
+116,AS-3BB4BWTR,20,9,演出計画+ | 国民的アイドル+ | 積み重ね+ | トレーニングの成果,,0,Concentration,reserve,carry,pre/drink,pdrink_00-3-001,pdrink_03-3-011,reserve,1,0
+116,AS-3BB4BWTR,21,9,演出計画+ | 国民的アイドル+ | 積み重ね+ | トレーニングの成果,,0,Concentration,reserve,carry,pre/drink,pdrink_00-3-001,pdrink_00-3-001,reserve,0,0
+116,AS-3BB4BWTR,22,9,演出計画+ | 国民的アイドル+ | 積み重ね+ | トレーニングの成果,,0,Concentration,reserve,carry,wait,演出計画+,演出計画+,reserve,0,0
+116,AS-3BB4BWTR,23,9,国民的アイドル+ | 積み重ね+ | トレーニングの成果,,0,Concentration,reserve,carry,wait,pdrink_00-2-010,pdrink_00-2-010,reserve,0,0
+116,AS-3BB4BWTR,24,9,国民的アイドル+ | 積み重ね+ | トレーニングの成果 | スポットライト+ | アイドルになります+,スポットライト+ | アイドルになります+,0,Concentration,reserve,carry,post/extra,国民的アイドル+,国民的アイドル+,reserve,0,0
+116,AS-3BB4BWTR,25,9,積み重ね+ | トレーニングの成果 | スポットライト+ | アイドルになります+,,0,Concentration,reserve,carry,post/extra,アイドルになります+,アイドルになります+,,0,0
+117,AS-BYF8GGWR,16,7,タフネス | オーバードライブ+ | アイドルになります+,,0,Preservation,,reject,free,タフネス,タフネス,,0,0
+117,AS-BYF8GGWR,19,8,理想のテンポ | 眠気 | 本領発揮,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+117,AS-BYF8GGWR,21,9,嬉しい誤算+ | 覚悟++ | 一心不乱+,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+118,AS-CFY7E95P,17,7,トレンドリーダー+ | カウントダウン | トレーニングの成果+ | アドリブの基本+,,0,FullPower,,baseline,free,カウントダウン,カウントダウン,,0,0
+118,AS-CFY7E95P,19,8,オーバードライブ+++ | 忍耐力+ | アイドルになります+,,0,FullPower,,reject,free,忍耐力+,忍耐力+,,0,0
+118,AS-CFY7E95P,27,9,眠気 | テレビ出演+ | オーバードライブ+,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+119,AS-Y4K4R52T,12,4,ノンストップ | 眠気 | 翔び立て！+ | 踏切の先に++ | 忍耐力+,,0,FullPower,,baseline,free,忍耐力+,忍耐力+,,0,0
+119,AS-Y4K4R52T,18,5,眠気 | トレーニングの成果+ | アイドルになります+ | 眠気,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+119,AS-Y4K4R52T,20,6,全身全霊+ | 頂点へ | トレーニングの成果+,,0,FullPower,,reject,free,全身全霊+,全身全霊+,,0,0
+120,AS-JMYV3PZV,15,4,ひと呼吸+ | 輝け！+ | 羽ばたけ！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+120,AS-JMYV3PZV,18,5,羽ばたけ！++ | 国民的アイドル+ | 眠気 | わたしは、風！+,,0,FullPower,,baseline,free,羽ばたけ！++,羽ばたけ！++,,0,0
+120,AS-JMYV3PZV,20,6,アイドルになります++ | 輝け！+ | ひと呼吸+ | 羽ばたけ！+ | クライマックス,,0,FullPower,,accept,free,ひと呼吸+,アイドルになります++,chain,1,0
+120,AS-JMYV3PZV,21,6,輝け！+ | ひと呼吸+ | 羽ばたけ！+ | クライマックス,,0,FullPower,chain,carry,pre/score,輝け！+,輝け！+,chain,0,0
+120,AS-JMYV3PZV,22,6,ひと呼吸+ | 羽ばたけ！+ | クライマックス,,0,FullPower,chain,carry,pre/score,羽ばたけ！+,羽ばたけ！+,chain,0,0
+121,AS-CFY7E95P,21,7,レスポンスの基本+ | 眠気 | 嬉しい誤算 | トレンドリーダー+,,0,FullPower,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+121,AS-CFY7E95P,23,8,カウントダウン | レスポンスの基本 | オーバードライブ+,,0,None,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+121,AS-CFY7E95P,24,9,トレーニングの成果+ | 眠気 | トレーニングの成果+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+122,AS-3BB4BWTR,16,7,スポットライト+ | アイドルになります+ | 国民的アイドル+,,0,Leisurely,,accept,free,国民的アイドル+,国民的アイドル+,reserve,0,0
+122,AS-3BB4BWTR,17,7,スポットライト+ | アイドルになります+,,0,Leisurely,reserve,carry,pre/setup,スポットライト+,スポットライト+,reserve,0,0
+122,AS-3BB4BWTR,18,8,嬉しい誤算 | 演出計画+ | 積み重ね+ | 存在感+ | トレーニングの成果+,嬉しい誤算 | 演出計画+ | 積み重ね+ | 存在感+ | トレーニングの成果+,1,Leisurely,reserve,accept,post/extra,存在感+,存在感+,reserve,0,1
+122,AS-3BB4BWTR,19,8,嬉しい誤算 | 演出計画+ | 積み重ね+ | トレーニングの成果+,,0,Leisurely,reserve,carry,post/score,積み重ね+,積み重ね+,,0,0
+122,AS-3BB4BWTR,20,9,嬉しい誤算 | 存在感+ | トレーニングの成果+ | スポットライト+ | アイドルになります+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+123,AS-XPRY8BRF,21,7,スポットライト+ | 輝け！+ | 本領発揮+ | トレンドリーダー+ | 存在感+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+123,AS-XPRY8BRF,25,8,演出計画+ | リスキーチャンス+ | 本領発揮+ | アイドルになります+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+123,AS-XPRY8BRF,29,9,眠気 | 存在感+ | 本領発揮++ | 演出計画+ | スポットライト+,,0,Leisurely,,baseline,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+124,AS-4JS37VD8,20,7,スポットライト+ | アイドルになります++ | セッティング+ | わたしは、風！+ | 輝け！++,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+124,AS-4JS37VD8,22,8,国民的アイドル+ | スポットライト+ | わたしは、風！+ | アイドルになります+ | 輝け！+,,0,FullPower,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+124,AS-4JS37VD8,28,9,スポットライト+ | 輝け！+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+125,AS-WA3NCQXP,21,7,眠気 | オーバードライブ+ | 輝け！+ | 切磋琢磨,,0,FullPower,,accept,free,オーバードライブ+,pdrink_00-2-010,chain,1,0
+125,AS-WA3NCQXP,22,7,眠気 | オーバードライブ+ | 輝け！+ | 切磋琢磨 | トレンドリーダー,トレンドリーダー,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,chain,0,0
+125,AS-WA3NCQXP,23,7,眠気 | オーバードライブ+ | 切磋琢磨 | トレンドリーダー,,0,FullPower,chain,carry,post/score,オーバードライブ+,オーバードライブ+,,0,0
+125,AS-WA3NCQXP,25,8,眠気 | 眠気 | 輝け！+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+125,AS-WA3NCQXP,27,9,オーバードライブ+ | 眠気 | 輝け！+ | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+126,AS-DKGA23WQ,15,5,アッチェレランド | 翔び立て！ | 自己管理の基本 | 屋上からの景色++,,0,FullPower,,baseline,free,屋上からの景色++,屋上からの景色++,,0,0
+126,AS-DKGA23WQ,17,6,切磋琢磨 | タフネス+ | スピーチの基本+,,0,FullPower,,reject,free,切磋琢磨,切磋琢磨,,0,0
+126,AS-DKGA23WQ,20,7,切磋琢磨+ | アッチェレランド | タフネス+,,0,None,,accept,free,切磋琢磨+,切磋琢磨+,chain,0,0
+126,AS-DKGA23WQ,21,7,アッチェレランド | タフネス+,,0,None,chain,carry,pre/score,アッチェレランド,アッチェレランド,chain,0,0
+127,AS-JMYV3PZV,7,4,心・技・体+ | セッティング++ | インフルエンサー+,,0,Preservation,,reject,free,インフルエンサー+,インフルエンサー+,,0,0
+127,AS-JMYV3PZV,11,5,リスキーチャンス++ | モチベ+ | 羽ばたけ！+,,0,FullPower,,baseline,free,モチベ+,モチベ+,,0,0
+127,AS-JMYV3PZV,15,6,アイドルになります+ | わたしは、風！+ | 眠気 | 羽ばたけ！+,,0,FullPower,,baseline,free,pdrink_03-1-009,pdrink_03-1-009,,0,0
+128,AS-Y4K4R52T,18,4,全身全霊++ | セッティング | 切磋琢磨+ | 輝け！+ | トレンドリーダー+,,0,FullPower,,accept,free,切磋琢磨+,切磋琢磨+,chain,0,0
+128,AS-Y4K4R52T,19,4,全身全霊++ | セッティング | 輝け！+ | トレンドリーダー+,,0,FullPower,chain,carry,pre/score,輝け！+,輝け！+,chain,0,0
+128,AS-Y4K4R52T,20,4,全身全霊++ | セッティング | トレンドリーダー+,,0,FullPower,chain,carry,pre/extra,全身全霊++,全身全霊++,chain,0,0
+128,AS-Y4K4R52T,21,4,セッティング | トレンドリーダー+ | 翔び立て！+ | インフルエンサー+ | 眠気,翔び立て！+ | インフルエンサー+ | 眠気,0,FullPower,chain,carry,post/extra,インフルエンサー+,インフルエンサー+,chain,0,1
+128,AS-Y4K4R52T,22,4,セッティング | トレンドリーダー+ | 翔び立て！+ | 眠気 | オーバードライブ+,オーバードライブ+,0,FullPower,chain,carry,post/score,オーバードライブ+,オーバードライブ+,,0,1
+128,AS-Y4K4R52T,25,5,眠気 | トレーニングの成果+ | オーバードライブ+,,0,None,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+128,AS-Y4K4R52T,27,6,セッティング | 切磋琢磨++ | ノンストップ | 踏切の先に+ | トレンドリーダー+,,0,FullPower,,baseline,free,セッティング,セッティング,,0,0
+129,AS-MPE5PSK3,7,5,眠気 | アドリブの基本 | アイドルになります+,,0,Preservation,,accept,free,アドリブの基本,アドリブの基本,charge,0,0
+129,AS-MPE5PSK3,8,6,忍耐力+ | セッティング | スピーチの基本,忍耐力+ | セッティング | スピーチの基本,1,Preservation,charge,baseline,post/charge,セッティング,セッティング,,0,1
+129,AS-MPE5PSK3,9,7,トレーニングの成果++ | スピーチの基本 | 自己管理の基本 | 踏切の先に+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+130,AS-P8NM4YAA,9,4,オーバードライブ+ | タフネス | 全身全霊+,,0,Preservation,,reject,free,全身全霊+,全身全霊+,,0,0
+130,AS-P8NM4YAA,18,5,心・技・体 | アイドルになります+ | トレンドリーダー+ | 羽ばたけ！++ | オーバードライブ+,,0,FullPower,,accept,free,心・技・体,pdrink_03-3-011,,1,0
+130,AS-P8NM4YAA,33,7,タフネス | 羽ばたけ！++ | わずかずつの歩み+ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+131,AS-BYF8GGWR,18,7,覚悟+ | 本領発揮 | 翔び立て！+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+131,AS-BYF8GGWR,19,8,リスキーチャンス++ | 眠気 | 心・技・体,,0,Preservation,,baseline,free,リスキーチャンス++,リスキーチャンス++,,0,0
+131,AS-BYF8GGWR,22,9,眠気 | わずかずつの歩み+ | 心・技・体+,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+132,AS-MPE5PSK3,7,5,アドリブの基本 | 忍耐力+ | スピーチの基本 | 踏切の先に+,,0,FullPower,,accept,free,pdrink_00-2-010,スピーチの基本,reserve,1,0
+132,AS-MPE5PSK3,8,5,アドリブの基本 | 忍耐力+ | 踏切の先に+,,0,FullPower,reserve,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,reserve,0,0
+132,AS-MPE5PSK3,9,5,アドリブの基本 | 忍耐力+ | 踏切の先に+ | スピーチの基本 | レスポンスの基本,スピーチの基本 | レスポンスの基本,0,FullPower,reserve,carry,post/charge,レスポンスの基本,レスポンスの基本,reserve,0,1
+132,AS-MPE5PSK3,10,5,アドリブの基本 | 忍耐力+ | スピーチの基本,,0,FullPower,reserve,carry,post/default,结束回合,结束回合,,0,0
+132,AS-MPE5PSK3,11,6,トレーニングの成果+ | レスポンスの基本 | カウントダウン | 踏切の先に+ | 仕切り直し+,,0,FullPower,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+132,AS-MPE5PSK3,13,7,踏切の先に+ | アドリブの基本 | トレーニングの成果++ | 忍耐力+,,0,None,,accept,free,pdrink_00-2-008,pdrink_00-2-008,reserve,0,0
+132,AS-MPE5PSK3,14,7,踏切の先に+ | アドリブの基本 | トレーニングの成果++ | 忍耐力+,,0,None,reserve,carry,pre/setup,结束回合,忍耐力+,reserve,1,0
+132,AS-MPE5PSK3,15,7,踏切の先に+ | アドリブの基本 | トレーニングの成果++ | スピーチの基本,スピーチの基本,0,Preservation,reserve,carry,post/default,结束回合,结束回合,reserve,0,0
+133,AS-4JS37VD8,20,7,翔び立て！+ | アイドルになります+ | 国民的アイドル++ | オープニングアクト+ | わたしは、風！+,,0,FullPower,,accept,free,オープニングアクト+,オープニングアクト+,finish,0,0
+133,AS-4JS37VD8,21,7,翔び立て！+ | アイドルになります+ | 国民的アイドル++ | わたしは、風！+,,0,FullPower,finish,carry,pre/score,翔び立て！+,翔び立て！+,finish,0,0
+133,AS-4JS37VD8,22,8,輝け！+ | スポットライト+ | アイドルになります+,輝け！+ | スポットライト+,1,FullPower,finish,baseline,post/default,pdrink_00-2-010,pdrink_00-2-010,,0,0
+133,AS-4JS37VD8,28,9,スポットライト+ | 輝け！+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+134,AS-WA3NCQXP,20,7,トレンドリーダー+ | 翔び立て！+ | 切磋琢磨 | オーバードライブ+ | 輝け！+,,0,FullPower,,accept,free,輝け！+,オーバードライブ+,chain,1,0
+134,AS-WA3NCQXP,21,7,トレンドリーダー+ | 翔び立て！+ | 切磋琢磨 | 輝け！+,,0,FullPower,chain,carry,pre/score,輝け！+,輝け！+,chain,0,0
+134,AS-WA3NCQXP,22,7,トレンドリーダー+ | 翔び立て！+ | 切磋琢磨,,0,FullPower,chain,carry,pre/extra,トレンドリーダー+,トレンドリーダー+,chain,0,0
+134,AS-WA3NCQXP,23,8,眠気 | 輝け！+ | 切磋琢磨 | トレンドリーダー | オーバードライブ+,眠気 | 輝け！+ | トレンドリーダー | オーバードライブ+,1,FullPower,chain,reject,post/score,オーバードライブ+,オーバードライブ+,,0,1
+134,AS-WA3NCQXP,26,9,眠気 | 翔び立て！+ | オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+135,AS-3BB4BWTR,16,7,スポットライト++ | トレーニングの成果 | 国民的アイドル+ | 巻き返し,,0,Leisurely,,reject,free,スポットライト++,スポットライト++,,0,0
+135,AS-3BB4BWTR,17,8,国民的アイドル+ | 嬉しい誤算 | 巻き返し+ | アドリブの基本 | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+135,AS-3BB4BWTR,21,10,嬉しい誤算 | 演出計画+ | アイドルになります+ | トレーニングの成果 | アドリブの基本,,0,Leisurely,,accept,free,演出計画+,pdrink_00-3-001,tempo,1,0
+135,AS-3BB4BWTR,22,10,嬉しい誤算 | 演出計画+ | アイドルになります+ | トレーニングの成果 | アドリブの基本,,0,Leisurely,tempo,carry,pre/default,アドリブの基本,アドリブの基本,tempo,0,0
+135,AS-3BB4BWTR,23,10,嬉しい誤算 | 演出計画+ | アイドルになります+ | トレーニングの成果,,0,Leisurely,tempo,carry,pre/default,演出計画+,演出計画+,tempo,0,0
+136,AS-Y4K4R52T,11,4,モチベ | 頂点へ | 盛り上げ上手+ | 踏切の先に++ | トレンドリーダー+,,0,FullPower,,reject,free,頂点へ,頂点へ,,0,0
+136,AS-Y4K4R52T,18,5,トレーニングの成果+ | 全身全霊+ | トレーニングの成果+ | リスキーチャンス+ | 覚悟,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+136,AS-Y4K4R52T,21,6,切磋琢磨+ | 翔び立て！+ | セッティング | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,セッティング,セッティング,,0,0
+137,AS-DKGA23WQ,13,5,巻き返し+ | レスポンスの基本 | 切磋琢磨 | 屋上からの景色+,,0,FullPower,,baseline,free,屋上からの景色+,屋上からの景色+,,0,0
+137,AS-DKGA23WQ,17,6,アッチェレランド | 頂点へ+ | 翔び立て！+ | 切磋琢磨+,,0,FullPower,,accept,free,頂点へ+,頂点へ+,finish,0,0
+137,AS-DKGA23WQ,18,6,アッチェレランド | 翔び立て！+ | 切磋琢磨+,,0,FullPower,finish,carry,pre/score,翔び立て！+,翔び立て！+,finish,0,0
+137,AS-DKGA23WQ,19,7,自己管理の基本 | 眠気 | 切磋琢磨,自己管理の基本 | 眠気 | 切磋琢磨,1,FullPower,finish,baseline,post/charge,自己管理の基本,自己管理の基本,,0,1
+138,AS-JMYV3PZV,14,4,オープニングアクト+ | 寒空リサイタル++ | 本領発揮+ | セッティング+ | モチベ+,,0,FullPower,,baseline,free,モチベ+,モチベ+,,0,0
+138,AS-JMYV3PZV,19,5,国民的アイドル+ | オープニングアクト+ | ひと呼吸+ | 輝け！++ | わたしは、風！+,,0,FullPower,,baseline,free,ひと呼吸+,ひと呼吸+,,0,0
+138,AS-JMYV3PZV,22,6,羽ばたけ！+ | 輝け！+ | オープニングアクト+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+139,AS-P8NM4YAA,15,4,インフルエンサー | 心・技・体 | 覚悟+,,0,Preservation,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+139,AS-P8NM4YAA,19,5,眠気 | 理想のテンポ | アイドルになります+ | トレンドリーダー+ | なにかを続ける尊さ+,,0,FullPower,,reject,free,なにかを続ける尊さ+,なにかを続ける尊さ+,,0,0
+139,AS-P8NM4YAA,29,6,オーバードライブ+ | トレンドリーダー+ | わずかずつの歩み+ | 心・技・体 | 本領発揮,,0,FullPower,,baseline,free,トレンドリーダー+,トレンドリーダー+,,0,0
+140,AS-XPRY8BRF,22,7,本領発揮+ | 演出計画+ | リスキーチャンス+ | トレンドリーダー+ | スポットライト+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+140,AS-XPRY8BRF,24,8,アイドルになります+ | 輝け！+ | 存在感+ | 演出計画+ | トレンドリーダー+,,0,Leisurely,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+140,AS-XPRY8BRF,28,9,スポットライト++ | 本領発揮++ | リスキーチャンス+++ | 輝け！+,,0,Leisurely,,baseline,free,リスキーチャンス+++,リスキーチャンス+++,,0,0
+141,AS-CFY7E95P,22,7,眠気 | アドリブの基本 | オーバードライブ+,,0,Preservation,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+141,AS-CFY7E95P,24,8,翔び立て！+ | セッティング | トレーニングの成果+,,0,Preservation,,baseline,free,セッティング,セッティング,,0,0
+141,AS-CFY7E95P,25,9,トレーニングの成果++ | 翔び立て！+ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+142,AS-BYF8GGWR,18,7,心・技・体 | わずかずつの歩み+ | アイドルになります+,,0,Preservation,,accept,free,结束回合,结束回合,chain,0,0
+142,AS-BYF8GGWR,19,8,本領発揮+ | リスキーチャンス+ | カウントダウン+,本領発揮+ | リスキーチャンス+ | カウントダウン+,1,Preservation,chain,baseline,post/extra,结束回合,结束回合,,0,0
+142,AS-BYF8GGWR,20,9,リスキーチャンス+ | 嬉しい誤算+ | カウントダウン+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+143,AS-MPE5PSK3,7,5,トレーニングの成果+ | 忍耐力+ | アドリブの基本 | 眠気,,0,Preservation,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+143,AS-MPE5PSK3,8,6,自己管理の基本 | レスポンスの基本 | スピーチの基本,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+143,AS-MPE5PSK3,10,7,スピーチの基本 | 忍耐力+ | 自己管理の基本 | 輝け！+ | 踏切の先に+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+144,AS-P8NM4YAA,10,4,インフルエンサー | 盛り上げ上手+ | リスキーチャンス+,,0,Preservation,,accept,free,盛り上げ上手+,リスキーチャンス+,charge,1,0
+144,AS-P8NM4YAA,11,4,インフルエンサー | 盛り上げ上手+ | 仕切り直し+ | カウントダウン+,仕切り直し+ | カウントダウン+,0,Preservation,charge,carry,post/extra,インフルエンサー,インフルエンサー,charge,0,0
+144,AS-P8NM4YAA,12,4,盛り上げ上手+ | 仕切り直し+ | カウントダウン+ | わずかずつの歩み+,わずかずつの歩み+,0,Preservation,charge,carry,post/setup,カウントダウン+,盛り上げ上手+,,1,0
+144,AS-P8NM4YAA,13,5,眠気 | 本領発揮 | 翔び立て！+ | 全身全霊+ | アイドルになります+,,0,FullPower,,reject,free,眠気,眠気,,0,0
+144,AS-P8NM4YAA,18,6,アイドルになります+ | 心・技・体+ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+145,AS-WA3NCQXP,25,7,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー | 輝け！+,,0,FullPower,,accept,free,オーバードライブ+,輝け！+,chain,1,0
+145,AS-WA3NCQXP,26,7,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー,,0,FullPower,chain,carry,pre/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+145,AS-WA3NCQXP,27,7,眠気 | 切磋琢磨 | トレンドリーダー,,0,FullPower,chain,carry,pre/extra,トレンドリーダー,トレンドリーダー,chain,0,0
+145,AS-WA3NCQXP,28,8,眠気 | 切磋琢磨 | 眠気 | トレンドリーダー | オーバードライブ+,眠気 | トレンドリーダー | オーバードライブ+,1,FullPower,chain,baseline,post/score,眠気,眠気,,0,1
+145,AS-WA3NCQXP,31,9,眠気 | 輝け！+ | 切磋琢磨 | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+146,AS-Y4K4R52T,12,4,トレーニングの成果+ | 翔び立て！++ | ノンストップ | 踏切の先に+ | 覚悟,,0,FullPower,,accept,free,トレーニングの成果+,覚悟,,1,0
+146,AS-Y4K4R52T,17,5,アイドルになります+ | モチベ | 全身全霊+ | トレーニングの成果+ | トレーニングの成果+,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+146,AS-Y4K4R52T,22,6,オーバードライブ+ | 眠気 | 眠気 | トレンドリーダー+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+147,AS-BYF8GGWR,15,7,覚悟+ | エンターテイナー+ | 翔び立て！+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+147,AS-BYF8GGWR,16,8,仕切り直し+ | わずかずつの歩み+ | 理想のテンポ,,0,Preservation,,baseline,free,结束回合,结束回合,,0,0
+147,AS-BYF8GGWR,17,9,アイドルになります+ | トレンドリーダー+ | 嬉しい誤算++,,0,Preservation,,accept,free,pdrink_00-2-010,pdrink_03-3-011,chain,1,0
+147,AS-BYF8GGWR,18,9,アイドルになります+ | トレンドリーダー+ | 嬉しい誤算++,,0,Preservation,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+147,AS-BYF8GGWR,19,9,アイドルになります+ | トレンドリーダー+ | 嬉しい誤算++ | リスキーチャンス+ | オーバードライブ+,リスキーチャンス+ | オーバードライブ+,0,Preservation,chain,carry,post/extra,リスキーチャンス+,アイドルになります+,chain,1,0
+147,AS-BYF8GGWR,20,9,トレンドリーダー+ | 嬉しい誤算++ | リスキーチャンス+ | オーバードライブ+,,0,Preservation,chain,carry,post/extra,リスキーチャンス+,リスキーチャンス+,,0,0
+148,AS-JMYV3PZV,14,4,羽ばたけ！+ | トレーニングの成果 | 寒空リサイタル+,,0,FullPower,,accept,free,寒空リサイタル+,寒空リサイタル+,chain,0,0
+148,AS-JMYV3PZV,15,4,羽ばたけ！+ | トレーニングの成果,,0,FullPower,chain,carry,pre/score,トレーニングの成果,トレーニングの成果,chain,0,0
+148,AS-JMYV3PZV,16,5,覚悟+ | 国民的アイドル+ | 輝け！+,覚悟+ | 国民的アイドル+ | 輝け！+,1,FullPower,chain,baseline,post/charge,覚悟+,覚悟+,,0,1
+148,AS-JMYV3PZV,18,6,インフルエンサー | ひと呼吸+ | 国民的アイドル++ | わたしは、風！+,,0,FullPower,,baseline,free,ひと呼吸+,ひと呼吸+,,0,0
+149,AS-4JS37VD8,19,7,スポットライト+ | 覚悟+++ | アイドル宣言+,,0,Preservation,,accept,free,pdrink_03-3-009,pdrink_03-3-009,tempo,0,0
+149,AS-4JS37VD8,20,7,スポットライト+ | 覚悟+++ | アイドル宣言+,,0,Concentration,tempo,carry,pre/charge,スポットライト+,覚悟+++,tempo,1,0
+149,AS-4JS37VD8,21,7,スポットライト+ | アイドル宣言+,,0,Concentration,tempo,carry,pre/extra,スポットライト+,アイドル宣言+,tempo,1,0
+149,AS-4JS37VD8,22,7,スポットライト+ | 国民的アイドル+ | 輝け！+,国民的アイドル+ | 輝け！+,0,Concentration,tempo,carry,post/score,輝け！+,輝け！+,tempo,0,1
+149,AS-4JS37VD8,23,8,国民的アイドル++ | スポットライト+ | 輝け！+ | わたしは、風！+ | アイドルになります+,国民的アイドル++ | 輝け！+ | わたしは、風！+ | アイドルになります+,1,FullPower,tempo,baseline,post/draw,pdrink_00-2-010,pdrink_00-2-010,,0,0
+149,AS-4JS37VD8,29,9,わたしは、風！+ | スポットライト++ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+150,AS-CFY7E95P,19,7,レスポンスの基本 | 嬉しい誤算 | カウントダウン,,0,Preservation,,accept,free,レスポンスの基本,レスポンスの基本,chain,0,0
+150,AS-CFY7E95P,20,8,トレーニングの成果+ | 嬉しい誤算+ | 眠気,トレーニングの成果+ | 嬉しい誤算+ | 眠気,1,Preservation,chain,baseline,post/default,嬉しい誤算+,嬉しい誤算+,,0,1
+150,AS-CFY7E95P,21,9,レスポンスの基本 | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー+ | カウントダウン,,0,FullPower,,baseline,free,カウントダウン,カウントダウン,,0,0
+151,AS-XPRY8BRF,27,8,演出計画+ | 存在感+ | アイドルになります+ | 輝け！+ | リスキーチャンス,,0,Leisurely,,accept,free,存在感+,存在感+,tempo,0,0
+151,AS-XPRY8BRF,28,8,演出計画+ | アイドルになります+ | 輝け！+ | リスキーチャンス,,0,Leisurely,tempo,carry,pre/extra,リスキーチャンス,リスキーチャンス,tempo,0,0
+151,AS-XPRY8BRF,29,8,演出計画+ | アイドルになります+ | 輝け！+ | 本領発揮+ | トレンドリーダー+,本領発揮+ | トレンドリーダー+,0,Leisurely,tempo,carry,post/extra,pdrink_00-3-001,アイドルになります+,tempo,1,0
+151,AS-XPRY8BRF,30,8,演出計画+ | 輝け！+ | 本領発揮+ | トレンドリーダー+,,0,Leisurely,tempo,carry,post/extra,结束回合,トレンドリーダー+,,1,0
+151,AS-XPRY8BRF,32,9,リスキーチャンス+ | 眠気 | スポットライト+ | 輝け！+,,0,Leisurely,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+151,AS-XPRY8BRF,39,10,眠気 | 本領発揮+ | 存在感+ | トレンドリーダー+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+152,AS-3BB4BWTR,16,7,巻き返し | 存在感+ | 演出計画+ | 嬉しい誤算 | トレーニングの成果+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+152,AS-3BB4BWTR,21,9,演出計画++ | 嬉しい誤算+ | トレーニングの成果+ | スポットライト+ | 積み重ね+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+152,AS-3BB4BWTR,24,10,存在感+ | 嬉しい誤算 | トレーニングの成果+ | スポットライト+ | 積み重ね+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+153,AS-DKGA23WQ,16,5,眠気 | タフネス+ | アッチェレランド,,0,None,,accept,free,タフネス+,アッチェレランド,chain,1,0
+153,AS-DKGA23WQ,17,6,眠気 | 翔び立て！+ | 眠気 | 巻き返し+,眠気 | 翔び立て！+ | 巻き返し+,1,FullPower,chain,baseline,post/score,翔び立て！+,翔び立て！+,,0,1
+153,AS-DKGA23WQ,19,7,スピーチの基本 | 自己管理の基本+ | タフネス+,,0,FullPower,,baseline,free,自己管理の基本+,自己管理の基本+,,0,0
+154,AS-4JS37VD8,19,7,スポットライト+ | セッティング+ | アイドルになります+ | クライマックス,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+154,AS-4JS37VD8,21,8,わたしは、風！+ | アイドルになります+ | スポットライト+ | 輝け！+ | クライマックス,,0,FullPower,,reject,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+154,AS-4JS37VD8,29,10,輝け！+ | スポットライト+ | わたしは、風！+ | アイドル宣言+ | クライマックス,,0,FullPower,,accept,free,輝け！+,クライマックス,chain,1,0
+154,AS-4JS37VD8,30,10,輝け！+ | スポットライト+ | わたしは、風！+ | アイドル宣言+,,0,FullPower,chain,carry,pre/score,わたしは、風！+,わたしは、風！+,chain,0,0
+155,AS-WA3NCQXP,21,7,インフルエンサー | 翔び立て！++ | オーバードライブ+ | 切磋琢磨,,0,FullPower,,accept,free,インフルエンサー,pdrink_00-2-010,chain,1,0
+155,AS-WA3NCQXP,22,7,インフルエンサー | 翔び立て！++ | オーバードライブ+ | 切磋琢磨 | 輝け！+,輝け！+,0,FullPower,chain,carry,post/extra,翔び立て！++,インフルエンサー,chain,1,0
+155,AS-WA3NCQXP,23,7,翔び立て！++ | オーバードライブ+ | 切磋琢磨 | 輝け！+ | トレンドリーダー,トレンドリーダー,0,FullPower,chain,carry,post/score,翔び立て！++,オーバードライブ+,,1,0
+155,AS-WA3NCQXP,26,8,眠気 | 翔び立て！++ | 輝け！+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+155,AS-WA3NCQXP,28,9,オーバードライブ+ | 翔び立て！+ | 切磋琢磨 | トレンドリーダー+ | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+156,AS-DKGA23WQ,14,5,スピーチの基本 | 翔び立て！ | リスキーチャンス | 屋上からの景色+,,0,FullPower,,baseline,free,リスキーチャンス,リスキーチャンス,,0,0
+156,AS-DKGA23WQ,18,6,眠気 | 巻き返し+ | スピーチの基本,,0,FullPower,,reject,free,スピーチの基本,スピーチの基本,,0,0
+156,AS-DKGA23WQ,20,7,自己管理の基本+ | 眠気 | アッチェレランド,,0,FullPower,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+157,AS-BYF8GGWR,18,7,本領発揮 | 覚悟+ | 覚悟+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+157,AS-BYF8GGWR,19,8,嬉しい誤算+ | オーバードライブ+ | 翔び立て！++,,0,Preservation,,accept,free,结束回合,嬉しい誤算+,chain,1,0
+157,AS-BYF8GGWR,20,8,オーバードライブ+ | 翔び立て！++ | アイドルになります+,アイドルになります+,0,Preservation,chain,carry,post/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+157,AS-BYF8GGWR,21,8,翔び立て！++ | アイドルになります+,,0,Concentration,chain,carry,post/default,结束回合,结束回合,,0,0
+157,AS-BYF8GGWR,22,9,眠気 | わずかずつの歩み+ | 全身全霊+,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+158,AS-P8NM4YAA,10,4,トレンドリーダー++ | わずかずつの歩み+ | 夏夜に咲く思い出+ | アイドルになります++ | 理想のテンポ,,0,Preservation,,reject,free,アイドルになります++,アイドルになります++,,0,0
+158,AS-P8NM4YAA,13,5,カウントダウン+ | タフネス | 本領発揮,,0,Preservation,,baseline,free,タフネス,タフネス,,0,0
+158,AS-P8NM4YAA,18,6,トレンドリーダー+ | リスキーチャンス+ | 翔び立て！+ | なにかを続ける尊さ+ | オーバードライブ+,,0,FullPower,,accept,free,リスキーチャンス+,トレンドリーダー+,reserve,1,0
+158,AS-P8NM4YAA,19,6,リスキーチャンス+ | 翔び立て！+ | なにかを続ける尊さ+ | オーバードライブ+,,0,FullPower,reserve,carry,pre/extra,リスキーチャンス+,リスキーチャンス+,reserve,0,0
+158,AS-P8NM4YAA,20,6,翔び立て！+ | なにかを続ける尊さ+ | オーバードライブ+ | 心・技・体 | 理想のテンポ,心・技・体 | 理想のテンポ,0,FullPower,reserve,carry,post/score,なにかを続ける尊さ+,オーバードライブ+,reserve,1,0
+158,AS-P8NM4YAA,21,6,翔び立て！+ | なにかを続ける尊さ+ | 心・技・体 | 理想のテンポ,,0,FullPower,reserve,carry,post/extra,なにかを続ける尊さ+,なにかを続ける尊さ+,,0,0
+159,AS-3BB4BWTR,21,8,演出計画+ | ティーパーティ+ | 存在感++ | 嬉しい誤算 | トレーニングの成果,,0,Leisurely,,baseline,free,存在感++,存在感++,,0,0
+159,AS-3BB4BWTR,24,9,トレーニングの成果+ | スポットライト+ | 嬉しい誤算+ | 演出計画++ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+159,AS-3BB4BWTR,28,10,嬉しい誤算+ | 存在感+ | トレーニングの成果+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+160,AS-XPRY8BRF,23,7,演出計画++ | 存在感+ | スポットライト+ | リスキーチャンス+ | 輝け！+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+160,AS-XPRY8BRF,25,8,リスキーチャンス | 本領発揮+ | スポットライト+ | 存在感+ | 輝け！+,,0,Leisurely,,baseline,free,リスキーチャンス,リスキーチャンス,,0,0
+160,AS-XPRY8BRF,30,9,眠気 | リスキーチャンス+ | 存在感++ | トレンドリーダー+ | 本領発揮+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+161,AS-CFY7E95P,20,7,嬉しい誤算+ | エンターテイナー++ | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+161,AS-CFY7E95P,24,8,トレーニングの成果+ | 眠気 | エンターテイナー+ | トレンドリーダー++,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+161,AS-CFY7E95P,26,9,エンターテイナー+ | 嬉しい誤算 | オーバードライブ+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+162,AS-MPE5PSK3,8,5,自己管理の基本 | モチベ | 踏切の先に+,,0,Preservation,,baseline,free,pdrink_03-1-010,pdrink_03-1-010,,0,0
+162,AS-MPE5PSK3,10,6,眠気 | スピーチの基本 | レスポンスの基本,,0,Preservation,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+162,AS-MPE5PSK3,11,7,セッティング | 自己管理の基本+ | 眠気 | 踏切の先に+ | スピーチの基本,,0,FullPower,,reject,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+163,AS-Y4K4R52T,13,4,モチベ | 翔び立て！+ | オーバードライブ+ | 忍耐力++ | 踏切の先に+,,0,FullPower,,reject,free,モチベ,モチベ,,0,0
+163,AS-Y4K4R52T,20,5,眠気 | アイドルになります+ | ノンストップ,,0,FullPower,,baseline,free,ノンストップ,ノンストップ,,0,0
+163,AS-Y4K4R52T,22,6,眠気 | トレンドリーダー++ | 翔び立て！+ | アイドルになります+,,0,FullPower,,baseline,free,pdrink_00-3-005,pdrink_00-3-005,,0,0
+164,AS-JMYV3PZV,10,4,モチベ+ | 頂点へ+ | クライマックス | わたしは、風！+ | セッティング+,,0,FullPower,,baseline,free,モチベ+,モチベ+,,0,0
+164,AS-JMYV3PZV,15,5,トレーニングの成果 | オープニングアクト+ | 眠気,,0,FullPower,,accept,free,オープニングアクト+,オープニングアクト+,tempo,0,0
+164,AS-JMYV3PZV,16,5,トレーニングの成果 | 眠気,,0,FullPower,tempo,carry,pre/score,トレーニングの成果,トレーニングの成果,tempo,0,0
+164,AS-JMYV3PZV,17,6,アイドルになります+ | 国民的アイドル+ | 羽ばたけ！+,アイドルになります+ | 国民的アイドル+ | 羽ばたけ！+,1,FullPower,tempo,baseline,post/score,pdrink_00-2-010,pdrink_00-2-010,,0,0
+165,AS-3BB4BWTR,12,7,演出計画+++ | 存在感+ | 国民的アイドル+ | 積み重ね+ | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+165,AS-3BB4BWTR,17,9,アイドルになります+ | 嬉しい誤算+ | 積み重ね++ | 巻き返し++ | スポットライト+,,0,Leisurely,,accept,free,アイドルになります+,アイドルになります+,finish,0,0
+165,AS-3BB4BWTR,18,9,嬉しい誤算+ | 積み重ね++ | 巻き返し++ | スポットライト+,,0,Leisurely,finish,carry,pre/default,pdrink_00-3-001,pdrink_00-3-001,finish,0,0
+165,AS-3BB4BWTR,19,9,嬉しい誤算+ | 積み重ね++ | 巻き返し++ | スポットライト+,,0,Leisurely,finish,carry,pre/charge,スポットライト+,積み重ね++,finish,1,0
+165,AS-3BB4BWTR,20,9,嬉しい誤算+ | 巻き返し++ | スポットライト+,,0,Leisurely,finish,carry,wait,スポットライト+,スポットライト+,finish,0,0
+165,AS-3BB4BWTR,21,10,国民的アイドル+ | トレーニングの成果 | 全身全霊+ | 存在感+ | スポットライト+,国民的アイドル+ | トレーニングの成果 | 全身全霊+ | 存在感+ | スポットライト+,1,Leisurely,finish,accept,post/extra,存在感+,存在感+,finish,0,1
+165,AS-3BB4BWTR,22,10,国民的アイドル+ | トレーニングの成果 | 全身全霊+ | スポットライト+,,0,Leisurely,finish,carry,post/extra,スポットライト+,国民的アイドル+,,1,0
+166,AS-P8NM4YAA,10,4,タフネス | 理想のテンポ | 覚悟+,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+166,AS-P8NM4YAA,15,5,トレンドリーダー+ | 仕切り直し+ | 翔び立て！+ | なにかを続ける尊さ+ | カウントダウン+,,0,Preservation,,baseline,free,なにかを続ける尊さ+,なにかを続ける尊さ+,,0,0
+166,AS-P8NM4YAA,19,6,本領発揮 | カウントダウン++ | リスキーチャンス+ | わずかずつの歩み+ | 翔び立て！+,,0,FullPower,,accept,free,本領発揮,リスキーチャンス+,,1,0
+167,AS-WA3NCQXP,22,7,眠気 | オーバードライブ+ | 眠気 | トレンドリーダー | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+167,AS-WA3NCQXP,25,8,眠気 | 切磋琢磨+ | オーバードライブ+ | トレンドリーダー | 眠気,,0,FullPower,,accept,free,眠気,オーバードライブ+,refill,1,0
+167,AS-WA3NCQXP,26,8,眠気 | 切磋琢磨+ | トレンドリーダー | 眠気,,0,FullPower,refill,carry,pre/extra,眠気,トレンドリーダー,refill,1,0
+167,AS-WA3NCQXP,27,8,眠気 | 切磋琢磨+ | 眠気,,0,FullPower,refill,carry,pre/drink,眠気,pdrink_00-3-005,refill,1,0
+167,AS-WA3NCQXP,28,8,眠気 | 切磋琢磨+ | 眠気 | アイドルになります+,アイドルになります+,0,FullPower,refill,carry,post/default,眠気,眠気,refill,0,0
+167,AS-WA3NCQXP,29,9,眠気 | 眠気 | 輝け！+ | トレンドリーダー | オーバードライブ+,眠気 | 輝け！+ | トレンドリーダー | オーバードライブ+,1,FullPower,refill,baseline,post/score,輝け！+,輝け！+,,0,1
+168,AS-Y4K4R52T,23,4,オーバードライブ+ | トレンドリーダー+ | トレーニングの成果+ | 眠気 | 切磋琢磨+,,0,None,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+168,AS-Y4K4R52T,26,5,眠気 | 切磋琢磨+ | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+168,AS-Y4K4R52T,29,6,踏切の先に++ | 眠気 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+169,AS-MPE5PSK3,7,5,レスポンスの基本 | 忍耐力+ | アドリブの基本,,0,Preservation,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+169,AS-MPE5PSK3,8,6,スピーチの基本 | 盛り上げ上手 | セッティング | 踏切の先に+ | 忍耐力+,,0,FullPower,,baseline,free,盛り上げ上手,盛り上げ上手,,0,0
+169,AS-MPE5PSK3,12,7,クライマックス++ | 忍耐力+ | スピーチの基本 | 自己管理の基本 | 踏切の先に+,,0,FullPower,,reject,free,忍耐力+,忍耐力+,,0,0
+170,AS-JMYV3PZV,10,4,アイドルになります+ | リスキーチャンス+ | モチベ+ | 頂点へ+,,0,Preservation,,reject,free,pdrink_03-1-009,pdrink_03-1-009,,0,0
+170,AS-JMYV3PZV,17,5,覚悟+ | 輝け！+ | 眠気 | セッティング+ | わたしは、風！+,,0,FullPower,,accept,free,覚悟+,眠気,chain,1,0
+170,AS-JMYV3PZV,18,5,覚悟+ | 輝け！+ | セッティング+ | わたしは、風！+,,0,FullPower,chain,carry,pre/charge,覚悟+,覚悟+,chain,0,0
+170,AS-JMYV3PZV,19,5,輝け！+ | セッティング+ | わたしは、風！+,,0,FullPower,chain,carry,pre/default,セッティング+,セッティング+,chain,0,0
+170,AS-JMYV3PZV,20,6,国民的アイドル+ | 羽ばたけ！+ | 輝け！+ | アイドルになります+ | わたしは、風！+,国民的アイドル+ | 羽ばたけ！+ | アイドルになります+,1,FullPower,chain,baseline,post/extra,アイドルになります+,アイドルになります+,,0,1
+171,AS-DKGA23WQ,15,5,アッチェレランド | スピーチの基本 | 切磋琢磨 | 眠気,,0,FullPower,,accept,free,切磋琢磨,切磋琢磨,tempo,0,0
+171,AS-DKGA23WQ,16,5,アッチェレランド | スピーチの基本 | 眠気,,0,FullPower,tempo,carry,pre/score,アッチェレランド,アッチェレランド,tempo,0,0
+171,AS-DKGA23WQ,17,5,スピーチの基本 | 眠気,,0,FullPower,tempo,carry,pre/score,スピーチの基本,スピーチの基本,tempo,0,0
+171,AS-DKGA23WQ,18,6,自己管理の基本+ | 眠気 | 翔び立て！,自己管理の基本+ | 翔び立て！,1,None,tempo,accept,post/default,眠気,眠気,tempo,0,0
+171,AS-DKGA23WQ,19,7,巻き返し++ | 翔び立て！ | 切磋琢磨 | アイドルになります+,巻き返し++ | 切磋琢磨 | アイドルになります+,1,FullPower,tempo,baseline,post/charge,切磋琢磨,切磋琢磨,,0,1
+172,AS-BYF8GGWR,18,7,嬉しい誤算++ | 翔び立て！+ | リスキーチャンス+,,0,Preservation,,accept,free,リスキーチャンス+,リスキーチャンス+,reserve,0,0
+172,AS-BYF8GGWR,19,7,嬉しい誤算++ | 翔び立て！+ | 本領発揮 | アイドルになります+,本領発揮 | アイドルになります+,0,Preservation,reserve,carry,post/charge,嬉しい誤算++,嬉しい誤算++,reserve,0,0
+172,AS-BYF8GGWR,20,7,翔び立て！+ | 本領発揮 | アイドルになります+ | 覚悟+,覚悟+,0,Preservation,reserve,carry,post/charge,覚悟+,覚悟+,,0,1
+172,AS-BYF8GGWR,21,8,眠気 | 理想のテンポ+ | オーバードライブ++ | 羽ばたけ！++,,0,FullPower,,baseline,free,理想のテンポ+,理想のテンポ+,,0,0
+172,AS-BYF8GGWR,42,10,わずかずつの歩み+ | 眠気 | オーバードライブ+ | 羽ばたけ！+ | トレンドリーダー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+173,AS-CFY7E95P,18,7,盛り上げ上手+ | トレーニングの成果+ | 全身全霊,,0,Preservation,,baseline,free,全身全霊,全身全霊,,0,0
+173,AS-CFY7E95P,22,8,眠気 | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー+ | セッティング+,,0,FullPower,,accept,free,pdrink_00-2-008,眠気,,1,0
+173,AS-CFY7E95P,27,9,トレーニングの成果+ | トレーニングの成果++ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+174,AS-XPRY8BRF,20,7,国民的アイドル+ | 演出計画+ | 存在感+ | リスキーチャンス+ | タフネス+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+174,AS-XPRY8BRF,24,8,存在感++ | 本領発揮++ | 輝け！++ | トレンドリーダー+ | 羽ばたけ！+,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+174,AS-XPRY8BRF,28,9,リスキーチャンス+ | スポットライト+ | 輝け！+,,0,Leisurely,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+175,AS-4JS37VD8,17,7,リスキーチャンス+ | 本領発揮+ | 夏夜に咲く思い出+ | 輝け！+ | 翔び立て！+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+175,AS-4JS37VD8,22,8,国民的アイドル+ | スポットライト+ | 翔び立て！+ | アイドルになります+ | わたしは、風！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+175,AS-4JS37VD8,28,9,翔び立て！+ | 輝け！++ | スポットライト+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+176,AS-JMYV3PZV,11,4,国民的アイドル++ | クライマックス | 頂点へ+,,0,FullPower,,accept,free,pdrink_00-2-010,頂点へ+,,1,0
+176,AS-JMYV3PZV,14,5,ひと呼吸+ | トレーニングの成果 | リスキーチャンス+ | 羽ばたけ！+,,0,FullPower,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+176,AS-JMYV3PZV,17,6,輝け！+ | 眠気 | アイドルになります+ | セッティング+ | わたしは、風！+,,0,FullPower,,baseline,free,セッティング+,セッティング+,,0,0
+177,AS-XPRY8BRF,26,8,存在感+++ | リスキーチャンス+ | 本領発揮+ | スポットライト++ | トレーニングの成果+,,0,Leisurely,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+177,AS-XPRY8BRF,31,9,トレンドリーダー+ | スポットライト+ | 存在感+ | 演出計画+ | トレーニングの成果++,,0,Leisurely,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+177,AS-XPRY8BRF,36,10,眠気 | トレーニングの成果+ | 存在感+ | 輝け！+ | トレンドリーダー+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+178,AS-DKGA23WQ,13,5,眠気 | アドリブの基本 | アッチェレランド | 羽ばたけ！+ | タフネス+,,0,FullPower,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+178,AS-DKGA23WQ,16,6,巻き返し+ | 翔び立て！ | フルスロットル,,0,None,,baseline,free,巻き返し+,巻き返し+,,0,0
+178,AS-DKGA23WQ,17,7,切磋琢磨+ | スピーチの基本++ | 屋上からの景色+ | 羽ばたけ！+,,0,FullPower,,baseline,free,切磋琢磨+,切磋琢磨+,,0,0
+179,AS-WA3NCQXP,22,7,眠気 | 輝け！+ | 翔び立て！++ | 眠気 | トレンドリーダー,,0,FullPower,,baseline,free,翔び立て！++,翔び立て！++,,0,0
+179,AS-WA3NCQXP,24,8,オーバードライブ++ | 切磋琢磨+ | 眠気 | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+179,AS-WA3NCQXP,27,9,眠気 | 輝け！+ | 眠気 | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+180,AS-3BB4BWTR,17,7,自己管理の基本 | トレンドリーダー+ | アイドルになります+ | 嬉しい誤算 | トレーニングの成果,,0,Concentration,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+180,AS-3BB4BWTR,24,9,嬉しい誤算 | 存在感+ | スポットライト+ | 演出計画+ | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+180,AS-3BB4BWTR,26,10,トレーニングの成果 | スポットライト+ | 演出計画+ | 存在感+ | 嬉しい誤算,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+181,AS-MPE5PSK3,7,5,モチベ+ | 忍耐力++ | 眠気,,0,Preservation,,reject,free,忍耐力++,忍耐力++,,0,0
+181,AS-MPE5PSK3,9,6,アドリブの基本 | セッティング | レスポンスの基本,,0,Preservation,,baseline,free,セッティング,セッティング,,0,0
+181,AS-MPE5PSK3,10,7,スピーチの基本 | カウントダウン | 叶えたい夢+ | スピーチの基本+ | 踏切の先に++,,0,FullPower,,accept,free,叶えたい夢+,叶えたい夢+,refill,0,0
+181,AS-MPE5PSK3,11,7,スピーチの基本 | カウントダウン | スピーチの基本+ | 踏切の先に++,,0,FullPower,refill,carry,pre/drink,pdrink_00-2-010,pdrink_00-2-008,refill,1,0
+181,AS-MPE5PSK3,12,7,スピーチの基本 | カウントダウン | スピーチの基本+ | 踏切の先に++,,0,FullPower,refill,carry,pre/drink,pdrink_00-2-010,pdrink_00-2-010,refill,0,0
+181,AS-MPE5PSK3,13,7,スピーチの基本 | カウントダウン | スピーチの基本+ | 踏切の先に++ | トレーニングの成果+,トレーニングの成果+,0,FullPower,refill,carry,post/score,スピーチの基本+,スピーチの基本+,refill,0,0
+181,AS-MPE5PSK3,14,7,スピーチの基本 | カウントダウン | 踏切の先に++ | トレーニングの成果+,,0,FullPower,refill,carry,post/score,踏切の先に++,踏切の先に++,,0,0
+182,AS-4JS37VD8,19,7,国民的アイドル+ | トレーニングの成果+ | わたしは、風！+ | アイドルになります+ | 輝け！+,,0,FullPower,,reject,free,国民的アイドル+,国民的アイドル+,,0,0
+182,AS-4JS37VD8,25,8,トレーニングの成果+ | 輝け！+ | スポットライト++ | わたしは、風！+,,0,FullPower,,reject,free,輝け！+,輝け！+,,0,0
+182,AS-4JS37VD8,27,9,スポットライト+ | 輝け！+ | わたしは、風！+ | トレーニングの成果+,,0,FullPower,,accept,free,輝け！+,輝け！+,chain,0,0
+182,AS-4JS37VD8,28,9,スポットライト+ | わたしは、風！+ | トレーニングの成果+,,0,FullPower,chain,carry,pre/score,pdrink_03-3-011,わたしは、風！+,chain,1,0
+183,AS-CFY7E95P,18,7,眠気 | 忍耐力++ | エンターテイナー+ | トレンドリーダー+,,0,FullPower,,reject,free,眠気,眠気,,0,0
+183,AS-CFY7E95P,23,8,レスポンスの基本 | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー++,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+183,AS-CFY7E95P,26,9,眠気 | オーバードライブ+ | エンターテイナー+,,0,Preservation,,accept,free,pdrink_00-3-005,pdrink_00-3-005,finish,0,0
+183,AS-CFY7E95P,27,9,眠気 | オーバードライブ+ | エンターテイナー+ | アイドル魂+,アイドル魂+,0,Preservation,finish,carry,post/score,エンターテイナー+,オーバードライブ+,finish,1,0
+183,AS-CFY7E95P,28,9,眠気 | エンターテイナー+ | アイドル魂+,,0,Concentration,finish,carry,post/score,エンターテイナー+,エンターテイナー+,,0,0
+184,AS-BYF8GGWR,17,7,仕切り直し++ | わずかずつの歩み+ | オーバードライブ++,,0,Preservation,,reject,free,オーバードライブ++,オーバードライブ++,,0,0
+184,AS-BYF8GGWR,19,8,理想のテンポ | 眠気 | 嬉しい誤算+,,0,Preservation,,reject,free,眠気,眠気,,0,0
+184,AS-BYF8GGWR,21,9,覚悟+ | タフネス | 本領発揮+,,0,Preservation,,reject,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+185,AS-Y4K4R52T,7,4,第一印象 | 翔び立て！+ | トレンドリーダー++ | 忍耐力+ | 踏切の先に+,,0,FullPower,,reject,free,第一印象,第一印象,,0,0
+185,AS-Y4K4R52T,13,5,全身全霊+ | 眠気 | 盛り上げ上手+,,0,Preservation,,baseline,free,全身全霊+,全身全霊+,,0,0
+185,AS-Y4K4R52T,20,6,オーバードライブ+ | 翔び立て！++ | 眠気 | トレンドリーダー+ | アイドルになります+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+186,AS-P8NM4YAA,10,4,翔び立て！++ | 仕切り直し+ | リスキーチャンス+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+186,AS-P8NM4YAA,11,5,アイドルになります+ | なにかを続ける尊さ+ | タフネス,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+186,AS-P8NM4YAA,17,6,盛り上げ上手+ | 眠気 | わずかずつの歩み+ | アイドルになります+,,0,FullPower,,reject,free,眠気,眠気,,0,0
+187,AS-JMYV3PZV,12,4,ひと呼吸+ | 輝け！+ | インフルエンサー,,0,FullPower,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+187,AS-JMYV3PZV,15,5,覚悟+ | 国民的アイドル+ | 羽ばたけ！+,,0,FullPower,,reject,free,覚悟+,覚悟+,,0,0
+187,AS-JMYV3PZV,18,6,ひと呼吸+ | 輝け！+ | 眠気 | わたしは、風！++ | 羽ばたけ！+,,0,FullPower,,baseline,free,ひと呼吸+,ひと呼吸+,,0,0
+188,AS-Y4K4R52T,10,4,インフルエンサー+ | 頂点へ | 翔び立て！+ | トレンドリーダー+ | 忍耐力+,,0,FullPower,,reject,free,忍耐力+,忍耐力+,,0,0
+188,AS-Y4K4R52T,23,5,ノンストップ | 翔び立て！+ | 眠気 | トレンドリーダー++ | セッティング,,0,FullPower,,accept,free,セッティング,セッティング,reserve,0,0
+188,AS-Y4K4R52T,24,5,ノンストップ | 翔び立て！+ | 眠気 | トレンドリーダー++,,0,FullPower,reserve,carry,pre/score,トレンドリーダー++,トレンドリーダー++,reserve,0,0
+188,AS-Y4K4R52T,25,6,切磋琢磨+ | 踏切の先に+ | オーバードライブ+ | トレンドリーダー++,切磋琢磨+ | 踏切の先に+ | オーバードライブ+ | トレンドリーダー++,1,FullPower,reserve,baseline,post/score,トレンドリーダー++,トレンドリーダー++,,0,1
+189,AS-BYF8GGWR,15,7,オーバードライブ+ | 嬉しい誤算++ | リスキーチャンス+,,0,Concentration,,reject,free,结束回合,结束回合,,0,0
+189,AS-BYF8GGWR,16,8,全身全霊+ | アイドルになります+ | 全身全霊+,,0,Concentration,,accept,free,全身全霊+,结束回合,,1,0
+189,AS-BYF8GGWR,17,9,わずかずつの歩み+ | カウントダウン+ | トレンドリーダー+,,0,Concentration,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+190,AS-4JS37VD8,20,7,クライマックス | わたしは、風！+ | スポットライト++ | 心・技・体+ | 輝け！+,,0,FullPower,,baseline,free,スポットライト++,スポットライト++,,0,0
+190,AS-4JS37VD8,22,8,国民的アイドル+ | アイドルになります+ | クライマックス | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+190,AS-4JS37VD8,28,9,クライマックス | 輝け！+ | わたしは、風！+ | スポットライト+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+191,AS-XPRY8BRF,25,7,演出計画+ | 輝け！+ | 存在感+ | スポットライト++ | リスキーチャンス,,0,Leisurely,,accept,free,存在感+,存在感+,reserve,0,0
+191,AS-XPRY8BRF,26,7,演出計画+ | 輝け！+ | スポットライト++ | リスキーチャンス,,0,Leisurely,reserve,carry,pre/drink,スポットライト++,pdrink_03-3-011,reserve,1,0
+191,AS-XPRY8BRF,28,8,本領発揮+ | リスキーチャンス | 演出計画+ | スポットライト+ | 輝け！+,本領発揮+ | スポットライト+,1,Leisurely,reserve,carry,post/extra,リスキーチャンス,リスキーチャンス,reserve,0,0
+191,AS-XPRY8BRF,29,8,本領発揮+ | 演出計画+ | スポットライト+ | 輝け！+ | 存在感+,存在感+,0,Leisurely,reserve,carry,post/extra,pdrink_00-3-001,存在感+,,1,1
+191,AS-XPRY8BRF,35,9,眠気 | 演出計画+ | トレンドリーダー++ | 存在感+ | 輝け！++,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+191,AS-XPRY8BRF,39,10,スポットライト+ | 存在感+ | 眠気 | トレンドリーダー+ | 輝け！+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+192,AS-WA3NCQXP,21,7,眠気 | 翔び立て！+ | 輝け！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,accept,free,オーバードライブ+,輝け！+,chain,1,0
+192,AS-WA3NCQXP,22,7,眠気 | 翔び立て！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,chain,carry,pre/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+192,AS-WA3NCQXP,23,7,眠気 | 翔び立て！+ | トレンドリーダー,,0,FullPower,chain,carry,pre/extra,pdrink_00-2-010,トレンドリーダー,chain,1,0
+192,AS-WA3NCQXP,24,8,眠気 | 眠気 | 切磋琢磨 | トレンドリーダー,眠気 | 切磋琢磨 | トレンドリーダー,1,FullPower,chain,reject,post/score,pdrink_00-2-010,pdrink_00-2-010,,0,0
+192,AS-WA3NCQXP,27,9,オーバードライブ+ | 輝け！+ | 眠気 | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+193,AS-CFY7E95P,12,7,トレーニングの成果++ | 全身全霊 | セッティング | トレーニングの成果+ | 踏切の先に+,,0,FullPower,,baseline,free,踏切の先に+,踏切の先に+,,0,0
+193,AS-CFY7E95P,18,8,心・技・体+ | オーバードライブ++ | アドリブの基本,,0,Preservation,,reject,free,アドリブの基本,アドリブの基本,,0,0
+193,AS-CFY7E95P,19,9,オーバードライブ+ | トレーニングの成果+++ | レスポンスの基本 | トレンドリーダー++,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+194,AS-MPE5PSK3,6,5,レスポンスの基本 | インフルエンサー+ | 盛り上げ上手 | 踏切の先に+ | スピーチの基本,,0,FullPower,,baseline,free,盛り上げ上手,盛り上げ上手,,0,0
+194,AS-MPE5PSK3,9,6,トレーニングの成果+ | 忍耐力+ | セッティング+ | 一心不乱+,,0,None,,accept,free,pdrink_00-2-010,pdrink_03-1-010,,1,0
+194,AS-MPE5PSK3,12,7,アドリブの基本 | インフルエンサー++ | スピーチの基本 | 踏切の先に+ | 忍耐力+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+195,AS-3BB4BWTR,23,8,演出計画+ | トレーニングの成果 | 存在感++ | 嬉しい誤算+ | スポットライト+,,0,Leisurely,,baseline,free,存在感++,存在感++,,0,0
+195,AS-3BB4BWTR,25,9,演出計画+ | トレーニングの成果+ | 存在感+ | スポットライト+ | 嬉しい誤算+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+195,AS-3BB4BWTR,29,10,存在感+ | 嬉しい誤算+ | トレーニングの成果 | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+196,AS-P8NM4YAA,9,4,覚悟+ | 全身全霊+ | カウントダウン+,,0,Preservation,,reject,free,全身全霊+,全身全霊+,,0,0
+196,AS-P8NM4YAA,16,5,タフネス | 覚悟+ | 理想のテンポ,,0,Preservation,,accept,free,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+196,AS-P8NM4YAA,17,5,タフネス | 覚悟+ | 理想のテンポ | 盛り上げ上手+ | オーバードライブ+,盛り上げ上手+ | オーバードライブ+,0,Preservation,chain,carry,post/extra,タフネス,タフネス,chain,0,0
+196,AS-P8NM4YAA,18,5,覚悟+ | 理想のテンポ | 盛り上げ上手+ | オーバードライブ+,,0,Preservation,chain,carry,post/extra,盛り上げ上手+,オーバードライブ+,,1,0
+196,AS-P8NM4YAA,21,6,本領発揮+ | 翔び立て！++ | アイドルになります+ | リスキーチャンス+ | 心・技・体,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+197,AS-DKGA23WQ,11,5,自己管理の基本++ | 眠気 | アドリブの基本 | 羽ばたけ！+ | タフネス+,,0,FullPower,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+197,AS-DKGA23WQ,14,6,スピーチの基本 | 巻き返し+ | 眠気 | 羽ばたけ！+,,0,FullPower,,baseline,free,巻き返し+,巻き返し+,,0,0
+197,AS-DKGA23WQ,17,7,屋上からの景色+ | 翔び立て！ | アッチェレランド+ | 羽ばたけ！+,,0,FullPower,,baseline,free,屋上からの景色+,屋上からの景色+,,0,0
+198,AS-MPE5PSK3,7,5,インフルエンサー+ | 自己管理の基本 | 忍耐力+++,,0,Concentration,,accept,free,pdrink_00-2-010,pdrink_03-1-010,chain,1,0
+198,AS-MPE5PSK3,8,5,インフルエンサー+ | 自己管理の基本 | 忍耐力+++,,0,Preservation,chain,carry,pre/extra,インフルエンサー+,インフルエンサー+,chain,0,0
+198,AS-MPE5PSK3,9,5,自己管理の基本 | 忍耐力+++ | アドリブの基本,アドリブの基本,0,Preservation,chain,carry,post/score,pdrink_00-2-010,アドリブの基本,chain,1,1
+198,AS-MPE5PSK3,10,6,トレーニングの成果+ | セッティング | 盛り上げ上手+ | レスポンスの基本 | 踏切の先に+,トレーニングの成果+ | セッティング | 盛り上げ上手+ | レスポンスの基本 | 踏切の先に+,1,FullPower,chain,baseline,post/charge,盛り上げ上手+,盛り上げ上手+,,0,1
+198,AS-MPE5PSK3,13,7,総合芸術+ | 忍耐力+ | トレーニングの成果+ | レスポンスの基本 | 自己管理の基本,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+199,AS-Y4K4R52T,7,4,全身全霊+ | トレーニングの成果+ | インフルエンサー+ | トレンドリーダー+ | 踏切の先に+,,0,FullPower,,baseline,free,踏切の先に+,踏切の先に+,,0,0
+199,AS-Y4K4R52T,21,5,ノンストップ | 眠気 | 翔び立て！+ | 盛り上げ上手++ | トレンドリーダー+,,0,FullPower,,baseline,free,盛り上げ上手++,盛り上げ上手++,,0,0
+199,AS-Y4K4R52T,23,6,翔び立て！+ | 眠気 | オーバードライブ++ | トレンドリーダー+ | セッティング,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+200,AS-XPRY8BRF,24,7,リスキーチャンス | 本領発揮+ | スポットライト+ | 演出計画+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+200,AS-XPRY8BRF,26,8,国民的アイドル+ | 輝け！+ | 本領発揮+ | 演出計画+ | 存在感++,,0,Leisurely,,accept,free,存在感++,存在感++,charge,0,0
+200,AS-XPRY8BRF,27,8,国民的アイドル+ | 輝け！+ | 本領発揮+ | 演出計画+,,0,Leisurely,charge,carry,pre/charge,结束回合,輝け！+,charge,1,0
+200,AS-XPRY8BRF,28,9,スポットライト+ | リスキーチャンス | 国民的アイドル+ | 存在感+,スポットライト+ | リスキーチャンス | 存在感+,1,Leisurely,charge,baseline,post/charge,リスキーチャンス,リスキーチャンス,,0,1
+201,AS-JMYV3PZV,9,4,セッティング+ | 心・技・体++ | インフルエンサー+,,0,Preservation,,accept,free,pdrink_03-1-009,pdrink_03-1-009,charge,0,0
+201,AS-JMYV3PZV,10,4,セッティング+ | 心・技・体++ | インフルエンサー+,,0,Concentration,charge,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,charge,0,0
+201,AS-JMYV3PZV,11,4,セッティング+ | 心・技・体++ | インフルエンサー+ | モチベ+ | ひと呼吸+,モチベ+ | ひと呼吸+,0,Concentration,charge,carry,post/default,pdrink_03-1-010,pdrink_03-1-010,charge,0,0
+201,AS-JMYV3PZV,12,4,セッティング+ | 心・技・体++ | インフルエンサー+ | モチベ+ | ひと呼吸+,,0,Preservation,charge,carry,post/charge,モチベ+,モチベ+,,0,0
+201,AS-JMYV3PZV,16,5,寒空リサイタル+ | 輝け！+ | 羽ばたけ！+ | ひと呼吸+,,0,FullPower,,accept,free,羽ばたけ！+,寒空リサイタル+,chain,1,0
+201,AS-JMYV3PZV,17,5,輝け！+ | 羽ばたけ！+ | ひと呼吸+,,0,FullPower,chain,carry,pre/score,羽ばたけ！+,輝け！+,chain,1,0
+201,AS-JMYV3PZV,18,6,わたしは、風！+ | クライマックス | 国民的アイドル+ | 本領発揮+,わたしは、風！+ | クライマックス | 国民的アイドル+ | 本領発揮+,1,FullPower,chain,baseline,post/score,わたしは、風！+,わたしは、風！+,,0,1
+202,AS-BYF8GGWR,19,8,本領発揮 | 総合芸術+ | オーバードライブ+,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+202,AS-BYF8GGWR,22,9,眠気 | なにかを続ける尊さ+ | 嬉しい誤算+,,0,Preservation,,reject,free,なにかを続ける尊さ+,なにかを続ける尊さ+,,0,0
+202,AS-BYF8GGWR,24,10,リスキーチャンス+ | 覚悟+ | オーバードライブ+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+203,AS-P8NM4YAA,12,4,モチベ | 盛り上げ上手+ | 翔び立て！+,,0,Preservation,,accept,free,pdrink_03-3-011,モチベ,chain,1,0
+203,AS-P8NM4YAA,13,4,盛り上げ上手+ | 翔び立て！+,,0,Preservation,chain,carry,pre/draw,盛り上げ上手+,盛り上げ上手+,chain,0,0
+203,AS-P8NM4YAA,14,5,夏夜に咲く思い出+ | タフネス | 覚悟+ | わずかずつの歩み+ | 心・技・体+,夏夜に咲く思い出+ | タフネス | 覚悟+ | わずかずつの歩み+ | 心・技・体+,1,Preservation,chain,reject,post/extra,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,1
+203,AS-P8NM4YAA,18,6,本領発揮 | オーバードライブ+ | 理想のテンポ | 輝け！++,,0,FullPower,,accept,free,輝け！++,理想のテンポ,,1,0
+204,AS-WA3NCQXP,23,7,眠気 | オーバードライブ+ | 輝け！+ | 総合芸術+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+204,AS-WA3NCQXP,28,8,眠気 | 切磋琢磨 | オーバードライブ+ | 総合芸術+,,0,None,,baseline,free,眠気,眠気,,0,0
+204,AS-WA3NCQXP,29,9,眠気 | 切磋琢磨 | オーバードライブ+ | 輝け！+ | トレンドリーダー,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+205,AS-CFY7E95P,12,7,嬉しい誤算 | アイドルになります+ | トレーニングの成果+,,0,Preservation,,reject,free,嬉しい誤算,嬉しい誤算,,0,0
+205,AS-CFY7E95P,13,8,全身全霊 | オーバードライブ+ | セッティング+ | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,accept,free,pdrink_00-2-008,トレーニングの成果+,,1,0
+205,AS-CFY7E95P,20,9,カウントダウン | オーバードライブ+ | トレーニングの成果++ | トレンドリーダー+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+206,AS-DKGA23WQ,13,5,自己管理の基本++ | 切磋琢磨++ | 眠気,,0,FullPower,,baseline,free,切磋琢磨++,切磋琢磨++,,0,0
+206,AS-DKGA23WQ,16,6,巻き返し+ | フルスロットル | タフネス++,,0,None,,baseline,free,巻き返し+,巻き返し+,,0,0
+206,AS-DKGA23WQ,17,7,アッチェレランド | 翔び立て！ | タフネス+ | ハッスル+,,0,FullPower,,reject,free,ハッスル+,ハッスル+,,0,0
+207,AS-3BB4BWTR,18,7,スポットライト+ | 演出計画++ | 嬉しい誤算+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+207,AS-3BB4BWTR,20,8,トレーニングの成果 | 嬉しい誤算+ | 存在感+ | スポットライト+ | 演出計画+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+207,AS-3BB4BWTR,22,9,存在感+ | トレーニングの成果 | スポットライト+ | 演出計画+ | 嬉しい誤算+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+208,AS-4JS37VD8,20,7,国民的アイドル+ | わたしは、風！+ | クライマックス | 輝け！++ | スポットライト+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+208,AS-4JS37VD8,26,8,クライマックス | 輝け！++ | わたしは、風！+ | スポットライト+,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+208,AS-4JS37VD8,28,9,クライマックス | スポットライト+ | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+209,AS-JMYV3PZV,6,4,インフルエンサー | リスキーチャンス++ | ひと呼吸++,,0,Preservation,,reject,free,インフルエンサー,インフルエンサー,,0,0
+209,AS-JMYV3PZV,14,5,国民的アイドル+ | 羽ばたけ！+ | 眠気 | セッティング+ | わたしは、風！+,,0,FullPower,,reject,free,セッティング+,セッティング+,,0,0
+209,AS-JMYV3PZV,17,6,トレーニングの成果 | ティーパーティ+ | 輝け！+ | 羽ばたけ！++,,0,FullPower,,accept,free,羽ばたけ！++,羽ばたけ！++,charge,0,0
+209,AS-JMYV3PZV,18,6,トレーニングの成果 | ティーパーティ+ | 輝け！+,,0,FullPower,charge,carry,pre/score,トレーニングの成果,トレーニングの成果,charge,0,0
+210,AS-4JS37VD8,17,7,覚悟++ | 全身全霊+ | 輝け！+ | 頂点へ+,,0,FullPower,,accept,free,頂点へ+,頂点へ+,chain,0,0
+210,AS-4JS37VD8,18,7,覚悟++ | 全身全霊+ | 輝け！+,,0,FullPower,chain,carry,pre/extra,全身全霊+,全身全霊+,chain,0,0
+210,AS-4JS37VD8,19,7,覚悟++ | 輝け！+ | 国民的アイドル+ | わたしは、風！+ | ティーパーティ+,国民的アイドル+ | わたしは、風！+ | ティーパーティ+,0,FullPower,chain,carry,post/extra,ティーパーティ+,ティーパーティ+,chain,0,1
+210,AS-4JS37VD8,20,7,覚悟++ | 輝け！+ | 国民的アイドル+ | わたしは、風！+ | アイドルになります+,アイドルになります+,0,FullPower,chain,carry,post/extra,覚悟++,国民的アイドル+,,1,0
+210,AS-4JS37VD8,25,8,輝け！+ | わたしは、風！+ | スポットライト+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+210,AS-4JS37VD8,27,9,わたしは、風！++ | 輝け！++ | スポットライト+,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+211,AS-3BB4BWTR,20,8,存在感+ | 演出計画+ | 巻き返し | 積み重ね+ | 嬉しい誤算,,0,Concentration,,baseline,free,存在感+,存在感+,,0,0
+211,AS-3BB4BWTR,22,9,トレーニングの成果 | 国民的アイドル+ | アイドルになります++ | スポットライト++,,0,Leisurely,,reject,free,国民的アイドル+,国民的アイドル+,,0,0
+211,AS-3BB4BWTR,24,10,積み重ね+ | 嬉しい誤算 | 存在感+ | 演出計画+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+212,AS-P8NM4YAA,8,4,全身全霊+ | 覚悟+ | リスキーチャンス+,,0,Preservation,,reject,free,全身全霊+,全身全霊+,,0,0
+212,AS-P8NM4YAA,16,5,理想のテンポ | 覚悟+ | 心・技・体 | 本領発揮 | トレンドリーダー+,,0,FullPower,,baseline,free,心・技・体,心・技・体,,0,0
+212,AS-P8NM4YAA,32,7,眠気 | わずかずつの歩み+ | オーバードライブ+ | 羽ばたけ！+ | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+213,AS-XPRY8BRF,23,7,リスキーチャンス | 存在感+ | 演出計画+ | タフネス+ | 輝け！+,,0,Leisurely,,baseline,free,タフネス+,タフネス+,,0,0
+213,AS-XPRY8BRF,26,8,本領発揮+ | トレーニングの成果+ | スポットライト+ | 存在感+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+213,AS-XPRY8BRF,30,9,演出計画+ | 輝け！+ | リスキーチャンス | トレンドリーダー+ | 本領発揮++,,0,FullPower,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+214,AS-WA3NCQXP,21,7,眠気 | 輝け！+ | 切磋琢磨 | トレンドリーダー | オーバードライブ+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+214,AS-WA3NCQXP,24,8,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,切磋琢磨,切磋琢磨,,0,0
+214,AS-WA3NCQXP,28,9,眠気 | 切磋琢磨 | 眠気 | オーバードライブ+,,0,None,,baseline,free,眠気,眠気,,0,0
+215,AS-CFY7E95P,17,7,忍耐力+ | セッティング | オーバードライブ+,,0,Preservation,,accept,free,pdrink_00-3-005,pdrink_00-3-005,chain,0,0
+215,AS-CFY7E95P,18,7,忍耐力+ | セッティング | オーバードライブ+ | 叶えたい夢+,叶えたい夢+,0,Preservation,chain,carry,post/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+215,AS-CFY7E95P,19,7,忍耐力+ | セッティング | 叶えたい夢+,,0,Concentration,chain,carry,post/default,pdrink_00-3-005,pdrink_00-3-005,,0,0
+215,AS-CFY7E95P,24,8,叶えたい夢+ | レスポンスの基本 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,accept,free,トレーニングの成果+,トレーニングの成果+,chain,0,0
+215,AS-CFY7E95P,25,8,叶えたい夢+ | レスポンスの基本 | トレンドリーダー+,,0,FullPower,chain,carry,pre/extra,レスポンスの基本,トレンドリーダー+,chain,1,0
+215,AS-CFY7E95P,26,9,オーバードライブ+ | 叶えたい夢+ | レスポンスの基本 | トレンドリーダー++,オーバードライブ+ | トレンドリーダー++,1,FullPower,chain,baseline,post/score,オーバードライブ+,オーバードライブ+,,0,1
+216,AS-DKGA23WQ,16,5,アドリブの基本 | 巻き返し+ | アッチェレランド++ | 屋上からの景色+,,0,FullPower,,accept,free,屋上からの景色+,アッチェレランド++,finish,1,0
+216,AS-DKGA23WQ,17,5,アドリブの基本 | 巻き返し+ | 屋上からの景色+,,0,FullPower,finish,carry,pre/score,巻き返し+,アドリブの基本,finish,1,0
+216,AS-DKGA23WQ,18,5,巻き返し+ | 屋上からの景色+,,0,FullPower,finish,carry,pre/charge,屋上からの景色+,屋上からの景色+,finish,0,0
+216,AS-DKGA23WQ,19,6,切磋琢磨 | スピーチの基本 | レスポンスの基本,切磋琢磨 | スピーチの基本 | レスポンスの基本,1,FullPower,finish,accept,post/score,スピーチの基本,スピーチの基本,chain,0,1
+216,AS-DKGA23WQ,20,6,切磋琢磨 | レスポンスの基本,,0,FullPower,chain,carry,pre/default,レスポンスの基本,レスポンスの基本,chain,0,0
+216,AS-DKGA23WQ,21,7,アッチェレランド++ | 翔び立て！ | 巻き返し+ | 切磋琢磨,アッチェレランド++ | 翔び立て！ | 巻き返し+,1,FullPower,chain,baseline,post/score,巻き返し+,巻き返し+,,0,1
+217,AS-BYF8GGWR,24,8,本領発揮 | 理想のテンポ | わずかずつの歩み++,,0,Concentration,,accept,free,结束回合,结束回合,finish,0,0
+217,AS-BYF8GGWR,25,9,オーバードライブ++ | 翔び立て！+ | リスキーチャンス+,オーバードライブ++ | 翔び立て！+ | リスキーチャンス+,1,Concentration,finish,reject,post/score,オーバードライブ++,オーバードライブ++,,0,1
+217,AS-BYF8GGWR,28,10,眠気 | エンターテイナー+ | 翔び立て！+,,0,Preservation,,reject,free,眠気,眠気,,0,0
+218,AS-Y4K4R52T,17,4,ノンストップ | 翔び立て！+ | 覚悟 | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+218,AS-Y4K4R52T,21,5,頂点へ | 夏夜に咲く思い出+ | オーバードライブ+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+218,AS-Y4K4R52T,25,6,眠気 | 翔び立て！+ | ノンストップ | トレンドリーダー+,,0,FullPower,,reject,free,翔び立て！+,翔び立て！+,,0,0
+219,AS-MPE5PSK3,7,5,セッティング+ | スピーチの基本 | 本領発揮+ | 踏切の先に+,,0,FullPower,,accept,free,pdrink_03-1-010,pdrink_03-1-010,tempo,0,0
+219,AS-MPE5PSK3,8,5,セッティング+ | スピーチの基本 | 本領発揮+ | 踏切の先に+,,0,FullPower,tempo,carry,pre/score,本領発揮+,スピーチの基本,tempo,1,0
+219,AS-MPE5PSK3,9,5,セッティング+ | 本領発揮+ | 踏切の先に+,,0,FullPower,tempo,carry,pre/charge,本領発揮+,本領発揮+,tempo,0,0
+219,AS-MPE5PSK3,10,5,セッティング+ | 踏切の先に+,,0,FullPower,tempo,carry,wait,结束回合,结束回合,tempo,0,0
+219,AS-MPE5PSK3,11,6,スピーチの基本 | レスポンスの基本 | アドリブの基本,スピーチの基本 | レスポンスの基本 | アドリブの基本,1,None,tempo,baseline,post/drink,レスポンスの基本,レスポンスの基本,,0,1
+219,AS-MPE5PSK3,12,7,レスポンスの基本 | カウントダウン | セッティング | 忍耐力+ | アドリブの基本,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+220,AS-CFY7E95P,15,7,セッティング | トレーニングの成果+ | アドリブの基本,,0,Preservation,,baseline,free,セッティング,セッティング,,0,0
+220,AS-CFY7E95P,16,8,トレンドリーダー++ | トレーニングの成果+ | トレーニングの成果+ | オーバードライブ+,,0,FullPower,,reject,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+220,AS-CFY7E95P,21,9,眠気 | アドリブの基本 | オーバードライブ+ | トレンドリーダー++,,0,FullPower,,baseline,free,pdrink_00-3-005,pdrink_00-3-005,,0,0
+221,AS-BYF8GGWR,16,7,リスキーチャンス+ | 覚悟+ | 本領発揮,,0,Preservation,,accept,free,结束回合,pdrink_03-3-011,chain,1,0
+221,AS-BYF8GGWR,18,8,理想のテンポ | 全身全霊+ | なにかを続ける尊さ+,理想のテンポ | 全身全霊+ | なにかを続ける尊さ+,1,Preservation,chain,carry,post/extra,なにかを続ける尊さ+,なにかを続ける尊さ+,chain,0,1
+221,AS-BYF8GGWR,19,8,理想のテンポ | 全身全霊+,,0,Preservation,chain,carry,post/default,结束回合,结束回合,,0,0
+221,AS-BYF8GGWR,20,9,トレンドリーダー+ | タフネス | オーバードライブ+,,0,Preservation,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+221,AS-BYF8GGWR,26,10,仕切り直し+ | 嬉しい誤算+ | 翔び立て！+ | 理想のテンポ,,0,Preservation,,accept,free,仕切り直し+,仕切り直し+,charge,0,0
+221,AS-BYF8GGWR,27,10,わずかずつの歩み+ | 全身全霊+ | オーバードライブ+ | リスキーチャンス+ | 覚悟+,わずかずつの歩み+ | 全身全霊+ | オーバードライブ+ | リスキーチャンス+ | 覚悟+,0,Preservation,charge,carry,post/charge,リスキーチャンス+,リスキーチャンス+,charge,0,1
+221,AS-BYF8GGWR,28,10,わずかずつの歩み+ | 全身全霊+ | オーバードライブ+ | 覚悟+ | 本領発揮,本領発揮,0,Preservation,charge,carry,post/charge,オーバードライブ+,オーバードライブ+,,0,0
+222,AS-WA3NCQXP,19,7,オーバードライブ+ | トレンドリーダー | 翔び立て！+ | 切磋琢磨,,0,FullPower,,accept,free,トレンドリーダー,翔び立て！+,reserve,1,0
+222,AS-WA3NCQXP,20,7,オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,reserve,carry,pre/score,pdrink_00-2-010,トレンドリーダー,reserve,1,0
+222,AS-WA3NCQXP,21,8,輝け！++ | アイドルになります+ | オーバードライブ++ | トレンドリーダー | 切磋琢磨,輝け！++ | アイドルになります+ | オーバードライブ++ | トレンドリーダー,1,FullPower,reserve,accept,post/extra,アイドルになります+,pdrink_00-2-010,chain,1,0
+222,AS-WA3NCQXP,22,8,輝け！++ | アイドルになります+ | オーバードライブ++ | トレンドリーダー | 切磋琢磨,,0,FullPower,chain,carry,pre/extra,アイドルになります+,アイドルになります+,chain,0,0
+222,AS-WA3NCQXP,23,8,輝け！++ | オーバードライブ++ | トレンドリーダー | 切磋琢磨,,0,FullPower,chain,carry,pre/score,オーバードライブ++,オーバードライブ++,chain,0,0
+222,AS-WA3NCQXP,24,8,輝け！++ | トレンドリーダー | 切磋琢磨,,0,FullPower,chain,carry,wait,輝け！++,輝け！++,chain,0,0
+222,AS-WA3NCQXP,25,8,トレンドリーダー | 切磋琢磨,,0,FullPower,chain,carry,wait,トレンドリーダー,トレンドリーダー,chain,0,0
+222,AS-WA3NCQXP,26,9,眠気 | オーバードライブ++ | 輝け！++ | トレンドリーダー+ | 切磋琢磨,眠気 | オーバードライブ++ | 輝け！++ | トレンドリーダー+,1,FullPower,chain,baseline,post/score,オーバードライブ++,オーバードライブ++,,0,1
+223,AS-DKGA23WQ,14,5,屋上からの景色++ | 巻き返し+ | 頂点へ++ | タフネス+,,0,FullPower,,baseline,free,屋上からの景色++,屋上からの景色++,,0,0
+223,AS-DKGA23WQ,18,6,眠気 | 翔び立て！ | 切磋琢磨+,,0,FullPower,,reject,free,切磋琢磨+,切磋琢磨+,,0,0
+223,AS-DKGA23WQ,21,7,頂点へ+ | アッチェレランド+ | 眠気,,0,None,,reject,free,结束回合,结束回合,,0,0
+224,AS-3BB4BWTR,24,8,存在感+ | スポットライト+ | 演出計画+ | アドリブの基本 | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+224,AS-3BB4BWTR,26,9,トレーニングの成果 | 存在感+ | 演出計画+ | アドリブの基本+ | スポットライト+,,0,Leisurely,,baseline,free,演出計画+,演出計画+,,0,0
+224,AS-3BB4BWTR,27,10,スポットライト+ | アドリブの基本 | 存在感+ | トレーニングの成果,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+225,AS-P8NM4YAA,8,4,アイドルになります+ | インフルエンサー | トレンドリーダー+,,0,Preservation,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+225,AS-P8NM4YAA,12,5,なにかを続ける尊さ+ | 翔び立て！+ | 夏夜に咲く思い出+,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+225,AS-P8NM4YAA,16,6,理想のテンポ | トレンドリーダー+ | 本領発揮 | 全身全霊+,,0,Preservation,,accept,free,トレンドリーダー+,トレンドリーダー+,charge,0,0
+225,AS-P8NM4YAA,17,6,理想のテンポ | 本領発揮 | 全身全霊+,,0,Preservation,charge,carry,pre/extra,全身全霊+,全身全霊+,charge,0,0
+225,AS-P8NM4YAA,18,6,理想のテンポ | 本領発揮 | 翔び立て！+ | リスキーチャンス+ | オーバードライブ+,翔び立て！+ | リスキーチャンス+ | オーバードライブ+,0,Concentration,charge,carry,post/charge,リスキーチャンス+,リスキーチャンス+,charge,0,1
+225,AS-P8NM4YAA,19,6,理想のテンポ | 本領発揮 | 翔び立て！+ | オーバードライブ+ | 仕切り直し++,仕切り直し++,0,Concentration,charge,carry,post/charge,仕切り直し++,オーバードライブ+,,1,0
+226,AS-Y4K4R52T,20,4,トレーニングの成果+ | 夏夜に咲く思い出+ | モチベ | アイドルになります+ | 眠気,,0,None,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+226,AS-Y4K4R52T,22,5,トレーニングの成果+ | ノンストップ | 眠気 | インフルエンサー+,,0,FullPower,,baseline,free,ノンストップ,ノンストップ,,0,0
+226,AS-Y4K4R52T,25,6,アイドルになります+ | 翔び立て！+ | トレンドリーダー+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+227,AS-4JS37VD8,15,7,スポットライト+ | 翔び立て！+ | アイドルになります+ | セッティング++,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+227,AS-4JS37VD8,17,8,わたしは、風！++ | クライマックス | 輝け！++ | 全身全霊+ | 国民的アイドル+,,0,FullPower,,baseline,free,クライマックス,クライマックス,,0,0
+227,AS-4JS37VD8,26,9,翔び立て！+ | わたしは、風！+ | 輝け！+ | スポットライト+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+228,AS-XPRY8BRF,23,7,スポットライト++ | 存在感+ | オーバードライブ+ | 輝け！+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+228,AS-XPRY8BRF,25,8,本領発揮+ | アイドルになります+ | リスキーチャンス+ | スポットライト+ | オーバードライブ+,,0,Leisurely,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+228,AS-XPRY8BRF,32,9,眠気 | アイドルになります++ | オーバードライブ++ | 輝け！++ | スポットライト+,,0,FullPower,,reject,free,スポットライト+,スポットライト+,,0,0
+229,AS-JMYV3PZV,5,4,クライマックス | モチベ+ | 本領発揮+,,0,Preservation,,reject,free,pdrink_03-1-009,pdrink_03-1-009,,0,0
+229,AS-JMYV3PZV,10,5,インフルエンサー | ティーパーティ+ | オープニングアクト++ | セッティング+ | わたしは、風！+,,0,FullPower,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+229,AS-JMYV3PZV,15,6,羽ばたけ！+ | ひと呼吸+ | わたしは、風！+ | リスキーチャンス+,,0,FullPower,,baseline,free,ひと呼吸+,ひと呼吸+,,0,0
+230,AS-MPE5PSK3,7,5,セッティング | アドリブの基本 | スピーチの基本,,0,Preservation,,reject,free,セッティング,セッティング,,0,0
+230,AS-MPE5PSK3,8,6,レスポンスの基本++ | レスポンスの基本 | スピーチの基本 | 踏切の先に+,,0,FullPower,,baseline,free,レスポンスの基本++,レスポンスの基本++,,0,0
+230,AS-MPE5PSK3,12,7,仕切り直し+ | レスポンスの基本 | アドリブの基本 | 踏切の先に+ | 忍耐力+,,0,FullPower,,baseline,free,结束回合,结束回合,,0,0
+231,AS-XPRY8BRF,24,7,トレーニングの成果+ | 演出計画++ | リスキーチャンス | 本領発揮+ | 輝け！+,,0,Leisurely,,accept,free,トレーニングの成果+,トレーニングの成果+,chain,0,0
+231,AS-XPRY8BRF,25,8,スポットライト+ | 国民的アイドル+ | 存在感+ | トレンドリーダー+ | 本領発揮+,スポットライト+ | 国民的アイドル+ | 存在感+ | トレンドリーダー+,1,FullPower,chain,accept,post/score,トレンドリーダー+,国民的アイドル+,reserve,1,1
+231,AS-XPRY8BRF,26,8,スポットライト+ | 存在感+ | トレンドリーダー+ | 本領発揮+,,0,FullPower,reserve,carry,pre/charge,本領発揮+,本領発揮+,reserve,0,0
+231,AS-XPRY8BRF,27,8,スポットライト+ | 存在感+ | トレンドリーダー+,,0,FullPower,reserve,carry,pre/extra,スポットライト+,存在感+,reserve,1,0
+231,AS-XPRY8BRF,28,8,スポットライト+ | トレンドリーダー+,,0,FullPower,reserve,carry,wait,スポットライト+,スポットライト+,reserve,0,0
+231,AS-XPRY8BRF,29,8,トレンドリーダー+,,0,FullPower,reserve,carry,wait,结束回合,结束回合,reserve,0,0
+231,AS-XPRY8BRF,30,9,演出計画+ | トレンドリーダー+ | 存在感+ | スポットライト+,演出計画+ | 存在感+ | スポットライト+,1,Leisurely,reserve,baseline,post/extra,存在感+,存在感+,,0,1
+232,AS-WA3NCQXP,26,7,輝け！++ | 眠気 | 翔び立て！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,reject,free,輝け！++,輝け！++,,0,0
+232,AS-WA3NCQXP,29,8,眠気 | 切磋琢磨 | 眠気 | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+232,AS-WA3NCQXP,32,9,眠気 | 輝け！+++ | 翔び立て！+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+233,AS-DKGA23WQ,14,5,翔び立て！ | スピーチの基本+ | 自己管理の基本 | 全身全霊+,,0,FullPower,,reject,free,スピーチの基本+,スピーチの基本+,,0,0
+233,AS-DKGA23WQ,19,6,切磋琢磨 | レスポンスの基本 | 巻き返し+,,0,FullPower,,baseline,free,巻き返し+,巻き返し+,,0,0
+233,AS-DKGA23WQ,21,7,自己管理の基本 | 眠気 | アッチェレランド | 切磋琢磨,,0,FullPower,,accept,free,自己管理の基本,アッチェレランド,finish,1,0
+233,AS-DKGA23WQ,22,7,自己管理の基本 | 眠気 | 切磋琢磨,,0,FullPower,finish,carry,pre/charge,自己管理の基本,自己管理の基本,finish,0,0
+234,AS-3BB4BWTR,18,7,スポットライト++ | 演出計画+ | 存在感+ | 巻き返し+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+234,AS-3BB4BWTR,20,8,トレーニングの成果++ | 嬉しい誤算 | 演出計画++ | 存在感+ | スポットライト+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+234,AS-3BB4BWTR,27,10,存在感+ | 巻き返し | トレーニングの成果+ | スポットライト+ | 嬉しい誤算,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+235,AS-JMYV3PZV,11,4,羽ばたけ！+ | インフルエンサー | 国民的アイドル+ | セッティング+ | わたしは、風！+,,0,FullPower,,accept,free,インフルエンサー,羽ばたけ！+,tempo,1,0
+235,AS-JMYV3PZV,12,4,インフルエンサー | 国民的アイドル+ | セッティング+ | わたしは、風！+,,0,FullPower,tempo,carry,pre/draw,インフルエンサー,インフルエンサー,tempo,0,0
+235,AS-JMYV3PZV,13,4,国民的アイドル+ | セッティング+ | わたしは、風！+ | 眠気,眠気,0,FullPower,tempo,carry,post/charge,セッティング+,セッティング+,tempo,0,0
+235,AS-JMYV3PZV,14,4,国民的アイドル+ | わたしは、風！+ | 眠気,,0,FullPower,tempo,carry,post/drink,pdrink_00-2-010,pdrink_00-2-010,,0,0
+235,AS-JMYV3PZV,16,5,ティーパーティ+ | 寒空リサイタル+ | 国民的アイドル+ | 羽ばたけ！+ | 眠気,,0,FullPower,,reject,free,寒空リサイタル+,寒空リサイタル+,,0,0
+235,AS-JMYV3PZV,18,6,わたしは、風！+ | ひと呼吸+ | トレーニングの成果 | 羽ばたけ！+ | 覚悟+,,0,FullPower,,reject,free,覚悟+,覚悟+,,0,0
+236,AS-P8NM4YAA,12,4,心・技・体 | タフネス | オーバードライブ+,,0,Concentration,,reject,free,心・技・体,心・技・体,,0,0
+236,AS-P8NM4YAA,13,5,アイドルになります+ | 仕切り直し+ | カウントダウン+,,0,Concentration,,reject,free,カウントダウン+,カウントダウン+,,0,0
+236,AS-P8NM4YAA,17,6,理想のテンポ | リスキーチャンス+ | 翔び立て！++ | トレンドリーダー+ | なにかを続ける尊さ+,,0,FullPower,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+237,AS-BYF8GGWR,14,7,心・技・体 | 本領発揮 | 全身全霊+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+237,AS-BYF8GGWR,15,8,わずかずつの歩み+ | 翔び立て！++ | 覚悟+,,0,Preservation,,baseline,free,结束回合,结束回合,,0,0
+237,AS-BYF8GGWR,16,9,トレンドリーダー+ | 嬉しい誤算++ | リスキーチャンス+,,0,Preservation,,accept,free,pdrink_00-2-010,トレンドリーダー+,charge,1,0
+237,AS-BYF8GGWR,17,9,嬉しい誤算++ | リスキーチャンス+,,0,Preservation,charge,carry,pre/charge,リスキーチャンス+,リスキーチャンス+,charge,0,0
+237,AS-BYF8GGWR,18,9,嬉しい誤算++ | 盛り上げ上手++ | 仕切り直し+,盛り上げ上手++ | 仕切り直し+,0,Preservation,charge,carry,post/setup,盛り上げ上手++,盛り上げ上手++,charge,0,1
+238,AS-4JS37VD8,18,7,クライマックス++ | 心・技・体+ | 仕切り直し | わたしは、風！+ | 翔び立て！+,,0,FullPower,,accept,free,心・技・体+,心・技・体+,chain,0,0
+238,AS-4JS37VD8,19,7,クライマックス++ | 仕切り直し | わたしは、風！+ | 翔び立て！+,,0,FullPower,chain,carry,pre/extra,仕切り直し,仕切り直し,chain,0,0
+238,AS-4JS37VD8,20,7,スポットライト++ | 国民的アイドル+ | アイドルになります+ | 輝け！+ | クライマックス+,スポットライト++ | 国民的アイドル+ | アイドルになります+ | 輝け！+ | クライマックス+,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,chain,0,1
+238,AS-4JS37VD8,21,8,わたしは、風！+ | 翔び立て！+ | 国民的アイドル+ | アイドルになります++,わたしは、風！+ | 翔び立て！+ | アイドルになります++,1,FullPower,chain,accept,post/score,国民的アイドル+,国民的アイドル+,chain,0,0
+238,AS-4JS37VD8,22,8,わたしは、風！+ | 翔び立て！+ | アイドルになります++,,0,FullPower,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+238,AS-4JS37VD8,23,8,わたしは、風！+ | 翔び立て！+ | アイドルになります++ | クライマックス+ | 輝け！+,クライマックス+ | 輝け！+,0,FullPower,chain,carry,post/extra,アイドルになります++,アイドルになります++,chain,0,0
+238,AS-4JS37VD8,24,8,わたしは、風！+ | 翔び立て！+ | クライマックス+ | 輝け！+,,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,,0,0
+238,AS-4JS37VD8,27,9,スポットライト+ | わたしは、風！++ | クライマックス+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+239,AS-Y4K4R52T,12,4,モチベ | 夏夜に咲く思い出+ | 覚悟 | 踏切の先に+ | 盛り上げ上手+,,0,FullPower,,reject,free,モチベ,モチベ,,0,0
+239,AS-Y4K4R52T,16,5,トレーニングの成果+ | オーバードライブ+ | 全身全霊+ | トレーニングの成果+ | ノンストップ,,0,FullPower,,accept,free,ノンストップ,トレーニングの成果+,,1,0
+239,AS-Y4K4R52T,24,6,アイドルになります+ | トレンドリーダー+ | 眠気,,0,FullPower,,accept,free,トレンドリーダー+,アイドルになります+,chain,1,0
+239,AS-Y4K4R52T,25,6,トレンドリーダー+ | 眠気,,0,FullPower,chain,carry,pre/score,眠気,トレンドリーダー+,chain,1,0
+239,AS-Y4K4R52T,26,6,眠気,,0,FullPower,chain,carry,pre/default,眠気,眠気,chain,0,0
+240,AS-CFY7E95P,19,7,アイドルになります+ | トレーニングの成果+ | 嬉しい誤算,,0,Preservation,,reject,free,嬉しい誤算,嬉しい誤算,,0,0
+240,AS-CFY7E95P,20,8,アイドルになります+ | レスポンスの基本++ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,レスポンスの基本++,レスポンスの基本++,,0,0
+240,AS-CFY7E95P,23,9,オーバードライブ+ | トレーニングの成果+ | アイドルになります+,,0,None,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+241,AS-MPE5PSK3,6,5,インフルエンサー++ | 盛り上げ上手 | エンターテイナー+ | アドリブの基本+ | 踏切の先に+,,0,FullPower,,baseline,free,盛り上げ上手,盛り上げ上手,,0,0
+241,AS-MPE5PSK3,10,6,レスポンスの基本+ | スピーチの基本 | スピーチの基本 | トレーニングの成果++,,0,Preservation,,baseline,free,スピーチの基本,スピーチの基本,,0,0
+241,AS-MPE5PSK3,13,7,自己管理の基本 | 忍耐力+ | アドリブの基本+ | トレーニングの成果+,,0,FullPower,,baseline,free,アドリブの基本+,アドリブの基本+,,0,0
+242,AS-DKGA23WQ,15,5,切磋琢磨 | 頂点へ+ | 翔び立て！,,0,FullPower,,reject,free,切磋琢磨,切磋琢磨,,0,0
+242,AS-DKGA23WQ,18,6,スピーチの基本 | 眠気 | アッチェレランド,,0,None,,accept,free,眠気,结束回合,chain,1,0
+242,AS-DKGA23WQ,19,7,アドリブの基本 | 眠気 | 切磋琢磨 | 巻き返し+,アドリブの基本 | 切磋琢磨 | 巻き返し+,1,FullPower,chain,accept,post/score,眠気,巻き返し+,chain,1,1
+242,AS-DKGA23WQ,20,7,アドリブの基本 | 眠気 | 切磋琢磨,,0,FullPower,chain,carry,pre/extra,切磋琢磨,切磋琢磨,chain,0,0
+242,AS-DKGA23WQ,21,7,アドリブの基本 | 眠気,,0,FullPower,chain,carry,pre/score,アドリブの基本,アドリブの基本,chain,0,0
+243,AS-MPE5PSK3,8,5,スピーチの基本 | レスポンスの基本 | トレーニングの成果+ | 本領発揮+,,0,None,,accept,free,レスポンスの基本,レスポンスの基本,tempo,0,0
+243,AS-MPE5PSK3,9,6,踏切の先に+ | 自己管理の基本+ | カウントダウン+ | 本領発揮+,踏切の先に+ | 自己管理の基本+ | カウントダウン+,1,FullPower,tempo,accept,post/charge,自己管理の基本+,自己管理の基本+,tempo,0,1
+243,AS-MPE5PSK3,10,6,踏切の先に+ | カウントダウン+ | 本領発揮+,,0,FullPower,tempo,carry,post/drink,pdrink_00-2-010,pdrink_00-2-010,,0,0
+243,AS-MPE5PSK3,12,7,忍耐力+ | アドリブの基本 | カウントダウン | 踏切の先に+,,0,None,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+244,AS-P8NM4YAA,13,4,覚悟+ | アイドルになります+ | タフネス+,,0,Preservation,,reject,free,タフネス+,タフネス+,,0,0
+244,AS-P8NM4YAA,15,5,本領発揮 | プライド+ | 本領発揮+,,0,Preservation,,reject,free,プライド+,プライド+,,0,0
+244,AS-P8NM4YAA,16,6,全身全霊+ | リスキーチャンス++ | 覚悟+,,0,FullPower,,baseline,free,リスキーチャンス++,リスキーチャンス++,,0,0
+245,AS-Y4K4R52T,7,4,第一印象 | 忍耐力+ | 切磋琢磨+,,0,Preservation,,reject,free,第一印象,第一印象,,0,0
+245,AS-Y4K4R52T,11,5,セッティング | 覚悟 | 頂点へ,,0,Preservation,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+245,AS-Y4K4R52T,14,6,オーバードライブ+ | 全身全霊+ | リスキーチャンス+ | 踏切の先に++ | 盛り上げ上手+,,0,FullPower,,reject,free,盛り上げ上手+,盛り上げ上手+,,0,0
+246,AS-WA3NCQXP,25,7,眠気 | トレンドリーダー | オーバードライブ+ | 輝け！+ | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+246,AS-WA3NCQXP,27,8,オーバードライブ++ | 切磋琢磨 | 眠気 | トレンドリーダー | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+246,AS-WA3NCQXP,30,9,眠気 | オーバードライブ+ | 輝け！++ | トレンドリーダー | 眠気,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+247,AS-JMYV3PZV,9,4,輝け！+ | アイドルになります+ | 本領発揮+ | ティーパーティ+,,0,FullPower,,baseline,free,本領発揮+,本領発揮+,,0,0
+247,AS-JMYV3PZV,13,5,インフルエンサー+ | ひと呼吸+ | クライマックス | 国民的アイドル+ | わたしは、風！+,,0,FullPower,,baseline,free,インフルエンサー+,インフルエンサー+,,0,0
+247,AS-JMYV3PZV,16,6,眠気 | トレーニングの成果 | アイドルになります++,,0,FullPower,,baseline,free,トレーニングの成果,トレーニングの成果,,0,0
+248,AS-3BB4BWTR,19,8,トレーニングの成果+ | 存在感+ | 嬉しい誤算+ | アイドルになります+ | 演出計画+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+248,AS-3BB4BWTR,21,9,積み重ね+ | スポットライト+ | 演出計画+,,0,Leisurely,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+248,AS-3BB4BWTR,24,10,アイドルになります+ | 存在感+ | トレーニングの成果+ | 嬉しい誤算+ | 積み重ね+,,0,Leisurely,,baseline,free,積み重ね+,積み重ね+,,0,0
+249,AS-XPRY8BRF,23,8,トレンドリーダー++ | 輝け！+ | 存在感+ | 国民的アイドル+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+249,AS-XPRY8BRF,28,9,リスキーチャンス++ | 本領発揮+ | 演出計画+++,,0,Leisurely,,baseline,free,リスキーチャンス++,リスキーチャンス++,,0,0
+249,AS-XPRY8BRF,35,10,眠気 | 眠気 | スポットライト+ | 存在感+ | 輝け！+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+250,AS-4JS37VD8,21,7,アイドルになります+ | わたしは、風！++ | 盛り上げ上手+,,0,FullPower,,accept,free,盛り上げ上手+,盛り上げ上手+,chain,0,0
+250,AS-4JS37VD8,22,7,アイドルになります+ | わたしは、風！++,,0,FullPower,chain,carry,pre/score,わたしは、風！++,わたしは、風！++,chain,0,0
+250,AS-4JS37VD8,23,8,輝け！+ | スポットライト+ | クライマックス | わたしは、風！+ | アイドルになります+,輝け！+ | スポットライト+ | クライマックス | わたしは、風！+,1,FullPower,chain,accept,post/default,スポットライト+,スポットライト+,chain,0,1
+250,AS-4JS37VD8,24,8,輝け！+ | クライマックス | わたしは、風！+ | アイドルになります+,,0,FullPower,chain,carry,pre/score,pdrink_03-3-011,輝け！+,chain,1,0
+250,AS-4JS37VD8,25,9,国民的アイドル+ | 輝け！+ | アイドルになります+ | クライマックス | スポットライト+,国民的アイドル+ | 輝け！+ | スポットライト+,1,FullPower,chain,baseline,post/score,輝け！+,輝け！+,,0,1
+251,AS-BYF8GGWR,14,7,心・技・体 | リスキーチャンス+ | 仕切り直し+,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+251,AS-BYF8GGWR,21,9,翔び立て！+ | 嬉しい誤算+++ | 全身全霊+,,0,Preservation,,accept,free,嬉しい誤算+++,全身全霊+,charge,1,0
+251,AS-BYF8GGWR,22,9,翔び立て！+ | 嬉しい誤算+++ | 理想のテンポ | オーバードライブ+ | 覚悟+,理想のテンポ | オーバードライブ+ | 覚悟+,0,Concentration,charge,carry,post/charge,オーバードライブ+,オーバードライブ+,charge,0,1
+251,AS-BYF8GGWR,23,9,翔び立て！+ | 嬉しい誤算+++ | 理想のテンポ | 覚悟+,,0,Concentration,charge,carry,post/charge,理想のテンポ,嬉しい誤算+++,,1,0
+251,AS-BYF8GGWR,28,10,覚悟+ | 眠気 | タフネス | わずかずつの歩み+,,0,FullPower,,accept,free,覚悟+,pdrink_00-2-008,chain,1,0
+251,AS-BYF8GGWR,29,10,覚悟+ | 眠気 | タフネス | わずかずつの歩み+,,0,FullPower,chain,carry,pre/charge,覚悟+,覚悟+,chain,0,0
+251,AS-BYF8GGWR,30,10,眠気 | タフネス | わずかずつの歩み+,,0,FullPower,chain,carry,pre/extra,眠気,タフネス,chain,1,0
+251,AS-BYF8GGWR,31,10,眠気 | わずかずつの歩み+,,0,FullPower,chain,carry,wait,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+251,AS-BYF8GGWR,32,10,眠気 | わずかずつの歩み+ | 本領発揮 | オーバードライブ+,本領発揮 | オーバードライブ+,0,FullPower,chain,carry,post/charge,オーバードライブ+,本領発揮,chain,1,1
+251,AS-BYF8GGWR,33,10,眠気 | わずかずつの歩み+ | オーバードライブ+,,0,FullPower,chain,carry,post/score,オーバードライブ+,オーバードライブ+,,0,0
+252,AS-CFY7E95P,22,7,眠気 | セッティング | 眠気 | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,baseline,free,トレンドリーダー+,トレンドリーダー+,,0,0
+252,AS-CFY7E95P,24,8,トレーニングの成果+ | 眠気 | 眠気 | トレンドリーダー+,,0,FullPower,,baseline,free,トレンドリーダー+,トレンドリーダー+,,0,0
+252,AS-CFY7E95P,26,9,トレーニングの成果+ | オーバードライブ+ | 眠気,,0,None,,accept,free,结束回合,pdrink_00-2-008,chain,1,0
+252,AS-CFY7E95P,27,9,トレーニングの成果+ | オーバードライブ+ | 眠気,,0,None,chain,carry,pre/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+252,AS-CFY7E95P,28,9,トレーニングの成果+ | 眠気,,0,Concentration,chain,carry,pre/default,眠気,眠気,chain,0,0
+253,AS-WA3NCQXP,23,7,眠気 | 眠気 | 輝け！+ | 切磋琢磨 | オーバードライブ+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+253,AS-WA3NCQXP,25,8,トレンドリーダー+ | 輝け！+ | オーバードライブ+ | 眠気,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+253,AS-WA3NCQXP,28,9,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+254,AS-DKGA23WQ,12,5,フルスロットル | 翔び立て！ | タフネス+ | 屋上からの景色+,,0,FullPower,,baseline,free,屋上からの景色+,屋上からの景色+,,0,0
+254,AS-DKGA23WQ,15,6,アッチェレランド+ | ハッスル+ | 眠気,,0,FullPower,,baseline,free,ハッスル+,ハッスル+,,0,0
+254,AS-DKGA23WQ,18,7,アドリブの基本 | 巻き返し+ | アッチェレランド+,,0,FullPower,,reject,free,巻き返し+,巻き返し+,,0,0
+255,AS-4JS37VD8,20,7,クライマックス | 国民的アイドル+ | 輝け！+ | アイドルになります+ | わたしは、風！+,,0,FullPower,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+255,AS-4JS37VD8,26,8,わたしは、風！++ | 輝け！+ | スポットライト+ | クライマックス,,0,FullPower,,reject,free,輝け！+,輝け！+,,0,0
+255,AS-4JS37VD8,28,9,輝け！+ | クライマックス | スポットライト++ | わたしは、風！+,,0,FullPower,,baseline,free,スポットライト++,スポットライト++,,0,0
+256,AS-JMYV3PZV,8,4,国民的アイドル+++ | ひと呼吸+ | インフルエンサー,,0,FullPower,,reject,free,インフルエンサー,インフルエンサー,,0,0
+256,AS-JMYV3PZV,12,5,本領発揮+ | リスキーチャンス+ | トレーニングの成果 | わたしは、風！+,,0,Preservation,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+256,AS-JMYV3PZV,20,6,羽ばたけ！+ | 国民的アイドル+ | 眠気 | 輝け！+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+257,AS-BYF8GGWR,17,8,なにかを続ける尊さ+ | リスキーチャンス++ | 翔び立て！+,,0,Preservation,,reject,free,リスキーチャンス++,リスキーチャンス++,,0,0
+257,AS-BYF8GGWR,20,9,オーバードライブ+ | アイドルになります++ | 眠気,,0,FullPower,,accept,free,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+257,AS-BYF8GGWR,21,9,オーバードライブ+ | アイドルになります++ | 眠気 | 本領発揮+ | 心・技・体,本領発揮+ | 心・技・体,0,FullPower,chain,carry,post/score,心・技・体,心・技・体,chain,0,1
+257,AS-BYF8GGWR,22,9,オーバードライブ+ | アイドルになります++ | 眠気 | 本領発揮+,,0,FullPower,chain,carry,post/score,眠気,オーバードライブ+,,1,0
+257,AS-BYF8GGWR,25,10,眠気 | 嬉しい誤算+ | 全身全霊+ | トレンドリーダー+,,0,FullPower,,reject,free,眠気,眠気,,0,0
+258,AS-MPE5PSK3,8,5,眠気 | アドリブの基本 | 自己管理の基本,,0,Preservation,,reject,free,アドリブの基本,アドリブの基本,,0,0
+258,AS-MPE5PSK3,9,6,レスポンスの基本 | レスポンスの基本 | モチベ,,0,Preservation,,baseline,free,モチベ,モチベ,,0,0
+258,AS-MPE5PSK3,10,7,レスポンスの基本 | レスポンスの基本+ | 眠気 | 踏切の先に+,,0,FullPower,,accept,free,pdrink_00-2-008,pdrink_00-2-008,chain,0,0
+258,AS-MPE5PSK3,11,7,レスポンスの基本 | レスポンスの基本+ | 眠気 | 踏切の先に+,,0,FullPower,chain,carry,pre/charge,レスポンスの基本+,レスポンスの基本+,chain,0,0
+258,AS-MPE5PSK3,12,7,レスポンスの基本 | 眠気,,0,FullPower,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+258,AS-MPE5PSK3,13,7,レスポンスの基本 | 眠気 | スピーチの基本++ | セッティング,スピーチの基本++ | セッティング,0,FullPower,chain,carry,post/score,セッティング,スピーチの基本++,chain,1,1
+258,AS-MPE5PSK3,14,7,レスポンスの基本 | 眠気 | セッティング,,0,FullPower,chain,carry,post/charge,レスポンスの基本,セッティング,,1,0
+259,AS-3BB4BWTR,16,7,アドリブの基本 | スポットライト+ | アイドルになります+ | 嬉しい誤算+ | トレーニングの成果+,,0,Leisurely,,accept,free,pdrink_00-3-001,pdrink_00-3-001,chain,0,0
+259,AS-3BB4BWTR,17,7,アドリブの基本 | スポットライト+ | アイドルになります+ | 嬉しい誤算+ | トレーニングの成果+,,0,Leisurely,chain,carry,pre/draw,アドリブの基本,スポットライト+,chain,1,0
+259,AS-3BB4BWTR,18,7,アドリブの基本 | アイドルになります+ | 嬉しい誤算+ | トレーニングの成果+,,0,Leisurely,chain,carry,pre/score,アドリブの基本,アドリブの基本,chain,0,0
+259,AS-3BB4BWTR,19,8,国民的アイドル+ | 演出計画+ | 存在感+ | トレーニングの成果 | アイドルになります+,国民的アイドル+ | 演出計画+ | 存在感+ | トレーニングの成果,1,Leisurely,chain,baseline,post/extra,存在感+,存在感+,,0,1
+259,AS-3BB4BWTR,22,9,嬉しい誤算+ | スポットライト+ | 存在感+ | アイドルになります+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+260,AS-XPRY8BRF,23,7,アイドルになります+++ | 演出計画+ | トレーニングの成果 | 国民的アイドル+ | 全身全霊+,,0,Leisurely,,accept,free,全身全霊+,pdrink_03-3-011,charge,1,0
+260,AS-XPRY8BRF,28,8,リスキーチャンス+ | スポットライト+ | 本領発揮+ | 存在感+,リスキーチャンス+ | スポットライト+ | 本領発揮+ | 存在感+,1,Leisurely,charge,carry,post/charge,リスキーチャンス+,リスキーチャンス+,charge,0,1
+260,AS-XPRY8BRF,29,8,スポットライト+ | 本領発揮+ | 存在感+ | 国民的アイドル++ | 演出計画+,国民的アイドル++ | 演出計画+,0,Leisurely,charge,carry,post/extra,国民的アイドル++,国民的アイドル++,,0,1
+260,AS-XPRY8BRF,33,9,スポットライト+ | 眠気 | 存在感+ | 演出計画+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+260,AS-XPRY8BRF,37,10,存在感+ | 眠気 | スポットライト+ | 輝け！+ | トレンドリーダー+,,0,FullPower,,baseline,free,トレンドリーダー+,トレンドリーダー+,,0,0
+261,AS-CFY7E95P,18,7,アイドルになります+ | トレーニングの成果+ | アドリブの基本 | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+261,AS-CFY7E95P,24,8,トレーニングの成果++ | アドリブの基本+,,0,Preservation,,baseline,free,pdrink_00-3-005,pdrink_00-3-005,,0,0
+261,AS-CFY7E95P,26,9,トレーニングの成果+ | 全身全霊++ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+262,AS-P8NM4YAA,11,4,全身全霊+ | インフルエンサー | 本領発揮 | カウントダウン+ | タフネス,,0,Preservation,,reject,free,タフネス,タフネス,,0,0
+262,AS-P8NM4YAA,16,5,理想のテンポ | 眠気 | 心・技・体 | トレンドリーダー+ | なにかを続ける尊さ++,,0,FullPower,,baseline,free,なにかを続ける尊さ++,なにかを続ける尊さ++,,0,0
+262,AS-P8NM4YAA,37,7,眠気 | わずかずつの歩み+ | オーバードライブ+ | トレンドリーダー+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+263,AS-Y4K4R52T,12,4,モチベ | 切磋琢磨+ | 翔び立て！+,,0,Preservation,,reject,free,切磋琢磨+,切磋琢磨+,,0,0
+263,AS-Y4K4R52T,14,5,セッティング | リスキーチャンス+ | トレーニングの成果+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+263,AS-Y4K4R52T,20,6,ノンストップ | 第一印象 | インフルエンサー+ | トレンドリーダー+ | 総合芸術+,,0,FullPower,,baseline,free,インフルエンサー+,インフルエンサー+,,0,0
+264,AS-P8NM4YAA,11,4,オーバードライブ++ | 覚悟+ | アイドルになります+,,0,Concentration,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+264,AS-P8NM4YAA,22,6,眠気 | 仕切り直し+ | 理想のテンポ | リスキーチャンス+,,0,Preservation,,accept,free,眠気,仕切り直し+,chain,1,0
+264,AS-P8NM4YAA,23,6,覚悟+ | 心・技・体 | 本領発揮 | タフネス | リスキーチャンス+,覚悟+ | 心・技・体 | 本領発揮 | タフネス,0,Preservation,chain,carry,post/extra,タフネス,タフネス,chain,0,1
+264,AS-P8NM4YAA,24,6,覚悟+ | 心・技・体 | 本領発揮 | リスキーチャンス+,,0,Preservation,chain,carry,post/extra,リスキーチャンス+,リスキーチャンス+,,0,0
+264,AS-P8NM4YAA,28,7,眠気 | オーバードライブ+ | 理想のテンポ | トレンドリーダー+ | わずかずつの歩み+,,0,FullPower,,baseline,free,理想のテンポ,理想のテンポ,,0,0
+265,AS-4JS37VD8,23,7,わたしは、風！++ | スポットライト+ | 眠気 | クライマックス,,0,FullPower,,accept,free,スポットライト+,pdrink_03-3-011,tempo,1,0
+265,AS-4JS37VD8,26,8,輝け！+ | わたしは、風！+ | クライマックス | スポットライト+ | 眠気,輝け！+ | わたしは、風！+,1,FullPower,tempo,carry,post/score,スポットライト+,輝け！+,tempo,1,1
+265,AS-4JS37VD8,27,8,わたしは、風！+ | クライマックス | スポットライト+ | 眠気,,0,FullPower,tempo,carry,post/score,わたしは、風！+,わたしは、風！+,,0,0
+265,AS-4JS37VD8,28,9,クライマックス | わたしは、風！++ | スポットライト++ | 輝け！+,,0,FullPower,,baseline,free,スポットライト++,スポットライト++,,0,0
+265,AS-4JS37VD8,30,10,眠気 | わたしは、風！+ | クライマックス | 輝け！+ | スポットライト+,,0,FullPower,,accept,free,眠気,わたしは、風！+,charge,1,0
+265,AS-4JS37VD8,31,10,眠気 | クライマックス | 輝け！+ | スポットライト+,,0,FullPower,charge,carry,pre/score,眠気,輝け！+,charge,1,0
+266,AS-JMYV3PZV,13,4,頂点へ+ | 眠気 | トレーニングの成果 | 羽ばたけ！+,,0,FullPower,,reject,free,眠気,眠気,,0,0
+266,AS-JMYV3PZV,15,5,輝け！+ | トレーニングの成果 | わたしは、風！++,,0,FullPower,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+266,AS-JMYV3PZV,19,6,クライマックス | 寒空リサイタル++ | ひと呼吸+ | 羽ばたけ！+ | 国民的アイドル+,,0,FullPower,,reject,free,羽ばたけ！+,羽ばたけ！+,,0,0
+267,AS-WA3NCQXP,21,7,眠気 | 輝け！+ | トレンドリーダー | 切磋琢磨 | オーバードライブ+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+267,AS-WA3NCQXP,23,8,切磋琢磨 | オーバードライブ+ | 輝け！+ | トレンドリーダー | 眠気,,0,FullPower,,accept,free,輝け！+,オーバードライブ+,chain,1,0
+267,AS-WA3NCQXP,24,8,切磋琢磨 | 輝け！+ | トレンドリーダー | 眠気,,0,FullPower,chain,carry,pre/score,輝け！+,輝け！+,chain,0,0
+267,AS-WA3NCQXP,25,8,切磋琢磨 | トレンドリーダー | 眠気,,0,FullPower,chain,carry,pre/extra,トレンドリーダー,トレンドリーダー,chain,0,0
+267,AS-WA3NCQXP,26,9,眠気 | オーバードライブ+ | 眠気 | トレンドリーダー | 輝け！+,眠気 | オーバードライブ+ | トレンドリーダー | 輝け！+,1,FullPower,chain,baseline,post/score,オーバードライブ+,オーバードライブ+,,0,1
+268,AS-BYF8GGWR,19,7,眠気 | トレンドリーダー+ | アイドルになります+,,0,Preservation,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+268,AS-BYF8GGWR,22,8,覚悟+ | 嬉しい誤算+ | 翔び立て！+,,0,Preservation,,reject,free,pdrink_03-3-011,pdrink_03-3-011,,0,0
+268,AS-BYF8GGWR,31,10,眠気 | 理想のテンポ+ | オーバードライブ+ | トレンドリーダー+ | わずかずつの歩み+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+269,AS-DKGA23WQ,8,5,リスキーチャンス | スピーチの基本 | 自己管理の基本,,0,Preservation,,baseline,free,リスキーチャンス,リスキーチャンス,,0,0
+269,AS-DKGA23WQ,10,6,レスポンスの基本 | 巻き返し++ | フルスロットル | 屋上からの景色++,,0,FullPower,,baseline,free,巻き返し++,巻き返し++,,0,0
+269,AS-DKGA23WQ,14,7,ハッスル+ | アッチェレランド+ | タフネス+ | フルスロットル,,0,FullPower,,baseline,free,ハッスル+,ハッスル+,,0,0
+270,AS-Y4K4R52T,19,4,眠気 | 覚悟 | アイドルになります++ | トレーニングの成果+ | オーバードライブ+,,0,FullPower,,reject,free,覚悟,覚悟,,0,0
+270,AS-Y4K4R52T,21,5,ノンストップ | 切磋琢磨+ | トレーニングの成果+ | 踏切の先に++,,0,FullPower,,baseline,free,ノンストップ,ノンストップ,,0,0
+270,AS-Y4K4R52T,23,6,眠気 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+271,AS-CFY7E95P,19,7,セッティング | アイドルになります+ | トレンドリーダー+,,0,FullPower,,baseline,free,セッティング,セッティング,,0,0
+271,AS-CFY7E95P,23,8,レスポンスの基本 | 眠気 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+271,AS-CFY7E95P,25,9,エンターテイナー+ | 眠気 | オーバードライブ+,,0,Preservation,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+272,AS-3BB4BWTR,22,8,嬉しい誤算 | 存在感+ | トレーニングの成果 | 演出計画+ | スポットライト+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+272,AS-3BB4BWTR,24,9,演出計画+ | スポットライト+ | 嬉しい誤算 | 存在感+ | トレーニングの成果,,0,Leisurely,,accept,free,存在感+,存在感+,chain,0,0
+272,AS-3BB4BWTR,25,9,演出計画+ | スポットライト+ | 嬉しい誤算 | トレーニングの成果,,0,Leisurely,chain,carry,pre/draw,pdrink_00-3-001,スポットライト+,chain,1,0
+272,AS-3BB4BWTR,26,10,トレーニングの成果 | 存在感+ | 演出計画+ | 嬉しい誤算 | スポットライト+,存在感+ | スポットライト+,1,Leisurely,chain,baseline,post/extra,存在感+,存在感+,,0,1
+273,AS-XPRY8BRF,25,7,輝け！+++ | アイドルになります+ | 演出計画+ | スポットライト+ | リスキーチャンス+,,0,Leisurely,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+273,AS-XPRY8BRF,27,8,本領発揮+ | 存在感+ | 演出計画++ | リスキーチャンス+ | スポットライト+,,0,Leisurely,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+273,AS-XPRY8BRF,31,9,輝け！+ | 本領発揮+ | 存在感+ | リスキーチャンス+ | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+274,AS-MPE5PSK3,7,5,忍耐力++ | カウントダウン | セッティング+ | アドリブの基本 | 踏切の先に+,,0,FullPower,,reject,free,カウントダウン,カウントダウン,,0,0
+274,AS-MPE5PSK3,10,6,トレーニングの成果+ | 眠気 | スピーチの基本 | 仕切り直し+,,0,None,,reject,free,仕切り直し+,仕切り直し+,,0,0
+274,AS-MPE5PSK3,13,7,アドリブの基本 | トレーニングの成果++ | スピーチの基本 | 忍耐力+ | 自己管理の基本,,0,FullPower,,baseline,free,自己管理の基本,自己管理の基本,,0,0
+275,AS-BYF8GGWR,16,7,心・技・体 | 全身全霊+ | アイドルになります+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+275,AS-BYF8GGWR,17,8,盛り上げ上手+ | 本領発揮 | 理想のテンポ,,0,Preservation,,accept,free,盛り上げ上手+,pdrink_03-3-011,,1,0
+275,AS-BYF8GGWR,22,10,眠気 | 眠気 | 嬉しい誤算+,,0,Preservation,,baseline,free,嬉しい誤算+,嬉しい誤算+,,0,0
+276,AS-JMYV3PZV,8,4,リスキーチャンス+ | 覚悟+ | 心・技・体+ | セッティング++ | わたしは、風！+,,0,FullPower,,accept,free,心・技・体+,pdrink_03-1-009,chain,1,0
+276,AS-JMYV3PZV,9,4,リスキーチャンス+ | 覚悟+ | 心・技・体+ | セッティング++ | わたしは、風！+,,0,FullPower,chain,carry,pre/score,セッティング++,心・技・体+,chain,1,0
+276,AS-JMYV3PZV,10,4,リスキーチャンス+ | 覚悟+ | セッティング++ | わたしは、風！+,,0,FullPower,chain,carry,pre/extra,リスキーチャンス+,リスキーチャンス+,chain,0,0
+276,AS-JMYV3PZV,11,4,覚悟+ | セッティング++ | わたしは、風！+ | モチベ+ | 輝け！+,モチベ+ | 輝け！+,0,FullPower,chain,carry,post/charge,モチベ+,モチベ+,chain,0,1
+276,AS-JMYV3PZV,12,4,覚悟+ | セッティング++ | わたしは、風！+ | 輝け！+,,0,FullPower,chain,carry,post/charge,セッティング++,覚悟+,,1,0
+276,AS-JMYV3PZV,13,5,国民的アイドル+ | 眠気 | 頂点へ+ | アイドルになります+,,0,FullPower,,baseline,free,頂点へ+,頂点へ+,,0,0
+276,AS-JMYV3PZV,15,6,クライマックス | ひと呼吸++ | アイドルになります+,,0,FullPower,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+277,AS-XPRY8BRF,26,7,国民的アイドル+++ | 存在感+ | 演出計画++ | 輝け！+ | リスキーチャンス+,,0,Leisurely,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+277,AS-XPRY8BRF,39,9,輝け！+ | 存在感+ | 眠気 | トレンドリーダー+ | スポットライト+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+277,AS-XPRY8BRF,42,10,輝け！+ | トレンドリーダー+ | スポットライト+ | 存在感+ | 眠気,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+278,AS-CFY7E95P,18,7,嬉しい誤算 | オーバードライブ++ | アイドルになります+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,嬉しい誤算,嬉しい誤算,,0,0
+278,AS-CFY7E95P,22,8,眠気 | トレーニングの成果+ | トレーニングの成果+,,0,Preservation,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+278,AS-CFY7E95P,23,9,オーバードライブ+ | トレーニングの成果++ | 眠気 | トレンドリーダー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+279,AS-MPE5PSK3,7,5,レスポンスの基本 | カウントダウン | 自己管理の基本 | アドリブの基本 | 踏切の先に+,,0,FullPower,,accept,free,カウントダウン,カウントダウン,tempo,0,0
+279,AS-MPE5PSK3,8,5,レスポンスの基本 | 自己管理の基本 | アドリブの基本 | 踏切の先に+,,0,FullPower,tempo,carry,pre/default,结束回合,结束回合,tempo,0,0
+279,AS-MPE5PSK3,9,6,トレーニングの成果+ | 忍耐力+ | 一心不乱+,トレーニングの成果+ | 忍耐力+ | 一心不乱+,1,None,tempo,baseline,post/drink,pdrink_00-2-010,pdrink_00-2-010,,0,0
+279,AS-MPE5PSK3,13,7,自己管理の基本 | 踏切の先に+ | アドリブの基本 | レスポンスの基本,,0,FullPower,,baseline,free,レスポンスの基本,レスポンスの基本,,0,0
+280,AS-Y4K4R52T,14,4,全身全霊+ | アイドルになります+ | 頂点へ | 踏切の先に++ | トレンドリーダー+,,0,FullPower,,reject,free,アイドルになります+,アイドルになります+,,0,0
+280,AS-Y4K4R52T,21,5,夏夜に咲く思い出+ | トレーニングの成果+ | 覚悟 | トレンドリーダー+,,0,FullPower,,baseline,free,覚悟,覚悟,,0,0
+280,AS-Y4K4R52T,23,6,切磋琢磨+ | トレーニングの成果+ | 眠気 | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,切磋琢磨+,切磋琢磨+,,0,0
+281,AS-WA3NCQXP,22,7,オーバードライブ+ | 切磋琢磨 | トレンドリーダー | 羽ばたけ！+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+281,AS-WA3NCQXP,25,8,眠気 | オーバードライブ+ | トレンドリーダー | 羽ばたけ！+ | 切磋琢磨,,0,FullPower,,accept,free,羽ばたけ！+,オーバードライブ+,refill,1,0
+281,AS-WA3NCQXP,26,8,眠気 | トレンドリーダー | 羽ばたけ！+ | 切磋琢磨,,0,FullPower,refill,carry,pre/extra,羽ばたけ！+,トレンドリーダー,refill,1,0
+281,AS-WA3NCQXP,27,8,眠気 | 羽ばたけ！+ | 切磋琢磨,,0,FullPower,refill,carry,pre/default,羽ばたけ！+,羽ばたけ！+,refill,0,0
+281,AS-WA3NCQXP,28,9,眠気 | 輝け！++ | オーバードライブ+ | トレンドリーダー | 羽ばたけ！+,輝け！++ | オーバードライブ+ | トレンドリーダー | 羽ばたけ！+,1,FullPower,refill,reject,post/score,オーバードライブ+,オーバードライブ+,,0,1
+282,AS-DKGA23WQ,12,5,アッチェレランド+ | ティーパーティ+ | 巻き返し+,,0,FullPower,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+282,AS-DKGA23WQ,15,6,フルスロットル | 翔び立て！ | 切磋琢磨,,0,FullPower,,reject,free,翔び立て！,翔び立て！,,0,0
+282,AS-DKGA23WQ,19,7,眠気 | スピーチの基本 | 切磋琢磨+ | 巻き返し+,,0,FullPower,,baseline,free,切磋琢磨+,切磋琢磨+,,0,0
+283,AS-4JS37VD8,18,7,翔び立て！+ | スポットライト+ | 国民的アイドル+ | 輝け！++,,0,FullPower,,accept,free,スポットライト+,スポットライト+,reserve,0,0
+283,AS-4JS37VD8,19,7,翔び立て！+ | 国民的アイドル+ | 輝け！++,,0,FullPower,reserve,carry,pre/score,翔び立て！+,翔び立て！+,reserve,0,0
+283,AS-4JS37VD8,20,8,わたしは、風！+ | アイドル宣言+ | アイドルになります+ | 国民的アイドル+ | 輝け！+,わたしは、風！+ | アイドル宣言+ | アイドルになります+ | 輝け！+,1,FullPower,reserve,baseline,post/extra,国民的アイドル+,国民的アイドル+,,0,0
+283,AS-4JS37VD8,26,9,輝け！+ | アイドル宣言+ | スポットライト+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+284,AS-P8NM4YAA,7,4,カウントダウン+ | リスキーチャンス+ | 頂点へ,,0,Preservation,,accept,free,カウントダウン+,カウントダウン+,finish,0,0
+284,AS-P8NM4YAA,8,4,リスキーチャンス+ | 頂点へ | 全身全霊+,全身全霊+,0,Preservation,finish,carry,post/extra,頂点へ,全身全霊+,finish,1,1
+284,AS-P8NM4YAA,9,4,リスキーチャンス+ | 頂点へ | トレンドリーダー+ | なにかを続ける尊さ+ | 本領発揮,トレンドリーダー+ | なにかを続ける尊さ+ | 本領発揮,0,Concentration,finish,carry,post/score,頂点へ,トレンドリーダー+,,1,1
+284,AS-P8NM4YAA,13,5,仕切り直し+ | オーバードライブ+ | 心・技・体,,0,Concentration,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+284,AS-P8NM4YAA,21,6,わずかずつの歩み+ | 本領発揮 | 覚悟+ | 理想のテンポ | タフネス++,,0,Preservation,,baseline,free,覚悟+,覚悟+,,0,0
+285,AS-3BB4BWTR,19,7,演出計画+ | 存在感+ | 嬉しい誤算 | スポットライト++,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+285,AS-3BB4BWTR,21,8,トレーニングの成果 | 嬉しい誤算 | スポットライト+ | 存在感+ | 演出計画+,,0,Leisurely,,accept,free,存在感+,存在感+,tempo,0,0
+285,AS-3BB4BWTR,22,8,トレーニングの成果 | 嬉しい誤算 | スポットライト+ | 演出計画+,,0,Leisurely,tempo,carry,pre/drink,pdrink_03-3-011,pdrink_03-3-011,tempo,0,0
+285,AS-3BB4BWTR,23,8,トレーニングの成果 | 嬉しい誤算 | スポットライト+ | 演出計画+,,0,Leisurely,tempo,carry,pre/default,スポットライト+,スポットライト+,tempo,0,0
+285,AS-3BB4BWTR,24,9,嬉しい誤算 | 存在感+ | スポットライト+ | トレーニングの成果 | 演出計画+,存在感+ | スポットライト+,1,Leisurely,tempo,carry,post/extra,存在感+,存在感+,tempo,0,1
+285,AS-3BB4BWTR,25,9,嬉しい誤算 | スポットライト+ | トレーニングの成果 | 演出計画+,,0,Leisurely,tempo,carry,post/drink,スポットライト+,pdrink_00-3-001,,1,0
+285,AS-3BB4BWTR,28,10,トレーニングの成果 | 存在感+ | 嬉しい誤算 | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+286,AS-WA3NCQXP,21,7,エンターテイナー+ | 眠気 | 切磋琢磨 | 輝け！+,,0,FullPower,,accept,free,眠気,眠気,refill,0,0
+286,AS-WA3NCQXP,22,7,エンターテイナー+ | 切磋琢磨 | 輝け！+,,0,FullPower,refill,carry,pre/drink,pdrink_00-2-010,pdrink_00-2-010,refill,0,0
+286,AS-WA3NCQXP,23,7,エンターテイナー+ | 切磋琢磨 | 輝け！+ | トレンドリーダー | オーバードライブ+,トレンドリーダー | オーバードライブ+,0,FullPower,refill,carry,post/score,オーバードライブ+,オーバードライブ+,refill,0,1
+286,AS-WA3NCQXP,24,7,エンターテイナー+ | 切磋琢磨 | 輝け！+ | トレンドリーダー,,0,FullPower,refill,carry,post/score,輝け！+,輝け！+,,0,0
+286,AS-WA3NCQXP,25,8,眠気 | トレンドリーダー++ | 輝け！++ | エンターテイナー+ | オーバードライブ+,,0,FullPower,,accept,free,オーバードライブ+,輝け！++,chain,1,0
+286,AS-WA3NCQXP,26,8,眠気 | トレンドリーダー++ | エンターテイナー+ | オーバードライブ+,,0,FullPower,chain,carry,pre/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+286,AS-WA3NCQXP,27,8,眠気 | トレンドリーダー++ | エンターテイナー+,,0,FullPower,chain,carry,pre/extra,トレンドリーダー++,トレンドリーダー++,chain,0,0
+286,AS-WA3NCQXP,28,9,眠気 | 切磋琢磨 | 眠気 | トレンドリーダー | オーバードライブ+,眠気 | 切磋琢磨 | トレンドリーダー | オーバードライブ+,1,FullPower,chain,accept,post/score,オーバードライブ+,眠気,chain,1,1
+286,AS-WA3NCQXP,29,9,切磋琢磨 | 眠気 | トレンドリーダー | オーバードライブ+,,0,FullPower,chain,carry,pre/extra,オーバードライブ+,オーバードライブ+,chain,0,0
+286,AS-WA3NCQXP,30,9,切磋琢磨 | 眠気 | トレンドリーダー,,0,FullPower,chain,carry,pre/extra,トレンドリーダー,トレンドリーダー,chain,0,0
+287,AS-BYF8GGWR,14,7,リスキーチャンス+ | 翔び立て！+ | 覚悟++,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+287,AS-BYF8GGWR,15,8,全身全霊++ | 理想のテンポ | 心・技・体,,0,Preservation,,baseline,free,全身全霊++,全身全霊++,,0,0
+287,AS-BYF8GGWR,26,10,わずかずつの歩み+ | 仕切り直し+ | 本領発揮 | 覚悟+ | リスキーチャンス+,,0,Preservation,,reject,free,リスキーチャンス+,リスキーチャンス+,,0,0
+288,AS-Y4K4R52T,6,4,ノンストップ+ | 盛り上げ上手+ | トレンドリーダー+,,0,Preservation,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+288,AS-Y4K4R52T,8,5,リスキーチャンス+ | オーバードライブ++ | 切磋琢磨+ | 全身全霊+ | 夏夜に咲く思い出+,,0,Preservation,,accept,free,夏夜に咲く思い出+,pdrink_00-3-001,charge,1,0
+288,AS-Y4K4R52T,9,5,リスキーチャンス+ | オーバードライブ++ | 切磋琢磨+ | 全身全霊+ | 夏夜に咲く思い出+,,0,Preservation,charge,carry,pre/extra,夏夜に咲く思い出+,夏夜に咲く思い出+,charge,0,0
+288,AS-Y4K4R52T,10,5,リスキーチャンス+ | オーバードライブ++ | 切磋琢磨+ | 全身全霊+,,0,Preservation,charge,carry,pre/charge,リスキーチャンス+,リスキーチャンス+,charge,0,0
+288,AS-Y4K4R52T,11,5,オーバードライブ++ | 切磋琢磨+ | 全身全霊+ | 忍耐力+ | 第一印象,忍耐力+ | 第一印象,0,Preservation,charge,carry,post/default,第一印象,第一印象,charge,0,1
+288,AS-Y4K4R52T,12,5,オーバードライブ++ | 切磋琢磨+ | 全身全霊+ | 忍耐力+,,0,Concentration,charge,carry,post/charge,忍耐力+,忍耐力+,,0,0
+288,AS-Y4K4R52T,18,6,アイドルになります++ | トレーニングの成果+ | ノンストップ | トレンドリーダー++ | トレーニングの成果+,,0,FullPower,,reject,free,アイドルになります++,アイドルになります++,,0,0
+289,AS-P8NM4YAA,12,4,覚悟+ | 心・技・体 | 仕切り直し+,,0,Preservation,,reject,free,仕切り直し+,仕切り直し+,,0,0
+289,AS-P8NM4YAA,15,5,タフネス | 覚悟+ | トレンドリーダー+,,0,Preservation,,accept,free,タフネス,タフネス,chain,0,0
+289,AS-P8NM4YAA,16,5,覚悟+ | トレンドリーダー+,,0,Preservation,chain,carry,pre/extra,覚悟+,トレンドリーダー+,chain,1,0
+289,AS-P8NM4YAA,17,5,覚悟+,,0,Preservation,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+289,AS-P8NM4YAA,18,5,覚悟+ | アイドルになります+ | 本領発揮,アイドルになります+ | 本領発揮,0,Preservation,chain,carry,post/default,结束回合,结束回合,chain,0,0
+289,AS-P8NM4YAA,19,6,理想のテンポ | 心・技・体++ | わずかずつの歩み+ | 眠気,理想のテンポ | 心・技・体++ | わずかずつの歩み+ | 眠気,1,Preservation,chain,baseline,post/score,心・技・体++,心・技・体++,,0,1
+290,AS-DKGA23WQ,17,5,スピーチの基本 | アッチェレランド | 自己管理の基本+,,0,None,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+290,AS-DKGA23WQ,18,6,アドリブの基本 | アッチェレランド | 切磋琢磨+ | 屋上からの景色+ | 巻き返し+,,0,FullPower,,reject,free,屋上からの景色+,屋上からの景色+,,0,0
+290,AS-DKGA23WQ,21,7,自己管理の基本 | スピーチの基本 | アッチェレランド,,0,None,,baseline,free,结束回合,结束回合,,0,0
+291,AS-XPRY8BRF,22,7,本領発揮+ | トレーニングの成果 | 輝け！+ | 存在感+ | 演出計画+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+291,AS-XPRY8BRF,24,8,スポットライト+ | リスキーチャンス+ | 本領発揮+ | 本領発揮+,,0,Leisurely,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+291,AS-XPRY8BRF,32,9,存在感+ | スポットライト+ | 輝け！+ | 眠気 | トレンドリーダー+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+292,AS-4JS37VD8,25,7,輝け！++ | スポットライト+ | 翔び立て！+ | クライマックス | わたしは、風！+,,0,FullPower,,baseline,free,輝け！++,輝け！++,,0,0
+292,AS-4JS37VD8,27,8,翔び立て！+ | 輝け！+ | わたしは、風！+ | クライマックス | スポットライト+,,0,FullPower,,reject,free,わたしは、風！+,わたしは、風！+,,0,0
+292,AS-4JS37VD8,29,9,輝け！+ | スポットライト+ | わたしは、風！+ | 翔び立て！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+293,AS-3BB4BWTR,17,7,積み重ね+ | アドリブの基本 | 存在感+ | トレーニングの成果+ | 嬉しい誤算,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+293,AS-3BB4BWTR,19,8,スポットライト+ | 演出計画+ | アイドルになります+ | 嬉しい誤算 | 存在感+,,0,Leisurely,,accept,free,存在感+,存在感+,tempo,0,0
+293,AS-3BB4BWTR,20,8,スポットライト+ | 演出計画+ | アイドルになります+ | 嬉しい誤算,,0,Leisurely,tempo,carry,pre/drink,スポットライト+,pdrink_03-3-011,tempo,1,0
+293,AS-3BB4BWTR,21,8,スポットライト+ | 演出計画+ | アイドルになります+ | 嬉しい誤算,,0,Leisurely,tempo,carry,pre/default,スポットライト+,スポットライト+,tempo,0,0
+293,AS-3BB4BWTR,22,9,アドリブの基本 | トレーニングの成果 | 演出計画+ | アイドルになります++ | 嬉しい誤算,アドリブの基本 | トレーニングの成果 | アイドルになります++,1,Leisurely,tempo,carry,post/drink,pdrink_00-3-001,pdrink_00-3-001,tempo,0,0
+293,AS-3BB4BWTR,23,9,アドリブの基本 | トレーニングの成果 | 演出計画+ | アイドルになります++ | 嬉しい誤算,,0,Leisurely,tempo,carry,post/score,演出計画+,アドリブの基本,,1,0
+293,AS-3BB4BWTR,25,10,スポットライト+ | 存在感+ | トレーニングの成果 | アイドルになります+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+294,AS-JMYV3PZV,8,4,ひと呼吸+ | アイドルになります+ | オープニングアクト+,,0,Preservation,,accept,free,オープニングアクト+,pdrink_03-1-009,chain,1,0
+294,AS-JMYV3PZV,9,4,ひと呼吸+ | アイドルになります+ | オープニングアクト+,,0,Concentration,chain,carry,pre/score,オープニングアクト+,オープニングアクト+,chain,0,0
+294,AS-JMYV3PZV,10,4,ひと呼吸+ | アイドルになります+,,0,Concentration,chain,carry,pre/default,pdrink_03-1-010,pdrink_03-1-010,chain,0,0
+294,AS-JMYV3PZV,11,4,ひと呼吸+ | アイドルになります+,,0,Preservation,chain,carry,wait,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+294,AS-JMYV3PZV,12,4,ひと呼吸+ | アイドルになります+ | 輝け！+ | 頂点へ+,輝け！+ | 頂点へ+,0,Preservation,chain,carry,post/default,頂点へ+,頂点へ+,chain,0,1
+294,AS-JMYV3PZV,13,5,リスキーチャンス+ | 輝け！+ | 覚悟++ | セッティング+ | わたしは、風！++,リスキーチャンス+ | 覚悟++ | セッティング+ | わたしは、風！++,1,FullPower,chain,accept,post/charge,覚悟++,セッティング+,reserve,1,1
+294,AS-JMYV3PZV,14,5,リスキーチャンス+ | 輝け！+ | 覚悟++ | わたしは、風！++,,0,FullPower,reserve,carry,pre/extra,わたしは、風！++,リスキーチャンス+,reserve,1,0
+294,AS-JMYV3PZV,15,5,輝け！+ | 覚悟++ | わたしは、風！++ | アイドルになります+ | 羽ばたけ！+,アイドルになります+ | 羽ばたけ！+,0,FullPower,reserve,carry,post/extra,アイドルになります+,アイドルになります+,reserve,0,1
+294,AS-JMYV3PZV,16,5,輝け！+ | 覚悟++ | わたしは、風！++ | 羽ばたけ！+,,0,FullPower,reserve,carry,post/charge,羽ばたけ！+,覚悟++,,1,0
+294,AS-JMYV3PZV,18,6,眠気 | 国民的アイドル+ | ひと呼吸+ | トレーニングの成果++ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+295,AS-CFY7E95P,12,7,全身全霊 | トレーニングの成果+ | オーバードライブ+ | トレンドリーダー+ | 忍耐力+,,0,FullPower,,baseline,free,忍耐力+,忍耐力+,,0,0
+295,AS-CFY7E95P,24,8,眠気 | オーバードライブ+ | 嬉しい誤算 | トレンドリーダー+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+295,AS-CFY7E95P,27,9,眠気 | 眠気 | カウントダウン,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+296,AS-MPE5PSK3,9,5,スピーチの基本 | セッティング | スピーチの基本,,0,None,,reject,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+296,AS-MPE5PSK3,11,6,眠気 | レスポンスの基本+ | トレーニングの成果+ | 忍耐力+,,0,Concentration,,baseline,free,忍耐力+,忍耐力+,,0,0
+296,AS-MPE5PSK3,13,7,心・技・体++ | アドリブの基本 | セッティング | 踏切の先に+ | トレーニングの成果+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+297,AS-BYF8GGWR,16,8,心・技・体+ | 理想のテンポ | わずかずつの歩み+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+297,AS-BYF8GGWR,17,9,リスキーチャンス+ | アイドルになります+ | オーバードライブ+,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+297,AS-BYF8GGWR,20,10,眠気 | 眠気 | タフネス,,0,Preservation,,accept,free,タフネス,pdrink_00-2-010,reserve,1,0
+297,AS-BYF8GGWR,21,10,眠気 | 眠気 | タフネス | 嬉しい誤算+ | カウントダウン+,嬉しい誤算+ | カウントダウン+,0,Preservation,reserve,carry,post/extra,タフネス,タフネス,reserve,0,0
+297,AS-BYF8GGWR,22,10,眠気 | 眠気 | 嬉しい誤算+ | カウントダウン+,,0,Preservation,reserve,carry,post/charge,pdrink_00-2-008,嬉しい誤算+,,1,0
+298,AS-WA3NCQXP,21,7,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー,,0,FullPower,,accept,free,輝け！+,pdrink_00-2-010,chain,1,0
+298,AS-WA3NCQXP,22,7,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー | オーバードライブ+,オーバードライブ+,0,FullPower,chain,carry,post/score,輝け！+,オーバードライブ+,chain,1,1
+298,AS-WA3NCQXP,23,7,眠気 | 切磋琢磨 | 輝け！+ | トレンドリーダー,,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,,0,0
+298,AS-WA3NCQXP,26,8,輝け！+ | 翔び立て！+ | トレンドリーダー | オーバードライブ+ | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+298,AS-WA3NCQXP,28,9,眠気 | 輝け！+ | 翔び立て！++ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+299,AS-XPRY8BRF,22,7,存在感+ | 本領発揮+ | 嬉しい誤算 | インフルエンサー+ | 輝け！+,,0,Concentration,,reject,free,嬉しい誤算,嬉しい誤算,,0,0
+299,AS-XPRY8BRF,26,8,リスキーチャンス | タフネス+ | 輝け！+ | 存在感+ | 本領発揮+,,0,Leisurely,,baseline,free,タフネス+,タフネス+,,0,0
+299,AS-XPRY8BRF,34,9,眠気 | トレンドリーダー+ | 演出計画+ | 存在感+ | 輝け！+,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+300,AS-P8NM4YAA,12,4,翔び立て！+ | モチベ | タフネス | 夏夜に咲く思い出+ | 仕切り直し+,,0,Preservation,,reject,free,タフネス,タフネス,,0,0
+300,AS-P8NM4YAA,15,5,アイドルになります+ | なにかを続ける尊さ++ | 頂点へ,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+300,AS-P8NM4YAA,19,6,翔び立て！+ | 心・技・体+ | 理想のテンポ | 覚悟+,,0,FullPower,,reject,free,心・技・体+,心・技・体+,,0,0
+301,AS-Y4K4R52T,13,4,リスキーチャンス+ | トレーニングの成果+ | 夏夜に咲く思い出+ | 踏切の先に+ | 忍耐力+,,0,FullPower,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+301,AS-Y4K4R52T,18,5,眠気 | トレンドリーダー++ | オーバードライブ+ | 切磋琢磨+ | トレーニングの成果+,,0,FullPower,,accept,free,オーバードライブ+,オーバードライブ+,charge,0,0
+301,AS-Y4K4R52T,19,5,眠気 | トレンドリーダー++ | 切磋琢磨+ | トレーニングの成果+,,0,FullPower,charge,carry,pre/score,トレンドリーダー++,トレーニングの成果+,charge,1,0
+301,AS-Y4K4R52T,20,5,眠気 | トレンドリーダー++ | 切磋琢磨+,,0,FullPower,charge,carry,pre/score,トレンドリーダー++,トレンドリーダー++,charge,0,0
+301,AS-Y4K4R52T,21,6,覚悟+ | ノンストップ | トレーニングの成果+ | トレンドリーダー+,覚悟+ | ノンストップ | トレーニングの成果+ | トレンドリーダー+,1,FullPower,charge,baseline,post/default,覚悟+,覚悟+,,0,1
+302,AS-DKGA23WQ,17,5,スピーチの基本 | アッチェレランド+ | アドリブの基本 | 巻き返し++,,0,FullPower,,baseline,free,アッチェレランド+,アッチェレランド+,,0,0
+302,AS-DKGA23WQ,19,6,自己管理の基本 | 翔び立て！+ | 眠気,,0,FullPower,,accept,free,翔び立て！+,翔び立て！+,tempo,0,0
+302,AS-DKGA23WQ,20,6,自己管理の基本 | 眠気,,0,FullPower,tempo,carry,pre/default,自己管理の基本,自己管理の基本,tempo,0,0
+302,AS-DKGA23WQ,21,7,切磋琢磨+ | アッチェレランド++ | スピーチの基本+,切磋琢磨+ | アッチェレランド++ | スピーチの基本+,1,FullPower,tempo,baseline,post/score,アッチェレランド++,アッチェレランド++,,0,1
+303,AS-3BB4BWTR,15,7,トレンドリーダー+ | 積み重ね+ | トレーニングの成果 | アイドルになります+++ | 国民的アイドル+,,0,Leisurely,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+303,AS-3BB4BWTR,23,9,スポットライト+ | 存在感+ | 演出計画+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+303,AS-3BB4BWTR,27,10,トレーニングの成果 | 嬉しい誤算+ | スポットライト+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+304,AS-MPE5PSK3,6,5,インフルエンサー+ | スピーチの基本 | レスポンスの基本,,0,Preservation,,reject,free,インフルエンサー+,インフルエンサー+,,0,0
+304,AS-MPE5PSK3,9,6,スピーチの基本 | 自己管理の基本 | 忍耐力+ | トレーニングの成果+ | 踏切の先に+,,0,FullPower,,baseline,free,スピーチの基本,スピーチの基本,,0,0
+304,AS-MPE5PSK3,11,7,翔び立て！++ | アドリブの基本 | レスポンスの基本,,0,None,,accept,free,pdrink_00-2-010,pdrink_00-2-008,charge,1,0
+304,AS-MPE5PSK3,12,7,翔び立て！++ | アドリブの基本 | レスポンスの基本,,0,None,charge,carry,pre/charge,pdrink_00-2-010,レスポンスの基本,charge,1,0
+305,AS-4JS37VD8,20,7,スポットライト++ | クライマックス+ | わたしは、風！+,,0,FullPower,,baseline,free,スポットライト++,スポットライト++,,0,0
+305,AS-4JS37VD8,22,8,本領発揮+ | オープニングアクト+ | 国民的アイドル+ | アイドルになります+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+305,AS-4JS37VD8,24,9,アイドルになります+ | スポットライト+ | 国民的アイドル+ | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+306,AS-JMYV3PZV,12,4,トレーニングの成果 | リスキーチャンス+ | 輝け！+ | わたしは、風！++,,0,FullPower,,accept,free,リスキーチャンス+,トレーニングの成果,reserve,1,0
+306,AS-JMYV3PZV,13,4,リスキーチャンス+ | 輝け！+ | わたしは、風！++,,0,FullPower,reserve,carry,pre/score,リスキーチャンス+,輝け！+,reserve,1,0
+306,AS-JMYV3PZV,14,5,インフルエンサー | ひと呼吸+ | 羽ばたけ！+,インフルエンサー | ひと呼吸+ | 羽ばたけ！+,1,FullPower,reserve,reject,post/extra,インフルエンサー,インフルエンサー,,0,1
+306,AS-JMYV3PZV,19,6,国民的アイドル+ | 羽ばたけ！+ | リスキーチャンス+ | 輝け！+ | わたしは、風！+,,0,FullPower,,baseline,free,羽ばたけ！+,羽ばたけ！+,,0,0
+307,AS-CFY7E95P,14,7,トレンドリーダー+ | トレーニングの成果+ | トレーニングの成果+ | 羽ばたけ！+ | レスポンスの基本,,0,FullPower,,baseline,free,トレーニングの成果+,トレーニングの成果+,,0,0
+307,AS-CFY7E95P,17,8,レスポンスの基本 | セッティング | オーバードライブ+,,0,Preservation,,accept,free,オーバードライブ+,レスポンスの基本,,1,0
+307,AS-CFY7E95P,18,9,全身全霊+ | セッティング | 嬉しい誤算 | 羽ばたけ！+ | オーバードライブ+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+308,AS-XPRY8BRF,23,7,スポットライト+ | 輝け！+ | 頂点へ,,0,Leisurely,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+308,AS-XPRY8BRF,26,8,トレンドリーダー+ | 演出計画++ | 本領発揮+ | アイドルになります+ | 存在感+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+308,AS-XPRY8BRF,33,10,眠気 | 存在感+ | トレンドリーダー+ | アイドルになります+ | 輝け！+,,0,FullPower,,baseline,free,存在感+,存在感+,,0,0
+309,AS-JMYV3PZV,12,4,覚悟+ | ひと呼吸+ | 本領発揮+,,0,FullPower,,accept,free,覚悟+,覚悟+,chain,0,0
+309,AS-JMYV3PZV,13,4,ひと呼吸+ | 本領発揮+,,0,FullPower,chain,carry,pre/default,结束回合,结束回合,chain,0,0
+309,AS-JMYV3PZV,14,5,インフルエンサー+ | 羽ばたけ！+ | 寒空リサイタル+ | わたしは、風！+++,インフルエンサー+ | 羽ばたけ！+ | 寒空リサイタル+ | わたしは、風！+++,1,FullPower,chain,reject,post/charge,寒空リサイタル+,寒空リサイタル+,,0,1
+309,AS-JMYV3PZV,17,6,トレーニングの成果 | 輝け！++ | 本領発揮+,,0,FullPower,,accept,free,輝け！++,輝け！++,finish,0,0
+309,AS-JMYV3PZV,18,6,トレーニングの成果 | 本領発揮+,,0,FullPower,finish,carry,pre/charge,本領発揮+,本領発揮+,finish,0,0
+310,AS-MPE5PSK3,7,5,忍耐力+ | スピーチの基本 | スピーチの基本,,0,Preservation,,accept,free,pdrink_00-2-010,pdrink_00-2-010,finish,0,0
+310,AS-MPE5PSK3,8,5,忍耐力+ | スピーチの基本 | スピーチの基本 | カウントダウン | 眠気,カウントダウン | 眠気,0,Preservation,finish,carry,post/default,カウントダウン,カウントダウン,finish,0,1
+310,AS-MPE5PSK3,9,6,トレーニングの成果+ | レスポンスの基本+ | レスポンスの基本 | 踏切の先に+ | セッティング,トレーニングの成果+ | レスポンスの基本+ | レスポンスの基本 | 踏切の先に+ | セッティング,1,FullPower,finish,accept,post/charge,レスポンスの基本+,踏切の先に+,tempo,1,1
+310,AS-MPE5PSK3,10,6,トレーニングの成果+ | レスポンスの基本+ | レスポンスの基本 | セッティング,,0,FullPower,tempo,carry,pre/charge,レスポンスの基本+,レスポンスの基本+,tempo,0,0
+310,AS-MPE5PSK3,11,6,レスポンスの基本 | セッティング,,0,FullPower,tempo,carry,pre/default,结束回合,结束回合,tempo,0,0
+310,AS-MPE5PSK3,12,7,一心不乱+ | スピーチの基本 | レスポンスの基本 | スピーチの基本,一心不乱+ | スピーチの基本 | スピーチの基本,1,Preservation,tempo,baseline,post/drink,pdrink_00-2-008,pdrink_00-2-008,,0,0
+311,AS-WA3NCQXP,23,7,眠気 | 輝け！+ | オーバードライブ+ | トレンドリーダー+ | 眠気,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+311,AS-WA3NCQXP,26,8,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー | 眠気,,0,FullPower,,baseline,free,トレンドリーダー,トレンドリーダー,,0,0
+311,AS-WA3NCQXP,30,9,眠気 | 眠気 | 眠気 | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,トレンドリーダー,トレンドリーダー,,0,0
+312,AS-P8NM4YAA,6,4,オーバードライブ+ | 夏夜に咲く思い出+ | カウントダウン+,,0,Preservation,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+312,AS-P8NM4YAA,10,5,盛り上げ上手+ | 頂点へ | 眠気,,0,Preservation,,baseline,free,頂点へ,頂点へ,,0,0
+312,AS-P8NM4YAA,12,6,本領発揮 | 理想のテンポ | インフルエンサー,,0,Preservation,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+313,AS-4JS37VD8,17,7,仕切り直し+ | 本領発揮+ | スポットライト+,,0,FullPower,,accept,free,本領発揮+,本領発揮+,chain,0,0
+313,AS-4JS37VD8,18,7,仕切り直し+ | スポットライト+,,0,FullPower,chain,carry,pre/extra,スポットライト+,仕切り直し+,chain,1,0
+313,AS-4JS37VD8,19,7,全身全霊+ | クライマックス+ | 輝け！+,全身全霊+ | クライマックス+ | 輝け！+,0,FullPower,chain,carry,post/score,全身全霊+,輝け！+,chain,1,1
+313,AS-4JS37VD8,20,8,スポットライト+ | トレーニングの成果 | 輝け！++ | わたしは、風！+ | アイドルになります+,スポットライト+ | トレーニングの成果 | 輝け！++ | わたしは、風！+ | アイドルになります+,1,FullPower,chain,accept,post/default,スポットライト+,スポットライト+,reserve,0,1
+313,AS-4JS37VD8,21,8,トレーニングの成果 | 輝け！++ | わたしは、風！+ | アイドルになります+,,0,FullPower,reserve,carry,pre/score,pdrink_00-2-010,トレーニングの成果,reserve,1,0
+313,AS-4JS37VD8,22,9,クライマックス+ | 全身全霊+ | わたしは、風！+ | スポットライト+ | アイドルになります++,クライマックス+ | 全身全霊+ | スポットライト+ | アイドルになります++,1,FullPower,reserve,baseline,post/score,全身全霊+,全身全霊+,,0,1
+314,AS-BYF8GGWR,18,7,わずかずつの歩み+ | 覚悟+ | 心・技・体,,0,Preservation,,accept,free,结束回合,pdrink_03-3-011,charge,1,0
+314,AS-BYF8GGWR,20,8,眠気 | リスキーチャンス++ | アイドルになります+,眠気 | リスキーチャンス++ | アイドルになります+,1,Preservation,charge,carry,post/charge,リスキーチャンス++,リスキーチャンス++,charge,0,1
+314,AS-BYF8GGWR,21,8,眠気 | アイドルになります+ | 仕切り直し+ | 翔び立て！+,仕切り直し+ | 翔び立て！+,0,Preservation,charge,carry,post/extra,眠気,仕切り直し+,,1,1
+314,AS-BYF8GGWR,25,9,覚悟+ | オーバードライブ+ | 眠気 | トレンドリーダー++,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+314,AS-BYF8GGWR,32,10,本領発揮 | 理想のテンポ | 翔び立て！+ | トレンドリーダー+ | わずかずつの歩み+,,0,FullPower,,baseline,free,本領発揮,本領発揮,,0,0
+315,AS-3BB4BWTR,20,7,アイドルになります+ | 演出計画++ | 存在感+++ | スポットライト+ | トレーニングの成果+,,0,Leisurely,,baseline,free,存在感+++,存在感+++,,0,0
+315,AS-3BB4BWTR,22,8,嬉しい誤算 | 存在感+ | トレーニングの成果+ | アイドルになります+ | 演出計画++,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+315,AS-3BB4BWTR,26,10,存在感+ | 嬉しい誤算 | スポットライト+ | トレーニングの成果+ | アイドルになります+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+316,AS-CFY7E95P,17,7,本領発揮+ | 忍耐力++ | アイドルになります+ | 踏切の先に+ | トレンドリーダー+,,0,FullPower,,accept,free,本領発揮+,本領発揮+,finish,0,0
+316,AS-CFY7E95P,18,7,忍耐力++ | アイドルになります+ | 踏切の先に+ | トレンドリーダー+,,0,FullPower,finish,carry,pre/score,忍耐力++,踏切の先に+,finish,1,0
+316,AS-CFY7E95P,19,8,アドリブの基本 | 忍耐力+ | レスポンスの基本,アドリブの基本 | 忍耐力+ | レスポンスの基本,1,Preservation,finish,baseline,post/charge,アドリブの基本,アドリブの基本,,0,1
+316,AS-CFY7E95P,20,9,トレーニングの成果+ | アイドルになります+ | オーバードライブ+ | トレーニングの成果+ | エンターテイナー+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+317,AS-DKGA23WQ,14,5,アドリブの基本+ | 眠気 | アッチェレランド | 屋上からの景色+,,0,FullPower,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+317,AS-DKGA23WQ,17,6,巻き返し++ | 自己管理の基本 | ティーパーティ+,,0,FullPower,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+317,AS-DKGA23WQ,20,7,眠気 | 切磋琢磨+ | アッチェレランド,,0,FullPower,,baseline,free,アッチェレランド,アッチェレランド,,0,0
+318,AS-Y4K4R52T,15,4,翔び立て！+ | 切磋琢磨+ | 眠気 | トレンドリーダー+ | インフルエンサー+,,0,FullPower,,reject,free,インフルエンサー+,インフルエンサー+,,0,0
+318,AS-Y4K4R52T,20,5,ノンストップ | 眠気 | 眠気,,0,None,,baseline,free,ノンストップ,ノンストップ,,0,0
+318,AS-Y4K4R52T,21,6,トレーニングの成果++ | オーバードライブ+ | トレーニングの成果++ | トレンドリーダー+ | 眠気,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+319,AS-3BB4BWTR,19,8,存在感+ | アイドルになります+++ | アドリブの基本 | スポットライト+ | トレーニングの成果,,0,Leisurely,,accept,free,pdrink_00-3-001,存在感+,,1,0
+319,AS-3BB4BWTR,21,9,嬉しい誤算 | 積み重ね++ | 演出計画+ | 存在感++ | アドリブの基本,,0,Leisurely,,baseline,free,存在感++,存在感++,,0,0
+319,AS-3BB4BWTR,25,10,トレーニングの成果 | アイドルになります+ | スポットライト+ | 積み重ね+,,0,Leisurely,,baseline,free,スポットライト+,スポットライト+,,0,0
+320,AS-Y4K4R52T,13,4,第一印象 | 盛り上げ上手+ | 切磋琢磨+,,0,FullPower,,baseline,free,盛り上げ上手+,盛り上げ上手+,,0,0
+320,AS-Y4K4R52T,15,5,アイドルになります+ | 覚悟 | オーバードライブ+ | 全身全霊+ | セッティング,,0,None,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+320,AS-Y4K4R52T,19,6,トレンドリーダー+ | インフルエンサー+ | 眠気 | 忍耐力+++,,0,FullPower,,reject,free,忍耐力+++,忍耐力+++,,0,0
+321,AS-BYF8GGWR,16,7,全身全霊+ | 心・技・体+ | わずかずつの歩み+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+321,AS-BYF8GGWR,17,8,タフネス | 翔び立て！+ | 本領発揮,,0,Preservation,,baseline,free,タフネス,タフネス,,0,0
+321,AS-BYF8GGWR,19,9,覚悟++ | アイドルになります+ | リスキーチャンス++,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+322,AS-XPRY8BRF,23,7,演出計画+ | 国民的アイドル+ | リスキーチャンス | 本領発揮+ | 存在感+,,0,Leisurely,,accept,free,存在感+,pdrink_03-3-011,chain,1,0
+322,AS-XPRY8BRF,27,8,輝け！+ | 存在感+ | スポットライト+ | 本領発揮+,輝け！+ | スポットライト+,1,Leisurely,chain,carry,post/extra,存在感+,存在感+,chain,0,0
+322,AS-XPRY8BRF,28,8,輝け！+ | スポットライト+ | 本領発揮+,,0,Leisurely,chain,carry,post/draw,スポットライト+,スポットライト+,,0,0
+322,AS-XPRY8BRF,29,9,リスキーチャンス | 存在感+ | 輝け！+ | 存在感+ | 本領発揮++,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+322,AS-XPRY8BRF,38,10,眠気 | 存在感+ | スポットライト+ | 輝け！+ | 存在感+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+323,AS-P8NM4YAA,10,4,覚悟+ | 夏夜に咲く思い出+ | トレンドリーダー+,,0,Preservation,,baseline,free,夏夜に咲く思い出+,夏夜に咲く思い出+,,0,0
+323,AS-P8NM4YAA,12,5,モチベ | なにかを続ける尊さ+ | アイドルになります+,,0,Preservation,,accept,free,なにかを続ける尊さ+,pdrink_03-3-011,charge,1,0
+323,AS-P8NM4YAA,13,5,モチベ | なにかを続ける尊さ+ | アイドルになります+,,0,Preservation,charge,carry,pre/charge,なにかを続ける尊さ+,なにかを続ける尊さ+,charge,0,0
+323,AS-P8NM4YAA,14,5,モチベ | アイドルになります+,,0,Preservation,charge,carry,pre/charge,モチベ,モチベ,charge,0,0
+323,AS-P8NM4YAA,15,6,盛り上げ上手++ | タフネス | 心・技・体,盛り上げ上手++ | タフネス | 心・技・体,1,Preservation,charge,carry,post/charge,心・技・体,心・技・体,charge,0,1
+323,AS-P8NM4YAA,16,6,盛り上げ上手++ | タフネス,,0,Concentration,charge,carry,post/extra,タフネス,タフネス,,0,0
+323,AS-P8NM4YAA,18,7,リスキーチャンス+ | オーバードライブ+ | 覚悟++ | わずかずつの歩み+ | 羽ばたけ！+,,0,FullPower,,accept,free,覚悟++,覚悟++,chain,0,0
+323,AS-P8NM4YAA,19,7,リスキーチャンス+ | オーバードライブ+ | わずかずつの歩み+ | 羽ばたけ！+,,0,FullPower,chain,carry,pre/extra,リスキーチャンス+,リスキーチャンス+,chain,0,0
+323,AS-P8NM4YAA,20,7,オーバードライブ+ | わずかずつの歩み+ | 羽ばたけ！+ | アイドルになります+ | 理想のテンポ,アイドルになります+ | 理想のテンポ,0,FullPower,chain,carry,post/score,オーバードライブ+,理想のテンポ,chain,1,1
+323,AS-P8NM4YAA,21,7,オーバードライブ+ | わずかずつの歩み+ | 羽ばたけ！+ | アイドルになります+ | トレンドリーダー+,トレンドリーダー+,0,FullPower,chain,carry,post/extra,アイドルになります+,アイドルになります+,,0,0
+324,AS-JMYV3PZV,9,4,オープニングアクト+ | 頂点へ+ | アイドルになります+ | わたしは、風！+,,0,FullPower,,reject,free,アイドルになります+,アイドルになります+,,0,0
+324,AS-JMYV3PZV,14,5,クライマックス | トレーニングの成果 | リスキーチャンス+ | 国民的アイドル+,,0,FullPower,,reject,free,クライマックス,クライマックス,,0,0
+324,AS-JMYV3PZV,19,6,眠気 | 本領発揮+ | わたしは、風！+ | ひと呼吸+,,0,FullPower,,baseline,free,わたしは、風！+,わたしは、風！+,,0,0
+325,AS-DKGA23WQ,19,5,眠気 | 巻き返し+ | 切磋琢磨,,0,FullPower,,baseline,free,切磋琢磨,切磋琢磨,,0,0
+325,AS-DKGA23WQ,22,6,眠気 | 巻き返し+ | 切磋琢磨,,0,None,,accept,free,眠気,眠気,chain,0,0
+325,AS-DKGA23WQ,23,7,アッチェレランド+ | 切磋琢磨 | 巻き返し+ | 頂点へ+,アッチェレランド+ | 頂点へ+,1,FullPower,chain,baseline,post/score,アッチェレランド+,アッチェレランド+,,0,1
+326,AS-CFY7E95P,24,7,眠気 | トレーニングの成果+ | トレーニングの成果+,,0,Preservation,,baseline,free,眠気,眠気,,0,0
+326,AS-CFY7E95P,26,8,オーバードライブ+ | カウントダウン | トレーニングの成果+++,,0,Preservation,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+326,AS-CFY7E95P,29,9,眠気 | トレーニングの成果+ | オーバードライブ++ | トレンドリーダー++,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+327,AS-MPE5PSK3,6,5,盛り上げ上手 | セッティング | インフルエンサー++,,0,Preservation,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+327,AS-MPE5PSK3,9,6,トレーニングの成果+ | 眠気 | スピーチの基本 | モチベ | セッティング,,0,Preservation,,baseline,free,モチベ,モチベ,,0,0
+327,AS-MPE5PSK3,10,7,インフルエンサー+ | 自己管理の基本 | アドリブの基本 | スピーチの基本+ | 踏切の先に+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+328,AS-4JS37VD8,19,7,翔び立て！+ | クライマックス+ | アイドルになります+ | トレーニングの成果 | 輝け！+,,0,FullPower,,baseline,free,トレーニングの成果,トレーニングの成果,,0,0
+328,AS-4JS37VD8,21,8,わたしは、風！+ | スポットライト+ | 国民的アイドル++ | クライマックス+,,0,FullPower,,baseline,free,スポットライト+,スポットライト+,,0,0
+328,AS-4JS37VD8,27,9,スポットライト++ | 輝け！+ | クライマックス+ | わたしは、風！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+329,AS-WA3NCQXP,21,7,アイドルになります+ | オーバードライブ+ | トレンドリーダー+ | 翔び立て！+,,0,FullPower,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+329,AS-WA3NCQXP,26,8,眠気 | 切磋琢磨 | オーバードライブ+ | トレンドリーダー+ | 輝け！+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+329,AS-WA3NCQXP,29,9,眠気 | 眠気 | オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+330,AS-3BB4BWTR,16,7,存在感+ | 嬉しい誤算 | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+330,AS-3BB4BWTR,18,8,演出計画+ | 国民的アイドル+ | スポットライト+ | 嬉しい誤算 | 存在感+,,0,Leisurely,,accept,free,スポットライト+,存在感+,refill,1,0
+330,AS-3BB4BWTR,19,8,演出計画+ | 国民的アイドル+ | スポットライト+ | 嬉しい誤算,,0,Leisurely,refill,carry,pre/draw,嬉しい誤算,スポットライト+,refill,1,0
+330,AS-3BB4BWTR,20,9,トレーニングの成果 | 自己管理の基本 | 演出計画+ | 国民的アイドル+ | スポットライト+,トレーニングの成果 | 自己管理の基本 | スポットライト+,1,Leisurely,refill,baseline,post/default,pdrink_00-3-001,pdrink_00-3-001,,0,0
+331,AS-XPRY8BRF,21,7,トレーニングの成果+ | スポットライト+ | 盛り上げ上手+,,0,Leisurely,,reject,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+331,AS-XPRY8BRF,24,8,存在感+ | 演出計画+ | リスキーチャンス | アイドルになります+ | トレンドリーダー+,,0,Leisurely,,reject,free,存在感+,存在感+,,0,0
+331,AS-XPRY8BRF,36,10,トレーニングの成果 | 眠気 | トレンドリーダー+ | 前途洋々+ | 演出計画+,,0,FullPower,,baseline,free,演出計画+,演出計画+,,0,0
+332,AS-Y4K4R52T,20,4,トレンドリーダー+ | 夏夜に咲く思い出+ | 眠気,,0,None,,reject,free,トレンドリーダー+,トレンドリーダー+,,0,0
+332,AS-Y4K4R52T,23,5,ノンストップ | オーバードライブ+ | アイドルになります+ | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,,baseline,free,アイドルになります+,アイドルになります+,,0,0
+332,AS-Y4K4R52T,27,6,翔び立て！+ | 切磋琢磨+ | 眠気 | トレンドリーダー++,,0,FullPower,,baseline,free,翔び立て！+,翔び立て！+,,0,0
+333,AS-MPE5PSK3,7,5,眠気 | セッティング | スピーチの基本+ | 自己管理の基本 | アドリブの基本,,0,Preservation,,reject,free,スピーチの基本+,スピーチの基本+,,0,0
+333,AS-MPE5PSK3,9,6,スピーチの基本++ | トレーニングの成果+ | レスポンスの基本 | アイドルになります+ | 踏切の先に+,,0,FullPower,,accept,free,アイドルになります+,pdrink_00-2-010,refill,1,0
+333,AS-MPE5PSK3,10,6,スピーチの基本++ | トレーニングの成果+ | レスポンスの基本 | アイドルになります+ | 踏切の先に+,,0,FullPower,refill,carry,pre/extra,アイドルになります+,アイドルになります+,refill,0,0
+333,AS-MPE5PSK3,11,6,スピーチの基本++ | トレーニングの成果+ | レスポンスの基本 | 踏切の先に+,,0,FullPower,refill,carry,pre/default,レスポンスの基本,レスポンスの基本,refill,0,0
+333,AS-MPE5PSK3,12,6,トレーニングの成果+ | 踏切の先に+,,0,FullPower,refill,carry,wait,结束回合,结束回合,refill,0,0
+333,AS-MPE5PSK3,13,7,忍耐力+ | 踏切の先に++ | トレーニングの成果+ | 眠気,忍耐力+ | 踏切の先に++ | 眠気,1,None,refill,baseline,post/default,pdrink_03-1-010,pdrink_03-1-010,,0,0
+334,AS-DKGA23WQ,15,5,スピーチの基本 | 眠気 | 切磋琢磨 | ティーパーティ+,,0,FullPower,,baseline,free,ティーパーティ+,ティーパーティ+,,0,0
+334,AS-DKGA23WQ,19,6,自己管理の基本 | アドリブの基本 | アッチェレランド,,0,None,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+334,AS-DKGA23WQ,20,7,巻き返し+ | 自己管理の基本 | 眠気 | 総合芸術+,,0,FullPower,,reject,free,総合芸術+,総合芸術+,,0,0
+335,AS-JMYV3PZV,8,4,モチベ+ | 心・技・体+ | オープニングアクト+ | セッティング+,,0,FullPower,,reject,free,モチベ+,モチベ+,,0,0
+335,AS-JMYV3PZV,11,5,インフルエンサー | リスキーチャンス+ | ひと呼吸+,,0,FullPower,,baseline,free,インフルエンサー,インフルエンサー,,0,0
+335,AS-JMYV3PZV,16,6,アイドルになります+ | 輝け！+ | 国民的アイドル+ | わたしは、風！+ | セッティング+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+336,AS-WA3NCQXP,26,7,眠気 | 輝け！+ | オーバードライブ+ | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+336,AS-WA3NCQXP,31,8,眠気 | 輝け！+ | 眠気 | トレンドリーダー | 切磋琢磨,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+336,AS-WA3NCQXP,33,9,オーバードライブ+ | 眠気 | 眠気 | トレンドリーダー+ | 輝け！+,,0,FullPower,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+337,AS-4JS37VD8,19,7,盛り上げ上手+ | セッティング++ | スポットライト+ | わたしは、風！++,,0,FullPower,,baseline,free,盛り上げ上手+,盛り上げ上手+,,0,0
+337,AS-4JS37VD8,21,8,輝け！+ | 国民的アイドル+ | アイドルになります+ | スポットライト+ | わたしは、風！+,,0,FullPower,,baseline,free,国民的アイドル+,国民的アイドル+,,0,0
+337,AS-4JS37VD8,27,9,スポットライト++ | わたしは、風！+ | 輝け！+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+338,AS-CFY7E95P,20,7,トレーニングの成果++ | 全身全霊 | アドリブの基本,,0,Preservation,,baseline,free,アドリブの基本,アドリブの基本,,0,0
+338,AS-CFY7E95P,21,8,トレンドリーダー+ | セッティング | トレーニングの成果+ | 眠気 | オーバードライブ+,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+338,AS-CFY7E95P,26,9,全身全霊 | トレンドリーダー++ | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
+339,AS-P8NM4YAA,9,4,翔び立て！+ | リスキーチャンス+ | 頂点へ,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+339,AS-P8NM4YAA,11,5,仕切り直し++ | 全身全霊+ | 覚悟+ | トレンドリーダー+ | カウントダウン+,,0,Preservation,,accept,free,全身全霊+,全身全霊+,chain,0,0
+339,AS-P8NM4YAA,12,5,仕切り直し++ | 覚悟+ | トレンドリーダー+ | カウントダウン+ | 本領発揮,本領発揮,0,Concentration,chain,carry,post/default,カウントダウン+,カウントダウン+,chain,0,0
+339,AS-P8NM4YAA,13,5,仕切り直し++ | 覚悟+ | トレンドリーダー+ | 本領発揮 | タフネス,タフネス,0,Preservation,chain,carry,post/extra,トレンドリーダー+,タフネス,,1,1
+339,AS-P8NM4YAA,23,6,本領発揮 | 理想のテンポ+ | オーバードライブ+ | 覚悟+ | アイドルになります+,,0,FullPower,,baseline,free,本領発揮,本領発揮,,0,0
+340,AS-BYF8GGWR,15,7,オーバードライブ+ | 盛り上げ上手++ | 理想のテンポ,,0,Preservation,,reject,free,オーバードライブ+,オーバードライブ+,,0,0
+340,AS-BYF8GGWR,19,8,羽ばたけ！+ | リスキーチャンス++ | 嬉しい誤算+ | 本領発揮 | タフネス,,0,Preservation,,accept,free,リスキーチャンス++,リスキーチャンス++,reserve,0,0
+340,AS-BYF8GGWR,20,8,羽ばたけ！+ | 嬉しい誤算+ | 本領発揮 | タフネス | 覚悟+,覚悟+,0,Preservation,reserve,carry,post/extra,タフネス,タフネス,reserve,0,0
+340,AS-BYF8GGWR,21,8,羽ばたけ！+ | 嬉しい誤算+ | 本領発揮 | 覚悟+,,0,Preservation,reserve,carry,post/score,嬉しい誤算+,羽ばたけ！+,,1,0
+340,AS-BYF8GGWR,24,9,眠気 | アイドルになります+ | 心・技・体 | 羽ばたけ！+ | わずかずつの歩み+,,0,FullPower,,accept,free,羽ばたけ！+,眠気,chain,1,0
+340,AS-BYF8GGWR,25,9,アイドルになります+ | 心・技・体 | 羽ばたけ！+ | わずかずつの歩み+,,0,FullPower,chain,carry,pre/score,心・技・体,心・技・体,chain,0,0
+340,AS-BYF8GGWR,26,9,アイドルになります+ | 羽ばたけ！+ | わずかずつの歩み+,,0,FullPower,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+340,AS-BYF8GGWR,27,9,アイドルになります+ | 羽ばたけ！+ | わずかずつの歩み+ | オーバードライブ++ | トレンドリーダー+,オーバードライブ++ | トレンドリーダー+,0,FullPower,chain,carry,post/extra,pdrink_03-3-011,アイドルになります+,chain,1,0
+340,AS-BYF8GGWR,28,9,羽ばたけ！+ | わずかずつの歩み+ | オーバードライブ++ | トレンドリーダー+,,0,FullPower,chain,carry,post/score,トレンドリーダー+,羽ばたけ！+,,1,0
+341,AS-BYF8GGWR,21,8,理想のテンポ | 嬉しい誤算+ | わずかずつの歩み+,,0,Preservation,,reject,free,结束回合,结束回合,,0,0
+341,AS-BYF8GGWR,22,9,リスキーチャンス+ | 覚悟+ | アイドルになります+,,0,Preservation,,baseline,free,リスキーチャンス+,リスキーチャンス+,,0,0
+341,AS-BYF8GGWR,24,10,眠気 | 嬉しい誤算+ | オーバードライブ+,,0,Preservation,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+342,AS-P8NM4YAA,8,4,本領発揮 | 仕切り直し+ | リスキーチャンス++,,0,Preservation,,reject,free,リスキーチャンス++,リスキーチャンス++,,0,0
+342,AS-P8NM4YAA,15,5,全身全霊+ | 心・技・体 | 翔び立て！+ | アイドルになります+ | トレンドリーダー+,,0,FullPower,,reject,free,心・技・体,心・技・体,,0,0
+342,AS-P8NM4YAA,30,6,眠気 | 理想のテンポ+ | トレンドリーダー+ | わずかずつの歩み+ | オーバードライブ+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+343,AS-CFY7E95P,17,7,アドリブの基本 | オーバードライブ+ | レスポンスの基本,,0,Preservation,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+343,AS-CFY7E95P,18,8,盛り上げ上手++ | セッティング | トレーニングの成果+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,,accept,free,pdrink_00-2-008,pdrink_00-2-008,chain,0,0
+343,AS-CFY7E95P,19,8,盛り上げ上手++ | セッティング | トレーニングの成果+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,chain,carry,pre/default,盛り上げ上手++,盛り上げ上手++,chain,0,0
+343,AS-CFY7E95P,20,8,セッティング | トレーニングの成果+ | トレンドリーダー+ | オーバードライブ+,,0,FullPower,chain,carry,pre/score,オーバードライブ+,オーバードライブ+,chain,0,0
+343,AS-CFY7E95P,21,8,セッティング | トレーニングの成果+ | トレンドリーダー+,,0,FullPower,chain,carry,wait,トレーニングの成果+,トレーニングの成果+,chain,0,0
+343,AS-CFY7E95P,22,8,セッティング | トレンドリーダー+,,0,FullPower,chain,carry,wait,セッティング,セッティング,chain,0,0
+343,AS-CFY7E95P,23,9,総合芸術+ | アドリブの基本 | 忍耐力++ | トレンドリーダー+ | オーバードライブ+,総合芸術+ | アドリブの基本 | 忍耐力++ | オーバードライブ+,1,FullPower,chain,reject,post/score,忍耐力++,忍耐力++,,0,1
+344,AS-4JS37VD8,19,7,クライマックス | トレーニングの成果 | 輝け！+ | 国民的アイドル+ | アイドルになります+,,0,FullPower,,accept,free,輝け！+,トレーニングの成果,chain,1,0
+344,AS-4JS37VD8,20,7,クライマックス | 輝け！+ | 国民的アイドル+ | アイドルになります+,,0,FullPower,chain,carry,pre/extra,国民的アイドル+,国民的アイドル+,chain,0,0
+344,AS-4JS37VD8,21,7,クライマックス | 輝け！+ | アイドルになります+,,0,FullPower,chain,carry,pre/default,pdrink_00-2-010,pdrink_00-2-010,chain,0,0
+344,AS-4JS37VD8,22,7,クライマックス | 輝け！+ | アイドルになります+ | わたしは、風！++ | スポットライト++,わたしは、風！++ | スポットライト++,0,FullPower,chain,carry,post/extra,アイドルになります+,アイドルになります+,chain,0,0
+344,AS-4JS37VD8,23,7,クライマックス | 輝け！+ | わたしは、風！++ | スポットライト++,,0,FullPower,chain,carry,post/score,輝け！+,輝け！+,,0,0
+344,AS-4JS37VD8,25,8,わたしは、風！++ | 輝け！+ | クライマックス | スポットライト+,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+344,AS-4JS37VD8,27,9,輝け！+ | スポットライト+ | わたしは、風！+ | クライマックス,,0,FullPower,,baseline,free,輝け！+,輝け！+,,0,0
+345,AS-3BB4BWTR,16,7,演出計画+ | トレーニングの成果 | 自己管理の基本 | スポットライト+ | 存在感+,,0,Leisurely,,accept,free,存在感+,存在感+,reserve,0,0
+345,AS-3BB4BWTR,17,7,演出計画+ | トレーニングの成果 | 自己管理の基本 | スポットライト+,,0,Leisurely,reserve,carry,pre/drink,スポットライト+,pdrink_03-3-011,reserve,1,0
+345,AS-3BB4BWTR,19,8,アイドルになります++ | 嬉しい誤算 | 演出計画+ | 自己管理の基本 | スポットライト++,アイドルになります++ | 嬉しい誤算 | スポットライト++,1,Leisurely,reserve,carry,post/default,スポットライト++,スポットライト++,reserve,0,1
+345,AS-3BB4BWTR,20,9,存在感+ | トレーニングの成果 | 嬉しい誤算 | スポットライト+ | アイドルになります+,存在感+ | トレーニングの成果 | スポットライト+ | アイドルになります+,1,Leisurely,reserve,baseline,post/extra,嬉しい誤算,嬉しい誤算,,0,0
+345,AS-3BB4BWTR,25,10,自己管理の基本 | 存在感+ | アイドルになります+ | トレーニングの成果 | スポットライト+,,0,Leisurely,,baseline,free,存在感+,存在感+,,0,0
+346,AS-Y4K4R52T,11,4,モチベ | セッティング | 翔び立て！+,,0,Preservation,,baseline,free,pdrink_00-3-001,pdrink_00-3-001,,0,0
+346,AS-Y4K4R52T,14,5,アイドルになります+ | 眠気 | 全身全霊+ | 踏切の先に+ | 忍耐力+,,0,FullPower,,baseline,free,忍耐力+,忍耐力+,,0,0
+346,AS-Y4K4R52T,20,6,オーバードライブ++ | 翔び立て！++ | トレンドリーダー+ | トレーニングの成果+,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+347,AS-DKGA23WQ,9,5,アドリブの基本 | リスキーチャンス | 巻き返し+ | 翔び立て！,,0,FullPower,,reject,free,リスキーチャンス,リスキーチャンス,,0,0
+347,AS-DKGA23WQ,16,6,自己管理の基本+ | 眠気 | フルスロットル+,,0,None,,baseline,free,眠気,眠気,,0,0
+347,AS-DKGA23WQ,17,7,アッチェレランド | フルスロットル+ | 巻き返し+ | 屋上からの景色+,,0,FullPower,,reject,free,屋上からの景色+,屋上からの景色+,,0,0
+348,AS-JMYV3PZV,14,4,モチベ+ | 眠気 | 心・技・体+ | 本領発揮+ | 頂点へ+,,0,FullPower,,accept,free,モチベ+,モチベ+,tempo,0,0
+348,AS-JMYV3PZV,15,4,眠気 | 心・技・体+ | 本領発揮+ | 頂点へ+,,0,FullPower,tempo,carry,pre/drink,pdrink_00-3-001,pdrink_00-3-001,tempo,0,0
+348,AS-JMYV3PZV,16,4,眠気 | 心・技・体+ | 本領発揮+ | 頂点へ+,,0,FullPower,tempo,carry,pre/charge,本領発揮+,本領発揮+,tempo,0,0
+348,AS-JMYV3PZV,17,4,眠気 | 心・技・体+ | 頂点へ+,,0,FullPower,tempo,carry,wait,頂点へ+,頂点へ+,tempo,0,0
+348,AS-JMYV3PZV,18,5,眠気 | 輝け！+ | 国民的アイドル++ | アイドルになります+ | わたしは、風！++,輝け！+ | 国民的アイドル++ | アイドルになります+ | わたしは、風！++,1,FullPower,tempo,accept,post/default,アイドルになります+,アイドルになります+,chain,0,1
+348,AS-JMYV3PZV,19,5,眠気 | 輝け！+ | 国民的アイドル++ | わたしは、風！++,,0,FullPower,chain,carry,pre/score,輝け！+,輝け！+,chain,0,0
+348,AS-JMYV3PZV,20,5,眠気 | 国民的アイドル++ | わたしは、風！++,,0,FullPower,chain,carry,pre/score,わたしは、風！++,わたしは、風！++,chain,0,0
+348,AS-JMYV3PZV,21,6,ひと呼吸+ | 羽ばたけ！+ | 心・技・体+ | 眠気,ひと呼吸+ | 羽ばたけ！+ | 心・技・体+,1,FullPower,chain,baseline,post/score,眠気,眠気,,0,0
+349,AS-MPE5PSK3,7,5,アドリブの基本+ | 眠気 | レスポンスの基本 | 踏切の先に+ | スピーチの基本,,0,FullPower,,reject,free,レスポンスの基本,レスポンスの基本,,0,0
+349,AS-MPE5PSK3,10,6,自己管理の基本 | セッティング | クライマックス+,,0,None,,baseline,free,pdrink_00-2-010,pdrink_00-2-010,,0,0
+349,AS-MPE5PSK3,12,7,忍耐力+ | 自己管理の基本+ | トレーニングの成果+ | 踏切の先に+ | スピーチの基本,,0,FullPower,,baseline,free,pdrink_00-2-008,pdrink_00-2-008,,0,0
+350,AS-XPRY8BRF,24,7,演出計画+ | 国民的アイドル++ | リスキーチャンス | 輝け！++ | トレーニングの成果,,0,Leisurely,,accept,free,トレーニングの成果,トレーニングの成果,charge,0,0
+350,AS-XPRY8BRF,25,8,スポットライト+ | 本領発揮++ | 存在感+ | 演出計画+,スポットライト+ | 本領発揮++ | 存在感+,1,Leisurely,charge,accept,post/extra,存在感+,存在感+,reserve,0,1
+350,AS-XPRY8BRF,26,8,スポットライト+ | 本領発揮++ | 演出計画+,,0,Leisurely,reserve,carry,pre/setup,スポットライト+,スポットライト+,reserve,0,0
+350,AS-XPRY8BRF,27,9,輝け！+ | リスキーチャンス | 国民的アイドル+ | 演出計画+ | 本領発揮+,輝け！+ | リスキーチャンス | 国民的アイドル+ | 本領発揮+,1,Leisurely,reserve,baseline,post/default,pdrink_00-3-001,pdrink_00-3-001,,0,0
+351,AS-WA3NCQXP,20,7,眠気 | トレンドリーダー+ | アイドルになります+ | 総合芸術+,,0,FullPower,,baseline,free,眠気,眠気,,0,0
+351,AS-WA3NCQXP,24,8,オーバードライブ++ | 切磋琢磨 | 輝け！+ | トレンドリーダー | 総合芸術+,,0,FullPower,,baseline,free,オーバードライブ++,オーバードライブ++,,0,0
+351,AS-WA3NCQXP,27,9,眠気 | 輝け！+ | 総合芸術+ | トレンドリーダー | オーバードライブ+,,0,FullPower,,baseline,free,オーバードライブ+,オーバードライブ+,,0,0
